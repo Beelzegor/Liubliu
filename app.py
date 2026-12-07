@@ -2633,7 +2633,81 @@ def main(reload=False):
         sys.exit(RESTART_CODE)
 
 
+DEPS_MARKER = os.path.join(BASE, ".deps_actualizadas")
+UPDATE_EVERY_DAYS = 7
+
+
+def pip_install(packages, quiet=True, wait=True):
+    base = [sys.executable, "-m", "pip", "install", "--upgrade", "--disable-pip-version-check"]
+    if quiet:
+        base.append("-q")
+    attempts = [base + packages, base + ["--user", "--break-system-packages"] + packages]
+    if not wait:
+        try:
+            subprocess.Popen(attempts[0], cwd=BASE, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        except OSError:
+            pass
+        return True
+    for cmd in attempts:
+        try:
+            if subprocess.call(cmd, cwd=BASE) == 0:
+                return True
+        except OSError:
+            pass
+    return False
+
+
+def has_pip():
+    try:
+        return subprocess.call([sys.executable, "-m", "pip", "--version"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL) == 0
+    except OSError:
+        return False
+
+
+def touch_marker():
+    try:
+        with open(DEPS_MARKER, "w", encoding="utf-8") as f:
+            f.write(datetime.now().isoformat(timespec="seconds"))
+    except OSError:
+        pass
+
+
+def ensure_dependencies():
+    if sys.version_info < (3, 9):
+        print("Liubliu necesita Python 3.9 o más nuevo. Tienes " + sys.version.split()[0] + ".")
+    try:
+        import yt_dlp  # noqa: F401
+        installed = True
+    except ImportError:
+        installed = False
+    if installed:
+        try:
+            age_days = (time.time() - os.path.getmtime(DEPS_MARKER)) / 86400
+        except OSError:
+            age_days = None
+        if age_days is None or age_days >= UPDATE_EVERY_DAYS:
+            pip_install(["yt-dlp"], wait=False)
+            touch_marker()
+        return
+    print("Primera vez: instalando yt-dlp (sirve para leer los videos de YouTube)...")
+    if not has_pip():
+        try:
+            subprocess.call([sys.executable, "-m", "ensurepip", "--upgrade"], cwd=BASE)
+        except OSError:
+            pass
+    if pip_install(["yt-dlp"], quiet=False):
+        touch_marker()
+        print("Listo.")
+    else:
+        print("No pude instalar yt-dlp. Liubliu funciona igual, pero sin leer la duración de los videos.")
+        print("Para instalarlo a mano: " + os.path.basename(sys.executable) + " -m pip install yt-dlp")
+
+
 def supervise():
+    try:
+        ensure_dependencies()
+    except Exception as exc:
+        print("No pude revisar las dependencias: " + str(exc))
     first = True
     while True:
         args = [sys.executable, APP_FILE, "--worker"] + ([] if first else ["--reload"])

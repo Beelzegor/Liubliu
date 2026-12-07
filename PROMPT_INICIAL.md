@@ -57,8 +57,8 @@ Con eso, propónme un plan en pocas líneas (módulos, ritmo, metas diarias) y e
 Explícame con palabras simples, sin dar por sentado que conozco nada:
 
 **Instalación**
-- Instalar Python desde https://www.python.org/downloads/ (en Windows, marcar "Add Python to PATH" en el instalador).
-- En Windows: doble clic en `Iniciar Liubliu.bat`. La primera vez instala solo una librería para leer los videos de YouTube. En Mac o Linux: abrir una terminal en la carpeta y escribir `python3 app.py` (y antes, una vez, `python3 -m pip install yt-dlp`).
+- En Windows: doble clic en `Iniciar Liubliu.bat`. En Mac o Linux: abrir una terminal en la carpeta y escribir `sh iniciar.sh`.
+- La primera vez revisa qué falta y lo instala solo: Python, la librería para leer los videos de YouTube y, si digo que sí, Anki. Puede tardar unos minutos y Windows quizá pida permiso. Si algo no se instala solo, abre la página de descarga.
 - La ventana negra tiene que quedar abierta mientras uso el programa. Si la cierro, se apaga.
 - Mis datos se guardan en `tracker.db` y cada día se hace una copia en `respaldos/`.
 

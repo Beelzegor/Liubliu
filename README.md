@@ -11,8 +11,10 @@ La carpeta `ejemplo-ruso/` tiene ese curso completo como muestra.
 1. **Descarga** este repositorio (botón verde "Code" → "Download ZIP") y descomprímelo.
 2. **Abre `PROMPT_INICIAL.md`**, copia lo que está debajo de la línea y pégalo en tu IA (ChatGPT, Claude, Gemini...). Te va a preguntar qué quieres aprender, tu meta y tu tiempo disponible, te va a explicar cómo usar Anki y te va a armar `plan.json`, los ejercicios y la teoría.
 3. **Inicia el programa**:
-   - Windows: instala [Python](https://www.python.org/downloads/) (marca "Add Python to PATH") y haz doble clic en `Iniciar Liubliu.bat`.
+   - Windows: doble clic en `Iniciar Liubliu.bat`.
    - Mac o Linux: abre una terminal en la carpeta y ejecuta `sh iniciar.sh`.
+
+   La primera vez revisa qué te falta y lo instala solo: Python si no lo tienes, yt-dlp para los videos de YouTube y, si quieres, Anki (te pregunta antes). Después, yt-dlp se actualiza solo una vez por semana.
 
    Liubliu se abre solo en el navegador en http://127.0.0.1:8765. Deja la ventana de la terminal abierta mientras lo usas.
 
@@ -35,6 +37,10 @@ Todo queda en tu computadora. Tus datos se guardan en `tracker.db`, con una copi
 
 ## Requisitos
 
-- Python 3.9 o más nuevo.
-- [Anki](https://apps.ankiweb.net) de escritorio, si quieres que cuente tus repasos (opcional).
-- `yt-dlp` para leer la duración de los videos de YouTube (el iniciador lo instala solo).
+Todo lo instala el iniciador si falta:
+
+- Python 3.9 o más nuevo. En Windows usa `winget` o, si no está, el instalador oficial de python.org. En Mac usa Homebrew o las herramientas de Apple; en Linux, el gestor de paquetes de tu distribución.
+- `yt-dlp`, para leer la duración de los videos de YouTube.
+- [Anki](https://apps.ankiweb.net) de escritorio, opcional, para que cuente tus repasos. Si dices que no, no te lo vuelve a preguntar (borra `.sin_anki` si cambias de idea).
+
+Si algo no se puede instalar solo, el iniciador te abre la página de descarga.

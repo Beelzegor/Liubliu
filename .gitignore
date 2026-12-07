@@ -11,3 +11,7 @@ __pycache__/
 /plan.json
 /ejercicios/
 /materiales/
+
+# Archivos internos del iniciador
+.deps_actualizadas
+.sin_anki
