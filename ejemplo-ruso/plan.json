@@ -1,0 +1,244 @@
+{
+  "materia": "Ruso",
+  "areas": {
+    "contenido": "Contenido en ruso",
+    "gramatica": "Gramática",
+    "otros": "Otros"
+  },
+  "examen": {
+    "nombre": "Test Pushkin",
+    "fecha": "2027-01-16"
+  },
+  "aprueba": 0.8,
+  "rutina": [
+    {
+      "k": "anki",
+      "nombre": "Anki",
+      "meta": 30
+    },
+    {
+      "k": "contenido",
+      "nombre": "Videos",
+      "meta": 20
+    },
+    {
+      "k": "otros",
+      "nombre": "Otros",
+      "meta": 10
+    },
+    {
+      "k": "gramatica",
+      "nombre": "Curso",
+      "meta": 0
+    }
+  ],
+  "modulos": [
+    {
+      "mod": "Módulo 1 · Verbos básicos",
+      "corto": "Verbos",
+      "items": [
+        {
+          "id": "verbos-presente-pasado",
+          "t": "Verbos en presente y pasado",
+          "mat": "Gramática/Verbos presente y pasado.pdf",
+          "total": 25
+        },
+        {
+          "id": "aspecto",
+          "t": "Aspecto verbal y marcadores de tiempo",
+          "mat": "Gramática/Aspecto verbal y marcadores de tiempo.pdf",
+          "total": 21
+        },
+        {
+          "id": "imperativo",
+          "t": "Imperativo y aspecto",
+          "mat": "Gramática/Semana 2/Imperativo y aspecto.pdf",
+          "total": 20
+        }
+      ]
+    },
+    {
+      "mod": "Módulo 2 · Casos esenciales",
+      "corto": "Casos",
+      "items": [
+        {
+          "id": "casos-preposiciones",
+          "t": "Casos con preposiciones",
+          "mat": "Gramática/Hoja de estudio A2 casos y preposiciones.pdf",
+          "total": 24
+        },
+        {
+          "id": "acusativo-personas",
+          "t": "Acusativo de personas y pronombres",
+          "mat": "Gramática/Semana 2/Acusativo de personas y pronombres.pdf",
+          "total": 20
+        },
+        {
+          "id": "genitivo-plural",
+          "t": "Genitivo plural y números",
+          "mat": "Gramática/Semana 2/Genitivo plural y numeros.pdf",
+          "total": 20
+        },
+        {
+          "id": "cp1",
+          "t": "Checkpoint 1: Mezcla de todo",
+          "mat": "Gramática/Mezcla de todo A2.pdf",
+          "total": 20,
+          "cp": true
+        }
+      ]
+    },
+    {
+      "mod": "Módulo 3 · Verbos de movimiento",
+      "corto": "Movimiento",
+      "items": [
+        {
+          "id": "movimiento-1",
+          "t": "идти, ходить, ехать, ездить",
+          "mat": "Gramática/Semana 2/Verbos de movimiento.pdf",
+          "total": 20
+        },
+        {
+          "id": "cp2",
+          "t": "Checkpoint 2: Simulacro 1 estilo Pushkin",
+          "mat": "Gramática/Semana 2/Simulacro 1 estilo Pushkin.pdf",
+          "total": 40,
+          "cp": true
+        }
+      ]
+    },
+    {
+      "mod": "Módulo 4 · Lugar y el caso que pide el verbo",
+      "corto": "Lugar y verbos",
+      "items": [
+        {
+          "id": "lugar",
+          "t": "Dónde, a dónde, de dónde",
+          "mat": "Gramática/Curso/Preposiciones de lugar.pdf",
+          "total": 20
+        },
+        {
+          "id": "caso-verbo",
+          "t": "El caso que pide el verbo: нравиться, мешать, заниматься, стать",
+          "mat": "Gramática/Curso/El caso que pide el verbo.pdf",
+          "total": 20
+        },
+        {
+          "id": "llevar",
+          "t": "Llevar: нести, везти, вести y водить",
+          "mat": "Gramática/Curso/Nesti vezti vesti.pdf",
+          "total": 20
+        },
+        {
+          "id": "cp3",
+          "t": "Checkpoint 3: Simulacro 2 estilo Pushkin",
+          "mat": "Gramática/Curso/Simulacro 2 estilo Pushkin.pdf",
+          "total": 50,
+          "cp": true
+        }
+      ]
+    },
+    {
+      "mod": "Módulo 5 · Tiempo y conectores",
+      "corto": "Conectores",
+      "items": [
+        {
+          "id": "tiempo-contexto",
+          "t": "Tiempo y aspecto en contexto: через, на, за, чтобы",
+          "mat": "Gramática/Curso/Tiempo y aspecto en contexto.pdf",
+          "total": 20
+        },
+        {
+          "id": "conectores",
+          "t": "Conectores: и, а, но, или, если, хотя",
+          "mat": "Gramática/Curso/Conectores.pdf",
+          "total": 20
+        },
+        {
+          "id": "kotoryj",
+          "t": "который y la partícula ли",
+          "mat": "Gramática/Curso/Kotoryj y li.pdf",
+          "total": 20
+        },
+        {
+          "id": "cp4",
+          "t": "Checkpoint 4: Simulacro 3 estilo Pushkin",
+          "mat": "Gramática/Curso/Simulacro 3 estilo Pushkin.pdf",
+          "total": 60,
+          "cp": true
+        }
+      ]
+    },
+    {
+      "mod": "Módulo 6 · Concordancia y uso frecuente",
+      "corto": "Uso frecuente",
+      "items": [
+        {
+          "id": "concordancia",
+          "t": "Concordancia: adjetivos, posesivos, чей y этот",
+          "mat": "Gramática/Curso/Concordancia.pdf",
+          "total": 20
+        },
+        {
+          "id": "prep-fija",
+          "t": "Verbos con preposición fija: бояться, готовиться к",
+          "mat": "Gramática/Curso/Verbos con preposicion fija.pdf",
+          "total": 20
+        },
+        {
+          "id": "expresiones",
+          "t": "Verbos y expresiones frecuentes",
+          "mat": "Gramática/Curso/Verbos y expresiones frecuentes.pdf",
+          "total": 20
+        },
+        {
+          "id": "tiempo-fechas",
+          "t": "Expresiones de tiempo y fechas",
+          "mat": "Gramática/Curso/Expresiones de tiempo y fechas.pdf",
+          "total": 20
+        },
+        {
+          "id": "cp-final",
+          "t": "Checkpoint final: Simulacro de 100 preguntas",
+          "mat": "Gramática/Curso/Simulacro final.pdf",
+          "total": 100,
+          "cp": true
+        }
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "id": "lectura-1",
+      "t": "Lectura 1: Выходные Марка",
+      "mat": "Lectura/Lectura del domingo 1.pdf",
+      "total": 10,
+      "area": "otros"
+    }
+  ],
+  "extras_titulo": "Lecturas",
+  "actividades_otros": [
+    "Duolingo",
+    "Canciones en ruso",
+    "Lectura",
+    "Escritura",
+    "Podcast en ruso"
+  ],
+  "reglas": [
+    "Diario, si se puede: Anki, videos y Duolingo.",
+    "Un día cuenta con 15 minutos. Meta: 4 días por semana.",
+    "El curso va a tu ritmo, sin meta diaria.",
+    "Anki con atrasos: sin tarjetas nuevas hasta llegar a cero."
+  ],
+  "teclado": {
+    "nombre": "ruso",
+    "filas": [
+      "ёйцукенгшщзхъ",
+      "фывапролджэ",
+      "ячсмитьбю"
+    ]
+  },
+  "equivalencias": {
+    "ё": "е"
+  }
+}

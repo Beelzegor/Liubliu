@@ -1,0 +1,224 @@
+{
+ "id": "aspecto",
+ "secciones": [
+  {
+   "titulo": "A. Elige el verbo (pasado)",
+   "instr": "Выберите правильный вариант.",
+   "items": [
+    {
+     "tipo": "opcion",
+     "q": "Каждый день я ___ книгу.",
+     "ops": [
+      "читал",
+      "прочитал"
+     ],
+     "ok": 0,
+     "exp": "каждый день es un hábito: imperfectivo."
+    },
+    {
+     "tipo": "opcion",
+     "q": "Вчера я ___ эту книгу за два часа.",
+     "ops": [
+      "читал",
+      "прочитал"
+     ],
+     "ok": 1,
+     "exp": "за два часа mide en cuánto la terminaste: perfectivo."
+    },
+    {
+     "tipo": "opcion",
+     "q": "Она долго ___ письмо.",
+     "ops": [
+      "писала",
+      "написала"
+     ],
+     "ok": 0,
+     "exp": "долго habla de la duración: imperfectivo."
+    },
+    {
+     "tipo": "opcion",
+     "q": "Наконец он ___ письмо.",
+     "ops": [
+      "писал",
+      "написал"
+     ],
+     "ok": 1,
+     "exp": "наконец (por fin) indica resultado: perfectivo."
+    },
+    {
+     "tipo": "opcion",
+     "q": "Мы часто ___ фильмы.",
+     "ops": [
+      "смотрели",
+      "посмотрели"
+     ],
+     "ok": 0,
+     "exp": "часто es repetición: imperfectivo."
+    },
+    {
+     "tipo": "opcion",
+     "q": "Я уже ___ домашнее задание.",
+     "ops": [
+      "делал",
+      "сделал"
+     ],
+     "ok": 1,
+     "exp": "уже + resultado: perfectivo."
+    },
+    {
+     "tipo": "opcion",
+     "q": "Раньше они всегда ___ хлеб тут.",
+     "ops": [
+      "покупали",
+      "купили"
+     ],
+     "ok": 0,
+     "exp": "всегда es un hábito: imperfectivo."
+    },
+    {
+     "tipo": "opcion",
+     "q": "Вчера она ___ новый словарь.",
+     "ops": [
+      "покупала",
+      "купила"
+     ],
+     "ok": 1,
+     "exp": "Una compra concreta, terminada: perfectivo."
+    }
+   ]
+  },
+  {
+   "titulo": "B. Elige el futuro",
+   "instr": "Выберите правильный вариант.",
+   "items": [
+    {
+     "tipo": "opcion",
+     "q": "Завтра я ___ книгу целый час.",
+     "ops": [
+      "буду читать",
+      "прочитаю"
+     ],
+     "ok": 0,
+     "exp": "целый час es duración: futuro imperfectivo."
+    },
+    {
+     "tipo": "opcion",
+     "q": "Я ___ это за один час.",
+     "ops": [
+      "буду делать",
+      "сделаю"
+     ],
+     "ok": 1,
+     "exp": "за один час: resultado, perfectivo."
+    },
+    {
+     "tipo": "opcion",
+     "q": "Каждый день мы ___ слова.",
+     "ops": [
+      "будем учить",
+      "выучим"
+     ],
+     "ok": 0,
+     "exp": "каждый день: hábito, imperfectivo."
+    },
+    {
+     "tipo": "opcion",
+     "q": "Завтра она ___ весь день.",
+     "ops": [
+      "будет работать",
+      "поработает"
+     ],
+     "ok": 0,
+     "exp": "весь день es duración: imperfectivo."
+    }
+   ]
+  },
+  {
+   "titulo": "C. Escribe el futuro perfectivo",
+   "instr": "Вставьте правильную форму.",
+   "items": [
+    {
+     "tipo": "texto",
+     "q": "Я ___ (купить) хлеб.",
+     "ok": [
+      "куплю"
+     ],
+     "exp": "купить agrega л en я: куплю."
+    },
+    {
+     "tipo": "texto",
+     "q": "Ты ___ (сделать) это?",
+     "ok": [
+      "сделаешь"
+     ],
+     "exp": "Se conjuga como presente del grupo 1: сделаешь."
+    },
+    {
+     "tipo": "texto",
+     "q": "Она ___ (написать) письмо.",
+     "ok": [
+      "напишет"
+     ],
+     "exp": "написать cambia с por ш: напишу, напишет."
+    },
+    {
+     "tipo": "texto",
+     "q": "Мы ___ (посмотреть) фильм.",
+     "ok": [
+      "посмотрим"
+     ],
+     "exp": "Grupo 2: посмотрим."
+    },
+    {
+     "tipo": "texto",
+     "q": "Они ___ (сказать) правду.",
+     "ok": [
+      "скажут"
+     ],
+     "exp": "сказать cambia з por ж: скажу, скажут."
+    }
+   ]
+  },
+  {
+   "titulo": "D. Traduce al ruso",
+   "instr": "Traduce al ruso.",
+   "items": [
+    {
+     "tipo": "traduccion",
+     "q": "Todos los días leo el periódico.",
+     "ok": [
+      "Каждый день я читаю газету.",
+      "Я читаю газету каждый день."
+     ],
+     "exp": ""
+    },
+    {
+     "tipo": "traduccion",
+     "q": "Ayer leí el libro completo (lo terminé).",
+     "ok": [
+      "Вчера я прочитал книгу.",
+      "Вчера я прочитала книгу."
+     ],
+     "exp": ""
+    },
+    {
+     "tipo": "traduccion",
+     "q": "Ya compré el pan.",
+     "ok": [
+      "Я уже купил хлеб.",
+      "Я уже купила хлеб."
+     ],
+     "exp": ""
+    },
+    {
+     "tipo": "traduccion",
+     "q": "Mañana escribiré la carta (la terminaré).",
+     "ok": [
+      "Завтра я напишу письмо."
+     ],
+     "exp": ""
+    }
+   ]
+  }
+ ]
+}

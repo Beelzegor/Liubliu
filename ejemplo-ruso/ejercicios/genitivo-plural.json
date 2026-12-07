@@ -1,0 +1,190 @@
+{
+ "id": "genitivo-plural",
+ "secciones": [
+  {
+   "titulo": "A. Números",
+   "instr": "Вставьте правильную форму.",
+   "items": [
+    {
+     "tipo": "texto",
+     "q": "два ___ (брат)",
+     "ok": [
+      "брата"
+     ],
+     "exp": "2 pide genitivo singular."
+    },
+    {
+     "tipo": "texto",
+     "q": "пять ___ (книга)",
+     "ok": [
+      "книг"
+     ],
+     "exp": "5 pide genitivo plural; femenino en -а pierde el final."
+    },
+    {
+     "tipo": "texto",
+     "q": "три ___ (сестра)",
+     "ok": [
+      "сестры"
+     ],
+     "exp": "3 pide genitivo singular."
+    },
+    {
+     "tipo": "texto",
+     "q": "шесть ___ (студент)",
+     "ok": [
+      "студентов"
+     ],
+     "exp": "Genitivo plural masculino: -ов."
+    },
+    {
+     "tipo": "texto",
+     "q": "две ___ (неделя)",
+     "ok": [
+      "недели"
+     ],
+     "exp": "2 pide genitivo singular: неделя → недели."
+    },
+    {
+     "tipo": "texto",
+     "q": "десять ___ (минута)",
+     "ok": [
+      "минут"
+     ],
+     "exp": "Genitivo plural de -а: sin final."
+    },
+    {
+     "tipo": "texto",
+     "q": "двадцать один ___ (рубль)",
+     "ok": [
+      "рубль"
+     ],
+     "exp": "Termina en 1: nominativo singular."
+    },
+    {
+     "tipo": "texto",
+     "q": "двенадцать ___ (словарь)",
+     "ok": [
+      "словарей"
+     ],
+     "exp": "11 a 14: genitivo plural; -ь → -ей."
+    }
+   ]
+  },
+  {
+   "titulo": "B. много, сколько, несколько",
+   "instr": "Вставьте правильную форму.",
+   "items": [
+    {
+     "tipo": "texto",
+     "q": "В Москве много ___ (музей).",
+     "ok": [
+      "музеев"
+     ],
+     "exp": "-й → -ев."
+    },
+    {
+     "tipo": "texto",
+     "q": "У меня много ___ (друг).",
+     "ok": [
+      "друзей"
+     ],
+     "exp": "Forma especial: друзей."
+    },
+    {
+     "tipo": "texto",
+     "q": "Сколько у тебя ___ (ребёнок)?",
+     "ok": [
+      "детей"
+     ],
+     "exp": "ребёнок en plural es дети → детей."
+    },
+    {
+     "tipo": "texto",
+     "q": "На улице много ___ (человек).",
+     "ok": [
+      "людей"
+     ],
+     "exp": "Con много se usa людей."
+    },
+    {
+     "tipo": "texto",
+     "q": "В этом тексте несколько новых ___ (слово).",
+     "ok": [
+      "слов"
+     ],
+     "exp": "Neutro en -о: sin final."
+    }
+   ]
+  },
+  {
+   "titulo": "C. La edad",
+   "instr": "Вставьте правильную форму.",
+   "items": [
+    {
+     "tipo": "texto",
+     "q": "Мне 21 ___ .",
+     "ok": [
+      "год"
+     ],
+     "exp": "Termina en 1: год."
+    },
+    {
+     "tipo": "texto",
+     "q": "Брату 24 ___ .",
+     "ok": [
+      "года"
+     ],
+     "exp": "Termina en 4: года."
+    },
+    {
+     "tipo": "texto",
+     "q": "Маме 47 ___ .",
+     "ok": [
+      "лет"
+     ],
+     "exp": "Termina en 7: лет."
+    },
+    {
+     "tipo": "texto",
+     "q": "Сестре 13 ___ .",
+     "ok": [
+      "лет"
+     ],
+     "exp": "11 a 14: siempre лет."
+    }
+   ]
+  },
+  {
+   "titulo": "D. Traduce al ruso",
+   "instr": "Traduce al ruso.",
+   "items": [
+    {
+     "tipo": "traduccion",
+     "q": "Tengo dos hermanos y una hermana.",
+     "ok": [
+      "У меня два брата и одна сестра."
+     ],
+     "exp": ""
+    },
+    {
+     "tipo": "traduccion",
+     "q": "En la clase hay cinco estudiantes.",
+     "ok": [
+      "В классе пять студентов."
+     ],
+     "exp": ""
+    },
+    {
+     "tipo": "traduccion",
+     "q": "Tengo 21 años.",
+     "ok": [
+      "Мне двадцать один год.",
+      "Мне 21 год."
+     ],
+     "exp": ""
+    }
+   ]
+  }
+ ]
+}

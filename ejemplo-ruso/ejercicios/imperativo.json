@@ -1,0 +1,202 @@
+{
+ "id": "imperativo",
+ "secciones": [
+  {
+   "titulo": "A. Forma el imperativo (ты / вы)",
+   "instr": "Образуйте императив. Escribe las dos formas separadas por /.",
+   "items": [
+    {
+     "tipo": "texto",
+     "q": "читать → ___ / ___",
+     "ok": [
+      "читай / читайте"
+     ],
+     "exp": "Raíz en vocal: -й, y para вы -йте."
+    },
+    {
+     "tipo": "texto",
+     "q": "говорить → ___ / ___",
+     "ok": [
+      "говори / говорите"
+     ],
+     "exp": "Raíz en consonante con acento al final: -и, -ите."
+    },
+    {
+     "tipo": "texto",
+     "q": "писать → ___ / ___",
+     "ok": [
+      "пиши / пишите"
+     ],
+     "exp": "пишут → пиш- + и."
+    },
+    {
+     "tipo": "texto",
+     "q": "слушать → ___ / ___",
+     "ok": [
+      "слушай / слушайте"
+     ],
+     "exp": "Raíz en vocal: -й."
+    },
+    {
+     "tipo": "texto",
+     "q": "смотреть → ___ / ___",
+     "ok": [
+      "смотри / смотрите"
+     ],
+     "exp": "смотрят → смотр- + и."
+    },
+    {
+     "tipo": "texto",
+     "q": "дать → ___ / ___",
+     "ok": [
+      "дай / дайте"
+     ],
+     "exp": "Irregular: дай, дайте."
+    }
+   ]
+  },
+  {
+   "titulo": "B. ¿Imperfectivo o perfectivo?",
+   "instr": "Выберите правильный вариант.",
+   "items": [
+    {
+     "tipo": "opcion",
+     "q": "___ , пожалуйста! Проходите.",
+     "ops": [
+      "Садитесь",
+      "Сядьте"
+     ],
+     "ok": 0,
+     "exp": "Invitación cortés: imperfectivo."
+    },
+    {
+     "tipo": "opcion",
+     "q": "___ этот текст до завтра.",
+     "ops": [
+      "Читайте",
+      "Прочитайте"
+     ],
+     "ok": 1,
+     "exp": "Una tarea concreta con resultado: perfectivo."
+    },
+    {
+     "tipo": "opcion",
+     "q": "Не ___ ! Урок начинается в 9.",
+     "ops": [
+      "опаздывай",
+      "опоздай"
+     ],
+     "ok": 0,
+     "exp": "Prohibición con не: imperfectivo."
+    },
+    {
+     "tipo": "opcion",
+     "q": "Не ___ ключи!",
+     "ops": [
+      "забывай",
+      "забудь"
+     ],
+     "ok": 1,
+     "exp": "Advertencia (que no pase): не + perfectivo."
+    },
+    {
+     "tipo": "opcion",
+     "q": "___ по-русски каждый день.",
+     "ops": [
+      "Говорите",
+      "Скажите"
+     ],
+     "ok": 0,
+     "exp": "Hábito, consejo general: imperfectivo."
+    },
+    {
+     "tipo": "opcion",
+     "q": "___ пойдём в парк!",
+     "ops": [
+      "Давай",
+      "Давайте мы"
+     ],
+     "ok": 0,
+     "exp": "Давай + forma de мы, sin pronombre."
+    }
+   ]
+  },
+  {
+   "titulo": "C. Escribe el imperativo",
+   "instr": "Вставьте правильную форму.",
+   "items": [
+    {
+     "tipo": "texto",
+     "q": "___ (сказать, вы), где метро?",
+     "ok": [
+      "скажите"
+     ],
+     "exp": "сказать → скажут → скаж- + ите."
+    },
+    {
+     "tipo": "texto",
+     "q": "___ (купить, ты) хлеб, пожалуйста.",
+     "ok": [
+      "купи"
+     ],
+     "exp": "купить → купят → куп- + и."
+    },
+    {
+     "tipo": "texto",
+     "q": "___ (ответить, вы) на вопросы.",
+     "ok": [
+      "ответьте"
+     ],
+     "exp": "Acento en la raíz: -ь, -ьте."
+    },
+    {
+     "tipo": "texto",
+     "q": "___ (быть, ты) здоров!",
+     "ok": [
+      "будь"
+     ],
+     "exp": "Irregular: будь."
+    }
+   ]
+  },
+  {
+   "titulo": "D. Traduce al ruso",
+   "instr": "Traduce al ruso.",
+   "items": [
+    {
+     "tipo": "traduccion",
+     "q": "Lea el texto (usted).",
+     "ok": [
+      "Прочитайте текст."
+     ],
+     "exp": ""
+    },
+    {
+     "tipo": "traduccion",
+     "q": "¡No llegues tarde!",
+     "ok": [
+      "Не опаздывай!"
+     ],
+     "exp": ""
+    },
+    {
+     "tipo": "traduccion",
+     "q": "Vamos al cine.",
+     "ok": [
+      "Давай пойдём в кино.",
+      "Давайте пойдём в кино."
+     ],
+     "exp": ""
+    },
+    {
+     "tipo": "traduccion",
+     "q": "Elija la opción correcta.",
+     "ok": [
+      "Выберите правильный вариант."
+     ],
+     "exp": ""
+    }
+   ]
+  }
+ ]
+}

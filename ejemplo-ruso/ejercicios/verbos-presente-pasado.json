@@ -1,0 +1,232 @@
+{
+ "id": "verbos-presente-pasado",
+ "secciones": [
+  {
+   "titulo": "A. Presente",
+   "instr": "Вставьте правильную форму.",
+   "items": [
+    {
+     "tipo": "texto",
+     "q": "Я ___ (читать) книгу каждый день.",
+     "ok": [
+      "читаю"
+     ],
+     "exp": "читать es del grupo 1: я → -ю."
+    },
+    {
+     "tipo": "texto",
+     "q": "Ты ___ (работать) сейчас?",
+     "ok": [
+      "работаешь"
+     ],
+     "exp": "Grupo 1, ты → -ешь."
+    },
+    {
+     "tipo": "texto",
+     "q": "Она ___ (говорить) по-русски.",
+     "ok": [
+      "говорит"
+     ],
+     "exp": "говорить es del grupo 2: она → -ит."
+    },
+    {
+     "tipo": "texto",
+     "q": "Мы ___ (жить) в Санто-Доминго.",
+     "ok": [
+      "живём"
+     ],
+     "exp": "Irregular: живу, живёшь, живёт, живём."
+    },
+    {
+     "tipo": "texto",
+     "q": "Вы ___ (хотеть) чай?",
+     "ok": [
+      "хотите"
+     ],
+     "exp": "En plural хотеть va como el grupo 2: хотим, хотите, хотят."
+    },
+    {
+     "tipo": "texto",
+     "q": "Они ___ (мочь) читать.",
+     "ok": [
+      "могут"
+     ],
+     "exp": "Irregular: могу, можешь, может, можем, можете, могут."
+    },
+    {
+     "tipo": "texto",
+     "q": "Он ___ (учить) слова.",
+     "ok": [
+      "учит"
+     ],
+     "exp": "Grupo 2: он учит."
+    },
+    {
+     "tipo": "texto",
+     "q": "Я ___ (хотеть) пить.",
+     "ok": [
+      "хочу"
+     ],
+     "exp": "En singular cambia la raíz: хочу, хочешь, хочет."
+    }
+   ]
+  },
+  {
+   "titulo": "B. Pasado",
+   "instr": "Вставьте правильную форму.",
+   "items": [
+    {
+     "tipo": "texto",
+     "q": "Вчера я ___ (читать, habla un hombre) книгу.",
+     "ok": [
+      "читал"
+     ],
+     "exp": "Hombre: raíz + -л."
+    },
+    {
+     "tipo": "texto",
+     "q": "Вчера я ___ (читать, habla una mujer) книгу.",
+     "ok": [
+      "читала"
+     ],
+     "exp": "Mujer: raíz + -ла."
+    },
+    {
+     "tipo": "texto",
+     "q": "Раньше мы ___ (жить) в Москве.",
+     "ok": [
+      "жили"
+     ],
+     "exp": "Plural: -ли."
+    },
+    {
+     "tipo": "texto",
+     "q": "Вчера она ___ (говорить) по-русски.",
+     "ok": [
+      "говорила"
+     ],
+     "exp": "она: -ла."
+    },
+    {
+     "tipo": "texto",
+     "q": "Раньше он ___ (работать) дома.",
+     "ok": [
+      "работал"
+     ],
+     "exp": "он: -л."
+    },
+    {
+     "tipo": "texto",
+     "q": "Вчера они ___ (быть) дома.",
+     "ok": [
+      "были"
+     ],
+     "exp": "Plural de быть: были."
+    },
+    {
+     "tipo": "texto",
+     "q": "Я ___ (мочь, habla una mujer) читать.",
+     "ok": [
+      "могла"
+     ],
+     "exp": "мочь en pasado usa la raíz мог-: могла."
+    }
+   ]
+  },
+  {
+   "titulo": "C. Elige el tiempo con la pista (verbo: работать)",
+   "instr": "Вставьте правильную форму.",
+   "items": [
+    {
+     "tipo": "texto",
+     "q": "Вчера он ___ .",
+     "ok": [
+      "работал"
+     ],
+     "exp": "вчера → pasado, masculino."
+    },
+    {
+     "tipo": "texto",
+     "q": "Сейчас он ___ .",
+     "ok": [
+      "работает"
+     ],
+     "exp": "сейчас → presente."
+    },
+    {
+     "tipo": "texto",
+     "q": "Каждый день они ___ .",
+     "ok": [
+      "работают"
+     ],
+     "exp": "каждый день → presente, они."
+    },
+    {
+     "tipo": "texto",
+     "q": "Раньше она ___ .",
+     "ok": [
+      "работала"
+     ],
+     "exp": "раньше → pasado, femenino."
+    },
+    {
+     "tipo": "texto",
+     "q": "Всегда мы ___ .",
+     "ok": [
+      "работаем"
+     ],
+     "exp": "всегда → presente, мы."
+    }
+   ]
+  },
+  {
+   "titulo": "D. Traduce al ruso",
+   "instr": "Traduce al ruso.",
+   "items": [
+    {
+     "tipo": "traduccion",
+     "q": "Yo leo un libro todos los días.",
+     "ok": [
+      "Я читаю книгу каждый день.",
+      "Каждый день я читаю книгу."
+     ],
+     "exp": ""
+    },
+    {
+     "tipo": "traduccion",
+     "q": "Ayer ella trabajó en casa.",
+     "ok": [
+      "Вчера она работала дома.",
+      "Она работала дома вчера."
+     ],
+     "exp": ""
+    },
+    {
+     "tipo": "traduccion",
+     "q": "Nosotros vivimos en Santo Domingo.",
+     "ok": [
+      "Мы живём в Санто-Доминго."
+     ],
+     "exp": ""
+    },
+    {
+     "tipo": "traduccion",
+     "q": "Ellos querían beber.",
+     "ok": [
+      "Они хотели пить."
+     ],
+     "exp": ""
+    },
+    {
+     "tipo": "traduccion",
+     "q": "Antes yo no podía leer (habla un hombre).",
+     "ok": [
+      "Раньше я не мог читать.",
+      "Я раньше не мог читать."
+     ],
+     "exp": ""
+    }
+   ]
+  }
+ ]
+}

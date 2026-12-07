@@ -1,0 +1,198 @@
+{
+ "id": "cp1",
+ "secciones": [
+  {
+   "titulo": "A. Casos y preposiciones",
+   "instr": "Вставьте правильную форму.",
+   "items": [
+    {
+     "tipo": "texto",
+     "q": "Она работает ___ (школа).",
+     "ok": [
+      "в школе"
+     ],
+     "exp": "Dónde trabaja: в + preposicional."
+    },
+    {
+     "tipo": "texto",
+     "q": "Завтра мы едем ___ (Россия).",
+     "ok": [
+      "в Россию"
+     ],
+     "exp": "A dónde: в + acusativo; -ия → -ию."
+    },
+    {
+     "tipo": "texto",
+     "q": "Он приехал ___ (Франция).",
+     "ok": [
+      "из Франции"
+     ],
+     "exp": "De dónde: из + genitivo; -ия → -ии."
+    },
+    {
+     "tipo": "texto",
+     "q": "Они вернулись ___ (концерт).",
+     "ok": [
+      "с концерта"
+     ],
+     "exp": "Volver de un evento: с + genitivo."
+    },
+    {
+     "tipo": "texto",
+     "q": "Я иду ___ (врач).",
+     "ok": [
+      "к врачу"
+     ],
+     "exp": "Hacia una persona: к + dativo."
+    },
+    {
+     "tipo": "texto",
+     "q": "___ (мы) нет времени.",
+     "ok": [
+      "у нас"
+     ],
+     "exp": "у + genitivo: нас."
+    },
+    {
+     "tipo": "texto",
+     "q": "Она идёт в кино с ___ (подруга).",
+     "ok": [
+      "подругой"
+     ],
+     "exp": "с + instrumental: -ой."
+    },
+    {
+     "tipo": "texto",
+     "q": "У него нет ___ (машина).",
+     "ok": [
+      "машины"
+     ],
+     "exp": "нет + genitivo."
+    }
+   ]
+  },
+  {
+   "titulo": "B. Adjetivos y verbos",
+   "instr": "Вставьте правильную форму.",
+   "items": [
+    {
+     "tipo": "texto",
+     "q": "Это ___ (красивый) город.",
+     "ok": [
+      "красивый"
+     ],
+     "exp": "город es masculino."
+    },
+    {
+     "tipo": "texto",
+     "q": "Это ___ (новый) школа.",
+     "ok": [
+      "новая"
+     ],
+     "exp": "школа es femenino."
+    },
+    {
+     "tipo": "texto",
+     "q": "Вчера мы ___ (говорить) по-русски.",
+     "ok": [
+      "говорили"
+     ],
+     "exp": "вчера: pasado plural."
+    },
+    {
+     "tipo": "texto",
+     "q": "Сейчас она ___ (читать) книгу.",
+     "ok": [
+      "читает"
+     ],
+     "exp": "сейчас: presente."
+    },
+    {
+     "tipo": "texto",
+     "q": "Они ___ (жить) в Москве три года. (pasado)",
+     "ok": [
+      "жили"
+     ],
+     "exp": "Pasado plural: -ли."
+    },
+    {
+     "tipo": "texto",
+     "q": "Вы ___ (хотеть) чай?",
+     "ok": [
+      "хотите"
+     ],
+     "exp": "хотеть en plural: хотите."
+    }
+   ]
+  },
+  {
+   "titulo": "C. Aspecto verbal",
+   "instr": "Выберите правильный вариант.",
+   "items": [
+    {
+     "tipo": "opcion",
+     "q": "Каждый день он ___ газету.",
+     "ops": [
+      "читал",
+      "прочитал"
+     ],
+     "ok": 0,
+     "exp": "каждый день: imperfectivo."
+    },
+    {
+     "tipo": "opcion",
+     "q": "Вчера он ___ всю книгу за час.",
+     "ops": [
+      "читал",
+      "прочитал"
+     ],
+     "ok": 1,
+     "exp": "за час: perfectivo."
+    },
+    {
+     "tipo": "opcion",
+     "q": "Завтра я весь вечер ___ задание.",
+     "ops": [
+      "буду делать",
+      "сделаю"
+     ],
+     "ok": 0,
+     "exp": "весь вечер: duración, imperfectivo."
+    },
+    {
+     "tipo": "opcion",
+     "q": "Я уже ___ письмо.",
+     "ops": [
+      "писал",
+      "написал"
+     ],
+     "ok": 1,
+     "exp": "уже + resultado: perfectivo."
+    }
+   ]
+  },
+  {
+   "titulo": "D. Traduce al ruso",
+   "instr": "Traduce al ruso.",
+   "items": [
+    {
+     "tipo": "traduccion",
+     "q": "Ella vive en España y trabaja en la escuela.",
+     "ok": [
+      "Она живёт в Испании и работает в школе."
+     ],
+     "exp": ""
+    },
+    {
+     "tipo": "traduccion",
+     "q": "Ayer estuve en casa de mi amigo.",
+     "ok": [
+      "Вчера я был у друга.",
+      "Вчера я была у друга."
+     ],
+     "exp": ""
+    }
+   ]
+  }
+ ]
+}

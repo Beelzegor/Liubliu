@@ -1,0 +1,192 @@
+{
+ "id": "acusativo-personas",
+ "secciones": [
+  {
+   "titulo": "A. Sustantivos",
+   "instr": "Вставьте правильную форму.",
+   "items": [
+    {
+     "tipo": "texto",
+     "q": "Я вижу ___ (брат).",
+     "ok": [
+      "брата"
+     ],
+     "exp": "брат es persona: masculino animado + а."
+    },
+    {
+     "tipo": "texto",
+     "q": "Мы ждём ___ (автобус).",
+     "ok": [
+      "автобус"
+     ],
+     "exp": "автобус es cosa: no cambia."
+    },
+    {
+     "tipo": "texto",
+     "q": "Она любит ___ (папа) и ___ (мама).",
+     "ok": [
+      "папу, маму"
+     ],
+     "exp": "Escribe las dos separadas por coma. папа termina en -а: cambia como femenino."
+    },
+    {
+     "tipo": "texto",
+     "q": "Ты знаешь ___ (Андрей)?",
+     "ok": [
+      "Андрея"
+     ],
+     "exp": "-й → -я en personas."
+    },
+    {
+     "tipo": "texto",
+     "q": "Я слушаю ___ (учитель).",
+     "ok": [
+      "учителя"
+     ],
+     "exp": "-ь → -я en personas."
+    },
+    {
+     "tipo": "texto",
+     "q": "Он купил ___ (книга).",
+     "ok": [
+      "книгу"
+     ],
+     "exp": "Femenino -а → -у, sea persona o cosa."
+    },
+    {
+     "tipo": "texto",
+     "q": "Мы встречаем ___ (сестра).",
+     "ok": [
+      "сестру"
+     ],
+     "exp": "-а → -у."
+    },
+    {
+     "tipo": "texto",
+     "q": "Я люблю ___ (дочь).",
+     "ok": [
+      "дочь"
+     ],
+     "exp": "Femenino en -ь: no cambia."
+    }
+   ]
+  },
+  {
+   "titulo": "B. Pronombres",
+   "instr": "Вставьте правильную форму.",
+   "items": [
+    {
+     "tipo": "texto",
+     "q": "Он ждёт ___ (я).",
+     "ok": [
+      "меня"
+     ],
+     "exp": "я → меня."
+    },
+    {
+     "tipo": "texto",
+     "q": "Я люблю ___ (ты).",
+     "ok": [
+      "тебя"
+     ],
+     "exp": "ты → тебя."
+    },
+    {
+     "tipo": "texto",
+     "q": "Мы видим ___ (она).",
+     "ok": [
+      "её"
+     ],
+     "exp": "она → её."
+    },
+    {
+     "tipo": "texto",
+     "q": "Вы знаете ___ (он)?",
+     "ok": [
+      "его"
+     ],
+     "exp": "он → его."
+    },
+    {
+     "tipo": "texto",
+     "q": "Я смотрю на ___ (он).",
+     "ok": [
+      "него"
+     ],
+     "exp": "Después de preposición, его gana н: на него."
+    },
+    {
+     "tipo": "texto",
+     "q": "Как ___ (вы) зовут?",
+     "ok": [
+      "вас"
+     ],
+     "exp": "звать pide acusativo: вас."
+    }
+   ]
+  },
+  {
+   "titulo": "C. Con adjetivo",
+   "instr": "Вставьте правильную форму.",
+   "items": [
+    {
+     "tipo": "texto",
+     "q": "Я знаю ___ (новый) студента.",
+     "ok": [
+      "нового"
+     ],
+     "exp": "Masculino persona: -ого."
+    },
+    {
+     "tipo": "texto",
+     "q": "Мы ждём ___ (наша) учительницу.",
+     "ok": [
+      "нашу"
+     ],
+     "exp": "Femenino: -у."
+    },
+    {
+     "tipo": "texto",
+     "q": "Он видит ___ (большой) дом.",
+     "ok": [
+      "большой"
+     ],
+     "exp": "Masculino cosa: no cambia."
+    }
+   ]
+  },
+  {
+   "titulo": "D. Traduce al ruso",
+   "instr": "Traduce al ruso.",
+   "items": [
+    {
+     "tipo": "traduccion",
+     "q": "¿Cómo te llamas? Me llamo Mauro.",
+     "ok": [
+      "Как тебя зовут? Меня зовут Мауро."
+     ],
+     "exp": ""
+    },
+    {
+     "tipo": "traduccion",
+     "q": "Espero a mi amigo.",
+     "ok": [
+      "Я жду друга.",
+      "Я жду моего друга.",
+      "Я жду своего друга."
+     ],
+     "exp": ""
+    },
+    {
+     "tipo": "traduccion",
+     "q": "Ella me entiende.",
+     "ok": [
+      "Она понимает меня.",
+      "Она меня понимает."
+     ],
+     "exp": ""
+    }
+   ]
+  }
+ ]
+}

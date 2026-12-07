@@ -1,0 +1,221 @@
+{
+ "id": "casos-preposiciones",
+ "secciones": [
+  {
+   "titulo": "A. в, на, из, с",
+   "instr": "Вставьте правильную форму.",
+   "items": [
+    {
+     "tipo": "texto",
+     "q": "Я живу ___ (Москва).",
+     "ok": [
+      "в Москве"
+     ],
+     "exp": "живу: dónde está → в + preposicional."
+    },
+    {
+     "tipo": "texto",
+     "q": "Мы едем ___ (Испания).",
+     "ok": [
+      "в Испанию"
+     ],
+     "exp": "едем: a dónde va → в + acusativo; -ия → -ию."
+    },
+    {
+     "tipo": "texto",
+     "q": "Он вернулся ___ (Германия).",
+     "ok": [
+      "из Германии"
+     ],
+     "exp": "Vuelve de un país: из + genitivo; -ия → -ии."
+    },
+    {
+     "tipo": "texto",
+     "q": "Она пришла ___ (работа).",
+     "ok": [
+      "с работы"
+     ],
+     "exp": "работа va con на; al volver de ella se usa с + genitivo."
+    },
+    {
+     "tipo": "texto",
+     "q": "Книга лежит ___ (стол).",
+     "ok": [
+      "на столе"
+     ],
+     "exp": "лежит: dónde está → на + preposicional."
+    },
+    {
+     "tipo": "texto",
+     "q": "Я иду ___ (школа).",
+     "ok": [
+      "в школу"
+     ],
+     "exp": "иду: a dónde → в + acusativo."
+    },
+    {
+     "tipo": "texto",
+     "q": "Они вышли ___ (комната).",
+     "ok": [
+      "из комнаты"
+     ],
+     "exp": "Salir de un lugar cerrado: из + genitivo."
+    },
+    {
+     "tipo": "texto",
+     "q": "Мы были ___ (концерт). Теперь идём домой ___ (концерт).",
+     "ok": [
+      "на концерте, с концерта"
+     ],
+     "exp": "Escribe las dos separadas por coma. концерт es un evento: на / с."
+    }
+   ]
+  },
+  {
+   "titulo": "B. к, у, нет",
+   "instr": "Вставьте правильную форму.",
+   "items": [
+    {
+     "tipo": "texto",
+     "q": "Я иду ___ (друг).",
+     "ok": [
+      "к другу"
+     ],
+     "exp": "Hacia una persona: к + dativo."
+    },
+    {
+     "tipo": "texto",
+     "q": "Мы едем ___ (бабушка).",
+     "ok": [
+      "к бабушке"
+     ],
+     "exp": "к + dativo: бабушка → бабушке."
+    },
+    {
+     "tipo": "texto",
+     "q": "___ (я) есть книга.",
+     "ok": [
+      "у меня"
+     ],
+     "exp": "Tener: у + genitivo (меня)."
+    },
+    {
+     "tipo": "texto",
+     "q": "___ (она) есть сестра.",
+     "ok": [
+      "у неё"
+     ],
+     "exp": "у + неё."
+    },
+    {
+     "tipo": "texto",
+     "q": "У меня нет ___ (сестра).",
+     "ok": [
+      "сестры"
+     ],
+     "exp": "нет + genitivo: сестра → сестры."
+    },
+    {
+     "tipo": "texto",
+     "q": "У него нет ___ (словарь).",
+     "ok": [
+      "словаря"
+     ],
+     "exp": "нет + genitivo: словарь → словаря."
+    }
+   ]
+  },
+  {
+   "titulo": "C. Instrumental y adjetivos",
+   "instr": "Вставьте правильную форму.",
+   "items": [
+    {
+     "tipo": "texto",
+     "q": "Я иду в кино с ___ (друг).",
+     "ok": [
+      "другом"
+     ],
+     "exp": "с + instrumental: -ом."
+    },
+    {
+     "tipo": "texto",
+     "q": "Она живёт с ___ (мама).",
+     "ok": [
+      "мамой"
+     ],
+     "exp": "Femenino en -а: -ой."
+    },
+    {
+     "tipo": "texto",
+     "q": "Мы говорим с ___ (учитель).",
+     "ok": [
+      "учителем"
+     ],
+     "exp": "Masculino en -ь: -ем."
+    },
+    {
+     "tipo": "texto",
+     "q": "Это ___ (новый) книга.",
+     "ok": [
+      "новая"
+     ],
+     "exp": "книга es femenino: -ая."
+    },
+    {
+     "tipo": "texto",
+     "q": "Это ___ (большой) окно.",
+     "ok": [
+      "большое"
+     ],
+     "exp": "окно es neutro: -ое."
+    },
+    {
+     "tipo": "texto",
+     "q": "Это ___ (интересный) фильмы.",
+     "ok": [
+      "интересные"
+     ],
+     "exp": "Plural: -ые."
+    }
+   ]
+  },
+  {
+   "titulo": "D. Traduce al ruso",
+   "instr": "Traduce al ruso.",
+   "items": [
+    {
+     "tipo": "traduccion",
+     "q": "Vivo en Santo Domingo.",
+     "ok": [
+      "Я живу в Санто-Доминго."
+     ],
+     "exp": ""
+    },
+    {
+     "tipo": "traduccion",
+     "q": "Voy a la escuela.",
+     "ok": [
+      "Я иду в школу."
+     ],
+     "exp": ""
+    },
+    {
+     "tipo": "traduccion",
+     "q": "Ella vino del trabajo.",
+     "ok": [
+      "Она пришла с работы."
+     ],
+     "exp": ""
+    },
+    {
+     "tipo": "traduccion",
+     "q": "No tengo tiempo.",
+     "ok": [
+      "У меня нет времени."
+     ],
+     "exp": ""
+    }
+   ]
+  }
+ ]
+}
