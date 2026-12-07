@@ -26,9 +26,13 @@ call :revisar_anki
 
 echo.
 echo Iniciando Liubliu. Deja esta ventana abierta; cierrala para detenerlo.
-"%PY%" app.py
-pause
-exit /b 0
+rem Todo en un bloque: cmd lo lee completo antes de ejecutarlo, asi una actualizacion
+rem de este archivo mientras Liubliu corre no lo rompe.
+(
+  "%PY%" app.py
+  pause
+  exit /b 0
+)
 
 
 :buscar_python

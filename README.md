@@ -31,6 +31,25 @@ La carpeta `ejemplo-ruso/` tiene el curso de ruso original completo, como muestr
 
 Los formatos están explicados en `PROMPT_INICIAL.md`. Al cambiar algo, recarga la página.
 
+## Actualizaciones
+
+Liubliu revisa cada pocas horas si hay una versión nueva en este repositorio. Si la hay, muestra un aviso con un botón **Actualizar**: descarga la versión nueva y reemplaza solo los archivos del programa. Tu `plan.json`, tus ejercicios, tus materiales, tu configuración y tu historial no se tocan, y antes de cambiar nada guarda una copia de los archivos viejos en `respaldos/programa_<fecha>/`.
+
+Si clonaste el repositorio con git, actualiza con `git pull`.
+
+### Publicar una versión nueva (para quien mantiene el repo)
+
+Sube tus cambios y, cuando quieras que les llegue a todos, cambia `version.json`:
+
+```json
+{
+  "version": "2026.12.20",
+  "notas": "Qué hay de nuevo, en una frase."
+}
+```
+
+El aviso aparece solo cuando `version` es mayor que la que cada persona tiene instalada, así que puedes subir cambios sin avisar hasta que estén listos.
+
 ## Privacidad
 
 Todo queda en tu computadora. Tus datos se guardan en `tracker.db`, con una copia diaria en `respaldos/` (se guardan las últimas 30). Esos archivos, tu `config.json` y tu propio plan están en `.gitignore`, así que no se suben si haces un fork.

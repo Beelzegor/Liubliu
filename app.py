@@ -105,6 +105,121 @@ def load_plan():
 
 
 PROMPT_PATH = os.path.join(BASE, "PROMPT_INICIAL.md")
+REPO = "Beelzegor/Liubliu"
+REMOTE_VERSION_URL = "https://raw.githubusercontent.com/" + REPO + "/main/version.json"
+REMOTE_ZIP_URL = "https://github.com/" + REPO + "/archive/refs/heads/main.zip"
+LOCAL_VERSION_PATH = os.path.join(BASE, "version.json")
+UPDATE_CHECK_SECONDS = 6 * 3600
+UPDATE_STATE = {"disponible": False, "version": "", "notas": "", "actual": "", "error": "", "last": 0.0, "git": False}
+USER_PATHS = ("plan.json", "config.json", "ejercicios/", "materiales/", "respaldos/", ".sin_anki", ".deps_actualizadas", ".git/")
+
+
+def version_tuple(v):
+    out = []
+    for part in str(v or "").split("."):
+        try:
+            out.append(int(part))
+        except ValueError:
+            out.append(0)
+    return tuple(out)
+
+
+def local_version():
+    try:
+        with open(LOCAL_VERSION_PATH, encoding="utf-8") as f:
+            return str(json.load(f).get("version") or "")
+    except (OSError, ValueError, AttributeError):
+        return ""
+
+
+def check_update(force=False):
+    if not force and time.time() - UPDATE_STATE["last"] < UPDATE_CHECK_SECONDS:
+        return
+    UPDATE_STATE["last"] = time.time()
+    UPDATE_STATE["actual"] = local_version()
+    UPDATE_STATE["git"] = os.path.isdir(os.path.join(BASE, ".git"))
+    try:
+        req = urllib.request.Request(REMOTE_VERSION_URL + "?t=%d" % int(time.time()), headers={"User-Agent": "Liubliu"})
+        with urllib.request.urlopen(req, timeout=10) as r:
+            remote = json.loads(r.read().decode("utf-8"))
+    except Exception:
+        return
+    nueva = str(remote.get("version") or "")
+    UPDATE_STATE["version"] = nueva
+    UPDATE_STATE["notas"] = str(remote.get("notas") or "")
+    UPDATE_STATE["disponible"] = version_tuple(nueva) > version_tuple(UPDATE_STATE["actual"])
+
+
+def update_loop():
+    while True:
+        try:
+            check_update()
+        except Exception:
+            pass
+        time.sleep(600)
+
+
+def is_user_path(rel):
+    rel = rel.replace("\\", "/")
+    if rel.lower().endswith((".db", ".db-wal", ".db-shm")):
+        return True
+    return any(rel == p or (p.endswith("/") and rel.startswith(p)) for p in USER_PATHS)
+
+
+def apply_update():
+    if os.path.isdir(os.path.join(BASE, ".git")):
+        raise ValueError("Esta carpeta es un repositorio de git: actualiza con git pull.")
+    tmp = tempfile.mkdtemp(prefix="liubliu_")
+    try:
+        zpath = os.path.join(tmp, "liubliu.zip")
+        req = urllib.request.Request(REMOTE_ZIP_URL, headers={"User-Agent": "Liubliu"})
+        with urllib.request.urlopen(req, timeout=60) as r, open(zpath, "wb") as f:
+            shutil.copyfileobj(r, f)
+        import zipfile
+        with zipfile.ZipFile(zpath) as z:
+            names = [n for n in z.namelist() if not n.endswith("/")]
+            if not names:
+                raise ValueError("La descarga llegó vacía")
+            root = names[0].split("/")[0] + "/"
+            files = {}
+            for n in names:
+                if not n.startswith(root):
+                    continue
+                rel = n[len(root):]
+                parts = rel.split("/")
+                if not rel or any(p in ("", ".", "..") for p in parts) or ":" in rel:
+                    continue
+                if is_user_path(rel):
+                    continue
+                files[rel] = z.read(n)
+        if "app.py" not in files:
+            raise ValueError("La descarga no trae app.py")
+        compile(files["app.py"], "app.py", "exec")
+        stamp = datetime.now().strftime("%Y-%m-%d_%H%M%S")
+        backup = os.path.join(BASE, "respaldos", "programa_" + stamp)
+        changed = 0
+        ordered = sorted(files, key=lambda r: r == "app.py")
+        for rel in ordered:
+            data = files[rel]
+            dest = os.path.join(BASE, *rel.split("/"))
+            if os.path.isfile(dest):
+                with open(dest, "rb") as f:
+                    if f.read() == data:
+                        continue
+                bdest = os.path.join(backup, *rel.split("/"))
+                os.makedirs(os.path.dirname(bdest), exist_ok=True)
+                shutil.copy2(dest, bdest)
+            os.makedirs(os.path.dirname(dest) or BASE, exist_ok=True)
+            part = dest + ".nuevo"
+            with open(part, "wb") as f:
+                f.write(data)
+            os.replace(part, dest)
+            changed += 1
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+    UPDATE_STATE["disponible"] = False
+    UPDATE_STATE["actual"] = local_version()
+    return {"archivos": changed, "version": UPDATE_STATE["actual"]}
 
 
 def build_prompt():
@@ -753,6 +868,7 @@ def build_summary():
         "curso_recientes": curso_recientes(),
         "ejercicios": list_ejercicios(),
         "dias_semana_meta": int(cfg.get("dias_semana_meta") or 4),
+        "actualizacion": {k: UPDATE_STATE[k] for k in ("disponible", "version", "notas", "actual", "git")},
     }
 
 
@@ -927,6 +1043,8 @@ class Handler(BaseHTTPRequestHandler):
                 elif path == "/api/config":
                     update_config(body)
                     result = {}
+                elif path == "/api/actualizar":
+                    result = apply_update()
                 elif path == "/api/curso/marcar":
                     curso_marcar(body.get("item"), body.get("score"), body.get("total"), body.get("respuestas"))
                     result = {}
@@ -1421,6 +1539,7 @@ body.kbon main { padding-bottom:260px; }
 </main>
 </div>
 <div id="teclado" class="teclado" style="display:none"></div>
+<div id="avisoUpdate" class="card" style="display:none; position:fixed; right:18px; bottom:18px; max-width:380px; z-index:50; box-shadow:0 8px 30px rgba(0,0,0,.15)"></div>
 <div id="avisoVersion" class="aviso" style="display:none">Hay una versión nueva de la página. Guarda tu resultado y luego <button class="small" id="avisoRecargar">Recargar</button></div>
 
 <script>
@@ -2025,6 +2144,7 @@ function say(id, text, kind) {
 
 function render() {
   const today = S.dias[S.dias.length - 1];
+  renderUpdate();
   document.getElementById("sub").textContent = cap(new Date(S.hoy + "T12:00:00").toLocaleDateString("es", { weekday: "long", day: "numeric", month: "long" }));
   document.getElementById("hoyTotal").textContent = fmt(today.total);
   document.getElementById("hoyPct").textContent = today.total >= S.minimo ? "cuenta como día activo" : "faltan " + fmt(S.minimo - today.total) + " para que cuente";
@@ -2592,6 +2712,34 @@ async function revisarVersion() {
 }
 revisarVersion();
 setInterval(revisarVersion, 4000);
+
+let UPDATE_OCULTO = "";
+try { UPDATE_OCULTO = localStorage.getItem("updateOculto") || ""; } catch (e) {}
+function renderUpdate() {
+  const box = document.getElementById("avisoUpdate");
+  const u = S && S.actualizacion;
+  if (!u || !u.disponible || UPDATE_OCULTO === u.version) { if (!box.dataset.busy) box.style.display = "none"; return; }
+  if (box.dataset.busy) return;
+  box.style.display = "";
+  box.innerHTML = '<h2 style="margin-top:0">Hay una versión nueva de Liubliu</h2>' +
+    (u.notas ? '<div style="line-height:1.5; margin-bottom:8px">' + esc(u.notas) + "</div>" : "") +
+    '<div class="pill" style="margin-bottom:10px">Tu plan, tus ejercicios, tus materiales y tu historial no se tocan.</div>' +
+    (u.git ? '<div class="pill">Esta carpeta usa git: actualiza con <b>git pull</b>.</div>'
+      : '<div class="row"><button id="updBtn">Actualizar</button><button class="ghost small" id="updLuego">Ahora no</button><span class="msg" id="updMsg"></span></div>');
+  const luego = document.getElementById("updLuego");
+  if (luego) luego.onclick = () => { UPDATE_OCULTO = u.version; try { localStorage.setItem("updateOculto", u.version); } catch (e) {} box.style.display = "none"; };
+  const btn = document.getElementById("updBtn");
+  if (btn) btn.onclick = async () => {
+    box.dataset.busy = "1";
+    btn.disabled = true;
+    say("updMsg", "Descargando...", "");
+    try {
+      const r = await api("/api/actualizar", {});
+      say("updMsg", "Listo (" + r.archivos + " archivos). Recargando...", "ok");
+      setTimeout(() => location.reload(), 6000);
+    } catch (e) { delete box.dataset.busy; btn.disabled = false; say("updMsg", e.message, "err"); }
+  };
+}
 document.getElementById("avisoRecargar").onclick = () => location.reload();
 </script>
 </body>
@@ -2679,6 +2827,7 @@ def main(reload=False):
     migrate_config()
     backup_db()
     os.makedirs(MATERIALS_DIR, exist_ok=True)
+    threading.Thread(target=update_loop, daemon=True).start()
     server = ThreadingHTTPServer(("127.0.0.1", PORT), Handler)
     url = "http://127.0.0.1:%d" % PORT
     state = {"restart": False}
