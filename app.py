@@ -104,6 +104,32 @@ def load_plan():
     return plan
 
 
+PROMPT_PATH = os.path.join(BASE, "PROMPT_INICIAL.md")
+
+
+def build_prompt():
+    try:
+        with open(PROMPT_PATH, encoding="utf-8") as f:
+            text = f.read()
+    except OSError:
+        raise FileNotFoundError("No encontré PROMPT_INICIAL.md en la carpeta de Liubliu")
+    parts = re.split(r"^---[ \t]*$", text, maxsplit=1, flags=re.M)
+    body = parts[1].strip() if len(parts) == 2 else text.strip()
+    body += "\n\n## Dónde está mi carpeta\n\nLiubliu está instalado en: `" + BASE + "`"
+    if os.path.exists(PLAN_PATH):
+        try:
+            with open(PLAN_PATH, encoding="utf-8") as f:
+                current = f.read().strip()
+        except OSError:
+            current = ""
+        if current:
+            body += (
+                "\n\n## Ya tengo un plan\n\nEste es mi `plan.json` actual. No empieces de cero: "
+                "pregúntame qué quiero cambiar y ayúdame a ajustarlo.\n\n```json\n" + current + "\n```"
+            )
+    return body
+
+
 def save_config(cfg):
     with open(CONFIG_PATH, "w", encoding="utf-8") as f:
         json.dump(cfg, f, ensure_ascii=False, indent=2)
@@ -822,6 +848,11 @@ class Handler(BaseHTTPRequestHandler):
             if path == "/":
                 plan_js = json.dumps(load_plan(), ensure_ascii=False).replace("</", "<\\/")
                 self.send_bytes(PAGE.replace("/*__PLAN__*/null", plan_js).encode("utf-8"), "text/html; charset=utf-8")
+            elif path == "/api/prompt":
+                try:
+                    self.send_json({"texto": build_prompt()})
+                except FileNotFoundError as exc:
+                    self.send_json({"error": str(exc)}, 404)
             elif path == "/api/version":
                 self.send_json({"v": VERSION})
             elif path == "/api/summary":
@@ -1344,6 +1375,11 @@ body.kbon main { padding-bottom:260px; }
 <section class="tab" id="tab-ajustes">
   <div class="grid">
     <div class="card">
+      <h2>Tu IA</h2>
+      <div class="pill" style="line-height:1.55">Copia el prompt y pégalo en tu IA para crear tu plan o ajustarlo. Si ya tienes un plan, se incluye para que tu IA lo modifique en vez de empezar de cero.</div>
+      <div class="row" style="margin-top:10px"><button class="ghost small btnPrompt">Copiar prompt</button><span class="msg promptMsg"></span></div>
+    </div>
+    <div class="card">
       <h2>Sumar tiempo a mano</h2>
       <div class="row">
         <select id="mArea">
@@ -1406,9 +1442,39 @@ if (PLAN._error || !PLAN._ok) {
   const av = document.createElement("div");
   av.className = "card";
   av.style.cssText = "margin-bottom:16px;border-color:var(--warn)";
-  av.textContent = PLAN._error || "Todavía no tienes un plan de estudio. Abre el archivo PROMPT_INICIAL.md, pégalo en tu IA (ChatGPT, Claude, Gemini...) y ella te va a armar plan.json, los ejercicios y los materiales.";
+  if (PLAN._error) av.textContent = PLAN._error;
+  else av.innerHTML = '<h2 style="margin-top:0">Bienvenido a Liubliu</h2>' +
+    '<div style="line-height:1.6">Todavía no tienes un plan de estudio. Tu IA te lo arma en una conversación:</div>' +
+    '<ol style="margin:8px 0 12px 18px; padding:0; line-height:1.7">' +
+    '<li>Toca <b>Copiar prompt</b>.</li>' +
+    '<li>Abre tu IA (ChatGPT, Claude, Gemini...), pega el texto como primer mensaje y responde sus preguntas.</li>' +
+    '<li>Guarda en esta carpeta los archivos que te dé y recarga esta página.</li></ol>' +
+    '<div class="row"><button class="btnPrompt">Copiar prompt</button><span class="msg promptMsg"></span></div>';
   document.querySelector("main").insertBefore(av, document.querySelector("main").children[1]);
 }
+async function copiarPrompt(btn) {
+  const msg = btn.parentElement.querySelector(".promptMsg");
+  const decir = (t, k) => { if (msg) { msg.textContent = t; msg.className = "msg promptMsg " + (k || ""); } };
+  let texto;
+  try {
+    const r = await fetch("/api/prompt");
+    const j = await r.json();
+    if (!r.ok) throw new Error(j.error || "Error");
+    texto = j.texto;
+  } catch (e) { decir(e.message, "err"); return; }
+  let ok = false;
+  try { await navigator.clipboard.writeText(texto); ok = true; } catch (e) {}
+  if (!ok) {
+    const ta = document.createElement("textarea");
+    ta.value = texto; ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta); ta.select();
+    try { ok = document.execCommand("copy"); } catch (e) {}
+    ta.remove();
+  }
+  if (ok) decir("Copiado. Pégalo en tu IA como primer mensaje.", "ok");
+  else decir("No pude copiarlo solo. Abre PROMPT_INICIAL.md y copia lo que está debajo de la línea.", "err");
+}
+document.addEventListener("click", e => { const b = e.target.closest(".btnPrompt"); if (b) copiarPrompt(b); });
 function fechaCorta(iso) { return iso ? new Date(iso + "T12:00:00").toLocaleDateString("es", { day: "numeric", month: "short" }).replace(".", "") : ""; }
 let CURSO_ABIERTO = "";
 

@@ -9,14 +9,14 @@ La carpeta `ejemplo-ruso/` tiene ese curso completo como muestra.
 ## Empezar en 3 pasos
 
 1. **Descarga** este repositorio (botón verde "Code" → "Download ZIP") y descomprímelo.
-2. **Abre `PROMPT_INICIAL.md`**, copia lo que está debajo de la línea y pégalo en tu IA (ChatGPT, Claude, Gemini...). Te va a preguntar qué quieres aprender, tu meta y tu tiempo disponible, te va a explicar cómo usar Anki y te va a armar `plan.json`, los ejercicios y la teoría.
-3. **Inicia el programa**:
+2. **Inicia el programa**:
    - Windows: doble clic en `Iniciar Liubliu.bat`.
    - Mac o Linux: abre una terminal en la carpeta y ejecuta `sh iniciar.sh`.
 
-   La primera vez revisa qué te falta y lo instala solo: Python si no lo tienes, yt-dlp para los videos de YouTube y, si quieres, Anki (te pregunta antes). Después, yt-dlp se actualiza solo una vez por semana.
+   La primera vez revisa qué te falta y lo instala solo: Python si no lo tienes, yt-dlp para los videos de YouTube y, si quieres, Anki (te pregunta antes). Después, yt-dlp se actualiza solo una vez por semana. Liubliu se abre en el navegador en http://127.0.0.1:8765; deja la ventana de la terminal abierta mientras lo usas.
+3. **Arma tu plan con tu IA**: en la pantalla de bienvenida toca **Copiar prompt**, pégalo en tu IA (ChatGPT, Claude, Gemini...) y responde sus preguntas: qué quieres aprender, tu meta, tu tiempo. Te explica cómo usar Anki y te da `plan.json`, los ejercicios y la teoría para guardar en la carpeta. Recarga la página y listo.
 
-   Liubliu se abre solo en el navegador en http://127.0.0.1:8765. Deja la ventana de la terminal abierta mientras lo usas.
+   Si más adelante quieres cambiar el plan, el mismo botón está en **Ajustes → Tu IA** y le pasa a tu IA tu plan actual. El texto completo también está en `PROMPT_INICIAL.md`.
 
 ¿Quieres verlo funcionando antes? Copia el contenido de `ejemplo-ruso/` a la carpeta principal y recarga la página.
 
