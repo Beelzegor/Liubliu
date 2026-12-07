@@ -4,7 +4,7 @@
 
 Un programa pequeño que corre en tu computadora para organizar lo que estés aprendiendo: un idioma, una materia de la universidad o lo que quieras. Junta en un solo lugar tu tiempo de Anki, los videos de YouTube que ves, cronómetros de estudio y un curso con ejercicios que se corrigen solos.
 
-La carpeta `ejemplo-ruso/` tiene ese curso completo como muestra.
+La carpeta `ejemplo-ruso/` tiene el curso de ruso original completo, como muestra.
 
 ## Empezar en 3 pasos
 
