@@ -119,8 +119,17 @@ def preparar_audios():
 
 # ---------- videos ----------
 PROMO = re.compile(
-    r"\bAI\b|camp\b|new course|nuestro nuevo curso|webinar|discount|register|dev blog|premium|\[mem\]|реклама|politic", re.I
+    r"\bAI\b|camp\b|(our|new|mini|russian) course|courses?/|курс|clubeasy|easyrussian\.|webinar|discount|register|dev blog|premium|patreon|\[mem\]|реклама|politic"
+    r"|full episode|выпуск|тизер|one-on-one|meet me|came to meet|talk to me|challenge here|with us!|урок(ах|и|ов)\b|обучаю|ученикам"
+    r"|подписан|persian|german|new language|through content|^\w+ \d{1,2}, \d{4}$",
+    re.I,
 )
+
+
+def titulo_limpio(t):
+    t = re.sub(r"(\s*#[\w-]+)+\s*$", "", t).strip()
+    t = re.sub(r"\s*\|\s*Easy Russian.*$", "", t)
+    return re.sub(r"\s*#\w+", "", t).strip()[:160]
 
 
 def leer_canal(yt, pestana):
@@ -189,7 +198,10 @@ def actualizar_videos():
                 for i, t, s, corto in leer_canal(c["yt"], pestana):
                     if PROMO.search(t) or (not corto and not 60 <= s <= 3600):
                         continue
-                    nuevos.append({"id": i, "t": t[:160], "s": s, "c": c["k"], "nivel": "" if corto else c["nivel"], "corto": corto})
+                    t = titulo_limpio(t)
+                    if not t:
+                        continue
+                    nuevos.append({"id": i, "t": t, "s": s, "c": c["k"], "nivel": "" if corto else c["nivel"], "corto": corto})
             except Exception:
                 continue
     if nuevos:

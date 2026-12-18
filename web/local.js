@@ -2,17 +2,20 @@
 /* Versión web: guarda el progreso en este dispositivo y, si quieres, lo sincroniza con un gist secreto de tu GitHub. */
 const LOCAL=(()=>{
 const K="ruso-progreso",A="liubliu-progreso.json",HAB=["escucha","lectura","gramatica"],PAT=["lugar","gustar","concordancia","tiempo"];
-const vacio=()=>({formato:1,evidencia:[],guardados:{},escenas:{},vistos:{},escritos:{},pushkin:[]});
+const vacio=()=>({formato:1,evidencia:[],guardados:{},escenas:{},vistos:{},escritos:{},pushkin:[],videos:{}});
 const lee=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}};
 let P={...vacio(),...lee(K,{})},meta,audios={},ver=null;
 const hoy=()=>{const d=new Date(Date.now()-4*36e5);return new Date(d-d.getTimezoneOffset()*6e4).toISOString().slice(0,10)};
-const guarda=()=>{localStorage.setItem(K,JSON.stringify(P));pronto()};
+const guarda=ms=>{localStorage.setItem(K,JSON.stringify(P));pronto(ms)};
+const YO=lee("ruso-disp",null)||(()=>{const d=Math.random().toString(36).slice(2,8);try{localStorage.setItem("ruso-disp",JSON.stringify(d))}catch(e){}return d})();
 /* Une dos progresos sin perder nada: lo más reciente gana, y lo hecho en cualquiera queda hecho. */
 function unir(a,b){
   const r=vacio(),ev=new Map();for(const x of [...(a.evidencia||[]),...(b.evidencia||[])])ev.set(x.t+"|"+x.item,x);r.evidencia=[...ev.values()].sort((x,y)=>x.t-y.t);
   for(const c of ["guardados","escritos"])for(const o of [a[c]||{},b[c]||{}])for(const k in o)if(!r[c][k]||o[k].t>r[c][k].t)r[c][k]=o[k];
   for(const o of [a.escenas||{},b.escenas||{}])for(const k in o)r.escenas[k]=Math.min(r.escenas[k]??Infinity,o[k]);
   for(const o of [a.vistos||{},b.vistos||{}])for(const k in o){const v=r.vistos[k]||[0,0];r.vistos[k]=[Math.max(v[0],o[k][0]),Math.max(v[1],o[k][1])]}
+  /* videos: los segundos se cuentan por dispositivo, así al unir no se pierden ni se duplican */
+  for(const o of [a.videos||{},b.videos||{}])for(const k in o){const v=r.videos[k],n=o[k];if(!v){r.videos[k]={...n,seg:{...n.seg}};continue}const seg={...v.seg};for(const d in n.seg)seg[d]=Math.max(seg[d]||0,n.seg[d]);r.videos[k]={...(n.t>v.t?n:v),seg}}
   const pu=new Map();for(const x of [...(a.pushkin||[]),...(b.pushkin||[])])pu.set([x.day,x.puntaje,x.nivel].join("|"),x);r.pushkin=[...pu.values()].sort((x,y)=>x.t-y.t);return r}
 const primeras=()=>{const v=new Set();return P.evidencia.filter(e=>!v.has(e.item)&&v.add(e.item))};
 function senal(){
@@ -24,7 +27,7 @@ function senal(){
 function estado(){
   const ult={};P.evidencia.forEach(e=>ult[e.item]=e.ok);
   return {escenas:Object.keys(P.escenas),guardados:Object.entries(P.guardados).filter(([,g])=>g.on).sort((a,b)=>b[1].t-a[1].t).map(([k,g])=>{const i=k.indexOf("/");return {tipo:k.slice(0,i),id:k.slice(i+1),datos:g.datos}}),
-    vistos:JSON.parse(JSON.stringify(P.vistos)),escritos:Object.fromEntries(Object.entries(P.escritos).map(([k,v])=>[k,v.texto])),practicados:Object.keys(ult),fallos:Object.keys(ult).filter(k=>!ult[k]),voz:true,senal:senal().estado}}
+    vistos:JSON.parse(JSON.stringify(P.vistos)),escritos:Object.fromEntries(Object.entries(P.escritos).map(([k,v])=>[k,v.texto])),practicados:Object.keys(ult),fallos:Object.keys(ult).filter(k=>!ult[k]),videos:Object.fromEntries(Object.entries(P.videos).map(([k,v])=>[k,{...v,seg:Object.values(v.seg).reduce((a,b)=>a+b,0)}])),voz:true,senal:senal().estado}}
 const json=async u=>{const r=await fetch(u);if(!r.ok)throw new Error("No pude cargar "+u);return r.json()};
 async function api(u,b){
   const t=Date.now();
@@ -41,6 +44,7 @@ async function api(u,b){
     else if(u==="/api/visto")P.vistos[b.id]=[(P.vistos[b.id]?.[0]||0)+1,t/1e3];
     else if(u==="/api/escrito")P.escritos[b.id]={texto:String(b.texto).slice(0,5000),t};
     else if(u==="/api/pushkin")P.pushkin.push({t,day:hoy(),puntaje:b.puntaje,nivel:b.nivel,nota:""});
+    else if(u==="/api/video"){const v=P.videos[b.id]||{seg:{}};v.seg[YO]=Math.round(((v.seg[YO]||0)+b.seg)*10)/10;v.t=t;v.titulo=b.titulo;v.c=b.c;v.corto=b.corto;if(b.pos!==null){v.pos=Math.round(b.pos);v.dura=Math.round(b.dura);v.visto=b.visto}P.videos[b.id]=v;guarda(45000);return {ok:true}}
     else throw new Error("No existe");
     guarda();return {ok:true}}
   throw new Error("No existe")}
@@ -51,7 +55,7 @@ async function audio(t,v){const f=audios[(v==="m"?"m":"f")+"|"+t.replace(/\s+/g,
 /* sincronización */
 let reloj,ocupado=false,alCambiar=()=>{},ultimo=lee("ruso-sync","");
 const ficha=()=>{try{return localStorage.getItem("ruso-ficha")||""}catch(e){return ""}};
-const pronto=()=>{if(ficha()){clearTimeout(reloj);reloj=setTimeout(()=>sincronizar().catch(()=>{}),6000)}};
+let toca=0;const pronto=(ms=6000)=>{if(!ficha())return;const c=Date.now()+ms;if(toca>Date.now()&&toca<=c&&ms>6000)return;toca=c;clearTimeout(reloj);reloj=setTimeout(()=>sincronizar().catch(()=>{}),ms)};
 async function gh(p,m="GET",b){const r=await fetch("https://api.github.com"+p,{method:m,cache:"no-store",headers:{Authorization:"Bearer "+ficha(),Accept:"application/vnd.github+json"},body:b&&JSON.stringify(b)});
   if(r.status===401)throw new Error("GitHub no reconoce la clave. Crea otra y pégala de nuevo.");if(r.status===403||r.status===404)throw Object.assign(new Error("La clave no tiene permiso para gists."),{c:r.status});if(!r.ok)throw new Error("GitHub no respondió. Inténtalo más tarde.");return r.json()}
 async function sincronizar(){

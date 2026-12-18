@@ -6,7 +6,7 @@
 
 Se aprende con historias, audio, conversaciones y videos. Sin rachas, sin puntos y sin avisos que te persigan.
 
-Está en construcción: por ahora tiene la primera unidad, dos historias, dos conversaciones y la sección Descubrir.
+Está en construcción: por ahora tiene la primera unidad, dos historias, dos conversaciones, Descubrir (tarjetas y videos cortos, uno por pantalla) y Videos (largos, con el punto donde te quedaste).
 
 ## Instalarla
 

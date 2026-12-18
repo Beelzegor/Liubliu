@@ -63,25 +63,24 @@ const btnTecl=`<button class="btn sec" data-tecl>Teclado ruso</button>`;
 document.addEventListener("click",e=>{if(e.target.closest("[data-tecl]")){mem.set("teclado",!mem.get("teclado",false));teclado();if(campo)campo.focus()}});
 
 /* ================= DESCUBRIR ================= */
-let cola=[],recientes=[],filtro="todo",turno=0;
+let recientes=[],turno=0;
 function mazo(){
   const fuera=i=>recientes.includes(i);
   const peso=i=>S.vistos[i]?S.vistos[i][1]/1e5+Math.random()*2:Math.random();
   const tj=D.tarjetas.filter(x=>!fuera(x.id)).sort((a,b)=>{const va=!!S.vistos[a.id],vb=!!S.vistos[b.id];return va-vb||peso(a.id)-peso(b.id)});
-  const vd=D.videos.videos.filter(v=>!fuera("v"+v.id)&&!tiene("ocultar",v.id)).sort((a,b)=>{const va=!!S.vistos["v"+a.id],vb=!!S.vistos["v"+b.id];return va-vb||peso("v"+a.id)-peso("v"+b.id)});
+  const vd=D.videos.videos.filter(v=>v.corto&&!fuera("v"+v.id)&&!tiene("ocultar",v.id)).sort((a,b)=>{const va=!!S.vistos["v"+a.id],vb=!!S.vistos["v"+b.id];return va-vb||peso("v"+a.id)-peso("v"+b.id)});
   return {tj,vd};
 }
 const flojos=()=>new Set(D.unidades.flatMap(u=>u.escenas).flatMap(e=>e.items||[]).filter(x=>S.fallos.includes(x.id)).map(x=>x.pat));
 function siguiente(){
   turno++;const {tj,vd}=mazo();let x=null;
-  const quiereVideo=filtro==="videos"||(filtro==="todo"&&turno%3===0);
-  if(quiereVideo&&navigator.onLine!==false&&vd.length){
-    const ult=recientes.filter(i=>i[0]==="v").slice(-3).map(i=>D.videos.videos.find(v=>"v"+v.id===i)?.c);
-    const corto=turno%2===0;x=vd.find(v=>v.corto===corto&&!ult.includes(v.c))||vd.find(v=>!ult.includes(v.c))||vd[0];recientes.push("v"+x.id);if(recientes.length>45)recientes.shift();return {video:x}}
+  if(turno%2===0&&navigator.onLine!==false&&vd.length){
+    const ult=recientes.filter(i=>i[0]==="v").slice(-2).map(i=>D.videos.videos.find(v=>"v"+v.id===i)?.c);
+    x=vd.find(v=>!ult.includes(v.c))||vd[0];recientes.push("v"+x.id);if(recientes.length>60)recientes.shift();return {video:x}}
   const vuelve=turno%7===0&&D.tarjetas.find(c=>!recientes.includes(c.id)&&(S.fallos.includes(c.id)||tiene("tarjeta",c.id)||(c.pat&&flojos().has(c.pat)))&&(S.vistos[c.id]||c.pat));
   const ultT=D.tarjetas.find(c=>c.id===recientes.filter(i=>i[0]!=="v"||i.includes("-")).at(-1))?.tipo;
   x=vuelve||tj.find(c=>c.tipo!==ultT&&!!S.vistos[c.id]===!!S.vistos[tj[0].id])||tj[0];
-  if(!x)return null;recientes.push(x.id);if(recientes.length>45)recientes.shift();return {tarjeta:x,otra:!!S.vistos[x.id]};
+  if(!x)return null;recientes.push(x.id);if(recientes.length>60)recientes.shift();return {tarjeta:x,otra:!!S.vistos[x.id]};
 }
 const pie=(c)=>`<div class="pie"><button data-guarda="${c.id}">${tiene("tarjeta",c.id)?"Guardada":"Guardar"}</button></div>`;
 const aud=(t,v)=>`<div class="aud">${son(t,v,0)}${lento(t,v)}</div>`;
@@ -105,28 +104,103 @@ function tarjeta(c,otra){
   const t=$("[data-todo]",a);if(t)t.onclick=()=>todo(c.lineas);
   return a}
 async function todo(ls,al){for(const l of ls){if(al)al(l);const antes=vozN+1;await decir(l.ru,l.v);if(vozN!==antes)return false;await new Promise(r=>setTimeout(r,260));if(vozN!==antes)return false}return true}
-const dur=s=>s?(s<60?s+" s":Math.round(s/60)+" min"):"";
-function video(v){
-  const a=document.createElement("article");a.className="t vid"+(v.corto?" corto":"");const c=D.videos.canales.find(x=>x.k===v.c);
-  const niv=v.nivel==="nativo"?"para nativos: escucha por gusto, sin buscar entenderlo todo":v.nivel?"nivel "+v.nivel:"";
-  a.innerHTML=`<button class="marco" aria-label="Ver video: ${h(v.t)}"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/${v.id}/hqdefault.jpg"><span class="play">${ICO.play}</span></button><div class="cu"><h3>${h(v.t)}</h3><p class="es">${h([c.nombre,dur(v.s),niv].filter(Boolean).join(", "))}</p></div><div class="pie"><button data-no>No me interesa</button><button data-gv>${tiene("video",v.id)?"Guardado":"Guardar"}</button><a style="padding:8px 10px;font-size:15px" href="https://www.youtube.com/watch?v=${v.id}" target="_blank" rel="noopener">Abrir en YouTube</a></div>`;
-  $(".marco",a).onclick=()=>{parar();const d=document.createElement("div");d.className="marco";d.innerHTML=`<iframe src="https://www.youtube.com/embed/${v.id}?autoplay=1&rel=0&playsinline=1&cc_load_policy=1&cc_lang_pref=ru&enablejsapi=1&origin=${encodeURIComponent(location.origin)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" title="${h(v.t)}"></iframe>`;$(".marco",a).replaceWith(d)};
+const dur=s=>s?(s<60?s+" s":s<3600?Math.round(s/60)+" min":Math.floor(s/3600)+" h "+Math.round(s%3600/60)+" min"):"";
+const canal=v=>D.videos.canales.find(x=>x.k===v.c)?.nombre||"";
+/* ---- reproductor de YouTube: lo maneja la página y cuenta el tiempo visto de verdad ---- */
+function reproductor(caja,v,o={}){
+  const f=document.createElement("iframe");let est=-1,pos=null,vivo=true,oido=false,pend=0;
+  f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.referrerPolicy="strict-origin-when-cross-origin";f.title=v.t;
+  f.src=`https://www.youtube.com/embed/${v.id}?autoplay=${o.auto?1:0}&rel=0&playsinline=1&cc_load_policy=1&cc_lang_pref=ru&enablejsapi=1${o.desde?"&start="+Math.floor(o.desde):""}${o.bucle?"&loop=1&playlist="+v.id:""}&origin=${encodeURIComponent(location.origin)}`;
+  const di=m=>f.contentWindow&&f.contentWindow.postMessage(JSON.stringify(m),"https://www.youtube.com");
+  const cmd=(func,args=[])=>di({event:"command",func,args});
+  const apunta=()=>{if(pend>=1){const n=pend;pend=0;anotaVideo(v,n,o.largo?pos:null,o.largo?R.dura:null)}};
+  const R={cmd,get estado(){return est},dura:v.s||0,quitar(){if(!vivo)return;vivo=false;apunta();clearInterval(sal);clearInterval(gua);removeEventListener("message",oye);f.remove()}};
+  const oye=e=>{if(e.source!==f.contentWindow)return;let d;try{d=JSON.parse(e.data)}catch(x){return}oido=true;
+    if(d.event==="onError")o.error&&o.error(d.info);const i=d.info;if(!i||typeof i!=="object")return;if(i.duration)R.dura=i.duration;
+    if(typeof i.currentTime==="number"){const dt=pos===null?0:i.currentTime-pos;if(est===1&&dt>0&&dt<3)pend+=dt;pos=i.currentTime}
+    if(typeof i.playerState==="number"&&i.playerState!==est){est=i.playerState;if(est!==1)apunta();o.cambio&&o.cambio(est)}};
+  addEventListener("message",oye);const sal=setInterval(()=>{if(!oido)di({event:"listening",id:1});},400),gua=setInterval(apunta,8000);
+  caja.append(f);return R}
+function anotaVideo(v,seg,pos,dura){
+  const a=S.videos[v.id]||{seg:0};a.seg+=seg;a.t=Date.now();a.titulo=v.t;a.c=v.c;a.corto=v.corto;
+  if(pos!==null){a.pos=pos;a.dura=dura;if(dura&&pos/dura>.9)a.visto=true}S.videos[v.id]=a;
+  if(window.LOCAL)manda("/api/video",{id:v.id,seg,pos,dura,visto:!!a.visto,titulo:v.t,c:v.c,corto:!!v.corto})}
+
+/* ---- Descubrir: una cosa por pantalla ---- */
+const solo=()=>mem.get("solo",true);
+function pantallaVideo(v){
+  const a=document.createElement("article");a.className="s s-v";a.v=v;
+  a.innerHTML=`<div class="vert"><img alt="" src="https://i.ytimg.com/vi/${v.id}/oardefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${v.id}/hqdefault.jpg'"><div class="rep"></div><button class="gesto" aria-label="Reproducir o pausar: ${h(v.t)}"><span class="play">${ICO.play}</span></button><button class="sonido" hidden>Activar sonido</button></div><div class="bajo"><div><b>${h(v.t)}</b><span>${h(canal(v))}</span></div><button data-gv>${tiene("video",v.id)?"Guardado":"Guardar"}</button><button data-no>No me interesa</button></div>`;
+  let r=null,t1,quiere=false;const g=$(".gesto",a),pl=$(".play",a),so=$(".sonido",a);
+  const pinta=e=>{pl.hidden=e===1||e===3;a.classList.toggle("va",e===1);if(e===1)clearTimeout(t1)};
+  a.preparar=()=>{if(!r&&navigator.onLine!==false)r=reproductor($(".rep",a),v,{bucle:true,cambio:e=>{pinta(e);if(quiere&&(e===5||e===-1))r.cmd("playVideo")},error:()=>{pl.hidden=true;$(".bajo span",a).innerHTML=`Este video no se puede ver aquí. <a href="https://www.youtube.com/shorts/${v.id}" target="_blank" rel="noopener">Abrir en YouTube</a>`}})};
+  const toca=()=>{a.preparar();if(!r)return;quiere=true;r.cmd("playVideo");clearTimeout(t1);t1=setTimeout(()=>{if(r&&r.estado!==1&&r.estado!==3){r.cmd("mute");r.cmd("playVideo");so.hidden=false;t1=setTimeout(()=>{if(r&&r.estado!==1&&r.estado!==3){so.hidden=true;r.cmd("unMute");a.classList.add("libre");pl.hidden=true}},2200)}},3200)};
+  a.entra=()=>{a.preparar();if(solo()&&activo())toca()};
+  a.sale=()=>{quiere=false;clearTimeout(t1);if(r)r.cmd("pauseVideo")};
+  a.suelta=()=>{a.sale();if(r){r.quitar();r=null}pl.hidden=false;so.hidden=true;a.classList.remove("va","libre")};
+  g.onclick=()=>{if(r&&r.estado===1){quiere=false;r.cmd("pauseVideo")}else toca()};
+  so.onclick=()=>{r.cmd("unMute");r.cmd("setVolume",[100]);so.hidden=true;setTimeout(()=>{if(r&&r.estado!==1)a.classList.add("libre")},900)};
   $("[data-gv]",a).onclick=e=>{const on=!tiene("video",v.id);poner("video",v.id,on,{t:v.t,c:v.c});e.target.textContent=on?"Guardado":"Guardar"};
-  $("[data-no]",a).onclick=()=>{poner("ocultar",v.id,true,null);a.remove();aviso("Listo, ese video no vuelve a salir.")};
+  $("[data-no]",a).onclick=()=>{poner("ocultar",v.id,true,null);aviso("Listo, ese video no vuelve a salir.");mueve(1)};
   return a}
+const activo=()=>navigator.userActivation?navigator.userActivation.hasBeenActive:tocado;let tocado=false;addEventListener("pointerdown",()=>tocado=true,{once:true});
+function pantallaTarjeta(c,otra){
+  const a=document.createElement("article");a.className="s s-t";a.append(tarjeta(c,otra));
+  const suena=["frase","palabra","jerga","trampa","oido"].includes(c.tipo);
+  a.entra=()=>{if(suena&&solo()&&activo())decir(c.tipo==="palabra"?c.ru:c.ru,c.v)};a.sale=()=>parar();a.suelta=()=>{};return a}
+let mueve=()=>{};
 function descubrir(){
-  M.innerHTML=`<div class="cab"><div><h1>Descubrir</h1><p>Mira lo que te llame la atención. Lo necesario para avanzar también está en Camino.</p></div><div class="seg" role="group" aria-label="Qué mostrar">${[["todo","Todo"],["tarjetas","Tarjetas"],["videos","Videos"]].map(([k,t])=>`<button data-f="${k}" aria-pressed="${filtro===k}">${t}</button>`).join("")}</div></div>${avisoA2()}<div class="muro" id="muro"></div><div id="fin" style="height:1px"></div>`;
-  const muro=$("#muro");
-  const ve=new IntersectionObserver(es=>es.forEach(e=>{const id=e.target.dataset.id;
-    if(e.isIntersecting){if(!e.target.dataset.v){e.target.dataset.v=1;S.vistos[id]=[(S.vistos[id]?.[0]||0)+1,Date.now()/1e3];manda("/api/visto",{id})}}
-    else{const f=$("iframe",e.target);if(f)f.contentWindow.postMessage('{"event":"command","func":"pauseVideo","args":""}',"https://www.youtube.com")}}),{threshold:.35});
-  const mas=()=>{for(let i=0;i<5;i++){const s=siguiente();if(!s)return;const el=s.video?video(s.video):tarjeta(s.tarjeta,s.otra);el.dataset.id=s.video?"v"+s.video.id:s.tarjeta.id;muro.append(el);ve.observe(el)}};
-  const ob=new IntersectionObserver(es=>{if(es[0].isIntersecting){mas();ob.unobserve($("#fin"));requestAnimationFrame(()=>$("#fin")&&ob.observe($("#fin")))}},{rootMargin:"1400px"});ob.observe($("#fin"));
-  limpiar.push(()=>{ve.disconnect();ob.disconnect()});
-  M.onclick=e=>{const f=e.target.closest("[data-f]");if(f){filtro=f.dataset.f;ir();return}
+  document.body.classList.add("inm");
+  M.innerHTML=`<h1 class="oculto">Descubrir</h1><div id="muro" tabindex="0" aria-label="Desliza para ver lo siguiente"></div><div class="flechas"><button aria-label="Anterior" data-m="-1"><svg viewBox="0 0 24 24"><path d="M5 15l7-7 7 7" fill="none" stroke="currentColor" stroke-width="3"/></svg></button><button aria-label="Siguiente" data-m="1"><svg viewBox="0 0 24 24"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="3"/></svg></button></div>`;
+  const W=$("#muro");let act=null,tm;
+  if(S.senal==="listo"){const a=document.createElement("article");a.className="s s-t";a.innerHTML=avisoA2();a.entra=a.sale=a.suelta=()=>{};a.dataset.id="";W.append(a)}
+  const pon=()=>{const n=siguiente();if(!n)return;const a=n.video?pantallaVideo(n.video):pantallaTarjeta(n.tarjeta,n.otra);a.dataset.id=n.video?"v"+n.video.id:n.tarjeta.id;W.append(a);ob.observe(a)};
+  const entra=a=>{if(a===act)return;if(act)act.sale();parar();act=a;const id=a.dataset.id;if(id&&!a.dataset.v){a.dataset.v=1;S.vistos[id]=[(S.vistos[id]?.[0]||0)+1,Date.now()/1e3];manda("/api/visto",{id})}
+    const l=[...W.children],i=l.indexOf(a);for(let k=l.length-i-1;k<4;k++)pon();
+    [...W.children].forEach((x,k)=>{if(x.v&&(k<i-1||k>i+2))x.suelta()});a.entra();const sg=W.children[i+1],s2=W.children[i+2];setTimeout(()=>{if(act===a){const p=[sg,s2].find(x=>x&&x.v);if(p)p.preparar()}},900)};
+  const ob=new IntersectionObserver(es=>{const e=es.filter(x=>x.isIntersecting).sort((a,b)=>b.intersectionRatio-a.intersectionRatio)[0];if(e){clearTimeout(tm);tm=setTimeout(()=>entra(e.target),140)}},{root:W,threshold:[.55,.8]});
+  if(W.firstChild)ob.observe(W.firstChild);for(let i=0;i<4;i++)pon();
+  mueve=d=>{const l=[...W.children],i=Math.max(0,l.indexOf(act)),x=l[i+d];if(x)x.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"start"})};
+  const tec=e=>{if(/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))return;if(["ArrowDown","PageDown","j"].includes(e.key)){e.preventDefault();mueve(1)}else if(["ArrowUp","PageUp","k"].includes(e.key)){e.preventDefault();mueve(-1)}else if(e.key===" "&&act&&act.v&&e.target.tagName!=="BUTTON"){e.preventDefault();$(".gesto",act).click()}};
+  /* rueda del ratón: un gesto, una pantalla */
+  let quieto=true,tq;W.addEventListener("wheel",e=>{if(act&&act.offsetHeight>W.clientHeight+4)return;e.preventDefault();clearTimeout(tq);tq=setTimeout(()=>quieto=true,160);if(quieto&&Math.abs(e.deltaY)>6){quieto=false;mueve(e.deltaY>0?1:-1)}},{passive:false});
+  addEventListener("keydown",tec);const esc=()=>{if(document.hidden&&act)act.sale()};document.addEventListener("visibilitychange",esc);
+  limpiar.push(()=>{clearTimeout(tm);ob.disconnect();[...W.children].forEach(x=>x.suelta());removeEventListener("keydown",tec);document.removeEventListener("visibilitychange",esc);document.body.classList.remove("inm");mueve=()=>{}});
+  M.onclick=e=>{const m=e.target.closest("[data-m]");if(m)return mueve(+m.dataset.m);
     const g=e.target.closest("[data-guarda]");if(g){const on=!tiene("tarjeta",g.dataset.guarda);const c=D.tarjetas.find(x=>x.id===g.dataset.guarda);poner("tarjeta",c.id,on,{ru:c.ru||c.t,es:c.ru?c.es:""});g.textContent=on?"Guardada":"Guardar"}
     const tp=e.target.closest(".tapa");if(tp)tp.classList.remove("tapa")};
 }
+
+/* ================= VIDEOS LARGOS ================= */
+let fNivel="todos",fCanal="todos";
+const avance=id=>{const a=S.videos[id];return a&&a.dura&&!a.visto?Math.min(1,a.pos/a.dura):0};
+const buscaV=id=>{const v=D.videos.videos.find(x=>x.id===id);if(v)return v;const a=S.videos[id];return a&&!a.corto?{id,t:a.titulo,c:a.c,s:a.dura||0,nivel:""}:null};
+const NIV={todos:"Todos",A1:"Muy fácil",A2:"Fácil",B1:"Medio",nativo:"Para nativos"};
+const ficha=v=>{const p=avance(v.id),a=S.videos[v.id];return `<button class="vf" data-ir="#videos/${v.id}"><span class="mini"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/${v.id}/mqdefault.jpg"><i>${dur(v.s)}</i>${p?`<em style="width:${(p*100).toFixed(0)}%"></em>`:""}</span><b>${h(v.t)}</b><span class="es">${h(canal(v))}${v.nivel?", "+NIV[v.nivel].toLowerCase():""}${a&&a.visto?", visto":""}</span></button>`};
+function videosL(id){
+  const v=id&&buscaV(id);if(v)return verVideo(v);
+  const largos=D.videos.videos.filter(v=>!v.corto&&!tiene("ocultar",v.id));
+  const seguir=Object.entries(S.videos).filter(([i,a])=>!a.corto&&!a.visto&&a.pos>20&&!tiene("ocultar",i)).sort((a,b)=>b[1].t-a[1].t).slice(0,4).map(([i])=>buscaV(i)).filter(Boolean);
+  const gs=S.guardados.filter(g=>g.tipo==="video").map(g=>largos.find(v=>v.id===g.id)).filter(Boolean);
+  let l=largos.filter(v=>(fNivel==="todos"||v.nivel===fNivel)&&(fCanal==="todos"||v.c===fCanal));
+  /* mezcla canales para que no salgan todos seguidos; lo ya visto va al final */
+  const por={};l.sort((a,b)=>!!S.videos[a.id]?.visto-!!S.videos[b.id]?.visto).forEach(v=>(por[v.c]??=[]).push(v));const mz=[];for(let i=0;mz.length<l.length;i++)for(const k in por)if(por[k][i])mz.push(por[k][i]);l=mz;
+  const cs=D.videos.canales.filter(c=>largos.some(v=>v.c===c.k));
+  M.innerHTML=`<div class="cab"><div><h1>Videos</h1><p>Para sentarte con calma. Cada uno se queda en el minuto donde lo dejaste.</p></div></div>
+  ${seguir.length?`<section><h2 style="margin-bottom:14px">Sigue viendo</h2><div class="vfs">${seguir.map(ficha).join("")}</div></section>`:""}
+  ${gs.length?`<section class="${seguir.length?"bloq":""}"><h2 style="margin-bottom:14px">Guardados</h2><div class="vfs">${gs.map(ficha).join("")}</div></section>`:""}
+  <section class="${seguir.length||gs.length?"bloq":""}"><div class="cab" style="margin-bottom:16px"><div class="seg" role="group" aria-label="Nivel">${Object.entries(NIV).map(([k,t])=>`<button data-n="${k}" aria-pressed="${fNivel===k}">${t}</button>`).join("")}</div><select id="fc" aria-label="Canal"><option value="todos">Todos los canales</option>${cs.map(c=>`<option value="${c.k}" ${fCanal===c.k?"selected":""}>${h(c.nombre)}</option>`).join("")}</select></div><div class="vfs" id="vl"></div>${l.length?"":"<p>No hay videos con ese filtro. Prueba otro nivel o canal.</p>"}<div id="vm" style="height:1px"></div></section>`;
+  let n=0;const mas=()=>{$("#vl").insertAdjacentHTML("beforeend",l.slice(n,n+=18).map(ficha).join(""));if(n>=l.length)ob.disconnect()};
+  const ob=new IntersectionObserver(e=>{if(e[0].isIntersecting){mas();ob.unobserve($("#vm"));if(n<l.length)requestAnimationFrame(()=>$("#vm")&&ob.observe($("#vm")))}},{rootMargin:"700px"});ob.observe($("#vm"));limpiar.push(()=>ob.disconnect());
+  $("#fc").onchange=e=>{fCanal=e.target.value;ir()};M.onclick=e=>{const b=e.target.closest("[data-n]");if(b){fNivel=b.dataset.n;ir();return}irA(e)}}
+function verVideo(v){
+  const a=S.videos[v.id]||{},desde=a.pos>15&&!a.visto?a.pos-3:0;
+  M.innerHTML=`<div class="barra" style="max-width:none"><button class="btn sec" data-ir="#videos">Volver a Videos</button></div><div class="cine"></div><h2 style="margin-top:20px">${h(v.t)}</h2><p class="es" style="margin-top:6px">${h(canal(v))}${v.nivel?", "+NIV[v.nivel].toLowerCase():""}${desde?`. Sigues desde el minuto ${Math.floor(desde/60)}:${String(Math.floor(desde%60)).padStart(2,"0")}`:""}</p><p class="es" id="er"></p><div class="acc"><button class="btn sec" id="gv">${tiene("video",v.id)?"Quitar de guardados":"Guardar"}</button><button class="btn sec" id="vt"></button>${desde?'<button class="btn sec" id="de">Ver desde el principio</button>':""}<button class="btn sec" id="ni">No me interesa</button></div>`;
+  const r=reproductor($(".cine"),v,{auto:true,desde,largo:true,cambio:()=>vt(),error:()=>$("#er").innerHTML=`Este video no se puede ver aquí. <a href="https://www.youtube.com/watch?v=${v.id}" target="_blank" rel="noopener">Abrir en YouTube</a>`});limpiar.push(()=>r.quitar());
+  const vt=()=>{const b=$("#vt");if(b)b.textContent=S.videos[v.id]?.visto?"Quitar de vistos":"Ya lo vi"};vt();
+  M.onclick=irA;$("#gv").onclick=e=>{const on=!tiene("video",v.id);poner("video",v.id,on,{t:v.t,c:v.c});e.target.textContent=on?"Quitar de guardados":"Guardar"};
+  $("#vt").onclick=()=>{const x=S.videos[v.id]||(S.videos[v.id]={seg:0,titulo:v.t,c:v.c,corto:false});x.visto=!x.visto;if(!x.visto)x.pos=0;x.t=Date.now();manda("/api/video",{id:v.id,seg:0,pos:x.pos||0,dura:r.dura,visto:x.visto,titulo:v.t,c:v.c,corto:false});vt()};
+  if($("#de"))$("#de").onclick=()=>r.cmd("seekTo",[0,true]);$("#ni").onclick=()=>{poner("ocultar",v.id,true,null);location.hash="#videos";aviso("Listo, ese video no vuelve a salir.")}}
 function avisoA2(){
   if(S.senal==="listo")return `<div class="senal"><h2>Creo que ya eres A2</h2><p style="margin-top:8px">Llevas varios días acertando con frases nuevas en escucha, lectura y gramática. Ve a hacer el test Pushkin, a ver qué tal.</p><a class="btn" style="display:inline-block;text-decoration:none" href="#mio">Anotar mi resultado</a></div>`;
   return ""}
@@ -265,18 +339,19 @@ const NOM={escucha:"Entender lo que oyes",lectura:"Entender lo que lees",gramati
 const juicio=(v,m)=>v.n<m?"Aún no tengo suficientes respuestas tuyas para opinar.":v.pct>=75?"Te sale con frases que no habías visto.":v.pct>=55?"Va por buen camino, con algunos tropiezos.":"Conviene practicarlo un poco más.";
 async function mio(){
   const ps=S.guardados.filter(g=>g.tipo==="palabra"),ts=S.guardados.filter(g=>g.tipo==="tarjeta"),vs=S.guardados.filter(g=>g.tipo==="video");
-  const pu=D.unidades.flatMap(u=>hecha(u.id,"logrado")?u.puedes:[]);const A=await api("/api/archivo").catch(()=>null);if(!location.hash.startsWith("#mio"))return;
+  const vz=Object.values(S.videos),min=f=>vz.filter(f).reduce((n,x)=>n+x.seg,0),esc_=min(()=>true);const pu=D.unidades.flatMap(u=>hecha(u.id,"logrado")?u.puedes:[]);const A=await api("/api/archivo").catch(()=>null);if(!location.hash.startsWith("#mio"))return;
   M.innerHTML=`<div class="cab"><div><h1>Mi ruso</h1></div><button class="btn" id="cv">¿Cómo voy?</button></div>${avisoA2()}<div id="cvr"></div>
   <section><h2 style="margin-bottom:12px">Ya puedes</h2>${pu.length?pu.map(p=>`<div class="punto"><span>${h(p)}</span></div>`).join(""):`<p>Cuando pruebes una unidad con frases nuevas, aquí aparecerá lo que ya sabes hacer. <a href="#camino">Ir a Camino</a></p>`}</section>
+  <section class="bloq"><h2>Ruso que has escuchado</h2>${esc_>=60?`<p><b style="font:800 44px/1.1 Sofia">${dur(esc_)}</b></p><p class="es">${dur(min(x=>!x.corto))||"Nada todavía"} en videos largos y ${dur(min(x=>x.corto))||"nada todavía"} en cortos. Cuento solo lo que de verdad se reprodujo. ${vz.filter(x=>x.visto).length?`Videos largos terminados: ${vz.filter(x=>x.visto).length}.`:""}</p>`:"<p>Cuando veas videos en la app, aquí se irá sumando el tiempo.</p>"}</section>
   <section class="bloq"><h2>Mis palabras</h2>${ps.length?ps.map(g=>`<div class="pal">${son(g.datos.ru)}<div><b lang="ru">${ver(g.datos.ru)}</b> <span class="es">${h(g.datos.es)}</span></div><button class="btn sec" data-q="palabra" data-id="${h(g.id)}">Quitar</button></div>`).join(""):"<p>Toca cualquier palabra rusa y guárdala. No es una lista de tareas: es para cuando quieras volver a verla.</p>"}</section>
   ${ts.length?`<section class="bloq"><h2>Tarjetas guardadas</h2>${ts.map(g=>`<div class="pal">${son(g.datos.ru)}<div>${ru(g.datos.ru)} <span class="es">${h(g.datos.es)}</span></div><button class="btn sec" data-q="tarjeta" data-id="${g.id}">Quitar</button></div>`).join("")}</section>`:""}
-  ${vs.length?`<section class="bloq"><h2>Videos guardados</h2>${vs.map(g=>`<div class="pal"><span></span><a href="https://www.youtube.com/watch?v=${h(g.id)}" target="_blank" rel="noopener">${h(g.datos.t)}</a><button class="btn sec" data-q="video" data-id="${h(g.id)}">Quitar</button></div>`).join("")}</section>`:""}
+  ${vs.length?`<section class="bloq"><h2>Videos guardados</h2>${vs.map(g=>`<div class="pal"><span></span><a ${buscaV(g.id)&&!buscaV(g.id).corto?`href="#videos/${h(g.id)}"`:`href="https://www.youtube.com/watch?v=${h(g.id)}" target="_blank" rel="noopener"`}>${h(g.datos.t)}</a><button class="btn sec" data-q="video" data-id="${h(g.id)}">Quitar</button></div>`).join("")}</section>`:""}
   <section class="bloq"><h2>Test Pushkin</h2>${A?A.pushkin.map(p=>`<div class="punto"><span>${h(p.puntaje)} puntos${p.nivel?", nivel "+h(p.nivel):""}${p.day?", "+h(p.day):""}${p.nota?". "+h(p.nota):""}</span></div>`).join(""):""}<p style="margin:8px 0">Sin fecha. Cuando estén las unidades de A2 y vea que te salen con frases nuevas, te avisaré aquí y en Descubrir para que vayas a comprobarlo.</p><details><summary>Anotar un resultado</summary><div class="fila"><input class="cor" id="pp" placeholder="Puntaje" aria-label="Puntaje"><select id="pn" aria-label="Nivel"><option value="">Nivel</option><option>A1</option><option>A2</option><option>B1</option><option>B2</option></select><button class="btn" id="pg">Guardar resultado</button></div></details></section>
-  <section class="bloq"><h2>A tu gusto</h2><div class="fila"><label><input type="checkbox" id="ac" ${acentos()?"checked":""}> Mostrar los acentos</label><label>Velocidad <select id="ve"><option value="0.8">Pausada</option><option value="1">Normal</option><option value="1.15">Rápida</option></select></label><label>Colores <select id="te"><option value="">Como el sistema</option><option value="claro">Claro</option><option value="oscuro">Oscuro</option></select></label></div></section>
+  <section class="bloq"><h2>A tu gusto</h2><div class="fila"><label><input type="checkbox" id="ac" ${acentos()?"checked":""}> Mostrar los acentos</label><label><input type="checkbox" id="sl" ${solo()?"checked":""}> En Descubrir, que suene solo al deslizar</label><label>Velocidad <select id="ve"><option value="0.8">Pausada</option><option value="1">Normal</option><option value="1.15">Rápida</option></select></label><label>Colores <select id="te"><option value="">Como el sistema</option><option value="claro">Claro</option><option value="oscuro">Oscuro</option></select></label></div></section>
   ${window.LOCAL?LOCAL.panel():`<section class="bloq"><details><summary><span style="font:800 32px/1 Sofia">Archivo</span></summary>${A?archivo(A):"<p>No pude leer el archivo.</p>"}</details></section>`}`;
   if(window.LOCAL)LOCAL.enlazar(mio);
   $("#ve").value=String(mem.get("vel",1));$("#te").value=document.documentElement.dataset.tema||"";
-  $("#ac").onchange=e=>{mem.set("acentos",e.target.checked);ir()};$("#ve").onchange=e=>mem.set("vel",+e.target.value);
+  $("#ac").onchange=e=>{mem.set("acentos",e.target.checked);ir()};$("#sl").onchange=e=>mem.set("solo",e.target.checked);$("#ve").onchange=e=>mem.set("vel",+e.target.value);
   $("#te").onchange=e=>{const v=e.target.value;if(v)document.documentElement.dataset.tema=v;else delete document.documentElement.dataset.tema;try{v?localStorage.setItem("tema",v):localStorage.removeItem("tema")}catch(x){}};
   $("#pg").onclick=async()=>{const p=$("#pp").value.trim();if(!p)return aviso("Escribe el puntaje.");try{await api("/api/pushkin",{puntaje:p,nivel:$("#pn").value});mio()}catch(e){aviso(e.message)}};
   $("#cv").onclick=async()=>{const s=await api("/api/senal").catch(()=>null);if(!s)return;const f=(o,m)=>Object.entries(o).map(([k,v])=>`<tr><th>${NOM[k]}</th><td>${juicio(v,m)}</td></tr>`).join("");
@@ -299,10 +374,10 @@ function ir(){
   limpiar.forEach(f=>f());limpiar=[];parar();soltarMicro();usaCampo(null);$("#globo").hidden=$("#aviso").hidden=true;M.onclick=null;
   const [r,a,b]=(location.hash.slice(1)||"descubrir").split("/");const sec=r==="escena"?"camino":r;
   document.querySelectorAll("#nav a").forEach(x=>x.hash==="#"+sec?x.setAttribute("aria-current","page"):x.removeAttribute("aria-current"));
-  scrollTo(0,0);({descubrir,camino,historias,hablar,mio,escena}[r]||descubrir)(a,b);M.focus({preventScroll:true})}
+  scrollTo(0,0);({descubrir,camino,videos:videosL,historias,hablar,mio,escena}[r]||descubrir)(a,b);M.focus({preventScroll:true})}
 (async()=>{try{
   const n=["unidades","historias","tarjetas","dialogos","glosario"];
-  const r=await Promise.all([...n.map(x=>api(`/contenido/${x}.json`)),api("/api/videos"),api("/api/estado")]);n.forEach((x,i)=>D[x]=r[i]);D.videos=r[5];S=r[6];
+  const r=await Promise.all([...n.map(x=>api(`/contenido/${x}.json`)),api("/api/videos"),api("/api/estado")]);n.forEach((x,i)=>D[x]=r[i]);D.videos=r[5];S=r[6];S.videos||={};
   addEventListener("hashchange",ir);ir();
   if(window.LOCAL)LOCAL.iniciar(()=>{S=LOCAL.estado();if(/^#?(camino|mio)?$/.test(location.hash.slice(1))&&!campo&&location.hash)ir()});
   setTimeout(()=>api("/api/videos").then(v=>D.videos=v).catch(()=>{}),25000);
