@@ -1,0 +1,187 @@
+[
+ {
+  "id": "vera",
+  "t": "Llama a Vera",
+  "es": "Mark marca el número del mensaje. Tú eliges qué dice.",
+  "escena": "telefono",
+  "turnos": [
+   {
+    "v": "f",
+    "ru": "Алло́! Кто э́то?",
+    "es": "¿Aló? ¿Quién es?",
+    "ops": [
+     {
+      "ru": "Э́то Марк, ваш сосе́д.",
+      "es": "Soy Mark, su vecino.",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "Я в Марк.",
+      "es": "",
+      "ok": false,
+      "nota": "Para presentarte por teléfono: Э́то Марк."
+     }
+    ]
+   },
+   {
+    "v": "f",
+    "ru": "Марк? Отку́да вы зна́ете мой но́мер?",
+    "es": "¿Mark? ¿De dónde sabe mi número?",
+    "ops": [
+     {
+      "ru": "Вы написа́ли мне сообще́ние.",
+      "es": "Usted me escribió un mensaje.",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "От ба́бушки Ни́ны.",
+      "es": "De la abuela Nina.",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "К ба́бушке Ни́не.",
+      "es": "",
+      "ok": false,
+      "nota": "Eso es «hacia la abuela Nina». De parte de una persona: от ба́бушки Ни́ны."
+     }
+    ]
+   },
+   {
+    "v": "f",
+    "ru": "Поня́тно. А где вы сейча́с?",
+    "es": "Entiendo. ¿Y dónde está ahora?",
+    "ops": [
+     {
+      "ru": "Я до́ма, на четвёртом этаже́.",
+      "es": "Estoy en casa, en el cuarto piso.",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "Я домо́й, на четвёртый эта́ж.",
+      "es": "",
+      "ok": false,
+      "nota": "домо́й es «a casa». Te preguntan где: Я до́ма."
+     }
+    ]
+   },
+   {
+    "v": "f",
+    "ru": "Хорошо́. Приходи́те ко мне, в со́рок седьму́ю.",
+    "es": "Bien. Venga a verme, a la 47.",
+    "ops": [
+     {
+      "ru": "А где э́та кварти́ра? В до́ме её нет!",
+      "es": "¿Y dónde está ese apartamento? ¡En el edificio no existe!",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "Я уже́ иду́ к вам.",
+      "es": "Ya voy para allá.",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "Я уже́ иду́ у вас.",
+      "es": "",
+      "ok": false,
+      "nota": "у вас es «en su casa». Vas hacia ella: к вам."
+     }
+    ]
+   },
+   {
+    "v": "f",
+    "ru": "Иди́те в подва́л. И не говори́те Ни́не.",
+    "es": "Baje al sótano. Y no se lo diga a Nina.",
+    "ops": []
+   }
+  ]
+ },
+ {
+  "id": "cafe",
+  "t": "Pide en una cafetería",
+  "es": "Entras con frío. La camarera te mira.",
+  "escena": "te",
+  "turnos": [
+   {
+    "v": "f",
+    "ru": "Здра́вствуйте! Что вы бу́дете?",
+    "es": "¡Hola! ¿Qué va a tomar?",
+    "ops": [
+     {
+      "ru": "Чай, пожа́луйста.",
+      "es": "Un té, por favor.",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "Мо́жно ко́фе с молоко́м?",
+      "es": "¿Me pone un café con leche?",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "Я чай.",
+      "es": "",
+      "ok": false,
+      "nota": "Eso dice «yo soy té». Basta con: Чай, пожа́луйста."
+     }
+    ]
+   },
+   {
+    "v": "f",
+    "ru": "Что́-нибудь ещё?",
+    "es": "¿Algo más?",
+    "ops": [
+     {
+      "ru": "Нет, спаси́бо.",
+      "es": "No, gracias.",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "Да, оди́н пирожо́к с карто́шкой.",
+      "es": "Sí, un pirozhok de papa.",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "Да, одна́ пирожо́к.",
+      "es": "",
+      "ok": false,
+      "nota": "пирожо́к es masculino: оди́н пирожо́к."
+     }
+    ]
+   },
+   {
+    "v": "f",
+    "ru": "Здесь и́ли с собо́й?",
+    "es": "¿Para tomar aquí o para llevar?",
+    "ops": [
+     {
+      "ru": "Здесь, пожа́луйста.",
+      "es": "Aquí, por favor.",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "С собо́й.",
+      "es": "Para llevar.",
+      "ok": true,
+      "nota": ""
+     }
+    ]
+   },
+   {
+    "v": "f",
+    "ru": "Хорошо́. Сади́тесь, я принесу́.",
+    "es": "Muy bien. Siéntese, se lo traigo.",
+    "ops": []
+   }
+  ]
+ }
+]

@@ -1,0 +1,522 @@
+[
+ {
+  "id": "u01",
+  "n": 1,
+  "ru": "Где ты был?",
+  "es": "Contar dónde estabas, a dónde vas y de dónde vienes",
+  "puedes": [
+   "Decir dónde estás, a dónde vas y de dónde vienes",
+   "Entender una historia corta sobre un edificio y sus vecinos",
+   "Hablar por teléfono con alguien que no conoces"
+  ],
+  "escenas": [
+   {
+    "id": "historia",
+    "t": "Escucha la historia",
+    "tipo": "historia",
+    "historia": "cap1"
+   },
+   {
+    "id": "patron",
+    "t": "Nota el patrón",
+    "tipo": "patron",
+    "intro": "Tres frases de la historia. Fíjate en el final de la palabra del lugar.",
+    "ejemplos": [
+     {
+      "ru": "Марк сиди́т на ку́хне.",
+      "es": "Está en la cocina.",
+      "marca": "ку́хне",
+      "grupo": 0
+     },
+     {
+      "ru": "Марк кладёт запи́ску на стол.",
+      "es": "La pone en la mesa.",
+      "marca": "стол",
+      "grupo": 1
+     },
+     {
+      "ru": "Ве́ра уе́хала из Москвы́.",
+      "es": "Se fue de Moscú.",
+      "marca": "Москвы́",
+      "grupo": 2
+     }
+    ],
+    "pregunta": {
+     "q": "Марк идёт … ба́бушке. ¿Está, va o viene?",
+     "ops": [
+      "Va: ¿куда́?",
+      "Está: ¿где?",
+      "Viene: ¿отку́да?"
+     ],
+     "exp": "идёт: va hacia ella. Con personas se usa к."
+    },
+    "idea": "En español cambias la palabrita: en, a, de. En ruso cambias la palabrita y también el final del lugar. Todo depende de una pregunta: ¿está, va o viene?",
+    "tabla": [
+     [
+      "",
+      "Un lugar",
+      "Una persona"
+     ],
+     [
+      "Está: где?",
+      "в Москве́, на столе́",
+      "у ба́бушки"
+     ],
+     [
+      "Va: куда́?",
+      "в Москву́, на стол",
+      "к ба́бушке"
+     ],
+     [
+      "Viene: отку́да?",
+      "из Москвы́, со стола́",
+      "от ба́бушки"
+     ]
+    ],
+    "mas": [
+     "Las parejas son fijas: si vas в, vuelves из; si vas на, vuelves с. В магази́н, из магази́на. На рабо́ту, с рабо́ты.",
+     "«En casa» y «a casa» tienen palabra propia: Я до́ма (estoy), Я иду́ домо́й (voy), Я из до́ма (vengo).",
+     "Si algo ya está puesto, es где: кни́га лежи́т на столе́. Si lo estás poniendo, es куда́: положи́ кни́гу на стол."
+    ]
+   },
+   {
+    "id": "practica",
+    "t": "Practica",
+    "tipo": "practica",
+    "items": [
+     {
+      "tipo": "escucha",
+      "ru": "Я сейча́с на рабо́те.",
+      "v": "f",
+      "q": "¿Qué hace esta persona?",
+      "ops": [
+       "Está en un lugar",
+       "Va hacia un lugar",
+       "Viene de un lugar"
+      ],
+      "exp": "на рабо́те: está en el trabajo. La forma en -е responde a где.",
+      "pat": "lugar",
+      "id": "u01-practica-1"
+     },
+     {
+      "tipo": "escucha",
+      "ru": "Я иду́ с рабо́ты.",
+      "v": "m",
+      "q": "¿Y ahora?",
+      "ops": [
+       "Viene de un lugar",
+       "Está en un lugar",
+       "Va hacia un lugar"
+      ],
+      "exp": "с рабо́ты: viene del trabajo. Responde a отку́да.",
+      "pat": "lugar",
+      "id": "u01-practica-2"
+     },
+     {
+      "tipo": "escucha",
+      "ru": "Я е́ду к сестре́.",
+      "v": "f",
+      "q": "¿Y esta?",
+      "ops": [
+       "Va hacia un lugar",
+       "Está en un lugar",
+       "Viene de un lugar"
+      ],
+      "exp": "к сестре́: va a ver a su hermana. Con personas, куда́ usa к.",
+      "pat": "lugar",
+      "id": "u01-practica-3"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Ключ лежи́т … .",
+      "ops": [
+       "в карма́не",
+       "в карма́н",
+       "из карма́на"
+      ],
+      "exp": "лежи́т: ya está ahí. ¿Где? В карма́не.",
+      "pat": "lugar",
+      "id": "u01-practica-4"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Марк кладёт ключ … .",
+      "ops": [
+       "в карма́н",
+       "в карма́не",
+       "из карма́на"
+      ],
+      "exp": "кладёт: la llave va hacia el bolsillo. ¿Куда́? В карма́н.",
+      "pat": "lugar",
+      "id": "u01-practica-5"
+     },
+     {
+      "tipo": "ordenar",
+      "ru": "Марк идёт к ба́бушке Ни́не.",
+      "es": "Mark va a ver a la abuela Nina.",
+      "alt": [
+       "К ба́бушке Ни́не идёт Марк."
+      ],
+      "pat": "lugar",
+      "id": "u01-practica-6"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Ве́ра уе́хала … в про́шлом году́.",
+      "ops": [
+       "из Москвы́",
+       "в Москве́",
+       "на Москву́"
+      ],
+      "exp": "уе́хала: se fue de allí. ¿Отку́да? Из Москвы́.",
+      "pat": "lugar",
+      "id": "u01-practica-7"
+     },
+     {
+      "tipo": "responder",
+      "ru": "Где ты был вчера́?",
+      "v": "f",
+      "ops": [
+       "Я был у дру́га.",
+       "Я иду́ к дру́гу.",
+       "Я от дру́га."
+      ],
+      "exp": "Где con una persona: у дру́га, en casa de mi amigo.",
+      "pat": "lugar",
+      "id": "u01-practica-8"
+     },
+     {
+      "tipo": "responder",
+      "ru": "Куда́ ты идёшь?",
+      "v": "f",
+      "ops": [
+       "В магази́н.",
+       "В магази́не.",
+       "Из магази́на."
+      ],
+      "exp": "Куда́ pregunta por el destino: в магази́н.",
+      "pat": "lugar",
+      "id": "u01-practica-9"
+     },
+     {
+      "tipo": "responder",
+      "ru": "Отку́да ты прие́хал?",
+      "v": "f",
+      "ops": [
+       "Из Ме́ксики.",
+       "В Ме́ксике.",
+       "В Ме́ксику."
+      ],
+      "exp": "Отку́да pregunta por el origen: из Ме́ксики.",
+      "pat": "lugar",
+      "id": "u01-practica-10"
+     },
+     {
+      "tipo": "dictado",
+      "ru": "Он живёт на четвёртом этаже́.",
+      "es": "Vive en el cuarto piso.",
+      "v": "m",
+      "pat": "lugar",
+      "id": "u01-practica-11"
+     },
+     {
+      "tipo": "texto",
+      "q": "Я живу́ в … . (Москва́)",
+      "ok": [
+       "Москве"
+      ],
+      "exp": "Где? В Москве́. Las palabras en -а pasan a -е.",
+      "pat": "lugar",
+      "id": "u01-practica-12"
+     },
+     {
+      "tipo": "ordenar",
+      "ru": "Вчера́ мы бы́ли у ба́бушки.",
+      "es": "Ayer estuvimos en casa de la abuela.",
+      "alt": [
+       "Мы вчера́ бы́ли у ба́бушки.",
+       "Мы бы́ли вчера́ у ба́бушки.",
+       "Мы бы́ли у ба́бушки вчера́.",
+       "Вчера́ у ба́бушки бы́ли мы.",
+       "У ба́бушки мы бы́ли вчера́."
+      ],
+      "pat": "lugar",
+      "id": "u01-practica-13"
+     },
+     {
+      "tipo": "texto",
+      "q": "Dilo en ruso: voy a casa de mi amigo (a pie).",
+      "ok": [
+       "Я иду к другу",
+       "Иду к другу",
+       "Я иду к моему другу",
+       "Я иду к своему другу"
+      ],
+      "exp": "Con personas, куда́ es к: Я иду́ к дру́гу.",
+      "pat": "lugar",
+      "id": "u01-practica-14"
+     }
+    ]
+   },
+   {
+    "id": "dialogo",
+    "t": "Llama a Vera",
+    "tipo": "dialogo",
+    "dialogo": "vera"
+   },
+   {
+    "id": "usalo",
+    "t": "Cuéntalo tú",
+    "tipo": "usalo",
+    "habla": [
+     {
+      "ru": "Где ты был вчера́?",
+      "v": "f",
+      "es": "¿Dónde estuviste ayer?",
+      "modelo": "Вчера́ я был на рабо́те, а ве́чером я был у дру́га.",
+      "mes": "Ayer estuve en el trabajo y por la noche en casa de un amigo."
+     },
+     {
+      "ru": "Куда́ ты пойдёшь за́втра?",
+      "v": "f",
+      "es": "¿A dónde irás mañana?",
+      "modelo": "За́втра я пойду́ в магази́н, а пото́м к ба́бушке.",
+      "mes": "Mañana iré a la tienda y luego a casa de mi abuela."
+     },
+     {
+      "ru": "Отку́да ты?",
+      "v": "f",
+      "es": "¿De dónde eres?",
+      "modelo": "Я из Ме́ксики, но сейча́с я живу́ в Москве́.",
+      "mes": "Soy de México, pero ahora vivo en Moscú."
+     }
+    ],
+    "escribe": {
+     "id": "u01-ayer",
+     "t": "Cuéntale a Vera tu día de ayer",
+     "pide": "Tres o cuatro frases: dónde estuviste, a dónde fuiste y de dónde volviste.",
+     "modelo": "Вчера́ у́тром я был на рабо́те. Пото́м я пошёл в магази́н. Ве́чером я был у дру́га. Я верну́лся от дру́га по́здно.",
+     "mes": "Ayer por la mañana estuve en el trabajo. Luego fui a la tienda. Por la noche estuve en casa de un amigo. Volví de casa de mi amigo tarde."
+    }
+   },
+   {
+    "id": "reto",
+    "t": "Pruébalo con frases nuevas",
+    "tipo": "reto",
+    "n": 8,
+    "items": [
+     {
+      "tipo": "escucha",
+      "ru": "Марк сейча́с у врача́.",
+      "v": "f",
+      "q": "¿Dónde está Mark?",
+      "ops": [
+       "En el médico",
+       "Va de camino al médico",
+       "Acaba de salir del médico"
+      ],
+      "exp": "у врача́: está en el médico.",
+      "pat": "lugar",
+      "hab": "escucha",
+      "id": "u01-reto-1"
+     },
+     {
+      "tipo": "escucha",
+      "ru": "Ба́бушка е́дет из Каза́ни в Москву́.",
+      "v": "m",
+      "q": "¿A dónde va la abuela?",
+      "ops": [
+       "A Moscú",
+       "A Kazán",
+       "Ya está en Moscú"
+      ],
+      "exp": "из Каза́ни es de dónde sale; в Москву́, a dónde va.",
+      "pat": "lugar",
+      "hab": "escucha",
+      "id": "u01-reto-2"
+     },
+     {
+      "tipo": "escucha",
+      "ru": "Я положи́л запи́ску на стол, а ключ в карма́н.",
+      "v": "m",
+      "q": "¿Dónde puso la llave?",
+      "ops": [
+       "En el bolsillo",
+       "En la mesa",
+       "En la puerta"
+      ],
+      "exp": "запи́ску на стол, ключ в карма́н.",
+      "pat": "lugar",
+      "hab": "escucha",
+      "id": "u01-reto-3"
+     },
+     {
+      "tipo": "escucha",
+      "ru": "Ве́ра верну́лась от сестры́ по́здно ве́чером.",
+      "v": "f",
+      "q": "¿De dónde volvió Vera?",
+      "ops": [
+       "De casa de su hermana",
+       "Del trabajo",
+       "De otra ciudad"
+      ],
+      "exp": "от сестры́: de casa de su hermana.",
+      "pat": "lugar",
+      "hab": "escucha",
+      "id": "u01-reto-4"
+     },
+     {
+      "tipo": "dictado",
+      "ru": "Я иду́ к дру́гу.",
+      "es": "Voy a casa de mi amigo.",
+      "v": "m",
+      "pat": "lugar",
+      "hab": "escucha",
+      "id": "u01-reto-5"
+     },
+     {
+      "tipo": "dictado",
+      "ru": "Она́ живёт на пя́том этаже́.",
+      "es": "Ella vive en el quinto piso.",
+      "v": "f",
+      "pat": "lugar",
+      "hab": "escucha",
+      "id": "u01-reto-6"
+     },
+     {
+      "tipo": "opcion",
+      "q": "¿Dónde estará esta noche la persona que escribe?",
+      "ops": [
+       "En tu casa",
+       "En casa de su hermano",
+       "Fuera de la ciudad"
+      ],
+      "exp": "ве́чером бу́ду у тебя́: por la noche estaré en tu casa.",
+      "pat": "lugar",
+      "hab": "lectura",
+      "texto": "Приве́т! Я уже́ в го́роде. Сейча́с е́ду к бра́ту, а ве́чером бу́ду у тебя́. Ты до́ма?",
+      "id": "u01-reto-7"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Lees esto en la entrada por la noche. ¿Qué te toca hacer?",
+      "ops": [
+       "Subir por la escalera",
+       "Esperar diez minutos",
+       "Llamar al técnico esta noche"
+      ],
+      "exp": "Лифт не рабо́тает: el ascensor no funciona, y el técnico llega mañana.",
+      "pat": "lugar",
+      "hab": "lectura",
+      "texto": "Лифт не рабо́тает. Ма́стер прие́дет за́втра у́тром.",
+      "id": "u01-reto-8"
+     },
+     {
+      "tipo": "opcion",
+      "q": "¿Quién tiene la llave?",
+      "ops": [
+       "El vecino",
+       "Nina Petrovna",
+       "Quien escribe la nota"
+      ],
+      "exp": "Ключ у сосе́да: la tiene el vecino.",
+      "pat": "lugar",
+      "hab": "lectura",
+      "texto": "Ни́на Петро́вна! Я была́ у вас, но вас не́ было до́ма. Ключ у сосе́да.",
+      "id": "u01-reto-9"
+     },
+     {
+      "tipo": "opcion",
+      "q": "¿De dónde volvían?",
+      "ops": [
+       "De un concierto",
+       "De la cocina",
+       "Del trabajo"
+      ],
+      "exp": "верну́лись с конце́рта. Los eventos van con на y с.",
+      "pat": "lugar",
+      "hab": "lectura",
+      "texto": "Мы верну́лись с конце́рта по́здно. Ма́ма уже́ спала́, а па́па сиде́л на ку́хне.",
+      "id": "u01-reto-10"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Вчера́ я был … .",
+      "ops": [
+       "у Ве́ры",
+       "к Ве́ре",
+       "от Ве́ры"
+      ],
+      "exp": "был: estuve. Где? У Ве́ры.",
+      "pat": "lugar",
+      "hab": "gramatica",
+      "id": "u01-reto-11"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Поста́вь ча́йник … .",
+      "ops": [
+       "на плиту́",
+       "на плите́",
+       "с плиты́"
+      ],
+      "exp": "Поста́вь: lo pones. Куда́? На плиту́.",
+      "pat": "lugar",
+      "hab": "gramatica",
+      "id": "u01-reto-12"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Он прие́хал … неде́лю наза́д.",
+      "ops": [
+       "из Герма́нии",
+       "в Герма́нии",
+       "Герма́нию"
+      ],
+      "exp": "Отку́да? Из Герма́нии.",
+      "pat": "lugar",
+      "hab": "gramatica",
+      "id": "u01-reto-13"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Шко́ла нахо́дится недалеко́ … .",
+      "ops": [
+       "от до́ма",
+       "к до́му",
+       "в до́ме"
+      ],
+      "exp": "недалеко́ от: cerca de.",
+      "pat": "lugar",
+      "hab": "gramatica",
+      "id": "u01-reto-14"
+     },
+     {
+      "tipo": "opcion",
+      "q": "За́втра мы пойдём … .",
+      "ops": [
+       "к врачу́",
+       "у врача́",
+       "от врача́"
+      ],
+      "exp": "пойдём: iremos. Куда́? К врачу́.",
+      "pat": "lugar",
+      "hab": "gramatica",
+      "id": "u01-reto-15"
+     },
+     {
+      "tipo": "texto",
+      "q": "Кни́га лежи́т на … . (стол)",
+      "ok": [
+       "столе"
+      ],
+      "exp": "Где? На столе́.",
+      "pat": "lugar",
+      "hab": "gramatica",
+      "id": "u01-reto-16"
+     }
+    ]
+   }
+  ]
+ }
+]

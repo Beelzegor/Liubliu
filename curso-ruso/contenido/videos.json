@@ -1,0 +1,469 @@
+{
+ "canales": [
+  {
+   "k": "bf",
+   "nombre": "Be Fluent in Russian",
+   "yt": "UCtMqRKjQcFJoq4TOIdHDiew",
+   "nivel": "A2",
+   "actualizar": true
+  },
+  {
+   "k": "max",
+   "nombre": "Russian With Max",
+   "yt": "UCklUqFEcJqFnWKEBozw5p4g",
+   "nivel": "B1",
+   "actualizar": true
+  },
+  {
+   "k": "easy",
+   "nombre": "Easy Russian",
+   "yt": "UCxvt-g7JsPNnEn8tUtZZBBg",
+   "nivel": "A2",
+   "actualizar": true
+  },
+  {
+   "k": "serg",
+   "nombre": "Sergey Storyteller",
+   "yt": "UCcZfmnPdD6ZgzzuD3fm6WIQ",
+   "nivel": "A2",
+   "actualizar": true
+  },
+  {
+   "k": "cr",
+   "nombre": "Comprehensible Russian",
+   "yt": "UCDNbk-uX4D6nsthi8L03fng",
+   "nivel": "A2",
+   "actualizar": true
+  },
+  {
+   "k": "rp",
+   "nombre": "Russian Progress",
+   "yt": "UCF0ZeqSkybD1aFtFxjA8z9w",
+   "nivel": "B1",
+   "actualizar": true
+  },
+  {
+   "k": "nat",
+   "nombre": "Russian Naturally",
+   "yt": "UCHsb2KLHlYxnPf4AqZx9Cog",
+   "nivel": "A2",
+   "actualizar": false
+  },
+  {
+   "k": "krip",
+   "nombre": "Криповые Истории",
+   "yt": "UCEbSGQgKfw3lJvNuHXOxyCg",
+   "nivel": "nativo",
+   "actualizar": false
+  },
+  {
+   "k": "windy",
+   "nombre": "windy31",
+   "yt": "UCZUrS0zDszsXI_5ir_tI3cg",
+   "nivel": "nativo",
+   "actualizar": true
+  }
+ ],
+ "videos": [
+  {
+   "id": "360aIXlm6fI",
+   "t": "Why Russian words change so much",
+   "s": 968,
+   "c": "bf",
+   "nivel": "A2",
+   "corto": false
+  },
+  {
+   "id": "1f3nW9Xop9o",
+   "t": "Quick way to start making sentences",
+   "s": 522,
+   "c": "bf",
+   "nivel": "A1",
+   "corto": false
+  },
+  {
+   "id": "eVlWiE5JeOU",
+   "t": "This stops 95% of learners from speaking",
+   "s": 304,
+   "c": "bf",
+   "nivel": "A2",
+   "corto": false
+  },
+  {
+   "id": "hrnOcBAMCN4",
+   "t": "50 conversational phrases",
+   "s": 836,
+   "c": "bf",
+   "nivel": "A1",
+   "corto": false
+  },
+  {
+   "id": "_4eoFu-hAL8",
+   "t": "The basics of cases",
+   "s": 517,
+   "c": "bf",
+   "nivel": "A1",
+   "corto": false
+  },
+  {
+   "id": "lnD9fmmgv0U",
+   "t": "The logic of the Russian language",
+   "s": 1203,
+   "c": "bf",
+   "nivel": "A2",
+   "corto": false
+  },
+  {
+   "id": "3dgd9as5Fdk",
+   "t": "Russian verbs of motion",
+   "s": 498,
+   "c": "bf",
+   "nivel": "A2",
+   "corto": false
+  },
+  {
+   "id": "_L5cFo3ij6s",
+   "t": "Simple story podcast",
+   "s": 1151,
+   "c": "bf",
+   "nivel": "A2",
+   "corto": false
+  },
+  {
+   "id": "ntR7FzDPFxI",
+   "t": "Past tense: what happened yesterday?",
+   "s": 480,
+   "c": "bf",
+   "nivel": "A1",
+   "corto": false
+  },
+  {
+   "id": "-jQH2sdNAqU",
+   "t": "Slang that Russians use",
+   "s": 430,
+   "c": "bf",
+   "nivel": "A2",
+   "corto": false
+  },
+  {
+   "id": "GA5Uu3s9tWg",
+   "t": "Slang vs regular Russian 5",
+   "s": 34,
+   "c": "bf",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "pFqdiIzef-Q",
+   "t": "Slang vs regular Russian 4",
+   "s": 42,
+   "c": "bf",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "MXeUVOxS7bw",
+   "t": "Slang vs regular Russian 3",
+   "s": 52,
+   "c": "bf",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "ACCk5TZV6aA",
+   "t": "Slang vs regular Russian 2",
+   "s": 38,
+   "c": "bf",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "lkaR8PzrhT8",
+   "t": "Slang: «How are you?» and «No problem»",
+   "s": 54,
+   "c": "bf",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "iHrGZUOj_W8",
+   "t": "«Have you been in Russia long?»",
+   "s": 24,
+   "c": "bf",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "VO1uB_z-_lQ",
+   "t": "Russian roots: БОР",
+   "s": 62,
+   "c": "bf",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "Z95gLHiPdm0",
+   "t": "Russian roots: КУС",
+   "s": 61,
+   "c": "bf",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "lK4uf1sMf5w",
+   "t": "Max and the City",
+   "s": 590,
+   "c": "max",
+   "nivel": "A2",
+   "corto": false
+  },
+  {
+   "id": "_EBfFamNb38",
+   "t": "Super easy vlog for beginners",
+   "s": 846,
+   "c": "max",
+   "nivel": "A2",
+   "corto": false
+  },
+  {
+   "id": "OF2jMnSDUeU",
+   "t": "Slow dialogue in past tense",
+   "s": 437,
+   "c": "max",
+   "nivel": "A1",
+   "corto": false
+  },
+  {
+   "id": "KiI_QwckpD0",
+   "t": "7 phrases for daily conversations",
+   "s": 1213,
+   "c": "max",
+   "nivel": "A2",
+   "corto": false
+  },
+  {
+   "id": "hcWBykoUnTc",
+   "t": "How to say «I'm too lazy»",
+   "s": 36,
+   "c": "max",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "OYfBTRI-J9o",
+   "t": "«Спустя рукава»",
+   "s": 58,
+   "c": "max",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "p9qjYjfKm7Q",
+   "t": "«Рукой подать»",
+   "s": 37,
+   "c": "max",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "O0k4YJnpR7A",
+   "t": "«Момент» vs «миг»",
+   "s": 59,
+   "c": "max",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "lf8s3iy3tsY",
+   "t": "The creepiest Russian idiom",
+   "s": 61,
+   "c": "max",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "sA1nRr1bMaE",
+   "t": "Russians call it a «Swedish table»",
+   "s": 59,
+   "c": "max",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "E_nMDBCpAqI",
+   "t": "5 fingers in Russian",
+   "s": 60,
+   "c": "max",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "3rcBCMlVxSc",
+   "t": "Introduce yourself in Russian",
+   "s": 585,
+   "c": "easy",
+   "nivel": "A1",
+   "corto": false
+  },
+  {
+   "id": "NduDs59WZqU",
+   "t": "94 simple questions",
+   "s": 462,
+   "c": "easy",
+   "nivel": "A1",
+   "corto": false
+  },
+  {
+   "id": "gBrNY0njwq4",
+   "t": "What Russians eat for breakfast",
+   "s": 481,
+   "c": "easy",
+   "nivel": "A2",
+   "corto": false
+  },
+  {
+   "id": "Lv39BhZJ2mg",
+   "t": "6 ways to express emotions",
+   "s": 564,
+   "c": "easy",
+   "nivel": "A2",
+   "corto": false
+  },
+  {
+   "id": "kVZdzJR2tR4",
+   "t": "How I spend my usual day",
+   "s": 543,
+   "c": "serg",
+   "nivel": "A1",
+   "corto": false
+  },
+  {
+   "id": "it19zi5Fs2A",
+   "t": "Talking about my hometown",
+   "s": 448,
+   "c": "serg",
+   "nivel": "A1",
+   "corto": false
+  },
+  {
+   "id": "d8LNXVRPUxI",
+   "t": "Walkthrough my house",
+   "s": 1335,
+   "c": "serg",
+   "nivel": "A2",
+   "corto": false
+  },
+  {
+   "id": "mZ1EOijrJV0",
+   "t": "Kolobok: friendly bread",
+   "s": 626,
+   "c": "serg",
+   "nivel": "A2",
+   "corto": false
+  },
+  {
+   "id": "ogHhW4o8ZPM",
+   "t": "Talking about hobbies",
+   "s": 826,
+   "c": "serg",
+   "nivel": "A1",
+   "corto": false
+  },
+  {
+   "id": "LfJsoen2aVc",
+   "t": "Learn Russian with Minecraft: verbs",
+   "s": 1213,
+   "c": "nat",
+   "nivel": "A1",
+   "corto": false
+  },
+  {
+   "id": "oOJRL0hLT-I",
+   "t": "A fairy tale you already know",
+   "s": 846,
+   "c": "cr",
+   "nivel": "A1",
+   "corto": false
+  },
+  {
+   "id": "bDjnDB4C908",
+   "t": "I got lost! A childhood story",
+   "s": 1332,
+   "c": "cr",
+   "nivel": "A2",
+   "corto": false
+  },
+  {
+   "id": "wVAj8NGnKgw",
+   "t": "Gifts you should never give in Russia",
+   "s": 648,
+   "c": "cr",
+   "nivel": "A2",
+   "corto": false
+  },
+  {
+   "id": "KCKgutmygaQ",
+   "t": "Basic Russian opposites",
+   "s": 443,
+   "c": "cr",
+   "nivel": "A1",
+   "corto": false
+  },
+  {
+   "id": "07jK5CQbuaM",
+   "t": "Russian adjectives",
+   "s": 530,
+   "c": "cr",
+   "nivel": "A1",
+   "corto": false
+  },
+  {
+   "id": "7x8EUPp7nyM",
+   "t": "10 strange old household items",
+   "s": 1100,
+   "c": "cr",
+   "nivel": "A2",
+   "corto": false
+  },
+  {
+   "id": "Y7Tf-mcgfzA",
+   "t": "На велосипеде на русском (vlog)",
+   "s": 890,
+   "c": "rp",
+   "nivel": "B1",
+   "corto": false
+  },
+  {
+   "id": "kFQRi6Wb5To",
+   "t": "Соседка. Страшная история",
+   "s": 196,
+   "c": "krip",
+   "nivel": "nativo",
+   "corto": false
+  },
+  {
+   "id": "aWDLI4F9P9U",
+   "t": "Старый шкаф. Страшная история",
+   "s": 222,
+   "c": "krip",
+   "nivel": "nativo",
+   "corto": false
+  },
+  {
+   "id": "0xRNZJ229V0",
+   "t": "почему она не жива 2?",
+   "s": 1842,
+   "c": "windy",
+   "nivel": "nativo",
+   "corto": false
+  },
+  {
+   "id": "QeGPiu74jKg",
+   "t": "Закрыл канал, живу в панельке",
+   "s": 3158,
+   "c": "windy",
+   "nivel": "nativo",
+   "corto": false
+  }
+ ]
+}

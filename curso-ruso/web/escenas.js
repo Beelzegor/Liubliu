@@ -1,0 +1,23 @@
+/* Ilustraciones propias: formas planas, 600x260 */
+const ESC=(()=>{
+const N="#182a40",P="#2f6f6e",P2="#235857",V="#f6b73c",C="#e8eef0",G="#8aa4ab",R="#a9264a",M="#7a4f33",B="#fbfdfd";
+const r=(x,y,w,h,f,e="")=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" ${e}/>`;
+const c=(x,y,q,f)=>`<circle cx="${x}" cy="${y}" r="${q}" fill="${f}"/>`;
+const p=(d,f,e="")=>`<path d="${d}" fill="${f}" ${e}/>`;
+const vent=(x,y,l)=>r(x,y,34,40,l?V:"#31506b")+r(x+16,y,2,40,N)+r(x,y+12,34,2,N);
+const bloque=(x,y,w,h,f,luces)=>{let s=r(x,y,w,h,f),k=0;for(let j=y+16;j<y+h-40;j+=56)for(let i=x+14;i<x+w-34;i+=50)s+=vent(i,j,luces.includes(k++));return s};
+const nieve=(n,f=B)=>Array.from({length:n},(_,i)=>c((i*97+23)%600,(i*61+11)%215,i%3+1.5,f)).join("");
+const pared=r(0,0,600,120,"#d2dee1")+r(0,120,600,5,P2)+r(0,125,600,135,P);
+const E={
+puerta:pared+r(215,30,150,230,M)+r(228,44,124,86,"#8d6145")+r(228,146,124,98,"#8d6145")+c(350,140,7,V)+r(262,56,56,30,"#1f3fa6",'rx="3"')+`<text x="290" y="79" text-anchor="middle" font-family="Sofia,Arial" font-weight="800" font-size="24" fill="#fff">47</text>`+p("M395 236l62-12 10 16-62 13z",B)+r(420,90,12,22,B)+c(426,97,3,R),
+ventana:r(0,0,600,260,P)+r(150,24,300,196,B)+r(164,38,272,168,N)+c(380,80,22,"#f3e7c4")+bloque(176,120,110,86,"#274463",[1])+nieve(26).replace(/cx="(\d+)"/g,(_,x)=>`cx="${170+x*.43|0}"`).replace(/cy="(\d+)"/g,(_,y)=>`cy="${42+y*.7|0}"`)+r(296,38,8,168,B)+r(134,218,332,14,B)+r(190,190,34,28,R)+p("M207 190c-20-30-4-40 0-58 6 20 22 28 0 58z","#4d9a6a"),
+noche:r(0,0,600,260,N)+c(500,56,26,"#f3e7c4")+c(511,49,24,N)+bloque(40,50,220,210,"#24405c",[6])+bloque(290,96,170,164,"#1f374f",[])+r(0,244,600,16,"#c7d6df"),
+patio:r(0,0,600,260,"#a9c0cc")+bloque(0,16,215,244,"#d3dcdc",[2,7,9])+bloque(390,40,220,220,"#c2cfd0",[1,6])+r(0,220,600,40,B)+r(300,120,7,104,M)+p("M303 60l44 72h-88zM303 100l54 78H249z","#2e6650")+Array.from({length:7},(_,i)=>`<ellipse cx="${225+i*24}" cy="${246-(i%2)*9}" rx="7" ry="4" fill="#9fb4bd"/>`).join("")+nieve(34),
+telefono:r(0,0,600,260,V)+`<g transform="rotate(-9 300 140)">`+r(228,18,144,260,N,'rx="18"')+r(240,44,120,210,C)+r(250,62,78,34,P,'rx="8"')+r(272,106,78,34,B,'rx="8"')+r(250,150,92,34,P,'rx="8"')+r(260,160,50,5,C)+r(260,171,66,5,C)+r(260,74,44,5,C)+r(282,120,50,5,G)+`</g>`+p("M410 78c18 16 18 48 0 64M434 60c30 28 30 74 0 100","none",`stroke="${N}" stroke-width="8" stroke-linecap="round"`),
+te:r(0,0,600,260,P)+r(0,190,600,70,M)+p("M215 100h150v46a50 50 0 0 1-50 50h-50a50 50 0 0 1-50-50z",B)+p("M365 112h22a24 24 0 0 1 0 48h-24","none",`stroke="${B}" stroke-width="11"`)+`<ellipse cx="290" cy="103" rx="66" ry="8" fill="#b5651d"/>`+r(195,194,190,9,C,'rx="4"')+p("M262 82c-14-18 14-26 0-46M290 82c-14-18 14-26 0-46M318 82c-14-18 14-26 0-46","none",`stroke="${C}" stroke-width="5" stroke-linecap="round" opacity=".7"`)+r(440,164,32,30,C)+r(452,150,32,30,B)+c(130,178,18,V),
+tren:r(0,0,600,260,"#a9c0cc")+p("M0 170l90-60 70 46 90-80 110 90 90-50 150 70v80H0z","#8fa9b5")+r(0,206,600,54,B)+r(60,86,480,118,R,'rx="10"')+r(60,150,480,12,C)+[84,164,244,324,404].map(x=>r(x,102,58,38,V)).join("")+r(486,100,36,104,N)+[110,170,380,440,500].map(x=>c(x,206,14,N)).join("")+r(0,220,600,5,G)+nieve(24),
+metro:r(0,0,600,260,C)+p("M0 0h600v70Q300-30 0 70z",G)+r(0,186,600,74,N)+r(60,70,480,122,P,'rx="14"')+r(60,150,480,9,V)+[84,168,374,458].map(x=>r(x,88,58,46,"#cfe0e2")).join("")+r(252,82,46,110,"#cfe0e2")+r(302,82,46,110,"#cfe0e2")+r(0,192,600,6,V)+c(300,34,23,R)+`<text x="300" y="45" text-anchor="middle" font-family="Sofia,Arial" font-weight="800" font-size="32" fill="#fff">М</text>`,
+ascensor:pared+r(190,18,220,242,G)+r(206,34,188,226,"#22333c")+r(206,34,66,226,"#b6c5ca")+r(328,34,66,226,"#b6c5ca")+p("M272 34h56v226h-56z",V,'opacity=".85"')+r(436,104,32,60,C)+c(452,122,7,V)+c(452,146,7,G)+r(262,2,76,14,N)+`<text x="300" y="14" text-anchor="middle" font-family="Arial" font-weight="700" font-size="13" fill="${V}">5</text>`,
+gato:pared+r(90,46,120,96,N)+c(175,78,14,"#f3e7c4")+r(0,236,600,24,M)+p("M330 240c-10-60 8-92 40-104l-4-40 24 18h24l24-18-4 44c26 18 34 56 26 100z","#54666e")+c(388,130,5,V)+c(414,130,5,V)+p("M458 232c50 6 64-30 44-60","none",`stroke="#54666e" stroke-width="14" stroke-linecap="round"`),
+reloj:r(0,0,600,260,P)+c(300,130,100,B)+c(300,130,88,C)+[0,30,60,90,120,150,180,210,240,270,300,330].map(a=>`<rect x="297" y="46" width="6" height="${a%90?10:18}" fill="${N}" transform="rotate(${a} 300 130)"/>`).join("")+`<rect x="296" y="78" width="8" height="54" fill="${N}" transform="rotate(330 300 130)"/><rect x="297" y="60" width="6" height="72" fill="${R}" transform="rotate(48 300 130)"/>`+c(300,130,9,N)};
+return k=>E[k]?`<svg class="esc" viewBox="0 0 600 260" aria-hidden="true">${E[k]}</svg>`:""})();

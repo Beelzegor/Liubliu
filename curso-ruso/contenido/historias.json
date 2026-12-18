@@ -1,0 +1,238 @@
+[
+ {
+  "id": "cap1",
+  "ru": "Кварти́ра со́рок семь",
+  "es": "El apartamento 47, capítulo 1",
+  "escena": "puerta",
+  "nivel": "A1 a A2",
+  "nota": "Misterio en un edificio viejo. Continúa en la próxima unidad.",
+  "lineas": [
+   {
+    "v": "n",
+    "ru": "Марк живёт в ста́ром до́ме, на четвёртом этаже́.",
+    "es": "Mark vive en un edificio viejo, en el cuarto piso."
+   },
+   {
+    "v": "n",
+    "ru": "Он прие́хал из Ме́ксики ме́сяц наза́д.",
+    "es": "Llegó de México hace un mes."
+   },
+   {
+    "v": "n",
+    "ru": "По́здний ве́чер. Марк сиди́т на ку́хне и пьёт чай.",
+    "es": "Es tarde en la noche. Mark está sentado en la cocina y toma té."
+   },
+   {
+    "v": "n",
+    "ru": "Вдруг он слы́шит шаги́ наверху́.",
+    "es": "De pronto oye pasos arriba."
+   },
+   {
+    "v": "m",
+    "ru": "Стра́нно. Наверху́ никто́ не живёт.",
+    "es": "Qué raro. Arriba no vive nadie."
+   },
+   {
+    "v": "n",
+    "ru": "Кто́-то идёт из ко́мнаты в коридо́р. Пото́м тишина́.",
+    "es": "Alguien va de la habitación al pasillo. Luego, silencio."
+   },
+   {
+    "v": "n",
+    "ru": "И вдруг — звоно́к в дверь.",
+    "es": "Y de repente, suena el timbre."
+   },
+   {
+    "v": "n",
+    "ru": "Марк идёт к две́ри и открыва́ет её. Никого́ нет.",
+    "es": "Mark va hacia la puerta y la abre. No hay nadie."
+   },
+   {
+    "v": "n",
+    "ru": "На полу́ лежи́т запи́ска: «Не ходи́ в кварти́ру со́рок семь».",
+    "es": "En el suelo hay una nota: «No vayas al apartamento 47»."
+   },
+   {
+    "v": "n",
+    "ru": "Марк кладёт запи́ску на стол и ду́мает.",
+    "es": "Mark pone la nota en la mesa y piensa."
+   },
+   {
+    "v": "m",
+    "ru": "Кварти́ра со́рок семь? Но в до́ме то́лько со́рок шесть кварти́р!",
+    "es": "¿Apartamento 47? ¡Pero en el edificio solo hay 46 apartamentos!"
+   },
+   {
+    "v": "n",
+    "ru": "У́тром он идёт к ба́бушке Ни́не. Она́ живёт на пе́рвом этаже́.",
+    "es": "Por la mañana va a ver a la abuela Nina. Ella vive en el primer piso."
+   },
+   {
+    "v": "m",
+    "ru": "До́брое у́тро! Ба́бушка Ни́на, кто живёт в кварти́ре со́рок семь?",
+    "es": "¡Buenos días! Abuela Nina, ¿quién vive en el apartamento 47?"
+   },
+   {
+    "v": "f",
+    "ru": "Отку́да ты зна́ешь про э́ту кварти́ру?",
+    "es": "¿Cómo sabes de ese apartamento?"
+   },
+   {
+    "v": "m",
+    "ru": "Я нашёл запи́ску. Вот она́.",
+    "es": "Encontré una nota. Aquí está."
+   },
+   {
+    "v": "f",
+    "ru": "Э́то писа́ла Ве́ра. Но Ве́ра уе́хала из Москвы́ в про́шлом году́.",
+    "es": "Esto lo escribió Vera. Pero Vera se fue de Moscú el año pasado."
+   },
+   {
+    "v": "n",
+    "ru": "Вдруг Марк получа́ет сообще́ние: «Я сно́ва до́ма. Приходи́ ко мне в со́рок седьму́ю».",
+    "es": "De pronto Mark recibe un mensaje: «Estoy en casa otra vez. Ven a verme a la 47»."
+   },
+   {
+    "v": "f",
+    "ru": "Она́ верну́лась…",
+    "es": "Ha vuelto…"
+   }
+  ],
+  "preguntas": [
+   {
+    "tipo": "opcion",
+    "q": "¿Qué encuentra Mark en el suelo?",
+    "ops": [
+     "Una nota",
+     "Una llave",
+     "Un teléfono"
+    ],
+    "exp": "На полу́ лежи́т запи́ска.",
+    "pat": "historia",
+    "hab": "lectura"
+   },
+   {
+    "tipo": "opcion",
+    "q": "¿Qué tiene de raro el apartamento 47?",
+    "ops": [
+     "En el edificio no existe ese número",
+     "Está en el primer piso",
+     "Allí vive la abuela Nina"
+    ],
+    "exp": "В до́ме то́лько со́рок шесть кварти́р.",
+    "pat": "historia",
+    "hab": "lectura"
+   },
+   {
+    "tipo": "opcion",
+    "q": "¿Qué sabe la abuela Nina de Vera?",
+    "ops": [
+     "Que se fue de Moscú el año pasado",
+     "Que vive con Mark",
+     "Que nunca salió de casa"
+    ],
+    "exp": "Ве́ра уе́хала из Москвы́ в про́шлом году́.",
+    "pat": "historia",
+    "hab": "lectura"
+   }
+  ]
+ },
+ {
+  "id": "chainik",
+  "ru": "Кот по и́мени Ча́йник",
+  "es": "Un gato llamado Tetera",
+  "escena": "gato",
+  "nivel": "A1 a A2",
+  "nota": "Una historia corta y completa, para un rato tranquilo.",
+  "lineas": [
+   {
+    "v": "n",
+    "ru": "У Ма́ши есть кот. Его́ зову́т Ча́йник.",
+    "es": "Masha tiene un gato. Se llama Tetera."
+   },
+   {
+    "v": "n",
+    "ru": "Почему́ Ча́йник? Потому́ что он всегда́ сиди́т на плите́.",
+    "es": "¿Por qué Tetera? Porque siempre está sentado en la estufa."
+   },
+   {
+    "v": "n",
+    "ru": "Вчера́ ве́чером Ча́йник ушёл из до́ма.",
+    "es": "Ayer por la noche Tetera se fue de casa."
+   },
+   {
+    "v": "n",
+    "ru": "Ма́ша иска́ла его́ везде́: под крова́тью, в шкафу́, на балко́не.",
+    "es": "Masha lo buscó por todas partes: debajo de la cama, en el armario, en el balcón."
+   },
+   {
+    "v": "n",
+    "ru": "Пото́м она́ пошла́ к сосе́ду.",
+    "es": "Después fue a ver al vecino."
+   },
+   {
+    "v": "f",
+    "ru": "Извини́те, вы не ви́дели моего́ кота́?",
+    "es": "Disculpe, ¿no ha visto a mi gato?"
+   },
+   {
+    "v": "m",
+    "ru": "Кота́? Нет. Но у меня́ на плите́ стои́т стра́нный ча́йник.",
+    "es": "¿Un gato? No. Pero en mi estufa hay una tetera rara."
+   },
+   {
+    "v": "f",
+    "ru": "Он се́рый?",
+    "es": "¿Es gris?"
+   },
+   {
+    "v": "m",
+    "ru": "Да. И он то́лько что сказа́л «мя́у».",
+    "es": "Sí. Y acaba de decir «miau»."
+   },
+   {
+    "v": "n",
+    "ru": "Тепе́рь Ча́йник живёт в двух кварти́рах и у́жинает два ра́за.",
+    "es": "Ahora Tetera vive en dos apartamentos y cena dos veces."
+   }
+  ],
+  "preguntas": [
+   {
+    "tipo": "opcion",
+    "q": "¿Por qué se llama Tetera?",
+    "ops": [
+     "Siempre se sienta en la estufa",
+     "Es de metal",
+     "Le gusta el té"
+    ],
+    "exp": "он всегда́ сиди́т на плите́.",
+    "pat": "historia",
+    "hab": "lectura"
+   },
+   {
+    "tipo": "opcion",
+    "q": "¿Dónde estaba el gato?",
+    "ops": [
+     "En casa del vecino",
+     "En el balcón",
+     "Debajo de la cama"
+    ],
+    "exp": "у меня́ на плите́ стои́т стра́нный ча́йник.",
+    "pat": "historia",
+    "hab": "lectura"
+   },
+   {
+    "tipo": "opcion",
+    "q": "¿Cómo termina la historia?",
+    "ops": [
+     "El gato cena en dos casas",
+     "El gato se va a otra ciudad",
+     "Masha adopta otro gato"
+    ],
+    "exp": "живёт в двух кварти́рах и у́жинает два ра́за.",
+    "pat": "historia",
+    "hab": "lectura"
+   }
+  ]
+ }
+]

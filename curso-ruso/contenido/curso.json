@@ -1,0 +1,9 @@
+{
+ "senal_a2": {
+  "activa": false,
+  "acierto": 75,
+  "min_por_habilidad": 25,
+  "min_por_patron": 8,
+  "dias_distintos": 3
+ }
+}
