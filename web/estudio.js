@@ -1,0 +1,97 @@
+"use strict";
+/* Palabras, pronunciación, temas sueltos y simulacro A2 */
+const ESTUDIO=(()=>{
+/* ---------- repaso de palabras ---------- */
+const DIA=864e5,ESP=[0,1,3,7,16,35,80];
+const mazoP=()=>{const l=[...D.palabras],h=new Set(l.map(p=>sinAc(p.ru).toLowerCase()));
+  const mias=S.guardados.filter(g=>g.tipo==="palabra"&&!h.has(g.id)&&g.datos).map(g=>({id:"g:"+g.id,ru:g.datos.ru,es:g.datos.es,v:"f"}));return [...mias,...l]};
+const est=p=>S.repaso[p.id];
+function anotaP(p,ok){const a=est(p),t=Date.now();let e;if(!a)e=0;else if(ok)e=Math.min(a.e+1,6);else e=Math.max(0,a.e-2);
+  const r={e,t:t+(e?ESP[e]*DIA*(.9+Math.random()*.2):6e5),u:t,n:a?a.n||t:t};S.repaso[p.id]=r;manda("/api/repaso",{id:p.id,...r})}
+let paso=0;
+function eligeP(fuera=[],soloVistas=false){
+  const l=mazoP().filter(p=>!fuera.includes(p.id)),ya=Date.now();
+  const toca=l.filter(p=>est(p)&&est(p).t<=ya).sort((a,b)=>est(a).t-est(b).t),nuevas=soloVistas?[]:l.filter(p=>!est(p));paso++;
+  if(toca.length&&(toca.length>40||!nuevas.length||paso%3))return toca[Math.random()*Math.min(5,toca.length)|0];
+  return nuevas[0]||toca[0]||null}
+const nuevasHoy=()=>{const d=new Date().toDateString();return Object.values(S.repaso).filter(r=>new Date(r.n).toDateString()===d).length};
+const otras=(p,k)=>{const v=sinAc(p[k]||"").toLowerCase();const s=new Set([v]),r=[];for(const x of azar(D.palabras)){const y=sinAc(x[k]).toLowerCase();if(!s.has(y)&&(k!=="es"||!x.es.split(/[;,(]/)[0].includes(p.es.split(/[;,(]/)[0].trim()))){s.add(y);r.push(x[k])}if(r.length===3)break}return r};
+const pieP=p=>(p.frase?`<div class="lin" style="margin-top:14px">${son(p.frase,p.v)}<div>${ru(p.frase)}<div class="es">${h(p.fes)}</div></div></div>`:"");
+/* pinta una palabra en el; al(ok) cuando termina */
+function unaP(el,p,al){
+  const a=est(p);let x="";
+  if(!a){el.innerHTML=`<p class="es">Palabra nueva</p><div class="grp">${ru(p.ru)}</div><div class="fila" style="margin:6px 0 10px">${son(p.ru,p.v,0)}<b style="font-size:20px">${h(p.es)}</b></div>${pieP(p)}<div class="acc"><button class="btn">Vista</button></div>`;
+    $(".acc .btn",el).onclick=e=>{e.target.parentNode.remove();anotaP(p,true);al(true)};return}
+  const tipo=a.e<2?(Math.random()<.5?"oye":"lee"):a.e===2&&p.frase?"hueco":a.e<5?"elige":"escribe";
+  const fin=ok=>{anotaP(p,ok);const d=$(".exp",el);if(d)d.insertAdjacentHTML("beforeend",pieP(p));al(ok)};
+  if(tipo==="oye"||tipo==="lee"){el.innerHTML=(tipo==="oye"?`<p class="es" style="margin-bottom:12px">¿Qué palabra oyes?</p><div class="aud" style="display:flex;gap:10px">${son(p.ru,p.v,0)}${lento(p.ru,p.v)}</div>`:`<div class="grp">${ru(p.ru)}</div>`)+`<div class="ej"></div>`;
+    if(tipo==="lee")el.querySelector(".ru").querySelectorAll(".w").forEach(w=>w.classList.remove("w"));
+    opciones($(".ej",el),[p.es,...otras(p,"es")],"",fin,p.ru);el.suena=()=>tipo==="oye"&&decir(p.ru,p.v);return}
+  if(tipo==="hueco"){const i=p.frase.indexOf(p.hueco);el.innerHTML=`<p class="es" style="margin-bottom:8px">${h(p.fes)}</p><p class="preg" lang="ru">${ver(p.frase.slice(0,i))}<span class="raya">&nbsp;</span>${ver(p.frase.slice(i+p.hueco.length))}</p><div class="ej"></div>`;opciones($(".ej",el),[p.hueco,...otras(p,"hueco")],p.es,fin,"");return}
+  if(tipo==="elige"){el.innerHTML=`<p class="preg">${h(p.es)}</p><div class="ej"></div>`;opciones($(".ej",el),[p.ru,...otras(p,"ru")],"",fin,p.ru);return}
+  el.innerHTML=`<p class="es">Escríbela en ruso</p><p class="preg">${h(p.es)}</p>${p.fes?`<p class="es">${h(p.fes)}</p>`:""}<div class="ej"></div>`;escribir($(".ej",el),{ok:[p.ru,...(p.hueco?[p.hueco]:[])],ru:p.ru,exp:p.es},fin)}
+function palabras(){
+  const rec=[];let n=0,avisado=false;
+  M.innerHTML=`<div class="barra"><button class="btn sec" data-ir="#camino">Basta por ahora</button></div><div class="hoja" id="hj"></div>`;M.onclick=irA;const H=$("#hj");
+  const va=()=>{parar();n++;const tope=!avisado&&nuevasHoy()>=20,p=eligeP(rec.slice(-4),tope);
+    if(!p&&tope){avisado=true;H.innerHTML=`<h2>Ya viste bastantes palabras nuevas hoy</h2><p style="margin-top:10px">Se recuerdan mejor si las dejas reposar. Si quieres seguir, sigue: no pasa nada.</p><div class="acc"><button class="btn" id="si">Seguir un rato</button><button class="btn sec" data-ir="#camino">Dejarlo aquí</button></div>`;$("#si").onclick=va;return}
+    if(!p){H.innerHTML=`<h2>No hay nada que repasar</h2><p style="margin-top:10px">Las palabras volverán solas cuando estén a punto de olvidarse.</p>`;return}
+    rec.push(p.id);H.innerHTML=`<div class="uno"></div><div class="acc sig" hidden><button class="btn">Seguir</button></div>`;const U=$(".uno",H);const nueva=!est(p);
+    unaP(U,p,()=>{if(nueva)return va();const s=$(".sig",H);s.hidden=false;const b=$("button",s);b.onclick=va;b.focus({preventScroll:true});s.scrollIntoView({block:"nearest"})});
+    if(nueva)decir(p.ru,p.v);else U.suena&&U.suena()};va()}
+/* palabra dentro de Descubrir */
+function enFeed(){const p=eligeP([],true)||(nuevasHoy()<20?eligeP():null);if(!p)return null;
+  const a=document.createElement("article");a.className="s s-t";a.innerHTML=`<div class="t t-voc"><div class="cu"></div></div>`;const c=$(".cu",a);unaP(c,p,()=>{if(!$(".exp",c))c.insertAdjacentHTML("beforeend",`<p class="es" style="margin-top:16px">Volverá más adelante.</p>`)});
+  a.dataset.id="";a.entra=()=>{if(solo()&&activo()&&(c.suena||/Palabra nueva/.test(c.textContent)))c.suena?c.suena():decir(p.ru,p.v)};a.sale=()=>parar();a.suelta=()=>{};return a}
+const sabidas=()=>Object.values(S.repaso).filter(r=>r.e>=3).length;
+
+/* ---------- pronunciación ---------- */
+let gr=null;
+async function oirme(b,sal,frase){
+  if(gr){gr.stop();return}
+  try{parar();const st=await navigator.mediaDevices.getUserMedia({audio:true});gr=new MediaRecorder(st);const p=[];gr.ondataavailable=e=>p.push(e.data);
+    gr.onstop=()=>{st.getTracks().forEach(t=>t.stop());gr=null;b.textContent="Grabar otra vez";const bl=new Blob(p,{type:p[0]?.type});sal.innerHTML="";const a=document.createElement("audio");a.controls=true;a.src=URL.createObjectURL(bl);sal.append(a);
+      if(VOZIA.lista()){const q=document.createElement("button");q.className="btn sec";q.textContent="¿Se entiende?";sal.append(q);q.onclick=async()=>{q.disabled=true;q.textContent="Escuchando…";try{const o=await VOZIA.transcribe(bl);const ok=norma(o)===norma(frase);sal.insertAdjacentHTML("beforeend",`<div class="exp" role="status"><b>${ok?"Se entiende":o?"Entendió otra cosa":"No entendió nada"}</b>${o?ru(o):"Prueba más cerca del micrófono."}${ok||!o?"":`<div class="es" style="color:inherit">Puede ser tu pronunciación o un fallo del reconocimiento. Escucha el modelo despacio y repite.</div>`}</div>`);q.remove()}catch(e){q.disabled=false;q.textContent="¿Se entiende?";aviso(e.message)}}}};
+    gr.start();b.textContent="Parar";setTimeout(()=>{if(gr)gr.stop()},12000)}catch(e){aviso("No pude usar el micrófono. Revisa el permiso en el navegador.")}}
+function pronuncia(id){
+  limpiar.push(()=>{if(gr){try{gr.stop()}catch(e){}}});
+  const x=D.pronunciacion.find(p=>p.id===id);
+  if(!x){M.innerHTML=`<div class="barra" style="max-width:none"><button class="btn sec" data-ir="#camino">Volver</button></div><div class="cab"><div><h1>Pronunciación</h1><p>Seis cosas que más cambian cómo suenas. Empieza por la que quieras.</p></div></div><div class="lista">${D.pronunciacion.map(p=>`<button class="lib" data-ir="#pronunciar/${p.id}"><div class="cu"><h3>${ver(p.t)}</h3><p class="es" style="margin-top:6px" lang="ru">${ver(p.frases[0].ru)}${p.pares[0]?", "+ver(p.pares[0].a.ru)+" y "+ver(p.pares[0].b.ru):""}</p></div></button>`).join("")}</div>`;M.onclick=irA;return}
+  M.innerHTML=`<div class="barra"><button class="btn sec" data-ir="#pronunciar">Volver</button></div><div class="hoja"><h1>${ver(x.t)}</h1><p style="margin-top:12px;font-size:19px">${ver(x.idea)}</p><p class="exp">${ver(x.truco)}</p>${x.pares.length?`<h2 style="margin:30px 0 8px">¿Cuál oyes?</h2><div id="pa"></div>`:""}<h2 style="margin:30px 0 4px">Repite</h2><p class="es">Escucha, grábate y compara. No se guarda nada.</p>${x.frases.map((f,i)=>`<div style="padding:15px 0;border-bottom:1px solid var(--linea)"><div class="lin" style="grid-template-columns:auto auto 1fr">${son(f.ru,f.v)}${lento(f.ru,f.v,1)}<div>${ru(f.ru)}<div class="es">${h(f.es)}</div></div></div><div class="fila"><button class="btn sec" data-g="${i}">Grabarme</button><span class="fila gr"></span></div></div>`).join("")}</div>`;
+  M.onclick=e=>{const g=e.target.closest("[data-g]");if(g){oirme(g,$(".gr",g.parentNode),x.frases[g.dataset.g].ru);return}irA(e)};
+  if(x.pares.length){const P=$("#pa");let ult=null;const va=s=>{let p;do p=x.pares[Math.random()*x.pares.length|0];while(p===ult&&x.pares.length>1);ult=p;const k=Math.random()<.5?"a":"b",c=p[k],o=p[k==="a"?"b":"a"];
+    P.innerHTML=`<div class="aud" style="display:flex;gap:10px">${son(c.ru,"f",0)}${lento(c.ru,"f")}</div><div class="ej"></div><div class="acc" hidden><button class="btn">Otra</button></div>`;
+    const tx=z=>z.ru+" ("+z.es+")";opciones($(".ej",P),[tx(c),tx(o)],"",()=>{const d=$(".exp",P);d.insertAdjacentHTML("beforeend",`<div class="fila" style="margin-top:8px">${son(c.ru)} ${ver(c.ru)} &nbsp; ${son(o.ru)} ${ver(o.ru)}</div>`);const a=$(".acc",P);a.hidden=false;$("button",a).onclick=()=>va(1)});if(s)decir(c.ru,"f")};va()}}
+
+/* ---------- temas sueltos ---------- */
+const TEMAS={lugar:"Dónde, a dónde, de dónde",gustar:"Lo que te gusta",tiempo:"Pasado, presente y futuro",concordancia:"Género y de quién es",genitivo:"Lo que falta y lo que se cuenta"};
+function tanda(pat,n){const l=D.banco.temas.filter(x=>x.pat===pat);const p=x=>S.practicados.includes(x.id)?(S.fallos.includes(x.id)?1:2):0;const o=azar(l).sort((a,b)=>p(a)-p(b));const es=o.filter(x=>x.hab==="escucha").slice(0,2);return azar([...es,...o.filter(x=>x.hab!=="escucha")].slice(0,n))}
+function tema(pat){
+  if(!TEMAS[pat])return location.hash="#camino";
+  M.innerHTML=`<div class="barra"><button class="btn sec" data-ir="#camino">Volver</button><span class="es">${TEMAS[pat]}</span></div><div class="hoja" id="hj"></div>`;M.onclick=irA;const H=$("#hj");habDe.repite=true;
+  const va=()=>serie(H,tanda(pat,8),habDe,(b,f)=>{H.innerHTML=`<h2>${f.length?"Vas fijando el patrón":"Te salieron a la primera"}</h2>${f.length?'<p style="margin-top:8px">Estas merecen otra mirada:</p>'+repasa(f):""}<div class="acc"><button class="btn" id="ot">Otras frases</button><button class="btn sec" data-ir="#camino">Dejarlo aquí</button></div>`;$("#ot").onclick=va;senalAhora()});va()}
+
+/* ---------- simulacro A2 ---------- */
+const PARTES={gramatica:"Léxico y gramática",lectura:"Lectura",escucha:"Escucha"};
+function simulacro(){
+  let g=mem.get("simA2",null);const todos=[...D.banco.simulacro,...D.banco.temas],bus=i=>todos.find(x=>x.id===i);
+  M.innerHTML=`<div class="barra"><button class="btn sec" data-ir="#mio">Salir</button><span class="es" id="pt"></span></div><div class="hoja" id="hj"></div>`;M.onclick=irA;const H=$("#hj");
+  const inicio=()=>{H.innerHTML=`<h1>Simulacro A2</h1><p style="margin-top:12px">Tres partes, como en el examen: gramática, lectura y escucha. Son unos 25 minutos. No te diré si aciertas hasta el final.</p><p style="margin-top:10px">Puedes salir cuando quieras: se queda donde lo dejes.</p><div class="acc"><button class="btn" id="em">${g?"Seguir donde lo dejé":"Empezar"}</button>${g?'<button class="btn sec" id="nu">Empezar de nuevo</button>':""}</div>`;
+    const nuevo=()=>{const s=D.banco.simulacro,ex=["lugar","gustar","tiempo","concordancia","genitivo"].map(p=>azar(D.banco.temas.filter(x=>x.pat===p&&x.hab==="gramatica")).sort((a,b)=>S.practicados.includes(a.id)-S.practicados.includes(b.id))[0]);
+      g={o:[...azar(s.filter(x=>x.hab==="gramatica")),...ex,...azar(s.filter(x=>x.hab==="lectura")),...azar(s.filter(x=>x.hab==="escucha"))].map((x,i)=>x.id),r:{}};mem.set("simA2",g)};
+    $("#em").onclick=()=>{if(!g)nuevo();va()};if(g)$("#nu").onclick=()=>{nuevo();va()}};
+  const va=()=>{parar();const id=g.o.find(i=>!(i in g.r));if(!id)return fin();const x=bus(id);if(!x){g.r[id]=0;return va()}$("#pt").textContent=PARTES[x.hab];
+    H.innerHTML=`<div class="uno examen"></div><div class="acc sig" hidden><button class="btn">Seguir</button></div>`;ejercicio($(".uno",H),x,ok=>{g.r[id]=ok?1:0;mem.set("simA2",g);const s=$(".sig",H);s.hidden=false;const b=$("button",s);b.focus({preventScroll:true});b.onclick=va});scrollTo(0,0)};
+  const fin=()=>{$("#pt").textContent="";const pct={};for(const k in PARTES){const l=g.o.filter(i=>bus(i)?.hab===k);pct[k]=Math.round(100*l.filter(i=>g.r[i]).length/l.length)}const tot=Math.round(100*g.o.filter(i=>g.r[i]).length/g.o.length);
+    const mal=g.o.filter(i=>!g.r[i]).map(bus).filter(Boolean);g.o.forEach(i=>{const x=bus(i);if(x)anotar(i,!!g.r[i],x.hab,x.pat)});const reg={t:Date.now(),pct,total:tot};S.simulacros=[reg,...S.simulacros];manda("/api/simulacro",reg);mem.set("simA2",null);g=null;
+    const pasa=tot>=75&&Object.values(pct).every(v=>v>=66);
+    H.innerHTML=`<h1>${pasa?"Esto ya es nivel A2":"Todavía no, pero ya sabemos qué falta"}</h1><p style="margin-top:12px">${pasa?"En las tres partes pasas el mínimo del examen, que es 66 %.":"El examen pide 66 % en cada parte. Yo te pido un poco más para que vayas tranquilo."}</p><table style="margin-top:16px">${Object.entries(PARTES).map(([k,n])=>`<tr><th>${n}</th><td>${pct[k]} %</td></tr>`).join("")}</table>
+      ${mal.length?`<details ${mal.length<9?"open":""}><summary>Lo que fallaste</summary>${mal.map(x=>`<div class="punto"><div>${x.texto?`<div class="es">${ver(x.texto)}</div>`:""}<b>${x.ru?ru(x.ru):/…/.test(x.q)?ver(x.q.replace(/…( \.)?/,x.ops[0]+(x.q.includes("… .")?".":""))):h(x.q)+" "+ver(x.ops[0])}</b><div class="es">${ver(x.exp)}</div></div></div>`).join("")}</details>`:""}
+      <h2 style="margin:28px 0 8px">Las dos partes que no puedo calificar sola</h2>${redactar(TAREA)}<p style="margin-top:22px">Para la parte oral, llama a alguien y mantén la conversación unos cinco minutos.</p><div class="acc"><button class="btn sec" data-ir="#llamar/ira">Llamar a Ira</button><button class="btn" data-ir="#mio">Ver qué sigue</button></div>`;enlaza(H,[TAREA]);senalAhora();scrollTo(0,0)};
+  inicio()}
+const TAREA={id:"sim-escrito",t:"Escribe a un amigo",pide:"Invítalo a pasar el fin de semana contigo: di quién eres, dónde vives, qué hay allí, qué van a hacer y cómo llegar. Entre 7 y 10 frases.",modelo:"Приве́т, Анто́н! Как дела́? Я живу́ в ма́леньком го́роде на мо́ре. Приезжа́й ко мне в суббо́ту! У́тром мы пойдём на пляж, а ве́чером бу́дем гото́вить ры́бу. По́езд идёт два часа́. Я бу́ду ждать тебя́ на вокза́ле.",mes:"¡Hola, Antón! ¿Cómo estás? Vivo en una ciudad pequeña junto al mar. ¡Ven a verme el sábado! Por la mañana iremos a la playa y por la noche cocinaremos pescado. El tren tarda dos horas. Te esperaré en la estación."};
+async function senalAhora(){try{S.senal=(await api("/api/senal")).estado}catch(e){}}
+
+/* ---------- enlaces en Camino ---------- */
+const extras=()=>`<div class="ext"><h3>También</h3><button data-ir="#palabras"><b>Palabras</b><span>Unos minutos. Vuelven justo antes de que las olvides.</span></button><button data-ir="#pronunciar"><b>Pronunciación</b><span>Los sonidos que más cuestan desde el español.</span></button><details><summary>Practicar un tema suelto</summary>${Object.entries(TEMAS).map(([k,t])=>`<button data-ir="#tema/${k}"><b>${t}</b></button>`).join("")}</details></div>`;
+return {palabras,enFeed,sabidas,pronuncia,tema,simulacro,extras,senalAhora}})();

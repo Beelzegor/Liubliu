@@ -902,5 +902,583 @@
   "fes": "Hay luz en la ventana.",
   "nota": "гори́т: arde. La luz encendida «arde».",
   "v": "f"
+ },
+ {
+  "id": "frase-17",
+  "tipo": "frase",
+  "escena": "patio",
+  "pat": "gustar",
+  "ru": "Мне хо́лодно.",
+  "es": "Tengo frío.",
+  "nota": "Literalmente, «a mí, frío». Igual: мне жа́рко, мне ску́чно, мне стра́шно.",
+  "v": "f"
+ },
+ {
+  "id": "frase-18",
+  "tipo": "frase",
+  "escena": "metro",
+  "pat": "tiempo",
+  "ru": "Я ско́ро бу́ду.",
+  "es": "Llego pronto.",
+  "nota": "Es un «estaré pronto». En un chat basta con: Ско́ро бу́ду.",
+  "v": "m"
+ },
+ {
+  "id": "frase-19",
+  "tipo": "frase",
+  "escena": null,
+  "pat": null,
+  "ru": "Как тебя́ зову́т?",
+  "es": "¿Cómo te llamas?",
+  "nota": "Literalmente, «¿cómo te llaman?». Se contesta: Меня́ зову́т…",
+  "v": "f"
+ },
+ {
+  "id": "frase-20",
+  "tipo": "frase",
+  "escena": "ventana",
+  "pat": null,
+  "ru": "Я ничего́ не понима́ю.",
+  "es": "No entiendo nada.",
+  "nota": "ничего́ y не van juntos, como nuestro «no entiendo nada».",
+  "v": "m"
+ },
+ {
+  "id": "frase-21",
+  "tipo": "frase",
+  "escena": "puerta",
+  "pat": null,
+  "ru": "Мо́жно войти́?",
+  "es": "¿Se puede pasar?",
+  "nota": "Мо́жно, con tono de pregunta, pide permiso para casi todo.",
+  "v": "f"
+ },
+ {
+  "id": "frase-22",
+  "tipo": "frase",
+  "escena": "noche",
+  "pat": null,
+  "ru": "У меня́ боли́т голова́.",
+  "es": "Me duele la cabeza.",
+  "nota": "боли́т para una cosa, боля́т para varias: боля́т но́ги.",
+  "v": "f"
+ },
+ {
+  "id": "frase-23",
+  "tipo": "frase",
+  "escena": "reloj",
+  "pat": "genitivo",
+  "ru": "Ско́лько сейча́с вре́мени?",
+  "es": "¿Qué hora es?",
+  "nota": "También se oye кото́рый час?, un poco más clásico.",
+  "v": "m"
+ },
+ {
+  "id": "frase-24",
+  "tipo": "frase",
+  "escena": null,
+  "pat": "gustar",
+  "ru": "Мне э́то не ну́жно.",
+  "es": "No necesito esto.",
+  "nota": "ну́жно también va con мне.",
+  "v": "f"
+ },
+ {
+  "id": "frase-25",
+  "tipo": "frase",
+  "escena": "reloj",
+  "pat": "tiempo",
+  "ru": "Я почти́ зако́нчил.",
+  "es": "Casi he terminado.",
+  "nota": "Una mujer dice зако́нчила.",
+  "v": "m"
+ },
+ {
+  "id": "frase-26",
+  "tipo": "frase",
+  "escena": "te",
+  "pat": null,
+  "ru": "Дай мне, пожа́луйста, во́ду.",
+  "es": "Dame el agua, por favor.",
+  "nota": "Con desconocidos: да́йте.",
+  "v": "f"
+ },
+ {
+  "id": "oido-11",
+  "tipo": "oido",
+  "escena": "patio",
+  "pat": "concordancia",
+  "ru": "Чья э́то соба́ка?",
+  "ops": [
+   "¿De quién es este perro?",
+   "¿Dónde está el perro?",
+   "¿Qué perro es este?"
+  ],
+  "exp": "чья: de quién, porque соба́ка es femenina.",
+  "v": "m"
+ },
+ {
+  "id": "oido-12",
+  "tipo": "oido",
+  "escena": null,
+  "pat": "tiempo",
+  "ru": "Он вернётся че́рез неде́лю.",
+  "ops": [
+   "Volverá en una semana",
+   "Volvió hace una semana",
+   "Se fue por una semana"
+  ],
+  "exp": "че́рез: dentro de. неде́лю наза́д: hace una semana.",
+  "v": "f"
+ },
+ {
+  "id": "oido-13",
+  "tipo": "oido",
+  "escena": null,
+  "pat": "gustar",
+  "ru": "Мне на́до рабо́тать.",
+  "ops": [
+   "Tengo que trabajar",
+   "Me gusta trabajar",
+   "No voy a trabajar"
+  ],
+  "exp": "мне на́до: tengo que.",
+  "v": "m"
+ },
+ {
+  "id": "oido-14",
+  "tipo": "oido",
+  "escena": "tren",
+  "pat": "genitivo",
+  "ru": "Биле́тов бо́льше нет.",
+  "ops": [
+   "Ya no hay boletos",
+   "Hay más boletos",
+   "Los boletos son grandes"
+  ],
+  "exp": "бо́льше нет: ya no hay.",
+  "v": "f"
+ },
+ {
+  "id": "oido-15",
+  "tipo": "oido",
+  "escena": null,
+  "pat": null,
+  "ru": "Она́ ста́рше меня́ на два го́да.",
+  "ops": [
+   "Es dos años mayor que yo",
+   "Tiene dos años",
+   "Es dos años menor que yo"
+  ],
+  "exp": "ста́рше: mayor.",
+  "v": "m"
+ },
+ {
+  "id": "oido-16",
+  "tipo": "oido",
+  "escena": "noche",
+  "pat": null,
+  "ru": "Вы́ключи свет, пожа́луйста.",
+  "ops": [
+   "Apaga la luz, por favor",
+   "Enciende la luz, por favor",
+   "Cierra la puerta, por favor"
+  ],
+  "exp": "вы́ключи: apaga. включи́: enciende.",
+  "v": "f"
+ },
+ {
+  "id": "oido-17",
+  "tipo": "oido",
+  "escena": "te",
+  "pat": "tiempo",
+  "ru": "Я уже́ не хочу́ есть.",
+  "ops": [
+   "Ya no tengo hambre",
+   "Ya comí dos veces",
+   "Todavía quiero comer"
+  ],
+  "exp": "уже́ не: ya no.",
+  "v": "m"
+ },
+ {
+  "id": "oido-18",
+  "tipo": "oido",
+  "escena": "telefono",
+  "pat": "tiempo",
+  "ru": "Тебе́ кто́-то звони́л.",
+  "ops": [
+   "Alguien te llamó",
+   "Llamaste a alguien",
+   "Nadie te llamó"
+  ],
+  "exp": "тебе́: a ti.",
+  "v": "f"
+ },
+ {
+  "id": "trampa-10",
+  "tipo": "trampa",
+  "escena": null,
+  "pat": null,
+  "es": "Tengo hambre",
+  "mal": "У меня есть голод",
+  "ru": "Я хочу́ есть.",
+  "exp": "El hambre no se tiene: «quiero comer». También: я голо́дный.",
+  "v": "f"
+ },
+ {
+  "id": "trampa-11",
+  "tipo": "trampa",
+  "escena": null,
+  "pat": "genitivo",
+  "es": "No tengo hermanos",
+  "mal": "У меня нет брат",
+  "ru": "У меня́ нет бра́та.",
+  "exp": "Después de нет, la palabra cambia.",
+  "v": "f"
+ },
+ {
+  "id": "trampa-12",
+  "tipo": "trampa",
+  "escena": null,
+  "pat": "concordancia",
+  "es": "Una taza nueva",
+  "mal": "новый чашка",
+  "ru": "но́вая ча́шка",
+  "exp": "ча́шка termina en -а: femenina.",
+  "v": "f"
+ },
+ {
+  "id": "trampa-13",
+  "tipo": "trampa",
+  "escena": null,
+  "pat": "tiempo",
+  "es": "Ayer leí un libro entero",
+  "mal": "Вчера я прочитаю книгу",
+  "ru": "Вчера́ я прочита́л кни́гу.",
+  "exp": "прочита́ю es futuro: «leeré».",
+  "v": "f"
+ },
+ {
+  "id": "trampa-14",
+  "tipo": "trampa",
+  "escena": null,
+  "pat": null,
+  "es": "Me llamo Ana",
+  "mal": "Мне зовут Ана",
+  "ru": "Меня́ зову́т А́на.",
+  "exp": "зову́т es «llaman», y a quien llaman es меня́.",
+  "v": "f"
+ },
+ {
+  "id": "trampa-15",
+  "tipo": "trampa",
+  "escena": null,
+  "pat": "concordancia",
+  "es": "Estoy de acuerdo",
+  "mal": "Я есть согласен",
+  "ru": "Я согла́сен.",
+  "exp": "Una mujer dice согла́сна. Y sin «ser».",
+  "v": "f"
+ },
+ {
+  "id": "dialogo-8",
+  "tipo": "dialogo",
+  "escena": "puerta",
+  "pat": null,
+  "t": "En la puerta",
+  "lineas": [
+   {
+    "v": "f",
+    "ru": "Кто там?",
+    "es": "¿Quién es?"
+   },
+   {
+    "v": "m",
+    "ru": "Э́то я, Марк.",
+    "es": "Soy yo, Mark."
+   },
+   {
+    "v": "f",
+    "ru": "Заходи́, не закры́то.",
+    "es": "Pasa, no está cerrado."
+   }
+  ],
+  "nota": "Заходи́ es para alguien de confianza. A los demás: заходи́те."
+ },
+ {
+  "id": "dialogo-9",
+  "tipo": "dialogo",
+  "escena": "noche",
+  "pat": "genitivo",
+  "t": "Se fue la luz",
+  "lineas": [
+   {
+    "v": "m",
+    "ru": "Что случи́лось?",
+    "es": "¿Qué pasó?"
+   },
+   {
+    "v": "f",
+    "ru": "Све́та нет.",
+    "es": "No hay luz."
+   },
+   {
+    "v": "m",
+    "ru": "А где свеча́?",
+    "es": "¿Y dónde está la vela?"
+   },
+   {
+    "v": "f",
+    "ru": "В шкафу́, сле́ва.",
+    "es": "En el armario, a la izquierda."
+   }
+  ],
+  "nota": "све́та нет: otra vez нет cambia la palabra."
+ },
+ {
+  "id": "dialogo-10",
+  "tipo": "dialogo",
+  "escena": "ventana",
+  "pat": "gustar",
+  "t": "¿Te gustó?",
+  "lineas": [
+   {
+    "v": "f",
+    "ru": "Ну как фильм?",
+    "es": "Bueno, ¿y la película?"
+   },
+   {
+    "v": "m",
+    "ru": "Понра́вился. Но бы́ло стра́шно.",
+    "es": "Me gustó. Pero daba miedo."
+   },
+   {
+    "v": "f",
+    "ru": "Ты же лю́бишь ужа́стики!",
+    "es": "¡Si a ti te encantan las de terror!"
+   }
+  ],
+  "nota": "ужа́стик: película de terror, en confianza."
+ },
+ {
+  "id": "dialogo-11",
+  "tipo": "dialogo",
+  "escena": null,
+  "pat": null,
+  "t": "En la caja",
+  "lineas": [
+   {
+    "v": "f",
+    "ru": "Ка́рта и́ли нали́чные?",
+    "es": "¿Tarjeta o efectivo?"
+   },
+   {
+    "v": "m",
+    "ru": "Ка́рта.",
+    "es": "Tarjeta."
+   },
+   {
+    "v": "f",
+    "ru": "Паке́т ну́жен?",
+    "es": "¿Necesita bolsa?"
+   },
+   {
+    "v": "m",
+    "ru": "Нет, спаси́бо.",
+    "es": "No, gracias."
+   }
+  ],
+  "nota": "Te lo preguntarán en cada tienda."
+ },
+ {
+  "id": "cultura-8",
+  "tipo": "cultura",
+  "escena": "te",
+  "pat": null,
+  "t": "El té, siempre",
+  "es": "Cuando llegan visitas se pone agua a hervir casi por reflejo. Invitar a té es invitar a conversar, y suele venir con algo dulce.",
+  "ru": "Чай бу́дешь?",
+  "res": "¿Quieres té?",
+  "v": "f"
+ },
+ {
+  "id": "cultura-9",
+  "tipo": "cultura",
+  "escena": null,
+  "pat": null,
+  "t": "Nombre, patronímico, apellido",
+  "es": "El segundo nombre sale del padre: Ива́нович es hijo de Iván; Ива́новна, hija. Usar nombre y patronímico es la forma respetuosa.",
+  "ru": "Как ва́ше о́тчество?",
+  "res": "¿Cuál es su patronímico?",
+  "v": "f"
+ },
+ {
+  "id": "cultura-10",
+  "tipo": "cultura",
+  "escena": "puerta",
+  "pat": null,
+  "t": "No se saluda en el umbral",
+  "es": "Hay quien cree que dar la mano o pasar algo a través de la puerta trae mala suerte. Primero se entra.",
+  "ru": "Не че́рез поро́г!",
+  "res": "¡No a través del umbral!",
+  "v": "f"
+ },
+ {
+  "id": "cultura-11",
+  "tipo": "cultura",
+  "escena": "patio",
+  "pat": null,
+  "t": "La dacha",
+  "es": "Muchas familias tienen una casita fuera de la ciudad. En verano se va a plantar, asar carne y no hacer nada.",
+  "ru": "Ле́том мы живём на да́че.",
+  "res": "En verano vivimos en la dacha.",
+  "v": "f"
+ },
+ {
+  "id": "jerga-7",
+  "tipo": "jerga",
+  "escena": null,
+  "pat": null,
+  "ru": "Капе́ц.",
+  "es": "Qué desastre.",
+  "nota": "Sirve para sorpresa o frustración. Informal, no es una grosería.",
+  "v": "m"
+ },
+ {
+  "id": "jerga-8",
+  "tipo": "jerga",
+  "escena": null,
+  "pat": null,
+  "ru": "Я в шо́ке.",
+  "es": "Estoy en shock.",
+  "nota": "шок, del francés. Se usa hasta para cosas pequeñas.",
+  "v": "m"
+ },
+ {
+  "id": "jerga-9",
+  "tipo": "jerga",
+  "escena": null,
+  "pat": null,
+  "ru": "Без поня́тия.",
+  "es": "Ni idea.",
+  "nota": "Literalmente, «sin concepto».",
+  "v": "m"
+ },
+ {
+  "id": "micro-6",
+  "tipo": "micro",
+  "escena": "noche",
+  "pat": null,
+  "t": "Отраже́ние",
+  "lineas": [
+   {
+    "v": "n",
+    "ru": "Я смотрю́ в окно́. Там темно́.",
+    "es": "Miro por la ventana. Está oscuro."
+   },
+   {
+    "v": "n",
+    "ru": "Я ви́жу своё лицо́.",
+    "es": "Veo mi cara."
+   },
+   {
+    "v": "n",
+    "ru": "Я улыба́юсь.",
+    "es": "Sonrío."
+   },
+   {
+    "v": "n",
+    "ru": "Лицо́ в окне́ не улыба́ется.",
+    "es": "La cara de la ventana no sonríe."
+   }
+  ]
+ },
+ {
+  "id": "micro-7",
+  "tipo": "micro",
+  "escena": "puerta",
+  "pat": null,
+  "t": "Но́вый сосе́д",
+  "lineas": [
+   {
+    "v": "n",
+    "ru": "У нас но́вый сосе́д.",
+    "es": "Tenemos un vecino nuevo."
+   },
+   {
+    "v": "n",
+    "ru": "Он о́чень ве́жливый и ти́хий.",
+    "es": "Es muy educado y callado."
+   },
+   {
+    "v": "n",
+    "ru": "Ка́ждое у́тро он говори́т мне: «До́брое у́тро!»",
+    "es": "Cada mañana me dice: «¡Buenos días!»."
+   },
+   {
+    "v": "n",
+    "ru": "Вчера́ я узна́л, что кварти́ра пуста́я уже́ год.",
+    "es": "Ayer supe que el apartamento lleva un año vacío."
+   }
+  ]
+ },
+ {
+  "id": "micro-8",
+  "tipo": "micro",
+  "escena": "metro",
+  "pat": null,
+  "t": "После́дний по́езд",
+  "lineas": [
+   {
+    "v": "n",
+    "ru": "Я сижу́ в после́днем по́езде.",
+    "es": "Voy en el último tren."
+   },
+   {
+    "v": "n",
+    "ru": "В ваго́не то́лько я и ста́рая же́нщина.",
+    "es": "En el vagón solo estamos una anciana y yo."
+   },
+   {
+    "v": "n",
+    "ru": "Она́ говори́т: «Не выходи́ на сле́дующей ста́нции».",
+    "es": "Ella dice: «No bajes en la próxima estación»."
+   },
+   {
+    "v": "n",
+    "ru": "Но по́езд не остана́вливается. Тако́й ста́нции нет.",
+    "es": "Pero el tren no se detiene. Esa estación no existe."
+   }
+  ]
+ },
+ {
+  "id": "micro-9",
+  "tipo": "micro",
+  "escena": "telefono",
+  "pat": null,
+  "t": "Сообще́ние",
+  "lineas": [
+   {
+    "v": "n",
+    "ru": "Но́чью мне пришло́ сообще́ние: «Ты спишь?»",
+    "es": "De noche me llegó un mensaje: «¿Duermes?»."
+   },
+   {
+    "v": "n",
+    "ru": "Я написа́л: «Нет. Кто э́то?»",
+    "es": "Escribí: «No. ¿Quién es?»."
+   },
+   {
+    "v": "n",
+    "ru": "«Посмотри́ под крова́ть».",
+    "es": "«Mira debajo de la cama»."
+   },
+   {
+    "v": "n",
+    "ru": "Я посмотре́л. Там лежи́т мой ста́рый телефо́н.",
+    "es": "Miré. Allí está mi teléfono viejo."
+   }
+  ]
  }
 ]

@@ -72,6 +72,11 @@ def main():
         os.path.relpath(os.path.join(d, f), SITIO).replace(os.sep, "/") for d, _, fs in os.walk(SITIO) for f in fs
     )
     fijo = [r for r in rutas if r.endswith((".mp3", ".woff2", ".png"))]
+    # lo esencial se baja al instalar; el resto de audios, la primera vez que suenan
+    base = set()
+    for t, v in taller.frases_del_curso(("unidades.json", "historias.json", "tarjetas.json", "dialogos.json")):
+        base.add("audio/" + os.path.basename(taller.ruta_audio(t, v)))
+    previo = [r for r in fijo if not r.endswith(".mp3") or r in base]
     app = [r for r in rutas if r not in fijo and r not in (".nojekyll", "sw.js", "archivos.json", "version.json")]
     huella = hashlib.sha256()
     for r in rutas:
@@ -81,7 +86,7 @@ def main():
             huella.update(r.encode() + f.read())
     v = huella.hexdigest()[:12]
     escribir("version.json", {"v": v})
-    escribir("archivos.json", {"app": ["./"] + ["./" + r for r in app] + ["./version.json"], "fijo": ["./" + r for r in fijo]})
+    escribir("archivos.json", {"app": ["./"] + ["./" + r for r in app] + ["./version.json"], "fijo": ["./" + r for r in previo]})
     with open(os.path.join(SITIO, "sw.js"), "a", encoding="utf-8") as f:
         f.write("// " + v + "\n")
     print("Versión %s: %d audios, faltan %d." % (v, len(audios), faltan))

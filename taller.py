@@ -7,12 +7,14 @@ import re
 import threading
 import time
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 CONTENIDO = os.path.join(BASE, "contenido")
 AUDIO = os.path.join(BASE, "audio")
 VIDEOS_CACHE = os.path.join(AUDIO, "videos_canales.json")
 LOCK = threading.RLock()
+ARCHIVOS = ("unidades.json", "historias.json", "tarjetas.json", "dialogos.json", "pronunciacion.json", "banco.json", "palabras.json")
 VOCES = {"f": "ru-RU-SvetlanaNeural", "n": "ru-RU-SvetlanaNeural", "m": "ru-RU-DmitryNeural"}
 
 
@@ -73,7 +75,7 @@ def crear_audio(t, voz):
             return None
 
 
-def frases_del_curso():
+def frases_del_curso(archivos=ARCHIVOS):
     vistas = set()
 
     def andar(o):
@@ -89,7 +91,7 @@ def frases_del_curso():
                 if isinstance(x, (list, dict)):
                     yield from andar(x)
 
-    for nombre in ("unidades.json", "historias.json", "tarjetas.json", "dialogos.json"):
+    for nombre in archivos:
         with open(os.path.join(CONTENIDO, nombre), encoding="utf-8") as f:
             for par in andar(json.load(f)):
                 if par not in vistas:
@@ -105,22 +107,23 @@ def preparar_audios():
     if not faltan:
         return
     print("Preparando %d audios en segundo plano. Solo pasa una vez." % len(faltan))
-    fallos = 0
-    for t, v in faltan:
-        if crear_audio(t, v):
-            fallos = 0
-        else:
-            fallos += 1
-            if fallos >= 4:
-                print("No pude conectar con el servicio de voz. Mientras tanto uso la voz del navegador.")
-                return
+    for vuelta in range(3):
+        with ThreadPoolExecutor(3) as ex:
+            list(ex.map(lambda p: crear_audio(*p), faltan))
+        faltan = [(t, v) for t, v in faltan if not os.path.exists(ruta_audio(t, v))]
+        if not faltan:
+            break
+        time.sleep(4)
+    if faltan:
+        print("Quedaron %d audios sin crear; se intentará la próxima vez." % len(faltan))
+        return
     print("Audios listos.")
 
 
 # ---------- videos ----------
 PROMO = re.compile(
     r"\bAI\b|camp\b|(our|new|mini|russian) course|courses?/|курс|clubeasy|easyrussian\.|webinar|discount|register|dev blog|premium|patreon|\[mem\]|реклама|politic"
-    r"|full episode|выпуск|тизер|one-on-one|meet me|came to meet|talk to me|challenge here|with us!|урок(ах|и|ов)\b|обучаю|ученикам"
+    r"|befluent|my job|youtube video|advice|no more just|full episode|выпуск|тизер|one-on-one|meet me|came to meet|talk to me|challenge here|with us!|урок(ах|и|ов)\b|обучаю|ученикам"
     r"|подписан|persian|german|new language|through content|^\w+ \d{1,2}, \d{4}$",
     re.I,
 )
@@ -215,7 +218,7 @@ def actualizar_videos():
 def videos():
     with open(os.path.join(CONTENIDO, "videos.json"), encoding="utf-8") as f:
         base = json.load(f)
-    ids = {v["id"] for v in base["videos"]}
+    ids = {v["id"] for v in base["videos"]} | set(base.pop("fuera", []))
     try:
         with open(VIDEOS_CACHE, encoding="utf-8") as f:
             base["videos"] += [v for v in json.load(f) if v["id"] not in ids]

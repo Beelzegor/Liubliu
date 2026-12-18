@@ -183,5 +183,355 @@
     "ops": []
    }
   ]
+ },
+ {
+  "id": "gusto",
+  "t": "Planea el sábado",
+  "es": "Maks te escribe. Quiere hacer algo.",
+  "escena": "patio",
+  "turnos": [
+   {
+    "v": "m",
+    "ru": "Приве́т! Тебе́ нра́вится кино́?",
+    "es": "¡Hola! ¿Te gusta el cine?",
+    "ops": [
+     {
+      "ru": "Да, мне нра́вятся стра́шные фи́льмы.",
+      "es": "Sí, me gustan las películas de miedo.",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "Не о́чень. Мне нра́вится гуля́ть.",
+      "es": "No mucho. Me gusta pasear.",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "Да, я нра́вится кино́.",
+      "es": "",
+      "ok": false,
+      "nota": "La persona va en «a mí»: мне нра́вится кино́."
+     }
+    ]
+   },
+   {
+    "v": "m",
+    "ru": "Поня́тно. В суббо́ту бу́дет хо́лодно. Тебе́ э́то норма́льно?",
+    "es": "Entiendo. El sábado hará frío. ¿Te parece bien?",
+    "ops": [
+     {
+      "ru": "Норма́льно. Мне не бу́дет хо́лодно.",
+      "es": "Está bien. No tendré frío.",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "Ой, мне не нра́вится хо́лод.",
+      "es": "Uy, no me gusta el frío.",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "Я хо́лодно.",
+      "es": "",
+      "ok": false,
+      "nota": "«Tengo frío» es мне хо́лодно: a mí me hace frío."
+     }
+    ]
+   },
+   {
+    "v": "m",
+    "ru": "Тогда́ пойдём в кафе́. Что тебе́ на́до сде́лать у́тром?",
+    "es": "Entonces vamos a un café. ¿Qué tienes que hacer por la mañana?",
+    "ops": [
+     {
+      "ru": "У́тром мне на́до рабо́тать.",
+      "es": "Por la mañana tengo que trabajar.",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "Ничего́. У́тром я свобо́ден.",
+      "es": "Nada. Por la mañana estoy libre.",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "Мне на́до рабо́таю.",
+      "es": "",
+      "ok": false,
+      "nota": "Después de на́до va el infinitivo: мне на́до рабо́тать."
+     }
+    ]
+   },
+   {
+    "v": "m",
+    "ru": "Отли́чно! Встре́тимся в два часа́ у метро́.",
+    "es": "¡Excelente! Nos vemos a las dos junto al metro.",
+    "ops": []
+   }
+  ]
+ },
+ {
+  "id": "anoche",
+  "t": "Cuenta qué pasó anoche",
+  "es": "Vera te pregunta por los ruidos.",
+  "escena": "noche",
+  "turnos": [
+   {
+    "v": "f",
+    "ru": "Ты хорошо́ спал?",
+    "es": "¿Dormiste bien?",
+    "ops": [
+     {
+      "ru": "Нет, я слы́шал шаги́.",
+      "es": "No, oí pasos.",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "Да, но но́чью кто́-то ходи́л наверху́.",
+      "es": "Sí, pero por la noche alguien caminaba arriba.",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "Нет, я слы́шу шаги́ вчера́.",
+      "es": "",
+      "ok": false,
+      "nota": "Fue ayer: я слы́шал шаги́."
+     }
+    ]
+   },
+   {
+    "v": "f",
+    "ru": "И что ты сде́лал?",
+    "es": "¿Y qué hiciste?",
+    "ops": [
+     {
+      "ru": "Я откры́л дверь, но никого́ не уви́дел.",
+      "es": "Abrí la puerta, pero no vi a nadie.",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "Ничего́. Я про́сто лежа́л и слу́шал.",
+      "es": "Nada. Solo estuve acostado escuchando.",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "Я откро́ю дверь.",
+      "es": "",
+      "ok": false,
+      "nota": "Eso es «abriré». Ya pasó: я откры́л."
+     }
+    ]
+   },
+   {
+    "v": "f",
+    "ru": "А пото́м?",
+    "es": "¿Y después?",
+    "ops": [
+     {
+      "ru": "Пото́м ста́ло ти́хо, и я засну́л.",
+      "es": "Después quedó en silencio y me dormí.",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "Пото́м я написа́л тебе́ сообще́ние.",
+      "es": "Después te escribí un mensaje.",
+      "ok": true,
+      "nota": ""
+     }
+    ]
+   },
+   {
+    "v": "f",
+    "ru": "За́втра но́чью я приду́, и мы всё узна́ем.",
+    "es": "Mañana por la noche iré y lo sabremos todo.",
+    "ops": []
+   }
+  ]
+ },
+ {
+  "id": "perdido",
+  "t": "Recupera tu mochila",
+  "es": "Dejaste tu mochila en el metro. Llamas a objetos perdidos.",
+  "escena": "metro",
+  "turnos": [
+   {
+    "v": "f",
+    "ru": "Бюро́ нахо́док, здра́вствуйте. Что вы потеря́ли?",
+    "es": "Objetos perdidos, hola. ¿Qué perdió?",
+    "ops": [
+     {
+      "ru": "Я потеря́л рюкза́к.",
+      "es": "Perdí una mochila.",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "Здра́вствуйте! Мой рюкза́к оста́лся в метро́.",
+      "es": "¡Hola! Mi mochila se quedó en el metro.",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "Я потеря́л мою́ рюкза́к.",
+      "es": "",
+      "ok": false,
+      "nota": "рюкза́к es masculino: мой рюкза́к."
+     }
+    ]
+   },
+   {
+    "v": "f",
+    "ru": "Како́й он?",
+    "es": "¿Cómo es?",
+    "ops": [
+     {
+      "ru": "Большо́й, чёрный.",
+      "es": "Grande, negro.",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "Он ста́рый, си́ний, с бе́лой ли́нией.",
+      "es": "Es viejo, azul, con una línea blanca.",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "Больша́я, чёрная.",
+      "es": "",
+      "ok": false,
+      "nota": "Hablas de рюкза́к, masculino: большо́й, чёрный."
+     }
+    ]
+   },
+   {
+    "v": "f",
+    "ru": "Что бы́ло внутри́?",
+    "es": "¿Qué había dentro?",
+    "ops": [
+     {
+      "ru": "Мои́ ключи́ и си́няя тетра́дь.",
+      "es": "Mis llaves y un cuaderno azul.",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "Моя́ ку́ртка и ста́рая кни́га.",
+      "es": "Mi chaqueta y un libro viejo.",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "Мой ключи́.",
+      "es": "",
+      "ok": false,
+      "nota": "ключи́ es plural: мои́ ключи́."
+     }
+    ]
+   },
+   {
+    "v": "f",
+    "ru": "Да, он у нас. Приходи́те до шести́ часо́в.",
+    "es": "Sí, lo tenemos. Venga antes de las seis.",
+    "ops": []
+   }
+  ]
+ },
+ {
+  "id": "mercado",
+  "t": "Compra en el mercado",
+  "es": "La vendedora tiene prisa y buen humor.",
+  "escena": "te",
+  "turnos": [
+   {
+    "v": "f",
+    "ru": "Здра́вствуйте! Что вам?",
+    "es": "¡Hola! ¿Qué le doy?",
+    "ops": [
+     {
+      "ru": "Ско́лько сто́ят я́блоки?",
+      "es": "¿Cuánto cuestan las manzanas?",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "Килогра́мм я́блок, пожа́луйста.",
+      "es": "Un kilo de manzanas, por favor.",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "Килогра́мм я́блоки, пожа́луйста.",
+      "es": "",
+      "ok": false,
+      "nota": "Un kilo «de» manzanas: килогра́мм я́блок."
+     }
+    ]
+   },
+   {
+    "v": "f",
+    "ru": "Сто два́дцать рубле́й килогра́мм. Что ещё?",
+    "es": "Ciento veinte rublos el kilo. ¿Qué más?",
+    "ops": [
+     {
+      "ru": "У вас есть сыр?",
+      "es": "¿Tiene queso?",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "Ещё де́сять яи́ц, пожа́луйста.",
+      "es": "Y diez huevos, por favor.",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "У вас есть сы́ра?",
+      "es": "",
+      "ok": false,
+      "nota": "Con есть no cambia: есть сыр?"
+     }
+    ]
+   },
+   {
+    "v": "f",
+    "ru": "Есть! Паке́т ну́жен?",
+    "es": "¡Hay! ¿Necesita bolsa?",
+    "ops": [
+     {
+      "ru": "Нет, спаси́бо, у меня́ есть.",
+      "es": "No, gracias, tengo.",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "Да, пожа́луйста. У меня́ нет паке́та.",
+      "es": "Sí, por favor. No tengo bolsa.",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "Да, у меня́ нет паке́т.",
+      "es": "",
+      "ok": false,
+      "nota": "Después de нет cambia: нет паке́та."
+     }
+    ]
+   },
+   {
+    "v": "f",
+    "ru": "С вас четы́реста рубле́й. Прия́тного аппети́та!",
+    "es": "Son cuatrocientos rublos. ¡Buen provecho!",
+    "ops": []
+   }
+  ]
  }
 ]

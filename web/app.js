@@ -78,6 +78,7 @@ function siguiente(){
   if(turno%2===0&&navigator.onLine!==false&&vd.length){
     const ult=recientes.filter(i=>i[0]==="v").slice(-2).map(i=>D.videos.videos.find(v=>"v"+v.id===i)?.c);
     x=vd.find(v=>!ult.includes(v.c))||vd[0];recientes.push("v"+x.id);if(recientes.length>60)recientes.shift();return {video:x}}
+  if(turno%5===0&&D.palabras.length)return {voc:1};
   const vuelve=turno%7===0&&D.tarjetas.find(c=>!recientes.includes(c.id)&&(S.fallos.includes(c.id)||tiene("tarjeta",c.id)||(c.pat&&flojos().has(c.pat)))&&(S.vistos[c.id]||c.pat));
   const ultT=D.tarjetas.find(c=>c.id===recientes.filter(i=>i[0]!=="v"||i.includes("-")).at(-1))?.tipo;
   x=vuelve||tj.find(c=>c.tipo!==ultT&&!!S.vistos[c.id]===!!S.vistos[tj[0].id])||tj[0];
@@ -160,8 +161,8 @@ function descubrir(){
   document.body.classList.add("inm");
   M.innerHTML=`<h1 class="oculto">Descubrir</h1><div id="muro" tabindex="0" aria-label="Desliza para ver lo siguiente"></div><div class="flechas"><button aria-label="Anterior" data-m="-1"><svg viewBox="0 0 24 24"><path d="M5 15l7-7 7 7" fill="none" stroke="currentColor" stroke-width="3"/></svg></button><button aria-label="Siguiente" data-m="1"><svg viewBox="0 0 24 24"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="3"/></svg></button></div>`;
   const W=$("#muro");let act=null,tm;
-  if(S.senal==="listo"){const a=document.createElement("article");a.className="s s-t";a.innerHTML=avisoA2();a.entra=a.sale=a.suelta=()=>{};a.dataset.id="";W.append(a)}
-  const pon=()=>{const n=siguiente();if(!n)return;const a=n.video?pantallaVideo(n.video):pantallaTarjeta(n.tarjeta,n.otra);a.dataset.id=n.video?"v"+n.video.id:n.tarjeta.id;W.append(a);ob.observe(a)};
+  if(avisoA2()){const a=document.createElement("article");a.className="s s-t";a.innerHTML=avisoA2();a.entra=a.sale=a.suelta=()=>{};a.dataset.id="";W.append(a)}
+  const pon=()=>{const n=siguiente();if(!n)return;const a=n.voc?ESTUDIO.enFeed():n.video?pantallaVideo(n.video):pantallaTarjeta(n.tarjeta,n.otra);if(!a)return pon();a.dataset.id=n.voc?"":n.video?"v"+n.video.id:n.tarjeta.id;W.append(a);ob.observe(a)};
   const entra=a=>{if(a===act)return;if(act)act.sale();parar();act=a;const id=a.dataset.id;if(id&&!a.dataset.v){a.dataset.v=1;S.vistos[id]=[(S.vistos[id]?.[0]||0)+1,Date.now()/1e3];manda("/api/visto",{id})}
     const l=[...W.children],i=l.indexOf(a);for(let k=l.length-i-1;k<4;k++)pon();
     [...W.children].forEach((x,k)=>{if(x.v&&(k<i-1||k>i+2))x.suelta()});a.entra();const sg=W.children[i+1],s2=W.children[i+2];setTimeout(()=>{if(act===a){const p=[sg,s2].find(x=>x&&x.v);if(p)p.preparar()}},900)};
@@ -208,16 +209,19 @@ function verVideo(v){
   M.onclick=irA;$("#gv").onclick=e=>{const on=!tiene("video",v.id);poner("video",v.id,on,{t:v.t,c:v.c});e.target.textContent=on?"Quitar de guardados":"Guardar"};
   $("#vt").onclick=()=>{const x=S.videos[v.id]||(S.videos[v.id]={seg:0,titulo:v.t,c:v.c,corto:false});x.visto=!x.visto;if(!x.visto)x.pos=0;x.t=Date.now();manda("/api/video",{id:v.id,seg:0,pos:x.pos||0,dura:r.dura,visto:x.visto,titulo:v.t,c:v.c,corto:false});vt()};
   if($("#de"))$("#de").onclick=()=>r.cmd("seekTo",[0,true]);$("#ni").onclick=()=>{poner("ocultar",v.id,true,null);location.hash="#videos";aviso("Listo, ese video no vuelve a salir.")}}
+const luego=k=>(mem.get("luego-"+k,0)>Date.now());
 function avisoA2(){
-  if(S.senal==="listo")return `<div class="senal"><h2>Creo que ya eres A2</h2><p style="margin-top:8px">Llevas varios días acertando con frases nuevas en escucha, lectura y gramática. Ve a hacer el test Pushkin, a ver qué tal.</p><a class="btn" style="display:inline-block;text-decoration:none" href="#mio">Anotar mi resultado</a></div>`;
+  if(S.senal==="listo"&&!luego("listo"))return `<div class="senal"><h2>Creo que ya eres A2</h2><p style="margin-top:10px">Te salen frases nuevas en escucha, lectura y gramática, en días distintos, y pasaste el simulacro. Ve a hacer el test Pushkin, a ver qué tal. Cuando lo tengas, anota el resultado en Mi ruso.</p><div class="acc"><button class="btn" data-ir="#mio">Ir a Mi ruso</button><button class="btn" data-luego="listo">Ahora no</button></div></div>`;
+  if(S.senal==="simulacro"&&!luego("simulacro"))return `<div class="senal"><h2>Te veo cerca de A2</h2><p style="margin-top:10px">Llevas varios días acertando con frases que no habías visto. ¿Probamos un simulacro para confirmarlo? Son unos 25 minutos y puedes pausarlo.</p><div class="acc"><button class="btn" data-ir="#simulacro">Hacer el simulacro</button><button class="btn" data-luego="simulacro">Ahora no</button></div></div>`;
   return ""}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-luego]");if(b){mem.set("luego-"+b.dataset.luego,Date.now()+5*864e5);ir();return}if(e.target.closest(".senal [data-ir]"))irA(e)});
 
 /* ================= EJERCICIOS ================= */
 function cierre(el,ok,exp,sol,al){const d=document.createElement("div");d.className="exp";d.setAttribute("role","status");d.style.color="var(--tinta)";d.innerHTML=`<b>${ok?"Eso es":"Casi"}</b>${sol?`<div style="font-size:20px">${ru(sol)}</div>`:""}${h(exp||"")}`;el.append(d);al(ok)}
 function opciones(el,ops,exp,al,sol){
   const o=azar(ops.map((t,i)=>({t,i})));
   el.innerHTML=`<div class="ops">${o.map(x=>`<button class="op" data-i="${x.i}">${ver(x.t)}</button>`).join("")}</div>`;
-  $(".ops",el).onclick=e=>{const b=e.target.closest(".op");if(!b||b.disabled)return;const ok=b.dataset.i==="0";
+  $(".ops",el).onclick=e=>{const b=e.target.closest(".op");if(!b||b.disabled)return;const ok=b.dataset.i==="0";b.classList.add("elegida");
     el.querySelectorAll(".op").forEach(x=>{x.disabled=true;if(x.dataset.i==="0")x.classList.add("si")});if(!ok)b.classList.add("no");cierre(el,ok,exp,sol,al)}}
 function ordenar(el,x,al){
   const ps=x.ru.replace(/[.!?,«»:]/g,"").replace(/ — /g," ").split(/\s+/).map((t,i)=>({t:i?t:(/^(Марк|Вер|Ма́?ш|Москв)/.test(t)?t:t[0].toLowerCase()+t.slice(1)),i}));
@@ -260,29 +264,30 @@ const habDe=x=>({escucha:"escucha",responder:"escucha",dictado:"escucha"})[x.tip
 
 /* ================= CAMINO ================= */
 const hecha=(u,e)=>S.escenas.includes(u+"/"+e);
+let abierto=null;
 function camino(){
-  const us=D.unidades,u=us.find(u=>u.escenas.some(e=>!hecha(u.id,e.id)))||us.at(-1),s=u.escenas.find(e=>!hecha(u.id,e.id));
+  const us=D.unidades,u=us.find(u=>u.escenas.some(e=>!hecha(u.id,e.id)))||us.at(-1),s=u.escenas.find(e=>!hecha(u.id,e.id));const ab=abierto||u.id;
   M.innerHTML=`<div class="cab"><div><h1>Camino</h1><p>Cada unidad es un piso del edificio. Entra por la ventana que quieras: puedes saltar, repetir o dejar algo a medias.</p></div></div>
-  <div class="calle"><div class="casa"><p class="prox es">El próximo piso se construye cuando pruebes este</p><div class="niebla"></div>
-  ${[...us].reverse().map(u=>`<section class="piso"><div class="tit"><span class="placa">${u.n}</span><div><h2 lang="ru">${ver(u.ru)}</h2><p class="es">${h(u.es)}</p></div></div><div class="vents">${u.escenas.map(e=>`<button class="vent ${hecha(u.id,e.id)?"luz":""}" data-ir="#escena/${u.id}/${e.id}"><i></i><span>${h(e.t)}</span></button>`).join("")}</div></section>`).join("")}
+  <div class="calle"><div class="casa"><p class="prox es">Más arriba, los pisos 6 a 12 llevan a B1. Aún están en obras.</p><div class="niebla"></div>
+  ${[...us].reverse().map(u=>`<section class="piso ${u.id===ab?"":"min"}"><button class="tit" data-ab="${u.id}" aria-expanded="${u.id===ab}"><span class="placa">${u.n}</span><span><b lang="ru">${ver(u.ru)}</b><span class="es">${h(u.es)}</span></span></button><div class="vents">${u.escenas.map(e=>`<button class="vent ${hecha(u.id,e.id)?"luz":""}" data-ir="#escena/${u.id}/${e.id}"><i></i><span>${h(e.t)}</span></button>`).join("")}</div></section>`).join("")}
   <div class="porton"><i></i></div><div class="nieve"></div></div>
-  <div class="sigue">${s?`<h2>${h(s.t)}</h2><p class="es">Es lo que sigue, si te apetece.</p><button class="btn" data-ir="#escena/${u.id}/${s.id}">${hecha(u.id,u.escenas[0].id)?"Seguir":"Empezar"}</button>`:`<h2>Este piso tiene las luces encendidas</h2><p class="es">Puedes volver a cualquier ventana. «Pruébalo con frases nuevas» cambia cada vez.</p><button class="btn" data-ir="#escena/${u.id}/reto">Probar otra vez</button>`}</div></div>`;
-  M.onclick=e=>{const b=e.target.closest("[data-ir]");if(b)location.hash=b.dataset.ir}}
+  <div class="sigue">${s?`<h2>${h(s.t)}</h2><p class="es">${u.n}. <span lang="ru">${ver(u.ru)}</span> Es lo que sigue, si te apetece.</p><button class="btn" data-ir="#escena/${u.id}/${s.id}">${hecha(u.id,u.escenas[0].id)||u.n>1?"Seguir":"Empezar"}</button>`:`<h2>El edificio está encendido</h2><p class="es">Puedes volver a cualquier ventana. «Pruébalo con frases nuevas» cambia cada vez.</p>`}${ESTUDIO.extras()}</div></div>`;
+  M.onclick=e=>{const a=e.target.closest("[data-ab]");if(a){abierto=a.dataset.ab;const y=a.getBoundingClientRect().top;camino();scrollBy(0,$(`[data-ab="${abierto}"]`).getBoundingClientRect().top-y);return}irA(e)}}
 function escena(uid,eid){
   const u=D.unidades.find(x=>x.id===uid),i=u?u.escenas.findIndex(x=>x.id===eid):-1;if(i<0)return location.hash="#camino";const e=u.escenas[i],sg=u.escenas[i+1];
   M.innerHTML=`<div class="barra"><button class="btn sec" data-sal>Volver al edificio</button><span class="es" lang="ru">${ver(u.ru)}</span></div><div class="hoja ${e.tipo==="historia"?"ancha":""}" id="hj"></div>`;
   $("[data-sal]").onclick=()=>location.hash="#camino";
   const H=$("#hj");
   const fin=(t,p,extra="")=>{parar();if(!hecha(uid,eid)){S.escenas.push(uid+"/"+eid);manda("/api/escena",{id:uid+"/"+eid})}
-    H.innerHTML=`<h2>${t}</h2><p style="margin-top:10px">${p}</p>${extra}<div class="acc">${sg?`<button class="btn" id="sg">${h(sg.t)}</button>`:""}<button class="btn sec" id="vv">Volver al edificio</button></div>`;
+    ESTUDIO.senalAhora();abierto=null;H.innerHTML=`<h2>${t}</h2><p style="margin-top:10px">${p}</p>${extra}<div class="acc">${sg?`<button class="btn" id="sg">${h(sg.t)}</button>`:""}<button class="btn sec" id="vv">Volver al edificio</button></div>`;
     if(sg)$("#sg").onclick=()=>location.hash=`#escena/${uid}/${sg.id}`;$("#vv").onclick=()=>location.hash="#camino";scrollTo(0,0)};
   if(e.tipo==="historia")lector(H,D.historias.find(x=>x.id===e.historia),()=>fin("Se encendió una luz","La historia sigue más adelante. Ahora vamos a mirar de cerca tres frases que acabas de oír."));
   if(e.tipo==="patron")patron(H,e,()=>fin("Con eso basta","No hace falta memorizar la tabla. Lo vas a ir oyendo en las historias y en Descubrir."));
   if(e.tipo==="practica"){habDe.repite=true;const nv=e.items.filter(x=>!S.practicados.includes(x.id));serie(H,nv.length?nv:e.items,habDe,(b,f)=>fin("Practicado",f.length?"Esto es lo que más te costó. Volverá a salir más adelante, en otras frases.":"Te salió a la primera.",repasa(f)))}
   if(e.tipo==="reto"){habDe.repite=false;
-    const pool=["escucha","lectura","gramatica"].flatMap((k,j)=>{const c=azar(e.items.filter(x=>x.hab===k)).sort((a,b)=>S.practicados.includes(a.id)-S.practicados.includes(b.id));return c.slice(0,[3,2,3][j])});
+    const pool=["escucha","lectura","gramatica"].flatMap((k,j)=>{const c=azar(e.items.filter(x=>x.hab===k)).sort((a,b)=>S.practicados.includes(a.id)-S.practicados.includes(b.id));return c.slice(0,3)});
     H.innerHTML=`<h2>${h(e.t)}</h2><p style="margin:10px 0 0">Unas pocas situaciones que no están en la lección: un audio, una nota en la puerta, una frase. Sirve para ver qué ya te sale solo. Puedes repetirlo cuando quieras y cambian las frases.</p><div class="acc"><button class="btn" id="ya">Empezar</button></div>`;
-    $("#ya").onclick=()=>serie(H,azar(pool),habDe,(b,f)=>{const n=pool.length;if(b>=n*.75&&!hecha(uid,"logrado")){S.escenas.push(uid+"/logrado");manda("/api/escena",{id:uid+"/logrado"})}fin(b>=n*.75?"Esto ya es tuyo":b>=n/2?"Va tomando forma":"Todavía está fresco",b>=n*.75?"Resolviste situaciones que no habías visto. Ya puedes decir dónde estás, a dónde vas y de dónde vienes.":"Es normal con frases nuevas. Estas son las que conviene mirar otra vez:",repasa(f))})}
+    $("#ya").onclick=()=>serie(H,azar(pool),habDe,(b,f)=>{const n=pool.length;if(b>=n*.75&&!hecha(uid,"logrado")){S.escenas.push(uid+"/logrado");manda("/api/escena",{id:uid+"/logrado"})}fin(b>=n*.75?"Esto ya es tuyo":b>=n/2?"Va tomando forma":"Todavía está fresco",b>=n*.75?"Resolviste situaciones que no habías visto. Ya puedes: "+u.puedes[0].toLowerCase()+".":"Es normal con frases nuevas. Estas son las que conviene mirar otra vez:",repasa(f))})}
   if(e.tipo==="dialogo")charla(H,D.dialogos.find(x=>x.id===e.dialogo),()=>fin("Colgaste","Acabas de tener una conversación por teléfono en ruso."));
   if(e.tipo==="usalo")usalo(H,e,()=>fin("Lo contaste tú","Hablar y escribir con tus palabras es lo que más fija lo aprendido."))}
 const repasa=f=>f.length?`<div style="margin-top:14px">${f.slice(0,5).map(x=>`<div class="punto"><div><b>${x.ru?ru(x.ru):ver(x.q)}</b><div class="es">${ver(x.exp||x.es)}</div></div></div>`).join("")}</div>`:"";
@@ -319,11 +324,12 @@ async function grabar(b,sal){
     rec.start();b.textContent="Parar"}catch(e){aviso("No pude usar el micrófono. Revisa el permiso en el navegador.")}}
 const pedir=(m,t)=>`Estoy aprendiendo ruso (entre A1 y A2) y hablo español. Corrige este texto mío. Primero dime si se entiende, luego dame la versión corregida y explícame como máximo tres errores, los más importantes, en palabras sencillas. La tarea era: ${m}\n\nMi texto:\n${t}`;
 async function copiar(t){try{await navigator.clipboard.writeText(t);aviso("Copiado. Pégalo en un chat con Claude.")}catch(e){aviso("No pude copiar. Selecciona el texto y cópialo a mano.")}}
-const redactar=w=>`<h3>${h(w.t)}</h3><p style="margin:6px 0 12px">${h(w.pide)}</p><textarea lang="ru" data-es="${w.id}" spellcheck="false" aria-label="${h(w.t)}">${h(S.escritos[w.id]||"")}</textarea><div class="acc" style="margin-top:12px"><button class="btn" data-copia="${w.id}">Copiar para que Claude lo corrija</button>${btnTecl}</div><details><summary>Ver un ejemplo</summary><div class="lin">${son(w.modelo,"m")}<div>${ru(w.modelo)}<div class="es">${h(w.mes)}</div></div></div></details>`;
+const redactar=w=>`<h3>${h(w.t)}</h3><p style="margin:6px 0 12px">${h(w.pide)}</p><textarea lang="ru" data-es="${w.id}" spellcheck="false" aria-label="${h(w.t)}">${h(S.escritos[w.id]||"")}</textarea><div class="acc" style="margin-top:12px"><button class="btn ${VOZIA.lista()?"sec":""}" data-copia="${w.id}">Copiar para que Claude lo corrija</button>${VOZIA.lista()?`<button class="btn" data-corrige="${w.id}">Corregir aquí</button>`:""}${btnTecl}</div><div class="cor_"></div><details><summary>Ver un ejemplo</summary><div class="lin">${son(w.modelo,"m")}<div>${ru(w.modelo)}<div class="es">${h(w.mes)}</div></div></div></details>`;
 const hablaUno=x=>`<div style="padding:16px 0;border-bottom:1px solid var(--linea)"><div class="lin">${son(x.ru,x.v)}<div>${ru(x.ru)}<div class="es">${h(x.es)}</div></div></div><div class="fila"><button class="btn sec" data-graba>Grabar mi respuesta</button><span class="gr"></span></div><details><summary>Oír una respuesta posible</summary><div class="lin">${son(x.modelo,"m")}<div>${ru(x.modelo)}<div class="es">${h(x.mes)}</div></div></div></details></div>`;
 function enlaza(el,ws){
   el.querySelectorAll("[data-graba]").forEach(b=>b.onclick=()=>grabar(b,$(".gr",b.parentNode)));
   el.querySelectorAll("textarea[data-es]").forEach(t=>{let k;t.onfocus=()=>usaCampo(t);t.oninput=()=>{S.escritos[t.dataset.es]=t.value;clearTimeout(k);k=setTimeout(()=>manda("/api/escrito",{id:t.dataset.es,texto:t.value}),600)}});
+  el.querySelectorAll("[data-corrige]").forEach(b=>b.onclick=async()=>{const w=ws.find(x=>x.id===b.dataset.corrige),t=(S.escritos[w.id]||"").trim(),z=b.closest(".acc").nextElementSibling;if(!t)return aviso("Escribe algo primero, aunque sea una frase.");b.disabled=true;b.textContent="Leyendo…";try{z.innerHTML=VOZIA.vistaC(await VOZIA.corrige(t,w.pide))}catch(e){aviso(e.message)}b.disabled=false;b.textContent="Corregir aquí"});
   el.querySelectorAll("[data-copia]").forEach(b=>b.onclick=()=>{const w=ws.find(x=>x.id===b.dataset.copia),t=(S.escritos[w.id]||"").trim();t?copiar(pedir(w.pide,t)):aviso("Escribe algo primero, aunque sea una frase.")})}
 function usalo(H,e,al){H.innerHTML=`<h2>${h(e.t)}</h2><p style="margin:8px 0">Contesta en voz alta con tu propia vida. La grabación es solo para que te oigas: no se guarda ni se envía.</p>${e.habla.map(hablaUno).join("")}<div style="margin-top:28px">${redactar(e.escribe)}</div><div class="acc"><button class="btn">Terminar</button></div>`;enlaza(H,[e.escribe]);[...H.querySelectorAll(".acc")].at(-1).firstChild.onclick=()=>{usaCampo(null);soltarMicro();al()}}
 
@@ -342,7 +348,7 @@ function hablar(id){
   M.innerHTML=`<div class="cab"><div><h1>Hablar y escribir</h1><p>Sin nota. Llama a alguien, elige qué contestar, grábate o escribe.</p></div></div>${VOZIA.tarjetas()}<section class="bloq"><h2 style="margin-bottom:14px">Conversaciones para elegir</h2><div class="lista">${D.dialogos.map(x=>libro("#hablar/"+x.id,x,x.es)).join("")}</div></section><section class="bloq"><h2>Contesta en voz alta</h2><div class="hoja" style="max-width:none">${hs.map(hablaUno).join("")}</div></section><section class="bloq"><h2>Escribe</h2><div class="cols">${ws.map(w=>`<div class="hoja" style="margin:0">${redactar(w)}</div>`).join("")}</div></section>`;M.onclick=irA;enlaza(M,ws)}
 
 /* ================= MI RUSO ================= */
-const NOM={escucha:"Entender lo que oyes",lectura:"Entender lo que lees",gramatica:"Armar frases",lugar:"Dónde, a dónde, de dónde",gustar:"Decir qué te gusta",concordancia:"Que las palabras concuerden",tiempo:"Pasado, presente y futuro"};
+const NOM={escucha:"Entender lo que oyes",lectura:"Entender lo que lees",gramatica:"Armar frases",lugar:"Dónde, a dónde, de dónde",gustar:"Decir qué te gusta",concordancia:"Que las palabras concuerden",tiempo:"Pasado, presente y futuro",genitivo:"Lo que falta y lo que se cuenta"};
 const juicio=(v,m)=>v.n<m?"Aún no tengo suficientes respuestas tuyas para opinar.":v.pct>=75?"Te sale con frases que no habías visto.":v.pct>=55?"Va por buen camino, con algunos tropiezos.":"Conviene practicarlo un poco más.";
 async function mio(){
   const ps=S.guardados.filter(g=>g.tipo==="palabra"),ts=S.guardados.filter(g=>g.tipo==="tarjeta"),vs=S.guardados.filter(g=>g.tipo==="video");
@@ -350,10 +356,10 @@ async function mio(){
   M.innerHTML=`<div class="cab"><div><h1>Mi ruso</h1></div><button class="btn" id="cv">¿Cómo voy?</button></div>${avisoA2()}<div id="cvr"></div>
   <section><h2 style="margin-bottom:12px">Ya puedes</h2>${pu.length?pu.map(p=>`<div class="punto"><span>${h(p)}</span></div>`).join(""):`<p>Cuando pruebes una unidad con frases nuevas, aquí aparecerá lo que ya sabes hacer. <a href="#camino">Ir a Camino</a></p>`}</section>
   <section class="bloq"><h2>Ruso que has escuchado</h2>${esc_>=60?`<p><b style="font:800 44px/1.1 Sofia">${dur(esc_)}</b></p><p class="es">${dur(min(x=>!x.corto))||"Nada todavía"} en videos largos y ${dur(min(x=>x.corto))||"nada todavía"} en cortos. Cuento solo lo que de verdad se reprodujo. ${vz.filter(x=>x.visto).length?`Videos largos terminados: ${vz.filter(x=>x.visto).length}.`:""}</p>`:"<p>Cuando veas videos en la app, aquí se irá sumando el tiempo.</p>"}</section>
-  <section class="bloq"><h2>Mis palabras</h2>${ps.length?ps.map(g=>`<div class="pal">${son(g.datos.ru)}<div><b lang="ru">${ver(g.datos.ru)}</b> <span class="es">${h(g.datos.es)}</span></div><button class="btn sec" data-q="palabra" data-id="${h(g.id)}">Quitar</button></div>`).join(""):"<p>Toca cualquier palabra rusa y guárdala. No es una lista de tareas: es para cuando quieras volver a verla.</p>"}</section>
+  <section class="bloq"><h2>Palabras que ya recuerdas</h2>${ESTUDIO.sabidas()?`<p><b style="font:800 44px/1.1 Sofia">${ESTUDIO.sabidas()}</b></p><p class="es">Las acertaste varias veces, con días de por medio.</p>`:"<p>Cuando aciertes una palabra varias veces, con días de por medio, contará aquí.</p>"}<div class="acc" style="margin-top:12px"><button class="btn sec" data-ir="#palabras">Repasar palabras</button></div></section><section class="bloq"><h2>Palabras que guardaste</h2>${ps.length?ps.map(g=>`<div class="pal">${son(g.datos.ru)}<div><b lang="ru">${ver(g.datos.ru)}</b> <span class="es">${h(g.datos.es)}</span></div><button class="btn sec" data-q="palabra" data-id="${h(g.id)}">Quitar</button></div>`).join(""):"<p>Toca cualquier palabra rusa y guárdala. No es una lista de tareas: es para cuando quieras volver a verla.</p>"}</section>
   ${ts.length?`<section class="bloq"><h2>Tarjetas guardadas</h2>${ts.map(g=>`<div class="pal">${son(g.datos.ru)}<div>${ru(g.datos.ru)} <span class="es">${h(g.datos.es)}</span></div><button class="btn sec" data-q="tarjeta" data-id="${g.id}">Quitar</button></div>`).join("")}</section>`:""}
   ${vs.length?`<section class="bloq"><h2>Videos guardados</h2>${vs.map(g=>`<div class="pal"><span></span><a ${buscaV(g.id)&&!buscaV(g.id).corto?`href="#videos/${h(g.id)}"`:`href="https://www.youtube.com/watch?v=${h(g.id)}" target="_blank" rel="noopener"`}>${h(g.datos.t)}</a><button class="btn sec" data-q="video" data-id="${h(g.id)}">Quitar</button></div>`).join("")}</section>`:""}
-  <section class="bloq"><h2>Test Pushkin</h2>${A?A.pushkin.map(p=>`<div class="punto"><span>${h(p.puntaje)} puntos${p.nivel?", nivel "+h(p.nivel):""}${p.day?", "+h(p.day):""}${p.nota?". "+h(p.nota):""}</span></div>`).join(""):""}<p style="margin:8px 0">Sin fecha. Cuando estén las unidades de A2 y vea que te salen con frases nuevas, te avisaré aquí y en Descubrir para que vayas a comprobarlo.</p><details><summary>Anotar un resultado</summary><div class="fila"><input class="cor" id="pp" placeholder="Puntaje" aria-label="Puntaje"><select id="pn" aria-label="Nivel"><option value="">Nivel</option><option>A1</option><option>A2</option><option>B1</option><option>B2</option></select><button class="btn" id="pg">Guardar resultado</button></div></details></section>
+  <section class="bloq"><h2>Test Pushkin</h2>${A?A.pushkin.map(p=>`<div class="punto"><span>${h(p.puntaje)} puntos${p.nivel?", nivel "+h(p.nivel):""}${p.day?", "+h(p.day):""}${p.nota?". "+h(p.nota):""}</span></div>`).join(""):""}<p style="margin:8px 0">Sin fecha. Cuando vea que te salen frases nuevas de los cinco primeros pisos, en días distintos, te propondré un simulacro. Si te va bien, te diré que vayas a hacer el Pushkin. Toca «¿Cómo voy?» para ver en qué punto estás.</p>${S.simulacros.length?S.simulacros.slice(0,3).map(x=>`<div class="punto"><span>Simulacro del ${new Date(x.t).toLocaleDateString("es",{day:"numeric",month:"long"})}: ${x.total} %</span></div>`).join(""):""}${S.senal==="simulacro"||S.simulacros.length?`<div class="acc" style="margin:8px 0 14px"><button class="btn sec" data-ir="#simulacro">${S.simulacros.length?"Repetir el simulacro":"Hacer el simulacro"}</button></div>`:""}<details><summary>Anotar un resultado</summary><div class="fila"><input class="cor" id="pp" placeholder="Puntaje" aria-label="Puntaje"><select id="pn" aria-label="Nivel"><option value="">Nivel</option><option>A1</option><option>A2</option><option>B1</option><option>B2</option></select><button class="btn" id="pg">Guardar resultado</button></div></details></section>
   <section class="bloq"><h2>A tu gusto</h2><div class="fila"><label><input type="checkbox" id="ac" ${acentos()?"checked":""}> Mostrar los acentos</label><label><input type="checkbox" id="sl" ${solo()?"checked":""}> En Descubrir, que suene solo al deslizar</label><label>Velocidad <select id="ve"><option value="0.8">Pausada</option><option value="1">Normal</option><option value="1.15">Rápida</option></select></label><label>Colores <select id="te"><option value="">Como el sistema</option><option value="claro">Claro</option><option value="oscuro">Oscuro</option></select></label></div></section>
   ${window.LOCAL?LOCAL.panel():`<section class="bloq"><details><summary><span style="font:800 32px/1 Sofia">Archivo</span></summary>${A?archivo(A):"<p>No pude leer el archivo.</p>"}</details></section>`}`;
   if(window.LOCAL)LOCAL.enlazar(mio);
@@ -362,8 +368,8 @@ async function mio(){
   $("#te").onchange=e=>{const v=e.target.value;if(v)document.documentElement.dataset.tema=v;else delete document.documentElement.dataset.tema;try{v?localStorage.setItem("tema",v):localStorage.removeItem("tema")}catch(x){}};
   $("#pg").onclick=async()=>{const p=$("#pp").value.trim();if(!p)return aviso("Escribe el puntaje.");try{await api("/api/pushkin",{puntaje:p,nivel:$("#pn").value});mio()}catch(e){aviso(e.message)}};
   $("#cv").onclick=async()=>{const s=await api("/api/senal").catch(()=>null);if(!s)return;const f=(o,m)=>Object.entries(o).map(([k,v])=>`<tr><th>${NOM[k]}</th><td>${juicio(v,m)}</td></tr>`).join("");
-    $("#cvr").innerHTML=`<div class="hoja" style="max-width:none;margin-bottom:30px"><div class="tabla" style="margin:0"><table>${f(s.habilidades,8)}${f(s.patrones,5)}</table></div><p class="es" style="margin-top:14px">Cuento solo la primera vez que ves cada frase. Hablar y escribir no los puedo calificar bien, así que no aparecen.</p></div>`};
-  M.onclick=async e=>{const q=e.target.closest("[data-q]");if(q){poner(q.dataset.q,q.dataset.id,false);q.closest(".pal").remove();return}
+    $("#cvr").innerHTML=`<div class="hoja" style="max-width:none;margin-bottom:30px"><div class="tabla" style="margin:0"><table>${f(s.habilidades,8)}${f(s.patrones,5)}</table></div>${s.falta&&s.falta.length?`<h3 style="margin:22px 0 6px">Para decirte «ve al Pushkin», me falta ver</h3>${s.falta.map(x=>`<div class="punto"><span>${h(x)}</span></div>`).join("")}`:""}<p class="es" style="margin-top:14px">Cuento solo la primera vez que ves cada frase. Hablar y escribir no los puedo calificar bien, así que no aparecen.</p></div>`};
+  M.onclick=async e=>{if(e.target.closest("[data-ir]"))return irA(e);const q=e.target.closest("[data-q]");if(q){poner(q.dataset.q,q.dataset.id,false);q.closest(".pal").remove();return}
     const a=e.target.closest("[data-a]");if(!a)return;try{
       if(a.dataset.a==="ini")await api("/api/timer/start",{area:$("#ca").value,note:$("#cn").value});
       if(a.dataset.a==="fin")await api("/api/timer/stop",{area:a.dataset.k});
@@ -379,12 +385,12 @@ function archivo(A){return `<p style="margin:10px 0 18px">Tus hojas en PDF y tu 
 /* ================= RUTAS ================= */
 function ir(){
   limpiar.forEach(f=>f());limpiar=[];parar();soltarMicro();usaCampo(null);$("#globo").hidden=$("#aviso").hidden=true;M.onclick=null;
-  const [r,a,b]=(location.hash.slice(1)||"descubrir").split("/");const sec=r==="escena"?"camino":r==="llamar"?"hablar":r;
+  const [r,a,b]=(location.hash.slice(1)||"descubrir").split("/");const sec={escena:"camino",palabras:"camino",pronunciar:"camino",tema:"camino",llamar:"hablar",simulacro:"mio"}[r]||r;
   document.querySelectorAll("#nav a").forEach(x=>x.hash==="#"+sec?x.setAttribute("aria-current","page"):x.removeAttribute("aria-current"));
-  scrollTo(0,0);({descubrir,camino,videos:videosL,historias,hablar,mio,escena,llamar:k=>VOZIA.pantalla(k)}[r]||descubrir)(a,b);M.focus({preventScroll:true})}
+  scrollTo(0,0);({descubrir,camino,videos:videosL,historias,hablar,mio,escena,llamar:k=>VOZIA.pantalla(k),palabras:ESTUDIO.palabras,pronunciar:ESTUDIO.pronuncia,tema:ESTUDIO.tema,simulacro:ESTUDIO.simulacro}[r]||descubrir)(a,b);M.focus({preventScroll:true})}
 (async()=>{try{
-  const n=["unidades","historias","tarjetas","dialogos","glosario"];
-  const r=await Promise.all([...n.map(x=>api(`/contenido/${x}.json`)),api("/api/videos"),api("/api/estado")]);n.forEach((x,i)=>D[x]=r[i]);D.videos=r[5];S=r[6];S.videos||={};S.llamadas||=[];
+  const n=["unidades","historias","tarjetas","dialogos","glosario","palabras","banco","pronunciacion"];
+  const r=await Promise.all([...n.map(x=>api(`/contenido/${x}.json`)),api("/api/videos"),api("/api/estado")]);n.forEach((x,i)=>D[x]=r[i]);D.videos=r[n.length];S=r[n.length+1];S.repaso||={};S.simulacros||=[];S.videos||={};S.llamadas||=[];
   addEventListener("hashchange",ir);ir();
   if(window.LOCAL)LOCAL.iniciar(()=>{S=LOCAL.estado();if(/^#?(camino|mio)?$/.test(location.hash.slice(1))&&!campo&&location.hash)ir()});
   setTimeout(()=>api("/api/videos").then(v=>D.videos=v).catch(()=>{}),25000);

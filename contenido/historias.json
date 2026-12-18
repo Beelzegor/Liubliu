@@ -5,7 +5,7 @@
   "es": "El apartamento 47, capítulo 1",
   "escena": "puerta",
   "nivel": "A1 a A2",
-  "nota": "Misterio en un edificio viejo. Continúa en la próxima unidad.",
+  "nota": "Misterio en un edificio viejo. Continúa en cada unidad.",
   "lineas": [
    {
     "v": "n",
@@ -132,6 +132,463 @@
      "Que nunca salió de casa"
     ],
     "exp": "Ве́ра уе́хала из Москвы́ в про́шлом году́.",
+    "pat": "historia",
+    "hab": "lectura"
+   }
+  ]
+ },
+ {
+  "id": "cap2",
+  "ru": "Подва́л",
+  "es": "El sótano, capítulo 2",
+  "escena": "noche",
+  "nivel": "A2",
+  "nota": "Mark baja al sótano. No está solo.",
+  "lineas": [
+   {
+    "v": "n",
+    "ru": "Ве́чером Марк спуска́ется в подва́л. Там темно́ и хо́лодно.",
+    "es": "Por la noche Mark baja al sótano. Está oscuro y hace frío."
+   },
+   {
+    "v": "m",
+    "ru": "Мне не нра́вится э́то ме́сто.",
+    "es": "No me gusta este lugar."
+   },
+   {
+    "v": "n",
+    "ru": "В углу́ гори́т ма́ленькая ла́мпа. Там сиди́т де́вушка.",
+    "es": "En un rincón hay una lámpara pequeña encendida. Allí está sentada una chica."
+   },
+   {
+    "v": "f",
+    "ru": "До́брый ве́чер, Марк. Не бо́йся. Я Ве́ра.",
+    "es": "Buenas noches, Mark. No tengas miedo. Soy Vera."
+   },
+   {
+    "v": "m",
+    "ru": "Почему́ вы здесь? Вам не хо́лодно?",
+    "es": "¿Por qué está aquí? ¿No tiene frío?"
+   },
+   {
+    "v": "f",
+    "ru": "Нет. Мне нра́вятся ста́рые подва́лы. Здесь ти́хо.",
+    "es": "No. Me gustan los sótanos viejos. Aquí hay silencio."
+   },
+   {
+    "v": "f",
+    "ru": "Тебе́ нра́вится чай с лимо́ном? У меня́ есть те́рмос.",
+    "es": "¿Te gusta el té con limón? Tengo un termo."
+   },
+   {
+    "v": "m",
+    "ru": "Да, спаси́бо. Мне о́чень нра́вится.",
+    "es": "Sí, gracias. Me gusta mucho."
+   },
+   {
+    "v": "n",
+    "ru": "Они́ пьют чай. Ма́рку нра́вится её го́лос, но ему́ немно́го стра́шно.",
+    "es": "Toman té. A Mark le gusta su voz, pero tiene un poco de miedo."
+   },
+   {
+    "v": "m",
+    "ru": "Ве́ра, мне на́до спроси́ть. Вы написа́ли запи́ску?",
+    "es": "Vera, tengo que preguntar. ¿Usted escribió la nota?"
+   },
+   {
+    "v": "f",
+    "ru": "Нет. Запи́ску написа́ла не я.",
+    "es": "No. La nota no la escribí yo."
+   },
+   {
+    "v": "m",
+    "ru": "А кто?",
+    "es": "¿Y quién?"
+   },
+   {
+    "v": "f",
+    "ru": "Тот, кому́ не нра́вится, что я верну́лась.",
+    "es": "Alguien a quien no le gusta que yo haya vuelto."
+   },
+   {
+    "v": "n",
+    "ru": "Вдруг ла́мпа га́снет. В темноте́ кто́-то ка́шляет.",
+    "es": "De pronto la lámpara se apaga. En la oscuridad alguien tose."
+   },
+   {
+    "v": "f",
+    "ru": "Нам на́до идти́. Бы́стро!",
+    "es": "Tenemos que irnos. ¡Rápido!"
+   }
+  ],
+  "preguntas": [
+   {
+    "tipo": "opcion",
+    "q": "¿Qué le ofrece Vera a Mark?",
+    "ops": [
+     "Té con limón",
+     "Una llave",
+     "Una lámpara"
+    ],
+    "exp": "чай с лимо́ном.",
+    "pat": "historia",
+    "hab": "lectura"
+   },
+   {
+    "tipo": "opcion",
+    "q": "¿Quién escribió la nota, según Vera?",
+    "ops": [
+     "Alguien que no quería que ella volviera",
+     "Ella misma",
+     "El vecino del quinto"
+    ],
+    "exp": "Тот, кому́ не нра́вится, что я верну́лась.",
+    "pat": "historia",
+    "hab": "lectura"
+   },
+   {
+    "tipo": "opcion",
+    "q": "¿Qué pasa al final?",
+    "ops": [
+     "Se apaga la luz y alguien tose",
+     "Llega la policía",
+     "Encuentran el apartamento 47"
+    ],
+    "exp": "ла́мпа га́снет, кто́-то ка́шляет.",
+    "pat": "historia",
+    "hab": "lectura"
+   }
+  ]
+ },
+ {
+  "id": "cap3",
+  "ru": "Ма́ленькая дверь",
+  "es": "La puerta pequeña, capítulo 3",
+  "escena": "ventana",
+  "nivel": "A2",
+  "nota": "Vera cuenta lo que pasó.",
+  "lineas": [
+   {
+    "v": "n",
+    "ru": "Марк и Ве́ра бы́стро подняли́сь на четвёртый эта́ж.",
+    "es": "Mark y Vera subieron rápido al cuarto piso."
+   },
+   {
+    "v": "m",
+    "ru": "Что случи́лось в про́шлом году́?",
+    "es": "¿Qué pasó el año pasado?"
+   },
+   {
+    "v": "f",
+    "ru": "Ра́ньше я жила́ здесь с де́душкой. Он был инжене́ром.",
+    "es": "Antes yo vivía aquí con mi abuelo. Era ingeniero."
+   },
+   {
+    "v": "f",
+    "ru": "Ка́ждый ве́чер он что́-то стро́ил.",
+    "es": "Cada noche construía algo."
+   },
+   {
+    "v": "f",
+    "ru": "Одна́жды он показа́л мне ма́ленькую дверь.",
+    "es": "Un día me mostró una puerta pequeña."
+   },
+   {
+    "v": "f",
+    "ru": "За две́рью была́ ко́мната. На две́ри он написа́л: «со́рок семь».",
+    "es": "Detrás de la puerta había una habitación. En la puerta él escribió: «47»."
+   },
+   {
+    "v": "m",
+    "ru": "Зна́чит, э́та кварти́ра есть!",
+    "es": "¡Entonces ese apartamento existe!"
+   },
+   {
+    "v": "f",
+    "ru": "Да. Пото́м де́душка у́мер, и я уе́хала в Каза́нь.",
+    "es": "Sí. Después mi abuelo murió y me fui a Kazán."
+   },
+   {
+    "v": "m",
+    "ru": "А почему́ ты верну́лась?",
+    "es": "¿Y por qué volviste?"
+   },
+   {
+    "v": "f",
+    "ru": "На про́шлой неде́ле я получи́ла письмо́. В письме́ был ключ.",
+    "es": "La semana pasada recibí una carta. En la carta había una llave."
+   },
+   {
+    "v": "m",
+    "ru": "Кто его́ посла́л?",
+    "es": "¿Quién la mandó?"
+   },
+   {
+    "v": "f",
+    "ru": "Не зна́ю. За́втра мы откро́ем дверь и всё узна́ем.",
+    "es": "No sé. Mañana abriremos la puerta y lo sabremos todo."
+   },
+   {
+    "v": "n",
+    "ru": "Но́чью Марк сно́ва услы́шал шаги́. Но тепе́рь он не боя́лся.",
+    "es": "Por la noche Mark volvió a oír pasos. Pero ahora no tenía miedo."
+   }
+  ],
+  "preguntas": [
+   {
+    "tipo": "opcion",
+    "q": "¿Con quién vivía Vera?",
+    "ops": [
+     "Con su abuelo",
+     "Con su hermana",
+     "Con la abuela Nina"
+    ],
+    "exp": "я жила́ здесь с де́душкой.",
+    "pat": "historia",
+    "hab": "lectura"
+   },
+   {
+    "tipo": "opcion",
+    "q": "¿Por qué volvió?",
+    "ops": [
+     "Recibió una carta con una llave",
+     "Perdió su trabajo en Kazán",
+     "La llamó Mark"
+    ],
+    "exp": "я получи́ла письмо́. В письме́ был ключ.",
+    "pat": "historia",
+    "hab": "lectura"
+   },
+   {
+    "tipo": "opcion",
+    "q": "¿Qué harán mañana?",
+    "ops": [
+     "Abrir la puerta",
+     "Viajar a Kazán",
+     "Escribir una carta"
+    ],
+    "exp": "За́втра мы откро́ем дверь.",
+    "pat": "historia",
+    "hab": "lectura"
+   }
+  ]
+ },
+ {
+  "id": "cap4",
+  "ru": "Чей э́то ключ?",
+  "es": "¿De quién es esta llave?, capítulo 4",
+  "escena": "puerta",
+  "nivel": "A2",
+  "nota": "Por fin entran en el 47.",
+  "lineas": [
+   {
+    "v": "n",
+    "ru": "У́тром Марк и Ве́ра стоя́т на ле́стнице. На стене́ ста́рая зелёная кра́ска.",
+    "es": "Por la mañana Mark y Vera están en la escalera. En la pared hay pintura verde vieja."
+   },
+   {
+    "v": "f",
+    "ru": "Ви́дишь? Вот ма́ленькая бе́лая ли́ния. Э́то на́ша дверь.",
+    "es": "¿Ves? Aquí hay una pequeña línea blanca. Es nuestra puerta."
+   },
+   {
+    "v": "n",
+    "ru": "Ве́ра открыва́ет дверь. Ко́мната ма́ленькая, но о́чень краси́вая.",
+    "es": "Vera abre la puerta. La habitación es pequeña, pero muy bonita."
+   },
+   {
+    "v": "m",
+    "ru": "Чьи э́то ве́щи?",
+    "es": "¿De quién son estas cosas?"
+   },
+   {
+    "v": "f",
+    "ru": "Моего́ де́душки. Вот его́ большо́й стол. А э́то его́ ста́рое ра́дио.",
+    "es": "De mi abuelo. Aquí está su mesa grande. Y esta es su radio vieja."
+   },
+   {
+    "v": "m",
+    "ru": "А чья э́то фотогра́фия?",
+    "es": "¿Y de quién es esta foto?"
+   },
+   {
+    "v": "n",
+    "ru": "На фотогра́фии высо́кий мужчи́на и молода́я же́нщина.",
+    "es": "En la foto hay un hombre alto y una mujer joven."
+   },
+   {
+    "v": "f",
+    "ru": "Мужчи́на — мой де́душка. А же́нщину я не зна́ю.",
+    "es": "El hombre es mi abuelo. Pero a la mujer no la conozco."
+   },
+   {
+    "v": "m",
+    "ru": "Посмотри́ на её глаза́. Э́то ба́бушка Ни́на!",
+    "es": "Mira sus ojos. ¡Es la abuela Nina!"
+   },
+   {
+    "v": "n",
+    "ru": "Под ра́дио лежи́т си́няя тетра́дь. На ней Ве́рино и́мя.",
+    "es": "Debajo de la radio hay un cuaderno azul. En él está el nombre de Vera."
+   },
+   {
+    "v": "n",
+    "ru": "Вдруг за две́рью кто́-то говори́т ти́хим го́лосом:",
+    "es": "De pronto, detrás de la puerta, alguien dice en voz baja:"
+   },
+   {
+    "v": "f",
+    "ru": "Э́то мой ключ. И моя́ исто́рия.",
+    "es": "Es mi llave. Y es mi historia."
+   }
+  ],
+  "preguntas": [
+   {
+    "tipo": "opcion",
+    "q": "¿Cómo es la habitación?",
+    "ops": [
+     "Pequeña y bonita",
+     "Grande y vacía",
+     "Oscura y fea"
+    ],
+    "exp": "Ко́мната ма́ленькая, но о́чень краси́вая.",
+    "pat": "historia",
+    "hab": "lectura"
+   },
+   {
+    "tipo": "opcion",
+    "q": "¿Quién es la mujer de la foto?",
+    "ops": [
+     "La abuela Nina",
+     "Vera",
+     "La hermana del abuelo"
+    ],
+    "exp": "Э́то ба́бушка Ни́на!",
+    "pat": "historia",
+    "hab": "lectura"
+   },
+   {
+    "tipo": "opcion",
+    "q": "¿Qué hay debajo de la radio?",
+    "ops": [
+     "Un cuaderno azul",
+     "Una llave",
+     "Una carta"
+    ],
+    "exp": "Под ра́дио лежи́т си́няя тетра́дь.",
+    "pat": "historia",
+    "hab": "lectura"
+   }
+  ]
+ },
+ {
+  "id": "cap5",
+  "ru": "Шесть ча́шек",
+  "es": "Seis tazas, capítulo 5",
+  "escena": "te",
+  "nivel": "A2",
+  "nota": "El secreto de la abuela Nina.",
+  "lineas": [
+   {
+    "v": "n",
+    "ru": "За две́рью стои́т ба́бушка Ни́на. У неё нет фонаря́, но есть свеча́.",
+    "es": "Detrás de la puerta está la abuela Nina. No tiene linterna, pero tiene una vela."
+   },
+   {
+    "v": "f",
+    "ru": "Прости́те меня́. Запи́ску написа́ла я.",
+    "es": "Perdónenme. La nota la escribí yo."
+   },
+   {
+    "v": "m",
+    "ru": "Но почему́?",
+    "es": "Pero ¿por qué?"
+   },
+   {
+    "v": "f",
+    "ru": "Я боя́лась пра́вды. Мно́го лет наза́д у меня́ был муж. Он постро́ил э́тот дом.",
+    "es": "Tenía miedo de la verdad. Hace muchos años tuve un marido. Él construyó este edificio."
+   },
+   {
+    "v": "f",
+    "ru": "Ве́ра, твой де́душка — мой муж.",
+    "es": "Vera, tu abuelo es mi marido."
+   },
+   {
+    "v": "n",
+    "ru": "Не́сколько мину́т все молча́т.",
+    "es": "Durante unos minutos todos callan."
+   },
+   {
+    "v": "f",
+    "ru": "У меня́ нет други́х вну́ков. То́лько ты.",
+    "es": "No tengo otros nietos. Solo tú."
+   },
+   {
+    "v": "m",
+    "ru": "Ба́бушка Ни́на, а чьи э́то бы́ли шаги́?",
+    "es": "Abuela Nina, ¿y de quién eran los pasos?"
+   },
+   {
+    "v": "f",
+    "ru": "Мои́. Я приходи́ла сюда́ ка́ждую ночь и слу́шала его́ ра́дио.",
+    "es": "Míos. Venía aquí cada noche y escuchaba su radio."
+   },
+   {
+    "v": "n",
+    "ru": "Пото́м они́ пьют чай. На столе́ шесть ча́шек, пять пирожко́в и нет ни одно́й запи́ски.",
+    "es": "Después toman té. En la mesa hay seis tazas, cinco empanaditas y ninguna nota."
+   },
+   {
+    "v": "m",
+    "ru": "Шесть ча́шек? Но нас то́лько тро́е!",
+    "es": "¿Seis tazas? ¡Pero si somos solo tres!"
+   },
+   {
+    "v": "n",
+    "ru": "Вдруг ста́рое ра́дио говори́т незнако́мым го́лосом:",
+    "es": "De pronto la radio vieja dice con una voz desconocida:"
+   },
+   {
+    "v": "m",
+    "ru": "Алло́, Марк? Ты меня́ слы́шишь?",
+    "es": "¿Aló, Mark? ¿Me oyes?"
+   }
+  ],
+  "preguntas": [
+   {
+    "tipo": "opcion",
+    "q": "¿Quién escribió la nota?",
+    "ops": [
+     "La abuela Nina",
+     "Vera",
+     "El abuelo"
+    ],
+    "exp": "Запи́ску написа́ла я, dice Nina.",
+    "pat": "historia",
+    "hab": "lectura"
+   },
+   {
+    "tipo": "opcion",
+    "q": "¿Qué relación hay entre Nina y Vera?",
+    "ops": [
+     "Nina es su abuela",
+     "Nina es su tía",
+     "Son solo vecinas"
+    ],
+    "exp": "твой де́душка — мой муж.",
+    "pat": "historia",
+    "hab": "lectura"
+   },
+   {
+    "tipo": "opcion",
+    "q": "¿Qué es lo raro al final?",
+    "ops": [
+     "Hay tazas de más y la radio habla",
+     "Falta una llave",
+     "Nina desaparece"
+    ],
+    "exp": "Шесть ча́шек, а нас то́лько тро́е.",
     "pat": "historia",
     "hab": "lectura"
    }

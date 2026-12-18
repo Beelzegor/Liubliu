@@ -1,9 +1,16 @@
 {
  "senal_a2": {
-  "activa": false,
+  "activa": true,
   "acierto": 75,
   "min_por_habilidad": 25,
   "min_por_patron": 8,
-  "dias_distintos": 3
+  "dias_distintos": 3,
+  "unidades": [
+   "u01",
+   "u02",
+   "u03",
+   "u04",
+   "u05"
+  ]
  }
 }

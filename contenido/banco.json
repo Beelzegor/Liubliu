@@ -1,0 +1,4298 @@
+{
+ "temas": [
+  {
+   "tipo": "opcion",
+   "q": "Мой брат сейча́с … .",
+   "ops": [
+    "в шко́ле",
+    "в шко́лу",
+    "из шко́лы"
+   ],
+   "exp": "Está ahí: ¿где? В шко́ле.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-1"
+  },
+  {
+   "tipo": "opcion",
+   "q": "За́втра я пойду́ … .",
+   "ops": [
+    "в шко́лу",
+    "из шко́лы",
+    "в шко́ле"
+   ],
+   "exp": "Va hacia allí: ¿куда́? В шко́лу.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-2"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Мы верну́лись … по́здно.",
+   "ops": [
+    "из шко́лы",
+    "в шко́лу",
+    "в шко́ле"
+   ],
+   "exp": "Viene de allí: ¿отку́да? Из шко́лы.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-3"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Ма́ма сейча́с в шко́ле.",
+   "v": "f",
+   "q": "¿Qué hace esta persona?",
+   "ops": [
+    "Está en la escuela",
+    "Va a la escuela",
+    "Viene de la escuela"
+   ],
+   "exp": "Está ahí: где.",
+   "pat": "lugar",
+   "hab": "escucha",
+   "id": "b-lugar-4"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Вчера́ ве́чером мы бы́ли … .",
+   "ops": [
+    "в магази́не",
+    "в магази́н",
+    "из магази́на"
+   ],
+   "exp": "Está ahí: ¿где? В магази́не.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-5"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Ка́ждое у́тро она́ хо́дит … .",
+   "ops": [
+    "в магази́н",
+    "из магази́на",
+    "в магази́не"
+   ],
+   "exp": "Va hacia allí: ¿куда́? В магази́н.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-6"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Он то́лько что пришёл … .",
+   "ops": [
+    "из магази́на",
+    "в магази́н",
+    "в магази́не"
+   ],
+   "exp": "Viene de allí: ¿отку́да? Из магази́на.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-7"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Мой друг идёт в магази́н.",
+   "v": "m",
+   "q": "¿Qué hace esta persona?",
+   "ops": [
+    "Va a la tienda",
+    "Está en la tienda",
+    "Viene de la tienda"
+   ],
+   "exp": "Va hacia allí: куда́.",
+   "pat": "lugar",
+   "hab": "escucha",
+   "id": "b-lugar-8"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Я забы́л зонт … .",
+   "ops": [
+    "на рабо́те",
+    "на рабо́ту",
+    "с рабо́ты"
+   ],
+   "exp": "Está ahí: ¿где? На рабо́те.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-9"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Куда́ ты идёшь? – Я иду́ … .",
+   "ops": [
+    "на рабо́ту",
+    "с рабо́ты",
+    "на рабо́те"
+   ],
+   "exp": "Va hacia allí: ¿куда́? На рабо́ту.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-10"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Я звоню́ тебе́, когда́ иду́ домо́й … .",
+   "ops": [
+    "с рабо́ты",
+    "на рабо́ту",
+    "на рабо́те"
+   ],
+   "exp": "Viene de allí: ¿отку́да? С рабо́ты.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-11"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Моя́ сестра́ идёт с рабо́ты.",
+   "v": "f",
+   "q": "¿Qué hace esta persona?",
+   "ops": [
+    "Viene del trabajo",
+    "Está en el trabajo",
+    "Va al trabajo"
+   ],
+   "exp": "Viene de allí: отку́да.",
+   "pat": "lugar",
+   "hab": "escucha",
+   "id": "b-lugar-12"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Мой брат сейча́с … .",
+   "ops": [
+    "в па́рке",
+    "в парк",
+    "из па́рка"
+   ],
+   "exp": "Está ahí: ¿где? В па́рке.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-13"
+  },
+  {
+   "tipo": "opcion",
+   "q": "За́втра я пойду́ … .",
+   "ops": [
+    "в парк",
+    "из па́рка",
+    "в па́рке"
+   ],
+   "exp": "Va hacia allí: ¿куда́? В парк.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-14"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Мы верну́лись … по́здно.",
+   "ops": [
+    "из па́рка",
+    "в парк",
+    "в па́рке"
+   ],
+   "exp": "Viene de allí: ¿отку́да? Из па́рка.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-15"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Ма́ма сейча́с в па́рке.",
+   "v": "m",
+   "q": "¿Qué hace esta persona?",
+   "ops": [
+    "Está en el parque",
+    "Va al parque",
+    "Viene del parque"
+   ],
+   "exp": "Está ahí: где.",
+   "pat": "lugar",
+   "hab": "escucha",
+   "id": "b-lugar-16"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Вчера́ ве́чером мы бы́ли … .",
+   "ops": [
+    "в теа́тре",
+    "в теа́тр",
+    "из теа́тра"
+   ],
+   "exp": "Está ahí: ¿где? В теа́тре.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-17"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Ка́ждое у́тро она́ хо́дит … .",
+   "ops": [
+    "в теа́тр",
+    "из теа́тра",
+    "в теа́тре"
+   ],
+   "exp": "Va hacia allí: ¿куда́? В теа́тр.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-18"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Он то́лько что пришёл … .",
+   "ops": [
+    "из теа́тра",
+    "в теа́тр",
+    "в теа́тре"
+   ],
+   "exp": "Viene de allí: ¿отку́да? Из теа́тра.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-19"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Мой друг идёт в теа́тр.",
+   "v": "f",
+   "q": "¿Qué hace esta persona?",
+   "ops": [
+    "Va al teatro",
+    "Está en el teatro",
+    "Viene del teatro"
+   ],
+   "exp": "Va hacia allí: куда́.",
+   "pat": "lugar",
+   "hab": "escucha",
+   "id": "b-lugar-20"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Я забы́л зонт … .",
+   "ops": [
+    "на вокза́ле",
+    "на вокза́л",
+    "с вокза́ла"
+   ],
+   "exp": "Está ahí: ¿где? На вокза́ле.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-21"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Куда́ ты идёшь? – Я иду́ … .",
+   "ops": [
+    "на вокза́л",
+    "с вокза́ла",
+    "на вокза́ле"
+   ],
+   "exp": "Va hacia allí: ¿куда́? На вокза́л.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-22"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Я звоню́ тебе́, когда́ иду́ домо́й … .",
+   "ops": [
+    "с вокза́ла",
+    "на вокза́л",
+    "на вокза́ле"
+   ],
+   "exp": "Viene de allí: ¿отку́да? С вокза́ла.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-23"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Моя́ сестра́ идёт с вокза́ла.",
+   "v": "m",
+   "q": "¿Qué hace esta persona?",
+   "ops": [
+    "Viene de la estación",
+    "Está en la estación",
+    "Va a la estación"
+   ],
+   "exp": "Viene de allí: отку́да.",
+   "pat": "lugar",
+   "hab": "escucha",
+   "id": "b-lugar-24"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Мой брат сейча́с … .",
+   "ops": [
+    "в университе́те",
+    "в университе́т",
+    "из университе́та"
+   ],
+   "exp": "Está ahí: ¿где? В университе́те.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-25"
+  },
+  {
+   "tipo": "opcion",
+   "q": "За́втра я пойду́ … .",
+   "ops": [
+    "в университе́т",
+    "из университе́та",
+    "в университе́те"
+   ],
+   "exp": "Va hacia allí: ¿куда́? В университе́т.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-26"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Мы верну́лись … по́здно.",
+   "ops": [
+    "из университе́та",
+    "в университе́т",
+    "в университе́те"
+   ],
+   "exp": "Viene de allí: ¿отку́да? Из университе́та.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-27"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Ма́ма сейча́с в университе́те.",
+   "v": "f",
+   "q": "¿Qué hace esta persona?",
+   "ops": [
+    "Está en la universidad",
+    "Va a la universidad",
+    "Viene de la universidad"
+   ],
+   "exp": "Está ahí: где.",
+   "pat": "lugar",
+   "hab": "escucha",
+   "id": "b-lugar-28"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Вчера́ ве́чером мы бы́ли … .",
+   "ops": [
+    "в больни́це",
+    "в больни́цу",
+    "из больни́цы"
+   ],
+   "exp": "Está ahí: ¿где? В больни́це.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-29"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Ка́ждое у́тро она́ хо́дит … .",
+   "ops": [
+    "в больни́цу",
+    "из больни́цы",
+    "в больни́це"
+   ],
+   "exp": "Va hacia allí: ¿куда́? В больни́цу.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-30"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Он то́лько что пришёл … .",
+   "ops": [
+    "из больни́цы",
+    "в больни́цу",
+    "в больни́це"
+   ],
+   "exp": "Viene de allí: ¿отку́да? Из больни́цы.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-31"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Мой друг идёт в больни́цу.",
+   "v": "m",
+   "q": "¿Qué hace esta persona?",
+   "ops": [
+    "Va al hospital",
+    "Está en el hospital",
+    "Viene del hospital"
+   ],
+   "exp": "Va hacia allí: куда́.",
+   "pat": "lugar",
+   "hab": "escucha",
+   "id": "b-lugar-32"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Я забы́л зонт … .",
+   "ops": [
+    "в апте́ке",
+    "в апте́ку",
+    "из апте́ки"
+   ],
+   "exp": "Está ahí: ¿где? В апте́ке.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-33"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Куда́ ты идёшь? – Я иду́ … .",
+   "ops": [
+    "в апте́ку",
+    "из апте́ки",
+    "в апте́ке"
+   ],
+   "exp": "Va hacia allí: ¿куда́? В апте́ку.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-34"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Я звоню́ тебе́, когда́ иду́ домо́й … .",
+   "ops": [
+    "из апте́ки",
+    "в апте́ку",
+    "в апте́ке"
+   ],
+   "exp": "Viene de allí: ¿отку́да? Из апте́ки.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-35"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Моя́ сестра́ идёт из апте́ки.",
+   "v": "f",
+   "q": "¿Qué hace esta persona?",
+   "ops": [
+    "Viene de la farmacia",
+    "Está en la farmacia",
+    "Va a la farmacia"
+   ],
+   "exp": "Viene de allí: отку́да.",
+   "pat": "lugar",
+   "hab": "escucha",
+   "id": "b-lugar-36"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Мой брат сейча́с … .",
+   "ops": [
+    "в ба́нке",
+    "в банк",
+    "из ба́нка"
+   ],
+   "exp": "Está ahí: ¿где? В ба́нке.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-37"
+  },
+  {
+   "tipo": "opcion",
+   "q": "За́втра я пойду́ … .",
+   "ops": [
+    "в банк",
+    "из ба́нка",
+    "в ба́нке"
+   ],
+   "exp": "Va hacia allí: ¿куда́? В банк.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-38"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Мы верну́лись … по́здно.",
+   "ops": [
+    "из ба́нка",
+    "в банк",
+    "в ба́нке"
+   ],
+   "exp": "Viene de allí: ¿отку́да? Из ба́нка.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-39"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Ма́ма сейча́с в ба́нке.",
+   "v": "m",
+   "q": "¿Qué hace esta persona?",
+   "ops": [
+    "Está en el banco",
+    "Va al banco",
+    "Viene del banco"
+   ],
+   "exp": "Está ahí: где.",
+   "pat": "lugar",
+   "hab": "escucha",
+   "id": "b-lugar-40"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Вчера́ ве́чером мы бы́ли … .",
+   "ops": [
+    "в музе́е",
+    "в музе́й",
+    "из музе́я"
+   ],
+   "exp": "Está ahí: ¿где? В музе́е.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-41"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Ка́ждое у́тро она́ хо́дит … .",
+   "ops": [
+    "в музе́й",
+    "из музе́я",
+    "в музе́е"
+   ],
+   "exp": "Va hacia allí: ¿куда́? В музе́й.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-42"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Он то́лько что пришёл … .",
+   "ops": [
+    "из музе́я",
+    "в музе́й",
+    "в музе́е"
+   ],
+   "exp": "Viene de allí: ¿отку́да? Из музе́я.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-43"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Мой друг идёт в музе́й.",
+   "v": "f",
+   "q": "¿Qué hace esta persona?",
+   "ops": [
+    "Va al museo",
+    "Está en el museo",
+    "Viene del museo"
+   ],
+   "exp": "Va hacia allí: куда́.",
+   "pat": "lugar",
+   "hab": "escucha",
+   "id": "b-lugar-44"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Я забы́л зонт … .",
+   "ops": [
+    "в библиоте́ке",
+    "в библиоте́ку",
+    "из библиоте́ки"
+   ],
+   "exp": "Está ahí: ¿где? В библиоте́ке.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-45"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Куда́ ты идёшь? – Я иду́ … .",
+   "ops": [
+    "в библиоте́ку",
+    "из библиоте́ки",
+    "в библиоте́ке"
+   ],
+   "exp": "Va hacia allí: ¿куда́? В библиоте́ку.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-46"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Я звоню́ тебе́, когда́ иду́ домо́й … .",
+   "ops": [
+    "из библиоте́ки",
+    "в библиоте́ку",
+    "в библиоте́ке"
+   ],
+   "exp": "Viene de allí: ¿отку́да? Из библиоте́ки.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-47"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Моя́ сестра́ идёт из библиоте́ки.",
+   "v": "m",
+   "q": "¿Qué hace esta persona?",
+   "ops": [
+    "Viene de la biblioteca",
+    "Está en la biblioteca",
+    "Va a la biblioteca"
+   ],
+   "exp": "Viene de allí: отку́да.",
+   "pat": "lugar",
+   "hab": "escucha",
+   "id": "b-lugar-48"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Мой брат сейча́с … .",
+   "ops": [
+    "на ры́нке",
+    "на ры́нок",
+    "с ры́нка"
+   ],
+   "exp": "Está ahí: ¿где? На ры́нке.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-49"
+  },
+  {
+   "tipo": "opcion",
+   "q": "За́втра я пойду́ … .",
+   "ops": [
+    "на ры́нок",
+    "с ры́нка",
+    "на ры́нке"
+   ],
+   "exp": "Va hacia allí: ¿куда́? На ры́нок.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-50"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Мы верну́лись … по́здно.",
+   "ops": [
+    "с ры́нка",
+    "на ры́нок",
+    "на ры́нке"
+   ],
+   "exp": "Viene de allí: ¿отку́да? С ры́нка.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-51"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Ма́ма сейча́с на ры́нке.",
+   "v": "f",
+   "q": "¿Qué hace esta persona?",
+   "ops": [
+    "Está en el mercado",
+    "Va al mercado",
+    "Viene del mercado"
+   ],
+   "exp": "Está ahí: где.",
+   "pat": "lugar",
+   "hab": "escucha",
+   "id": "b-lugar-52"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Вчера́ ве́чером мы бы́ли … .",
+   "ops": [
+    "на по́чте",
+    "на по́чту",
+    "с по́чты"
+   ],
+   "exp": "Está ahí: ¿где? На по́чте.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-53"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Ка́ждое у́тро она́ хо́дит … .",
+   "ops": [
+    "на по́чту",
+    "с по́чты",
+    "на по́чте"
+   ],
+   "exp": "Va hacia allí: ¿куда́? На по́чту.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-54"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Он то́лько что пришёл … .",
+   "ops": [
+    "с по́чты",
+    "на по́чту",
+    "на по́чте"
+   ],
+   "exp": "Viene de allí: ¿отку́да? С по́чты.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-55"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Мой друг идёт на по́чту.",
+   "v": "m",
+   "q": "¿Qué hace esta persona?",
+   "ops": [
+    "Va al correo",
+    "Está en el correo",
+    "Viene del correo"
+   ],
+   "exp": "Va hacia allí: куда́.",
+   "pat": "lugar",
+   "hab": "escucha",
+   "id": "b-lugar-56"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Я забы́л зонт … .",
+   "ops": [
+    "в дере́вне",
+    "в дере́вню",
+    "из дере́вни"
+   ],
+   "exp": "Está ahí: ¿где? В дере́вне.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-57"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Куда́ ты идёшь? – Я иду́ … .",
+   "ops": [
+    "в дере́вню",
+    "из дере́вни",
+    "в дере́вне"
+   ],
+   "exp": "Va hacia allí: ¿куда́? В дере́вню.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-58"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Я звоню́ тебе́, когда́ иду́ домо́й … .",
+   "ops": [
+    "из дере́вни",
+    "в дере́вню",
+    "в дере́вне"
+   ],
+   "exp": "Viene de allí: ¿отку́да? Из дере́вни.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-59"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Моя́ сестра́ идёт из дере́вни.",
+   "v": "f",
+   "q": "¿Qué hace esta persona?",
+   "ops": [
+    "Viene del pueblo",
+    "Está en el pueblo",
+    "Va al pueblo"
+   ],
+   "exp": "Viene de allí: отку́да.",
+   "pat": "lugar",
+   "hab": "escucha",
+   "id": "b-lugar-60"
+  },
+  {
+   "tipo": "opcion",
+   "q": "За́втра я пойду́ … .",
+   "ops": [
+    "на мо́ре",
+    "с мо́ря"
+   ],
+   "exp": "Va hacia allí: ¿куда́? На мо́ре.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-61"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Мы верну́лись … по́здно.",
+   "ops": [
+    "с мо́ря",
+    "на мо́ре"
+   ],
+   "exp": "Viene de allí: ¿отку́да? С мо́ря.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-62"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Вчера́ ве́чером мы бы́ли … .",
+   "ops": [
+    "в рестора́не",
+    "в рестора́н",
+    "из рестора́на"
+   ],
+   "exp": "Está ahí: ¿где? В рестора́не.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-63"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Ка́ждое у́тро она́ хо́дит … .",
+   "ops": [
+    "в рестора́н",
+    "из рестора́на",
+    "в рестора́не"
+   ],
+   "exp": "Va hacia allí: ¿куда́? В рестора́н.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-64"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Он то́лько что пришёл … .",
+   "ops": [
+    "из рестора́на",
+    "в рестора́н",
+    "в рестора́не"
+   ],
+   "exp": "Viene de allí: ¿отку́да? Из рестора́на.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-65"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Мой друг идёт в рестора́н.",
+   "v": "f",
+   "q": "¿Qué hace esta persona?",
+   "ops": [
+    "Va al restaurante",
+    "Está en el restaurante",
+    "Viene del restaurante"
+   ],
+   "exp": "Va hacia allí: куда́.",
+   "pat": "lugar",
+   "hab": "escucha",
+   "id": "b-lugar-66"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Я забы́л зонт … .",
+   "ops": [
+    "на конце́рте",
+    "на конце́рт",
+    "с конце́рта"
+   ],
+   "exp": "Está ahí: ¿где? На конце́рте.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-67"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Куда́ ты идёшь? – Я иду́ … .",
+   "ops": [
+    "на конце́рт",
+    "с конце́рта",
+    "на конце́рте"
+   ],
+   "exp": "Va hacia allí: ¿куда́? На конце́рт.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-68"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Я звоню́ тебе́, когда́ иду́ домо́й … .",
+   "ops": [
+    "с конце́рта",
+    "на конце́рт",
+    "на конце́рте"
+   ],
+   "exp": "Viene de allí: ¿отку́да? С конце́рта.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-69"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Моя́ сестра́ идёт с конце́рта.",
+   "v": "m",
+   "q": "¿Qué hace esta persona?",
+   "ops": [
+    "Viene del concierto",
+    "Está en el concierto",
+    "Va al concierto"
+   ],
+   "exp": "Viene de allí: отку́да.",
+   "pat": "lugar",
+   "hab": "escucha",
+   "id": "b-lugar-70"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Мой брат сейча́с … .",
+   "ops": [
+    "на уро́ке",
+    "на уро́к",
+    "с уро́ка"
+   ],
+   "exp": "Está ahí: ¿где? На уро́ке.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-71"
+  },
+  {
+   "tipo": "opcion",
+   "q": "За́втра я пойду́ … .",
+   "ops": [
+    "на уро́к",
+    "с уро́ка",
+    "на уро́ке"
+   ],
+   "exp": "Va hacia allí: ¿куда́? На уро́к.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-72"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Мы верну́лись … по́здно.",
+   "ops": [
+    "с уро́ка",
+    "на уро́к",
+    "на уро́ке"
+   ],
+   "exp": "Viene de allí: ¿отку́да? С уро́ка.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-73"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Ма́ма сейча́с на уро́ке.",
+   "v": "f",
+   "q": "¿Qué hace esta persona?",
+   "ops": [
+    "Está en la clase",
+    "Va a la clase",
+    "Viene de la clase"
+   ],
+   "exp": "Está ahí: где.",
+   "pat": "lugar",
+   "hab": "escucha",
+   "id": "b-lugar-74"
+  },
+  {
+   "tipo": "opcion",
+   "q": "В суббо́ту я был … .",
+   "ops": [
+    "у ба́бушки",
+    "к ба́бушке",
+    "от ба́бушки"
+   ],
+   "exp": "Estuve en su casa: ¿где? У ба́бушки.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-75"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Сейча́с я иду́ … .",
+   "ops": [
+    "к ба́бушке",
+    "у ба́бушки",
+    "от ба́бушки"
+   ],
+   "exp": "Voy a su casa: ¿куда́? К ба́бушке.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-76"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Я получи́л письмо́ … .",
+   "ops": [
+    "от ба́бушки",
+    "у ба́бушки",
+    "к ба́бушке"
+   ],
+   "exp": "De parte o desde su casa: от ба́бушки.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-77"
+  },
+  {
+   "tipo": "opcion",
+   "q": "В суббо́ту я был … .",
+   "ops": [
+    "у дру́га",
+    "к дру́гу",
+    "от дру́га"
+   ],
+   "exp": "Estuve en su casa: ¿где? У дру́га.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-78"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Сейча́с я иду́ … .",
+   "ops": [
+    "к дру́гу",
+    "у дру́га",
+    "от дру́га"
+   ],
+   "exp": "Voy a su casa: ¿куда́? К дру́гу.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-79"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Мы верну́лись … в де́вять.",
+   "ops": [
+    "от дру́га",
+    "у дру́га",
+    "к дру́гу"
+   ],
+   "exp": "De parte o desde su casa: от дру́га.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-80"
+  },
+  {
+   "tipo": "opcion",
+   "q": "В суббо́ту я был … .",
+   "ops": [
+    "у врача́",
+    "к врачу́",
+    "от врача́"
+   ],
+   "exp": "Estuve en su casa: ¿где? У врача́.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-81"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Сейча́с я иду́ … .",
+   "ops": [
+    "к врачу́",
+    "у врача́",
+    "от врача́"
+   ],
+   "exp": "Voy a su casa: ¿куда́? К врачу́.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-82"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Я получи́л письмо́ … .",
+   "ops": [
+    "от врача́",
+    "у врача́",
+    "к врачу́"
+   ],
+   "exp": "De parte o desde su casa: от врача́.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-83"
+  },
+  {
+   "tipo": "opcion",
+   "q": "В суббо́ту я был … .",
+   "ops": [
+    "у сестры́",
+    "к сестре́",
+    "от сестры́"
+   ],
+   "exp": "Estuve en su casa: ¿где? У сестры́.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-84"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Сейча́с я иду́ … .",
+   "ops": [
+    "к сестре́",
+    "у сестры́",
+    "от сестры́"
+   ],
+   "exp": "Voy a su casa: ¿куда́? К сестре́.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-85"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Мы верну́лись … в де́вять.",
+   "ops": [
+    "от сестры́",
+    "у сестры́",
+    "к сестре́"
+   ],
+   "exp": "De parte o desde su casa: от сестры́.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-86"
+  },
+  {
+   "tipo": "opcion",
+   "q": "В суббо́ту я был … .",
+   "ops": [
+    "у бра́та",
+    "к бра́ту",
+    "от бра́та"
+   ],
+   "exp": "Estuve en su casa: ¿где? У бра́та.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-87"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Сейча́с я иду́ … .",
+   "ops": [
+    "к бра́ту",
+    "у бра́та",
+    "от бра́та"
+   ],
+   "exp": "Voy a su casa: ¿куда́? К бра́ту.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-88"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Я получи́л письмо́ … .",
+   "ops": [
+    "от бра́та",
+    "у бра́та",
+    "к бра́ту"
+   ],
+   "exp": "De parte o desde su casa: от бра́та.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-89"
+  },
+  {
+   "tipo": "opcion",
+   "q": "В суббо́ту я был … .",
+   "ops": [
+    "у подру́ги",
+    "к подру́ге",
+    "от подру́ги"
+   ],
+   "exp": "Estuve en su casa: ¿где? У подру́ги.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-90"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Сейча́с я иду́ … .",
+   "ops": [
+    "к подру́ге",
+    "у подру́ги",
+    "от подру́ги"
+   ],
+   "exp": "Voy a su casa: ¿куда́? К подру́ге.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-91"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Мы верну́лись … в де́вять.",
+   "ops": [
+    "от подру́ги",
+    "у подру́ги",
+    "к подру́ге"
+   ],
+   "exp": "De parte o desde su casa: от подру́ги.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-92"
+  },
+  {
+   "tipo": "opcion",
+   "q": "В суббо́ту я был … .",
+   "ops": [
+    "у сосе́да",
+    "к сосе́ду",
+    "от сосе́да"
+   ],
+   "exp": "Estuve en su casa: ¿где? У сосе́да.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-93"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Сейча́с я иду́ … .",
+   "ops": [
+    "к сосе́ду",
+    "у сосе́да",
+    "от сосе́да"
+   ],
+   "exp": "Voy a su casa: ¿куда́? К сосе́ду.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-94"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Я получи́л письмо́ … .",
+   "ops": [
+    "от сосе́да",
+    "у сосе́да",
+    "к сосе́ду"
+   ],
+   "exp": "De parte o desde su casa: от сосе́да.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-95"
+  },
+  {
+   "tipo": "opcion",
+   "q": "В суббо́ту я был … .",
+   "ops": [
+    "у роди́телей",
+    "к роди́телям",
+    "от роди́телей"
+   ],
+   "exp": "Estuve en su casa: ¿где? У роди́телей.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-96"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Сейча́с я иду́ … .",
+   "ops": [
+    "к роди́телям",
+    "у роди́телей",
+    "от роди́телей"
+   ],
+   "exp": "Voy a su casa: ¿куда́? К роди́телям.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-97"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Мы верну́лись … в де́вять.",
+   "ops": [
+    "от роди́телей",
+    "у роди́телей",
+    "к роди́телям"
+   ],
+   "exp": "De parte o desde su casa: от роди́телей.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "b-lugar-98"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Мне … э́тот фильм.",
+   "ops": [
+    "нра́вится",
+    "нра́вятся"
+   ],
+   "exp": "Es uno: нра́вится.",
+   "pat": "gustar",
+   "hab": "gramatica",
+   "id": "b-gustar-1"
+  },
+  {
+   "tipo": "opcion",
+   "q": "А́нне о́чень нра́вится … .",
+   "ops": [
+    "э́тот фильм",
+    "э́того фи́льма"
+   ],
+   "exp": "Lo que gusta no cambia de forma.",
+   "pat": "gustar",
+   "hab": "gramatica",
+   "id": "b-gustar-2"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Вчера́ мне … э́тот фильм.",
+   "ops": [
+    "понра́вился",
+    "понра́вилась",
+    "понра́вилось"
+   ],
+   "exp": "En pasado copia a lo que gustó.",
+   "pat": "gustar",
+   "hab": "gramatica",
+   "id": "b-gustar-3"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Мне не нра́вится э́тот фильм.",
+   "v": "m",
+   "q": "¿A quién y qué?",
+   "ops": [
+    "A mí no me gusta esta película",
+    "A ella no le gusta esta película"
+   ],
+   "exp": "мне: a mí; нам: a nosotros; ей: a ella.",
+   "pat": "gustar",
+   "hab": "escucha",
+   "id": "b-gustar-4"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Мне … э́та пе́сня.",
+   "ops": [
+    "нра́вится",
+    "нра́вятся"
+   ],
+   "exp": "Es uno: нра́вится.",
+   "pat": "gustar",
+   "hab": "gramatica",
+   "id": "b-gustar-5"
+  },
+  {
+   "tipo": "opcion",
+   "q": "А́нне о́чень нра́вится … .",
+   "ops": [
+    "э́та пе́сня",
+    "э́ту пе́сню"
+   ],
+   "exp": "Lo que gusta no cambia de forma.",
+   "pat": "gustar",
+   "hab": "gramatica",
+   "id": "b-gustar-6"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Вчера́ мне … э́та пе́сня.",
+   "ops": [
+    "понра́вилась",
+    "понра́вился",
+    "понра́вилось"
+   ],
+   "exp": "En pasado copia a lo que gustó.",
+   "pat": "gustar",
+   "hab": "gramatica",
+   "id": "b-gustar-7"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Нам не нра́вится э́та пе́сня.",
+   "v": "f",
+   "q": "¿A quién y qué?",
+   "ops": [
+    "A nosotros no nos gusta esta canción",
+    "A mí no me gusta esta canción"
+   ],
+   "exp": "мне: a mí; нам: a nosotros; ей: a ella.",
+   "pat": "gustar",
+   "hab": "escucha",
+   "id": "b-gustar-8"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Мне … э́то кафе́.",
+   "ops": [
+    "нра́вится",
+    "нра́вятся"
+   ],
+   "exp": "Es uno: нра́вится.",
+   "pat": "gustar",
+   "hab": "gramatica",
+   "id": "b-gustar-9"
+  },
+  {
+   "tipo": "opcion",
+   "q": "А́нне о́чень нра́вится … .",
+   "ops": [
+    "э́то кафе́",
+    "э́того кафе́"
+   ],
+   "exp": "Lo que gusta no cambia de forma.",
+   "pat": "gustar",
+   "hab": "gramatica",
+   "id": "b-gustar-10"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Вчера́ мне … э́то кафе́.",
+   "ops": [
+    "понра́вилось",
+    "понра́вился",
+    "понра́вилась"
+   ],
+   "exp": "En pasado copia a lo que gustó.",
+   "pat": "gustar",
+   "hab": "gramatica",
+   "id": "b-gustar-11"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Ей не нра́вится э́то кафе́.",
+   "v": "m",
+   "q": "¿A quién y qué?",
+   "ops": [
+    "A ella no le gusta este café",
+    "A nosotros no nos gusta este café"
+   ],
+   "exp": "мне: a mí; нам: a nosotros; ей: a ella.",
+   "pat": "gustar",
+   "hab": "escucha",
+   "id": "b-gustar-12"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Мне … э́ти кни́ги.",
+   "ops": [
+    "нра́вятся",
+    "нра́вится"
+   ],
+   "exp": "Son varios: нра́вятся.",
+   "pat": "gustar",
+   "hab": "gramatica",
+   "id": "b-gustar-13"
+  },
+  {
+   "tipo": "opcion",
+   "q": "А́нне о́чень нра́вятся … .",
+   "ops": [
+    "э́ти кни́ги",
+    "э́тих книг"
+   ],
+   "exp": "Lo que gusta no cambia de forma.",
+   "pat": "gustar",
+   "hab": "gramatica",
+   "id": "b-gustar-14"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Вчера́ мне … э́ти кни́ги.",
+   "ops": [
+    "понра́вились",
+    "понра́вился",
+    "понра́вилась"
+   ],
+   "exp": "En pasado copia a lo que gustó.",
+   "pat": "gustar",
+   "hab": "gramatica",
+   "id": "b-gustar-15"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Мне не нра́вятся э́ти кни́ги.",
+   "v": "f",
+   "q": "¿A quién y qué?",
+   "ops": [
+    "A mí no me gustan estos libros",
+    "A ella no le gustan estos libros"
+   ],
+   "exp": "мне: a mí; нам: a nosotros; ей: a ella.",
+   "pat": "gustar",
+   "hab": "escucha",
+   "id": "b-gustar-16"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Мне … твой го́лос.",
+   "ops": [
+    "нра́вится",
+    "нра́вятся"
+   ],
+   "exp": "Es uno: нра́вится.",
+   "pat": "gustar",
+   "hab": "gramatica",
+   "id": "b-gustar-17"
+  },
+  {
+   "tipo": "opcion",
+   "q": "А́нне о́чень нра́вится … .",
+   "ops": [
+    "твой го́лос",
+    "твоего́ го́лоса"
+   ],
+   "exp": "Lo que gusta no cambia de forma.",
+   "pat": "gustar",
+   "hab": "gramatica",
+   "id": "b-gustar-18"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Вчера́ мне … твой го́лос.",
+   "ops": [
+    "понра́вился",
+    "понра́вилась",
+    "понра́вилось"
+   ],
+   "exp": "En pasado copia a lo que gustó.",
+   "pat": "gustar",
+   "hab": "gramatica",
+   "id": "b-gustar-19"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Нам не нра́вится твой го́лос.",
+   "v": "m",
+   "q": "¿A quién y qué?",
+   "ops": [
+    "A nosotros no nos gusta tu voz",
+    "A mí no me gusta tu voz"
+   ],
+   "exp": "мне: a mí; нам: a nosotros; ей: a ella.",
+   "pat": "gustar",
+   "hab": "escucha",
+   "id": "b-gustar-20"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Мне … ва́ша иде́я.",
+   "ops": [
+    "нра́вится",
+    "нра́вятся"
+   ],
+   "exp": "Es uno: нра́вится.",
+   "pat": "gustar",
+   "hab": "gramatica",
+   "id": "b-gustar-21"
+  },
+  {
+   "tipo": "opcion",
+   "q": "А́нне о́чень нра́вится … .",
+   "ops": [
+    "ва́ша иде́я",
+    "ва́шу иде́ю"
+   ],
+   "exp": "Lo que gusta no cambia de forma.",
+   "pat": "gustar",
+   "hab": "gramatica",
+   "id": "b-gustar-22"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Вчера́ мне … ва́ша иде́я.",
+   "ops": [
+    "понра́вилась",
+    "понра́вился",
+    "понра́вилось"
+   ],
+   "exp": "En pasado copia a lo que gustó.",
+   "pat": "gustar",
+   "hab": "gramatica",
+   "id": "b-gustar-23"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Ей не нра́вится ва́ша иде́я.",
+   "v": "f",
+   "q": "¿A quién y qué?",
+   "ops": [
+    "A ella no le gusta su idea",
+    "A nosotros no nos gusta su idea"
+   ],
+   "exp": "мне: a mí; нам: a nosotros; ей: a ella.",
+   "pat": "gustar",
+   "hab": "escucha",
+   "id": "b-gustar-24"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Мне … э́то пла́тье.",
+   "ops": [
+    "нра́вится",
+    "нра́вятся"
+   ],
+   "exp": "Es uno: нра́вится.",
+   "pat": "gustar",
+   "hab": "gramatica",
+   "id": "b-gustar-25"
+  },
+  {
+   "tipo": "opcion",
+   "q": "А́нне о́чень нра́вится … .",
+   "ops": [
+    "э́то пла́тье",
+    "э́того пла́тья"
+   ],
+   "exp": "Lo que gusta no cambia de forma.",
+   "pat": "gustar",
+   "hab": "gramatica",
+   "id": "b-gustar-26"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Вчера́ мне … э́то пла́тье.",
+   "ops": [
+    "понра́вилось",
+    "понра́вился",
+    "понра́вилась"
+   ],
+   "exp": "En pasado copia a lo que gustó.",
+   "pat": "gustar",
+   "hab": "gramatica",
+   "id": "b-gustar-27"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Мне не нра́вится э́то пла́тье.",
+   "v": "m",
+   "q": "¿A quién y qué?",
+   "ops": [
+    "A mí no me gusta este vestido",
+    "A ella no le gusta este vestido"
+   ],
+   "exp": "мне: a mí; нам: a nosotros; ей: a ella.",
+   "pat": "gustar",
+   "hab": "escucha",
+   "id": "b-gustar-28"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Мне … ру́сские ска́зки.",
+   "ops": [
+    "нра́вятся",
+    "нра́вится"
+   ],
+   "exp": "Son varios: нра́вятся.",
+   "pat": "gustar",
+   "hab": "gramatica",
+   "id": "b-gustar-29"
+  },
+  {
+   "tipo": "opcion",
+   "q": "А́нне о́чень нра́вятся … .",
+   "ops": [
+    "ру́сские ска́зки",
+    "ру́сских ска́зок"
+   ],
+   "exp": "Lo que gusta no cambia de forma.",
+   "pat": "gustar",
+   "hab": "gramatica",
+   "id": "b-gustar-30"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Вчера́ мне … ру́сские ска́зки.",
+   "ops": [
+    "понра́вились",
+    "понра́вился",
+    "понра́вилась"
+   ],
+   "exp": "En pasado copia a lo que gustó.",
+   "pat": "gustar",
+   "hab": "gramatica",
+   "id": "b-gustar-31"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Нам не нра́вятся ру́сские ска́зки.",
+   "v": "f",
+   "q": "¿A quién y qué?",
+   "ops": [
+    "A nosotros no nos gustan los cuentos rusos",
+    "A mí no me gustan los cuentos rusos"
+   ],
+   "exp": "мне: a mí; нам: a nosotros; ей: a ella.",
+   "pat": "gustar",
+   "hab": "escucha",
+   "id": "b-gustar-32"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Мне … э́та игра́.",
+   "ops": [
+    "нра́вится",
+    "нра́вятся"
+   ],
+   "exp": "Es uno: нра́вится.",
+   "pat": "gustar",
+   "hab": "gramatica",
+   "id": "b-gustar-33"
+  },
+  {
+   "tipo": "opcion",
+   "q": "А́нне о́чень нра́вится … .",
+   "ops": [
+    "э́та игра́",
+    "э́ту игру́"
+   ],
+   "exp": "Lo que gusta no cambia de forma.",
+   "pat": "gustar",
+   "hab": "gramatica",
+   "id": "b-gustar-34"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Вчера́ мне … э́та игра́.",
+   "ops": [
+    "понра́вилась",
+    "понра́вился",
+    "понра́вилось"
+   ],
+   "exp": "En pasado copia a lo que gustó.",
+   "pat": "gustar",
+   "hab": "gramatica",
+   "id": "b-gustar-35"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Ей не нра́вится э́та игра́.",
+   "v": "m",
+   "q": "¿A quién y qué?",
+   "ops": [
+    "A ella no le gusta este juego",
+    "A nosotros no nos gusta este juego"
+   ],
+   "exp": "мне: a mí; нам: a nosotros; ей: a ella.",
+   "pat": "gustar",
+   "hab": "escucha",
+   "id": "b-gustar-36"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Мне … наш го́род.",
+   "ops": [
+    "нра́вится",
+    "нра́вятся"
+   ],
+   "exp": "Es uno: нра́вится.",
+   "pat": "gustar",
+   "hab": "gramatica",
+   "id": "b-gustar-37"
+  },
+  {
+   "tipo": "opcion",
+   "q": "А́нне о́чень нра́вится … .",
+   "ops": [
+    "наш го́род",
+    "на́шего го́рода"
+   ],
+   "exp": "Lo que gusta no cambia de forma.",
+   "pat": "gustar",
+   "hab": "gramatica",
+   "id": "b-gustar-38"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Вчера́ мне … наш го́род.",
+   "ops": [
+    "понра́вился",
+    "понра́вилась",
+    "понра́вилось"
+   ],
+   "exp": "En pasado copia a lo que gustó.",
+   "pat": "gustar",
+   "hab": "gramatica",
+   "id": "b-gustar-39"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Мне не нра́вится наш го́род.",
+   "v": "f",
+   "q": "¿A quién y qué?",
+   "ops": [
+    "A mí no me gusta nuestra ciudad",
+    "A ella no le gusta nuestra ciudad"
+   ],
+   "exp": "мне: a mí; нам: a nosotros; ей: a ella.",
+   "pat": "gustar",
+   "hab": "escucha",
+   "id": "b-gustar-40"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Мне … э́ти боти́нки.",
+   "ops": [
+    "нра́вятся",
+    "нра́вится"
+   ],
+   "exp": "Son varios: нра́вятся.",
+   "pat": "gustar",
+   "hab": "gramatica",
+   "id": "b-gustar-41"
+  },
+  {
+   "tipo": "opcion",
+   "q": "А́нне о́чень нра́вятся … .",
+   "ops": [
+    "э́ти боти́нки",
+    "э́тих боти́нок"
+   ],
+   "exp": "Lo que gusta no cambia de forma.",
+   "pat": "gustar",
+   "hab": "gramatica",
+   "id": "b-gustar-42"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Вчера́ мне … э́ти боти́нки.",
+   "ops": [
+    "понра́вились",
+    "понра́вился",
+    "понра́вилась"
+   ],
+   "exp": "En pasado copia a lo que gustó.",
+   "pat": "gustar",
+   "hab": "gramatica",
+   "id": "b-gustar-43"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Нам не нра́вятся э́ти боти́нки.",
+   "v": "m",
+   "q": "¿A quién y qué?",
+   "ops": [
+    "A nosotros no nos gustan estas botas",
+    "A mí no me gustan estas botas"
+   ],
+   "exp": "мне: a mí; нам: a nosotros; ей: a ella.",
+   "pat": "gustar",
+   "hab": "escucha",
+   "id": "b-gustar-44"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Мне … на́ша ку́хня.",
+   "ops": [
+    "нра́вится",
+    "нра́вятся"
+   ],
+   "exp": "Es uno: нра́вится.",
+   "pat": "gustar",
+   "hab": "gramatica",
+   "id": "b-gustar-45"
+  },
+  {
+   "tipo": "opcion",
+   "q": "А́нне о́чень нра́вится … .",
+   "ops": [
+    "на́ша ку́хня",
+    "на́шу ку́хню"
+   ],
+   "exp": "Lo que gusta no cambia de forma.",
+   "pat": "gustar",
+   "hab": "gramatica",
+   "id": "b-gustar-46"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Вчера́ мне … на́ша ку́хня.",
+   "ops": [
+    "понра́вилась",
+    "понра́вился",
+    "понра́вилось"
+   ],
+   "exp": "En pasado copia a lo que gustó.",
+   "pat": "gustar",
+   "hab": "gramatica",
+   "id": "b-gustar-47"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Ей не нра́вится на́ша ку́хня.",
+   "v": "f",
+   "q": "¿A quién y qué?",
+   "ops": [
+    "A ella no le gusta nuestra cocina",
+    "A nosotros no nos gusta nuestra cocina"
+   ],
+   "exp": "мне: a mí; нам: a nosotros; ей: a ella.",
+   "pat": "gustar",
+   "hab": "escucha",
+   "id": "b-gustar-48"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Э́то … дом.",
+   "ops": [
+    "но́вый",
+    "но́вая",
+    "но́вое"
+   ],
+   "exp": "дом es masculino.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "b-concordancia-1"
+  },
+  {
+   "tipo": "opcion",
+   "q": "… э́то дом?",
+   "ops": [
+    "Чей",
+    "Чья",
+    "Чьё"
+   ],
+   "exp": "дом es masculino: чей.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "b-concordancia-2"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Э́то не твой! Э́то … дом.",
+   "ops": [
+    "мой",
+    "моя́",
+    "моё"
+   ],
+   "exp": "дом es masculino: мой.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "b-concordancia-3"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Э́то … маши́на.",
+   "ops": [
+    "ста́рая",
+    "ста́рый",
+    "ста́рое"
+   ],
+   "exp": "маши́на es femenino.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "b-concordancia-4"
+  },
+  {
+   "tipo": "opcion",
+   "q": "… э́то маши́на?",
+   "ops": [
+    "Чья",
+    "Чей",
+    "Чьё"
+   ],
+   "exp": "маши́на es femenino: чья.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "b-concordancia-5"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Осторо́жно, э́то … маши́на!",
+   "ops": [
+    "моя́",
+    "мой",
+    "моё"
+   ],
+   "exp": "маши́на es femenino: моя́.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "b-concordancia-6"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Э́то … окно́.",
+   "ops": [
+    "но́вое",
+    "но́вый",
+    "но́вая"
+   ],
+   "exp": "окно́ es neutro.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "b-concordancia-7"
+  },
+  {
+   "tipo": "opcion",
+   "q": "… э́то окно́?",
+   "ops": [
+    "Чьё",
+    "Чей",
+    "Чья"
+   ],
+   "exp": "окно́ es neutro: чьё.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "b-concordancia-8"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Осторо́жно, э́то … окно́!",
+   "ops": [
+    "моё",
+    "мой",
+    "моя́"
+   ],
+   "exp": "окно́ es neutro: моё.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "b-concordancia-9"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Э́то … о́кна.",
+   "ops": [
+    "но́вые",
+    "но́вый",
+    "но́вая"
+   ],
+   "exp": "о́кна es plural.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "b-concordancia-10"
+  },
+  {
+   "tipo": "opcion",
+   "q": "… э́то о́кна?",
+   "ops": [
+    "Чьи",
+    "Чей",
+    "Чья"
+   ],
+   "exp": "о́кна es plural: чьи.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "b-concordancia-11"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Осторо́жно, э́то … о́кна!",
+   "ops": [
+    "мои́",
+    "мой",
+    "моя́"
+   ],
+   "exp": "о́кна es plural: мои́.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "b-concordancia-12"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Э́то … чемода́н.",
+   "ops": [
+    "ста́рый",
+    "ста́рая",
+    "ста́рое"
+   ],
+   "exp": "чемода́н es masculino.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "b-concordancia-13"
+  },
+  {
+   "tipo": "opcion",
+   "q": "… э́то чемода́н?",
+   "ops": [
+    "Чей",
+    "Чья",
+    "Чьё"
+   ],
+   "exp": "чемода́н es masculino: чей.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "b-concordancia-14"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Э́то не твой! Э́то … чемода́н.",
+   "ops": [
+    "мой",
+    "моя́",
+    "моё"
+   ],
+   "exp": "чемода́н es masculino: мой.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "b-concordancia-15"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Э́то … ку́ртка.",
+   "ops": [
+    "но́вая",
+    "но́вый",
+    "но́вое"
+   ],
+   "exp": "ку́ртка es femenino.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "b-concordancia-16"
+  },
+  {
+   "tipo": "opcion",
+   "q": "… э́то ку́ртка?",
+   "ops": [
+    "Чья",
+    "Чей",
+    "Чьё"
+   ],
+   "exp": "ку́ртка es femenino: чья.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "b-concordancia-17"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Осторо́жно, э́то … ку́ртка!",
+   "ops": [
+    "моя́",
+    "мой",
+    "моё"
+   ],
+   "exp": "ку́ртка es femenino: моя́.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "b-concordancia-18"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Э́то … письмо́.",
+   "ops": [
+    "стра́нное",
+    "стра́нный",
+    "стра́нная"
+   ],
+   "exp": "письмо́ es neutro.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "b-concordancia-19"
+  },
+  {
+   "tipo": "opcion",
+   "q": "… э́то письмо́?",
+   "ops": [
+    "Чьё",
+    "Чей",
+    "Чья"
+   ],
+   "exp": "письмо́ es neutro: чьё.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "b-concordancia-20"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Осторо́жно, э́то … письмо́!",
+   "ops": [
+    "моё",
+    "мой",
+    "моя́"
+   ],
+   "exp": "письмо́ es neutro: моё.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "b-concordancia-21"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Э́то … боти́нки.",
+   "ops": [
+    "чёрные",
+    "чёрный",
+    "чёрная"
+   ],
+   "exp": "боти́нки es plural.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "b-concordancia-22"
+  },
+  {
+   "tipo": "opcion",
+   "q": "… э́то боти́нки?",
+   "ops": [
+    "Чьи",
+    "Чей",
+    "Чья"
+   ],
+   "exp": "боти́нки es plural: чьи.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "b-concordancia-23"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Осторо́жно, э́то … боти́нки!",
+   "ops": [
+    "мои́",
+    "мой",
+    "моя́"
+   ],
+   "exp": "боти́нки es plural: мои́.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "b-concordancia-24"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Э́то … дверь.",
+   "ops": [
+    "бе́лая",
+    "бе́лый",
+    "бе́лое"
+   ],
+   "exp": "дверь es femenino.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "b-concordancia-25"
+  },
+  {
+   "tipo": "opcion",
+   "q": "… э́то дверь?",
+   "ops": [
+    "Чья",
+    "Чей",
+    "Чьё"
+   ],
+   "exp": "дверь es femenino: чья.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "b-concordancia-26"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Осторо́жно, э́то … дверь!",
+   "ops": [
+    "моя́",
+    "мой",
+    "моё"
+   ],
+   "exp": "дверь es femenino: моя́.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "b-concordancia-27"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Э́то … слова́рь.",
+   "ops": [
+    "хоро́ший",
+    "хоро́шая",
+    "хоро́шее"
+   ],
+   "exp": "слова́рь es masculino.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "b-concordancia-28"
+  },
+  {
+   "tipo": "opcion",
+   "q": "… э́то слова́рь?",
+   "ops": [
+    "Чей",
+    "Чья",
+    "Чьё"
+   ],
+   "exp": "слова́рь es masculino: чей.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "b-concordancia-29"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Э́то не твой! Э́то … слова́рь.",
+   "ops": [
+    "мой",
+    "моя́",
+    "моё"
+   ],
+   "exp": "слова́рь es masculino: мой.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "b-concordancia-30"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Э́то … пальто́.",
+   "ops": [
+    "чёрное",
+    "чёрный",
+    "чёрная"
+   ],
+   "exp": "пальто́ es neutro.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "b-concordancia-31"
+  },
+  {
+   "tipo": "opcion",
+   "q": "… э́то пальто́?",
+   "ops": [
+    "Чьё",
+    "Чей",
+    "Чья"
+   ],
+   "exp": "пальто́ es neutro: чьё.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "b-concordancia-32"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Осторо́жно, э́то … пальто́!",
+   "ops": [
+    "моё",
+    "мой",
+    "моя́"
+   ],
+   "exp": "пальто́ es neutro: моё.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "b-concordancia-33"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Э́то … соба́ка.",
+   "ops": [
+    "бе́лая",
+    "бе́лый",
+    "бе́лое"
+   ],
+   "exp": "соба́ка es femenino.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "b-concordancia-34"
+  },
+  {
+   "tipo": "opcion",
+   "q": "… э́то соба́ка?",
+   "ops": [
+    "Чья",
+    "Чей",
+    "Чьё"
+   ],
+   "exp": "соба́ка es femenino: чья.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "b-concordancia-35"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Осторо́жно, э́то … соба́ка!",
+   "ops": [
+    "моя́",
+    "мой",
+    "моё"
+   ],
+   "exp": "соба́ка es femenino: моя́.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "b-concordancia-36"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Э́то … ключи́.",
+   "ops": [
+    "стра́нные",
+    "стра́нный",
+    "стра́нная"
+   ],
+   "exp": "ключи́ es plural.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "b-concordancia-37"
+  },
+  {
+   "tipo": "opcion",
+   "q": "… э́то ключи́?",
+   "ops": [
+    "Чьи",
+    "Чей",
+    "Чья"
+   ],
+   "exp": "ключи́ es plural: чьи.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "b-concordancia-38"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Осторо́жно, э́то … ключи́!",
+   "ops": [
+    "мои́",
+    "мой",
+    "моя́"
+   ],
+   "exp": "ключи́ es plural: мои́.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "b-concordancia-39"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Э́то … сосе́д.",
+   "ops": [
+    "стра́нный",
+    "стра́нная",
+    "стра́нное"
+   ],
+   "exp": "сосе́д es masculino.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "b-concordancia-40"
+  },
+  {
+   "tipo": "opcion",
+   "q": "… э́то сосе́д?",
+   "ops": [
+    "Чей",
+    "Чья",
+    "Чьё"
+   ],
+   "exp": "сосе́д es masculino: чей.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "b-concordancia-41"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Э́то не твой! Э́то … сосе́д.",
+   "ops": [
+    "мой",
+    "моя́",
+    "моё"
+   ],
+   "exp": "сосе́д es masculino: мой.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "b-concordancia-42"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Э́то … я́блоко.",
+   "ops": [
+    "кра́сное",
+    "кра́сный",
+    "кра́сная"
+   ],
+   "exp": "я́блоко es neutro.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "b-concordancia-43"
+  },
+  {
+   "tipo": "opcion",
+   "q": "… э́то я́блоко?",
+   "ops": [
+    "Чьё",
+    "Чей",
+    "Чья"
+   ],
+   "exp": "я́блоко es neutro: чьё.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "b-concordancia-44"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Осторо́жно, э́то … я́блоко!",
+   "ops": [
+    "моё",
+    "мой",
+    "моя́"
+   ],
+   "exp": "я́блоко es neutro: моё.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "b-concordancia-45"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Э́то … тетра́дь.",
+   "ops": [
+    "си́няя",
+    "си́ний",
+    "си́нее"
+   ],
+   "exp": "тетра́дь es femenino.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "b-concordancia-46"
+  },
+  {
+   "tipo": "opcion",
+   "q": "… э́то тетра́дь?",
+   "ops": [
+    "Чья",
+    "Чей",
+    "Чьё"
+   ],
+   "exp": "тетра́дь es femenino: чья.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "b-concordancia-47"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Осторо́жно, э́то … тетра́дь!",
+   "ops": [
+    "моя́",
+    "мой",
+    "моё"
+   ],
+   "exp": "тетра́дь es femenino: моя́.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "b-concordancia-48"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Я уже́ … письмо́.",
+   "ops": [
+    "написа́л",
+    "пишу́",
+    "напишу́"
+   ],
+   "exp": "уже́ y resultado: написа́л.",
+   "pat": "tiempo",
+   "hab": "gramatica",
+   "id": "b-tiempo-1"
+  },
+  {
+   "tipo": "opcion",
+   "q": "За́втра я обяза́тельно … письмо́.",
+   "ops": [
+    "напишу́",
+    "написа́л",
+    "писа́л"
+   ],
+   "exp": "Mañana, una vez: напишу́.",
+   "pat": "tiempo",
+   "hab": "gramatica",
+   "id": "b-tiempo-2"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Ра́ньше я ка́ждый день … письмо́.",
+   "ops": [
+    "писа́л",
+    "напишу́",
+    "пишу́"
+   ],
+   "exp": "Costumbre en el pasado: писа́л.",
+   "pat": "tiempo",
+   "hab": "gramatica",
+   "id": "b-tiempo-3"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Я уже́ написа́л письмо́.",
+   "v": "m",
+   "q": "¿Qué dice?",
+   "ops": [
+    "Ya escribí una carta",
+    "Esta noche escribiré una carta",
+    "Ahora mismo escribo una carta"
+   ],
+   "exp": "уже́: ya está hecho.",
+   "pat": "tiempo",
+   "hab": "escucha",
+   "id": "b-tiempo-4"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Я уже́ … кни́гу.",
+   "ops": [
+    "прочита́л",
+    "чита́ю",
+    "прочита́ю"
+   ],
+   "exp": "уже́ y resultado: прочита́л.",
+   "pat": "tiempo",
+   "hab": "gramatica",
+   "id": "b-tiempo-5"
+  },
+  {
+   "tipo": "opcion",
+   "q": "За́втра я обяза́тельно … кни́гу.",
+   "ops": [
+    "прочита́ю",
+    "прочита́л",
+    "чита́л"
+   ],
+   "exp": "Mañana, una vez: прочита́ю.",
+   "pat": "tiempo",
+   "hab": "gramatica",
+   "id": "b-tiempo-6"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Ра́ньше я ка́ждый день … кни́гу.",
+   "ops": [
+    "чита́л",
+    "прочита́ю",
+    "чита́ю"
+   ],
+   "exp": "Costumbre en el pasado: чита́л.",
+   "pat": "tiempo",
+   "hab": "gramatica",
+   "id": "b-tiempo-7"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Ве́чером я прочита́ю кни́гу.",
+   "v": "f",
+   "q": "¿Qué dice?",
+   "ops": [
+    "Esta noche leeré un libro",
+    "Ya leí un libro",
+    "Ahora mismo leo un libro"
+   ],
+   "exp": "ве́чером: más tarde, futuro.",
+   "pat": "tiempo",
+   "hab": "escucha",
+   "id": "b-tiempo-8"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Я уже́ … уро́ки.",
+   "ops": [
+    "сде́лал",
+    "де́лаю",
+    "сде́лаю"
+   ],
+   "exp": "уже́ y resultado: сде́лал.",
+   "pat": "tiempo",
+   "hab": "gramatica",
+   "id": "b-tiempo-9"
+  },
+  {
+   "tipo": "opcion",
+   "q": "За́втра я обяза́тельно … уро́ки.",
+   "ops": [
+    "сде́лаю",
+    "сде́лал",
+    "де́лал"
+   ],
+   "exp": "Mañana, una vez: сде́лаю.",
+   "pat": "tiempo",
+   "hab": "gramatica",
+   "id": "b-tiempo-10"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Ра́ньше я ка́ждый день … уро́ки.",
+   "ops": [
+    "де́лал",
+    "сде́лаю",
+    "де́лаю"
+   ],
+   "exp": "Costumbre en el pasado: де́лал.",
+   "pat": "tiempo",
+   "hab": "gramatica",
+   "id": "b-tiempo-11"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Сейча́с я де́лаю уро́ки.",
+   "v": "m",
+   "q": "¿Qué dice?",
+   "ops": [
+    "Ahora mismo hago los deberes",
+    "Ya hice los deberes",
+    "Esta noche haré los deberes"
+   ],
+   "exp": "сейча́с: ahora.",
+   "pat": "tiempo",
+   "hab": "escucha",
+   "id": "b-tiempo-12"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Я уже́ … хлеб.",
+   "ops": [
+    "купи́л",
+    "покупа́ю",
+    "куплю́"
+   ],
+   "exp": "уже́ y resultado: купи́л.",
+   "pat": "tiempo",
+   "hab": "gramatica",
+   "id": "b-tiempo-13"
+  },
+  {
+   "tipo": "opcion",
+   "q": "За́втра я обяза́тельно … хлеб.",
+   "ops": [
+    "куплю́",
+    "купи́л",
+    "покупа́л"
+   ],
+   "exp": "Mañana, una vez: куплю́.",
+   "pat": "tiempo",
+   "hab": "gramatica",
+   "id": "b-tiempo-14"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Ра́ньше я ка́ждый день … хлеб.",
+   "ops": [
+    "покупа́л",
+    "куплю́",
+    "покупа́ю"
+   ],
+   "exp": "Costumbre en el pasado: покупа́л.",
+   "pat": "tiempo",
+   "hab": "gramatica",
+   "id": "b-tiempo-15"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Я уже́ купи́л хлеб.",
+   "v": "f",
+   "q": "¿Qué dice?",
+   "ops": [
+    "Ya compré pan",
+    "Esta noche compraré pan",
+    "Ahora mismo compro pan"
+   ],
+   "exp": "уже́: ya está hecho.",
+   "pat": "tiempo",
+   "hab": "escucha",
+   "id": "b-tiempo-16"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Я уже́ … у́жин.",
+   "ops": [
+    "пригото́вил",
+    "гото́влю",
+    "пригото́влю"
+   ],
+   "exp": "уже́ y resultado: пригото́вил.",
+   "pat": "tiempo",
+   "hab": "gramatica",
+   "id": "b-tiempo-17"
+  },
+  {
+   "tipo": "opcion",
+   "q": "За́втра я обяза́тельно … у́жин.",
+   "ops": [
+    "пригото́влю",
+    "пригото́вил",
+    "гото́вил"
+   ],
+   "exp": "Mañana, una vez: пригото́влю.",
+   "pat": "tiempo",
+   "hab": "gramatica",
+   "id": "b-tiempo-18"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Ра́ньше я ка́ждый день … у́жин.",
+   "ops": [
+    "гото́вил",
+    "пригото́влю",
+    "гото́влю"
+   ],
+   "exp": "Costumbre en el pasado: гото́вил.",
+   "pat": "tiempo",
+   "hab": "gramatica",
+   "id": "b-tiempo-19"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Ве́чером я пригото́влю у́жин.",
+   "v": "m",
+   "q": "¿Qué dice?",
+   "ops": [
+    "Esta noche prepararé la cena",
+    "Ya preparé la cena",
+    "Ahora mismo preparo la cena"
+   ],
+   "exp": "ве́чером: más tarde, futuro.",
+   "pat": "tiempo",
+   "hab": "escucha",
+   "id": "b-tiempo-20"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Я уже́ … фильм.",
+   "ops": [
+    "посмотре́л",
+    "смотрю́",
+    "посмотрю́"
+   ],
+   "exp": "уже́ y resultado: посмотре́л.",
+   "pat": "tiempo",
+   "hab": "gramatica",
+   "id": "b-tiempo-21"
+  },
+  {
+   "tipo": "opcion",
+   "q": "За́втра я обяза́тельно … фильм.",
+   "ops": [
+    "посмотрю́",
+    "посмотре́л",
+    "смотре́л"
+   ],
+   "exp": "Mañana, una vez: посмотрю́.",
+   "pat": "tiempo",
+   "hab": "gramatica",
+   "id": "b-tiempo-22"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Ра́ньше я ка́ждый день … фильм.",
+   "ops": [
+    "смотре́л",
+    "посмотрю́",
+    "смотрю́"
+   ],
+   "exp": "Costumbre en el pasado: смотре́л.",
+   "pat": "tiempo",
+   "hab": "gramatica",
+   "id": "b-tiempo-23"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Сейча́с я смотрю́ фильм.",
+   "v": "f",
+   "q": "¿Qué dice?",
+   "ops": [
+    "Ahora mismo veo una película",
+    "Ya vi una película",
+    "Esta noche veré una película"
+   ],
+   "exp": "сейча́с: ahora.",
+   "pat": "tiempo",
+   "hab": "escucha",
+   "id": "b-tiempo-24"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Я уже́ … окно́.",
+   "ops": [
+    "откры́л",
+    "открыва́ю",
+    "откро́ю"
+   ],
+   "exp": "уже́ y resultado: откры́л.",
+   "pat": "tiempo",
+   "hab": "gramatica",
+   "id": "b-tiempo-25"
+  },
+  {
+   "tipo": "opcion",
+   "q": "За́втра я обяза́тельно … окно́.",
+   "ops": [
+    "откро́ю",
+    "откры́л",
+    "открыва́л"
+   ],
+   "exp": "Mañana, una vez: откро́ю.",
+   "pat": "tiempo",
+   "hab": "gramatica",
+   "id": "b-tiempo-26"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Ра́ньше я ка́ждый день … окно́.",
+   "ops": [
+    "открыва́л",
+    "откро́ю",
+    "открыва́ю"
+   ],
+   "exp": "Costumbre en el pasado: открыва́л.",
+   "pat": "tiempo",
+   "hab": "gramatica",
+   "id": "b-tiempo-27"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Я уже́ откры́л окно́.",
+   "v": "m",
+   "q": "¿Qué dice?",
+   "ops": [
+    "Ya abrí la ventana",
+    "Esta noche abriré la ventana",
+    "Ahora mismo abro la ventana"
+   ],
+   "exp": "уже́: ya está hecho.",
+   "pat": "tiempo",
+   "hab": "escucha",
+   "id": "b-tiempo-28"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Я уже́ … слова́.",
+   "ops": [
+    "вы́учил",
+    "учу́",
+    "вы́учу"
+   ],
+   "exp": "уже́ y resultado: вы́учил.",
+   "pat": "tiempo",
+   "hab": "gramatica",
+   "id": "b-tiempo-29"
+  },
+  {
+   "tipo": "opcion",
+   "q": "За́втра я обяза́тельно … слова́.",
+   "ops": [
+    "вы́учу",
+    "вы́учил",
+    "учи́л"
+   ],
+   "exp": "Mañana, una vez: вы́учу.",
+   "pat": "tiempo",
+   "hab": "gramatica",
+   "id": "b-tiempo-30"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Ра́ньше я ка́ждый день … слова́.",
+   "ops": [
+    "учи́л",
+    "вы́учу",
+    "учу́"
+   ],
+   "exp": "Costumbre en el pasado: учи́л.",
+   "pat": "tiempo",
+   "hab": "gramatica",
+   "id": "b-tiempo-31"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Ве́чером я вы́учу слова́.",
+   "v": "f",
+   "q": "¿Qué dice?",
+   "ops": [
+    "Esta noche aprenderé palabras",
+    "Ya aprendí palabras",
+    "Ahora mismo aprendo palabras"
+   ],
+   "exp": "ве́чером: más tarde, futuro.",
+   "pat": "tiempo",
+   "hab": "escucha",
+   "id": "b-tiempo-32"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Я уже́ … ко́фе.",
+   "ops": [
+    "вы́пил",
+    "пью",
+    "вы́пью"
+   ],
+   "exp": "уже́ y resultado: вы́пил.",
+   "pat": "tiempo",
+   "hab": "gramatica",
+   "id": "b-tiempo-33"
+  },
+  {
+   "tipo": "opcion",
+   "q": "За́втра я обяза́тельно … ко́фе.",
+   "ops": [
+    "вы́пью",
+    "вы́пил",
+    "пил"
+   ],
+   "exp": "Mañana, una vez: вы́пью.",
+   "pat": "tiempo",
+   "hab": "gramatica",
+   "id": "b-tiempo-34"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Ра́ньше я ка́ждый день … ко́фе.",
+   "ops": [
+    "пил",
+    "вы́пью",
+    "пью"
+   ],
+   "exp": "Costumbre en el pasado: пил.",
+   "pat": "tiempo",
+   "hab": "gramatica",
+   "id": "b-tiempo-35"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Сейча́с я пью ко́фе.",
+   "v": "m",
+   "q": "¿Qué dice?",
+   "ops": [
+    "Ahora mismo tomo café",
+    "Ya me tomé café",
+    "Esta noche me tomaré café"
+   ],
+   "exp": "сейча́с: ahora.",
+   "pat": "tiempo",
+   "hab": "escucha",
+   "id": "b-tiempo-36"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Я уже́ … посы́лку.",
+   "ops": [
+    "получи́л",
+    "получа́ю",
+    "получу́"
+   ],
+   "exp": "уже́ y resultado: получи́л.",
+   "pat": "tiempo",
+   "hab": "gramatica",
+   "id": "b-tiempo-37"
+  },
+  {
+   "tipo": "opcion",
+   "q": "За́втра я обяза́тельно … посы́лку.",
+   "ops": [
+    "получу́",
+    "получи́л",
+    "получа́л"
+   ],
+   "exp": "Mañana, una vez: получу́.",
+   "pat": "tiempo",
+   "hab": "gramatica",
+   "id": "b-tiempo-38"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Ра́ньше я ка́ждый день … посы́лку.",
+   "ops": [
+    "получа́л",
+    "получу́",
+    "получа́ю"
+   ],
+   "exp": "Costumbre en el pasado: получа́л.",
+   "pat": "tiempo",
+   "hab": "gramatica",
+   "id": "b-tiempo-39"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Я уже́ получи́л посы́лку.",
+   "v": "f",
+   "q": "¿Qué dice?",
+   "ops": [
+    "Ya recibí un paquete",
+    "Esta noche recibiré un paquete",
+    "Ahora mismo recibo un paquete"
+   ],
+   "exp": "уже́: ya está hecho.",
+   "pat": "tiempo",
+   "hab": "escucha",
+   "id": "b-tiempo-40"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Я уже́ … фотогра́фию.",
+   "ops": [
+    "показа́л",
+    "пока́зываю",
+    "покажу́"
+   ],
+   "exp": "уже́ y resultado: показа́л.",
+   "pat": "tiempo",
+   "hab": "gramatica",
+   "id": "b-tiempo-41"
+  },
+  {
+   "tipo": "opcion",
+   "q": "За́втра я обяза́тельно … фотогра́фию.",
+   "ops": [
+    "покажу́",
+    "показа́л",
+    "пока́зывал"
+   ],
+   "exp": "Mañana, una vez: покажу́.",
+   "pat": "tiempo",
+   "hab": "gramatica",
+   "id": "b-tiempo-42"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Ра́ньше я ка́ждый день … фотогра́фию.",
+   "ops": [
+    "пока́зывал",
+    "покажу́",
+    "пока́зываю"
+   ],
+   "exp": "Costumbre en el pasado: пока́зывал.",
+   "pat": "tiempo",
+   "hab": "gramatica",
+   "id": "b-tiempo-43"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Ве́чером я покажу́ фотогра́фию.",
+   "v": "m",
+   "q": "¿Qué dice?",
+   "ops": [
+    "Esta noche enseñaré una foto",
+    "Ya enseñé una foto",
+    "Ahora mismo enseño una foto"
+   ],
+   "exp": "ве́чером: más tarde, futuro.",
+   "pat": "tiempo",
+   "hab": "escucha",
+   "id": "b-tiempo-44"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Я уже́ … дверь.",
+   "ops": [
+    "закры́л",
+    "закрыва́ю",
+    "закро́ю"
+   ],
+   "exp": "уже́ y resultado: закры́л.",
+   "pat": "tiempo",
+   "hab": "gramatica",
+   "id": "b-tiempo-45"
+  },
+  {
+   "tipo": "opcion",
+   "q": "За́втра я обяза́тельно … дверь.",
+   "ops": [
+    "закро́ю",
+    "закры́л",
+    "закрыва́л"
+   ],
+   "exp": "Mañana, una vez: закро́ю.",
+   "pat": "tiempo",
+   "hab": "gramatica",
+   "id": "b-tiempo-46"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Ра́ньше я ка́ждый день … дверь.",
+   "ops": [
+    "закрыва́л",
+    "закро́ю",
+    "закрыва́ю"
+   ],
+   "exp": "Costumbre en el pasado: закрыва́л.",
+   "pat": "tiempo",
+   "hab": "gramatica",
+   "id": "b-tiempo-47"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Сейча́с я закрыва́ю дверь.",
+   "v": "f",
+   "q": "¿Qué dice?",
+   "ops": [
+    "Ahora mismo cierro la puerta",
+    "Ya cerré la puerta",
+    "Esta noche cerraré la puerta"
+   ],
+   "exp": "сейча́с: ahora.",
+   "pat": "tiempo",
+   "hab": "escucha",
+   "id": "b-tiempo-48"
+  },
+  {
+   "tipo": "opcion",
+   "q": "У меня́ нет … .",
+   "ops": [
+    "биле́та",
+    "биле́т"
+   ],
+   "exp": "нет y биле́та.",
+   "pat": "genitivo",
+   "hab": "gramatica",
+   "id": "b-genitivo-1"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Здесь пять … .",
+   "ops": [
+    "биле́тов",
+    "биле́та",
+    "биле́т"
+   ],
+   "exp": "Desde 5: биле́тов.",
+   "pat": "genitivo",
+   "hab": "gramatica",
+   "id": "b-genitivo-2"
+  },
+  {
+   "tipo": "opcion",
+   "q": "У нас то́лько два … .",
+   "ops": [
+    "биле́та",
+    "биле́тов",
+    "биле́т"
+   ],
+   "exp": "Con 2, 3 y 4: биле́та.",
+   "pat": "genitivo",
+   "hab": "gramatica",
+   "id": "b-genitivo-3"
+  },
+  {
+   "tipo": "opcion",
+   "q": "У меня́ нет … .",
+   "ops": [
+    "кни́ги",
+    "кни́га",
+    "книг"
+   ],
+   "exp": "нет y кни́ги.",
+   "pat": "genitivo",
+   "hab": "gramatica",
+   "id": "b-genitivo-4"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Здесь пять … .",
+   "ops": [
+    "книг",
+    "кни́ги",
+    "кни́га"
+   ],
+   "exp": "Desde 5: книг.",
+   "pat": "genitivo",
+   "hab": "gramatica",
+   "id": "b-genitivo-5"
+  },
+  {
+   "tipo": "opcion",
+   "q": "У нас то́лько две … .",
+   "ops": [
+    "кни́ги",
+    "книг",
+    "кни́га"
+   ],
+   "exp": "Con 2, 3 y 4: кни́ги.",
+   "pat": "genitivo",
+   "hab": "gramatica",
+   "id": "b-genitivo-6"
+  },
+  {
+   "tipo": "opcion",
+   "q": "У меня́ нет … .",
+   "ops": [
+    "стола́",
+    "стол"
+   ],
+   "exp": "нет y стола́.",
+   "pat": "genitivo",
+   "hab": "gramatica",
+   "id": "b-genitivo-7"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Здесь пять … .",
+   "ops": [
+    "столо́в",
+    "стола́",
+    "стол"
+   ],
+   "exp": "Desde 5: столо́в.",
+   "pat": "genitivo",
+   "hab": "gramatica",
+   "id": "b-genitivo-8"
+  },
+  {
+   "tipo": "opcion",
+   "q": "У нас то́лько два … .",
+   "ops": [
+    "стола́",
+    "столо́в",
+    "стол"
+   ],
+   "exp": "Con 2, 3 y 4: стола́.",
+   "pat": "genitivo",
+   "hab": "gramatica",
+   "id": "b-genitivo-9"
+  },
+  {
+   "tipo": "opcion",
+   "q": "У меня́ нет … .",
+   "ops": [
+    "маши́ны",
+    "маши́на",
+    "маши́н"
+   ],
+   "exp": "нет y маши́ны.",
+   "pat": "genitivo",
+   "hab": "gramatica",
+   "id": "b-genitivo-10"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Здесь пять … .",
+   "ops": [
+    "маши́н",
+    "маши́ны",
+    "маши́на"
+   ],
+   "exp": "Desde 5: маши́н.",
+   "pat": "genitivo",
+   "hab": "gramatica",
+   "id": "b-genitivo-11"
+  },
+  {
+   "tipo": "opcion",
+   "q": "У нас то́лько две … .",
+   "ops": [
+    "маши́ны",
+    "маши́н",
+    "маши́на"
+   ],
+   "exp": "Con 2, 3 y 4: маши́ны.",
+   "pat": "genitivo",
+   "hab": "gramatica",
+   "id": "b-genitivo-12"
+  },
+  {
+   "tipo": "opcion",
+   "q": "У меня́ нет … .",
+   "ops": [
+    "студе́нта",
+    "студе́нт"
+   ],
+   "exp": "нет y студе́нта.",
+   "pat": "genitivo",
+   "hab": "gramatica",
+   "id": "b-genitivo-13"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Здесь пять … .",
+   "ops": [
+    "студе́нтов",
+    "студе́нта",
+    "студе́нт"
+   ],
+   "exp": "Desde 5: студе́нтов.",
+   "pat": "genitivo",
+   "hab": "gramatica",
+   "id": "b-genitivo-14"
+  },
+  {
+   "tipo": "opcion",
+   "q": "У нас то́лько два … .",
+   "ops": [
+    "студе́нта",
+    "студе́нтов",
+    "студе́нт"
+   ],
+   "exp": "Con 2, 3 y 4: студе́нта.",
+   "pat": "genitivo",
+   "hab": "gramatica",
+   "id": "b-genitivo-15"
+  },
+  {
+   "tipo": "opcion",
+   "q": "У меня́ нет … .",
+   "ops": [
+    "ко́мнаты",
+    "ко́мната",
+    "ко́мнат"
+   ],
+   "exp": "нет y ко́мнаты.",
+   "pat": "genitivo",
+   "hab": "gramatica",
+   "id": "b-genitivo-16"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Здесь пять … .",
+   "ops": [
+    "ко́мнат",
+    "ко́мнаты",
+    "ко́мната"
+   ],
+   "exp": "Desde 5: ко́мнат.",
+   "pat": "genitivo",
+   "hab": "gramatica",
+   "id": "b-genitivo-17"
+  },
+  {
+   "tipo": "opcion",
+   "q": "У нас то́лько две … .",
+   "ops": [
+    "ко́мнаты",
+    "ко́мнат",
+    "ко́мната"
+   ],
+   "exp": "Con 2, 3 y 4: ко́мнаты.",
+   "pat": "genitivo",
+   "hab": "gramatica",
+   "id": "b-genitivo-18"
+  },
+  {
+   "tipo": "opcion",
+   "q": "У меня́ нет … .",
+   "ops": [
+    "письма́",
+    "письмо́"
+   ],
+   "exp": "нет y письма́.",
+   "pat": "genitivo",
+   "hab": "gramatica",
+   "id": "b-genitivo-19"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Здесь пять … .",
+   "ops": [
+    "пи́сем",
+    "письма́",
+    "письмо́"
+   ],
+   "exp": "Desde 5: пи́сем.",
+   "pat": "genitivo",
+   "hab": "gramatica",
+   "id": "b-genitivo-20"
+  },
+  {
+   "tipo": "opcion",
+   "q": "У нас то́лько два … .",
+   "ops": [
+    "письма́",
+    "пи́сем",
+    "письмо́"
+   ],
+   "exp": "Con 2, 3 y 4: письма́.",
+   "pat": "genitivo",
+   "hab": "gramatica",
+   "id": "b-genitivo-21"
+  },
+  {
+   "tipo": "opcion",
+   "q": "У меня́ нет … .",
+   "ops": [
+    "я́блока",
+    "я́блоко",
+    "я́блок"
+   ],
+   "exp": "нет y я́блока.",
+   "pat": "genitivo",
+   "hab": "gramatica",
+   "id": "b-genitivo-22"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Здесь пять … .",
+   "ops": [
+    "я́блок",
+    "я́блока",
+    "я́блоко"
+   ],
+   "exp": "Desde 5: я́блок.",
+   "pat": "genitivo",
+   "hab": "gramatica",
+   "id": "b-genitivo-23"
+  },
+  {
+   "tipo": "opcion",
+   "q": "У нас то́лько два … .",
+   "ops": [
+    "я́блока",
+    "я́блок",
+    "я́блоко"
+   ],
+   "exp": "Con 2, 3 y 4: я́блока.",
+   "pat": "genitivo",
+   "hab": "gramatica",
+   "id": "b-genitivo-24"
+  },
+  {
+   "tipo": "opcion",
+   "q": "У меня́ нет … .",
+   "ops": [
+    "вопро́са",
+    "вопро́с"
+   ],
+   "exp": "нет y вопро́са.",
+   "pat": "genitivo",
+   "hab": "gramatica",
+   "id": "b-genitivo-25"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Здесь пять … .",
+   "ops": [
+    "вопро́сов",
+    "вопро́са",
+    "вопро́с"
+   ],
+   "exp": "Desde 5: вопро́сов.",
+   "pat": "genitivo",
+   "hab": "gramatica",
+   "id": "b-genitivo-26"
+  },
+  {
+   "tipo": "opcion",
+   "q": "У нас то́лько два … .",
+   "ops": [
+    "вопро́са",
+    "вопро́сов",
+    "вопро́с"
+   ],
+   "exp": "Con 2, 3 y 4: вопро́са.",
+   "pat": "genitivo",
+   "hab": "gramatica",
+   "id": "b-genitivo-27"
+  },
+  {
+   "tipo": "opcion",
+   "q": "У меня́ нет … .",
+   "ops": [
+    "ча́шки",
+    "ча́шка",
+    "ча́шек"
+   ],
+   "exp": "нет y ча́шки.",
+   "pat": "genitivo",
+   "hab": "gramatica",
+   "id": "b-genitivo-28"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Здесь пять … .",
+   "ops": [
+    "ча́шек",
+    "ча́шки",
+    "ча́шка"
+   ],
+   "exp": "Desde 5: ча́шек.",
+   "pat": "genitivo",
+   "hab": "gramatica",
+   "id": "b-genitivo-29"
+  },
+  {
+   "tipo": "opcion",
+   "q": "У нас то́лько две … .",
+   "ops": [
+    "ча́шки",
+    "ча́шек",
+    "ча́шка"
+   ],
+   "exp": "Con 2, 3 y 4: ча́шки.",
+   "pat": "genitivo",
+   "hab": "gramatica",
+   "id": "b-genitivo-30"
+  },
+  {
+   "tipo": "opcion",
+   "q": "У меня́ нет … .",
+   "ops": [
+    "ключа́",
+    "ключ"
+   ],
+   "exp": "нет y ключа́.",
+   "pat": "genitivo",
+   "hab": "gramatica",
+   "id": "b-genitivo-31"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Здесь пять … .",
+   "ops": [
+    "ключе́й",
+    "ключа́",
+    "ключ"
+   ],
+   "exp": "Desde 5: ключе́й.",
+   "pat": "genitivo",
+   "hab": "gramatica",
+   "id": "b-genitivo-32"
+  },
+  {
+   "tipo": "opcion",
+   "q": "У нас то́лько два … .",
+   "ops": [
+    "ключа́",
+    "ключе́й",
+    "ключ"
+   ],
+   "exp": "Con 2, 3 y 4: ключа́.",
+   "pat": "genitivo",
+   "hab": "gramatica",
+   "id": "b-genitivo-33"
+  },
+  {
+   "tipo": "opcion",
+   "q": "У меня́ нет … .",
+   "ops": [
+    "оши́бки",
+    "оши́бка",
+    "оши́бок"
+   ],
+   "exp": "нет y оши́бки.",
+   "pat": "genitivo",
+   "hab": "gramatica",
+   "id": "b-genitivo-34"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Здесь пять … .",
+   "ops": [
+    "оши́бок",
+    "оши́бки",
+    "оши́бка"
+   ],
+   "exp": "Desde 5: оши́бок.",
+   "pat": "genitivo",
+   "hab": "gramatica",
+   "id": "b-genitivo-35"
+  },
+  {
+   "tipo": "opcion",
+   "q": "У нас то́лько две … .",
+   "ops": [
+    "оши́бки",
+    "оши́бок",
+    "оши́бка"
+   ],
+   "exp": "Con 2, 3 y 4: оши́бки.",
+   "pat": "genitivo",
+   "hab": "gramatica",
+   "id": "b-genitivo-36"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Мы жда́ли пять … .",
+   "ops": [
+    "часо́в",
+    "часа́",
+    "час"
+   ],
+   "exp": "Desde 5: часо́в.",
+   "pat": "genitivo",
+   "hab": "gramatica",
+   "id": "b-genitivo-37"
+  },
+  {
+   "tipo": "opcion",
+   "q": "У нас то́лько два … .",
+   "ops": [
+    "часа́",
+    "часо́в",
+    "час"
+   ],
+   "exp": "Con 2, 3 y 4: часа́.",
+   "pat": "genitivo",
+   "hab": "gramatica",
+   "id": "b-genitivo-38"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Мы жда́ли пять … .",
+   "ops": [
+    "мину́т",
+    "мину́ты",
+    "мину́та"
+   ],
+   "exp": "Desde 5: мину́т.",
+   "pat": "genitivo",
+   "hab": "gramatica",
+   "id": "b-genitivo-39"
+  },
+  {
+   "tipo": "opcion",
+   "q": "У нас то́лько две … .",
+   "ops": [
+    "мину́ты",
+    "мину́т",
+    "мину́та"
+   ],
+   "exp": "Con 2, 3 y 4: мину́ты.",
+   "pat": "genitivo",
+   "hab": "gramatica",
+   "id": "b-genitivo-40"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "С вас две́сти со́рок рубле́й.",
+   "v": "f",
+   "q": "¿Cuánto hay que pagar?",
+   "ops": [
+    "240",
+    "214",
+    "420"
+   ],
+   "exp": "Escúchalo otra vez despacio si se te escapó la cifra.",
+   "pat": "genitivo",
+   "hab": "escucha",
+   "id": "b-genitivo-41"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "По́езд ухо́дит в шесть три́дцать.",
+   "v": "m",
+   "q": "¿A qué hora sale el tren?",
+   "ops": [
+    "6:30",
+    "6:13",
+    "7:30"
+   ],
+   "exp": "Escúchalo otra vez despacio si se te escapó la cifra.",
+   "pat": "genitivo",
+   "hab": "escucha",
+   "id": "b-genitivo-42"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Мне три́дцать оди́н год.",
+   "v": "f",
+   "q": "¿Qué edad tiene?",
+   "ops": [
+    "31",
+    "21",
+    "13"
+   ],
+   "exp": "Escúchalo otra vez despacio si se te escapó la cifra.",
+   "pat": "genitivo",
+   "hab": "escucha",
+   "id": "b-genitivo-43"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "До конца́ уро́ка де́сять мину́т.",
+   "v": "m",
+   "q": "¿Cuánto falta?",
+   "ops": [
+    "10 minutos",
+    "2 minutos",
+    "12 minutos"
+   ],
+   "exp": "Escúchalo otra vez despacio si se te escapó la cifra.",
+   "pat": "genitivo",
+   "hab": "escucha",
+   "id": "b-genitivo-44"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "В гру́ппе двена́дцать челове́к.",
+   "v": "f",
+   "q": "¿Cuántas personas hay?",
+   "ops": [
+    "12",
+    "20",
+    "2"
+   ],
+   "exp": "Escúchalo otra vez despacio si se te escapó la cifra.",
+   "pat": "genitivo",
+   "hab": "escucha",
+   "id": "b-genitivo-45"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Сы́ра нет, есть то́лько ма́сло.",
+   "v": "m",
+   "q": "¿Qué hay?",
+   "ops": [
+    "Mantequilla",
+    "Queso",
+    "Las dos cosas"
+   ],
+   "exp": "Escúchalo otra vez despacio si se te escapó la cifra.",
+   "pat": "genitivo",
+   "hab": "escucha",
+   "id": "b-genitivo-46"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Э́то сто́ит ты́сячу рубле́й.",
+   "v": "f",
+   "q": "¿Cuánto cuesta?",
+   "ops": [
+    "1000",
+    "100",
+    "10 000"
+   ],
+   "exp": "Escúchalo otra vez despacio si se te escapó la cifra.",
+   "pat": "genitivo",
+   "hab": "escucha",
+   "id": "b-genitivo-47"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Мой но́мер — пятьдеся́т семь.",
+   "v": "m",
+   "q": "¿Qué número es?",
+   "ops": [
+    "57",
+    "75",
+    "507"
+   ],
+   "exp": "Escúchalo otra vez despacio si se te escapó la cifra.",
+   "pat": "genitivo",
+   "hab": "escucha",
+   "id": "b-genitivo-48"
+  }
+ ],
+ "simulacro": [
+  {
+   "tipo": "opcion",
+   "q": "Ле́том мы е́здили … .",
+   "ops": [
+    "на мо́ре",
+    "на мо́ря",
+    "в мо́ря"
+   ],
+   "exp": "е́здили: ¿куда́? На мо́ре.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "sim-a2-1"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Врач рабо́тает … .",
+   "ops": [
+    "в поликли́нике",
+    "в поликли́нику",
+    "из поликли́ники"
+   ],
+   "exp": "¿Где? В поликли́нике.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "sim-a2-2"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Они́ прие́хали … вчера́.",
+   "ops": [
+    "из Росси́и",
+    "в Росси́и",
+    "Росси́я"
+   ],
+   "exp": "¿Отку́да? Из Росси́и.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "sim-a2-3"
+  },
+  {
+   "tipo": "opcion",
+   "q": "По́сле рабо́ты я зайду́ … .",
+   "ops": [
+    "к роди́телям",
+    "у роди́телей",
+    "роди́тели"
+   ],
+   "exp": "Hacia personas: к роди́телям.",
+   "pat": "lugar",
+   "hab": "gramatica",
+   "id": "sim-a2-4"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Тури́стам … наш го́род.",
+   "ops": [
+    "понра́вился",
+    "понра́вилась",
+    "понра́вились"
+   ],
+   "exp": "го́род: понра́вился.",
+   "pat": "gustar",
+   "hab": "gramatica",
+   "id": "sim-a2-5"
+  },
+  {
+   "tipo": "opcion",
+   "q": "… ну́жно отдохну́ть.",
+   "ops": [
+    "Вам",
+    "Вас",
+    "Вы"
+   ],
+   "exp": "ну́жно va con вам.",
+   "pat": "gustar",
+   "hab": "gramatica",
+   "id": "sim-a2-6"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Моему́ сы́ну не нра́вится … .",
+   "ops": [
+    "ка́ша",
+    "ка́шу",
+    "ка́ши"
+   ],
+   "exp": "Lo que gusta no cambia.",
+   "pat": "gustar",
+   "hab": "gramatica",
+   "id": "sim-a2-7"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Она́ наде́ла … пла́тье.",
+   "ops": [
+    "краси́вое",
+    "краси́вая",
+    "краси́вый"
+   ],
+   "exp": "пла́тье es neutro.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "sim-a2-8"
+  },
+  {
+   "tipo": "opcion",
+   "q": "… э́то очки́?",
+   "ops": [
+    "Чьи",
+    "Чей",
+    "Чья"
+   ],
+   "exp": "очки́ es plural.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "sim-a2-9"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Кто … тебе́ цветы́?",
+   "ops": [
+    "подари́л",
+    "подари́ла",
+    "подари́ли"
+   ],
+   "exp": "кто va con masculino.",
+   "pat": "concordancia",
+   "hab": "gramatica",
+   "id": "sim-a2-10"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Когда́ мы бы́ли ма́ленькими, мы ча́сто … в лес.",
+   "ops": [
+    "ходи́ли",
+    "пошли́",
+    "пойдём"
+   ],
+   "exp": "Costumbre: ходи́ли.",
+   "pat": "tiempo",
+   "hab": "gramatica",
+   "id": "sim-a2-11"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Я … э́то упражне́ние за пять мину́т. Вот оно́!",
+   "ops": [
+    "сде́лал",
+    "де́лал",
+    "де́лаю"
+   ],
+   "exp": "Resultado: сде́лал.",
+   "pat": "tiempo",
+   "hab": "gramatica",
+   "id": "sim-a2-12"
+  },
+  {
+   "tipo": "opcion",
+   "q": "На сле́дующей неде́ле они́ … в Москву́.",
+   "ops": [
+    "пое́дут",
+    "пое́хали",
+    "е́здили"
+   ],
+   "exp": "Futuro: пое́дут.",
+   "pat": "tiempo",
+   "hab": "gramatica",
+   "id": "sim-a2-13"
+  },
+  {
+   "tipo": "opcion",
+   "q": "У нас нет … .",
+   "ops": [
+    "соба́ки",
+    "соба́ка",
+    "соба́ку"
+   ],
+   "exp": "нет соба́ки.",
+   "pat": "genitivo",
+   "hab": "gramatica",
+   "id": "sim-a2-14"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Я живу́ здесь уже́ шесть … .",
+   "ops": [
+    "ме́сяцев",
+    "ме́сяца",
+    "ме́сяц"
+   ],
+   "exp": "Desde 5: ме́сяцев.",
+   "pat": "genitivo",
+   "hab": "gramatica",
+   "id": "sim-a2-15"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Я хочу́ стать … .",
+   "ops": [
+    "врачо́м",
+    "врач",
+    "врача́"
+   ],
+   "exp": "стать va con «como médico»: врачо́м.",
+   "pat": null,
+   "hab": "gramatica",
+   "id": "sim-a2-16"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Она́ пьёт чай … .",
+   "ops": [
+    "с лимо́ном",
+    "с лимо́на",
+    "лимо́н"
+   ],
+   "exp": "Con: с лимо́ном.",
+   "pat": null,
+   "hab": "gramatica",
+   "id": "sim-a2-17"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Я не пошёл в шко́лу, … боле́л.",
+   "ops": [
+    "потому́ что",
+    "поэ́тому",
+    "что́бы"
+   ],
+   "exp": "La causa: потому́ что.",
+   "pat": null,
+   "hab": "gramatica",
+   "id": "sim-a2-18"
+  },
+  {
+   "tipo": "opcion",
+   "q": "¿Dónde se dejan las llaves?",
+   "ops": [
+    "En recepción",
+    "En la habitación",
+    "En el comedor"
+   ],
+   "exp": "у администра́тора.",
+   "pat": null,
+   "texto": "Дороги́е го́сти! За́втрак с семи́ до десяти́ часо́в на пе́рвом этаже́. Ключ, пожа́луйста, оставля́йте у администра́тора.",
+   "hab": "lectura",
+   "id": "sim-a2-19"
+  },
+  {
+   "tipo": "opcion",
+   "q": "¿A qué hora se encuentran?",
+   "ops": [
+    "A las seis",
+    "A las siete",
+    "A las cinco"
+   ],
+   "exp": "встре́тимся в шесть.",
+   "pat": null,
+   "texto": "Приве́т! Я уже́ купи́л биле́ты, места́ хоро́шие. Нача́ло в семь, но дава́й встре́тимся в шесть у вхо́да. Анто́н",
+   "hab": "lectura",
+   "id": "sim-a2-20"
+  },
+  {
+   "tipo": "opcion",
+   "q": "¿Por qué no le gusta la ciudad?",
+   "ops": [
+    "Por el ruido",
+    "Por los perros",
+    "Porque es cara"
+   ],
+   "exp": "сли́шком шу́мно.",
+   "pat": null,
+   "texto": "Моя́ сестра́ живёт в дере́вне. У неё большо́й дом и три соба́ки. Она́ не лю́бит го́род: говори́т, что там сли́шком шу́мно.",
+   "hab": "lectura",
+   "id": "sim-a2-21"
+  },
+  {
+   "tipo": "opcion",
+   "q": "¿Cuándo hay que llamar?",
+   "ops": [
+    "Después de las seis",
+    "Por la mañana",
+    "Solo en verano"
+   ],
+   "exp": "по́сле шести́.",
+   "pat": null,
+   "texto": "Продаю́ велосипе́д. Почти́ но́вый, ката́лся то́лько одно́ ле́то. Цена́ — во́семь ты́сяч. Звони́те по́сле шести́.",
+   "hab": "lectura",
+   "id": "sim-a2-22"
+  },
+  {
+   "tipo": "opcion",
+   "q": "¿Qué hicieron después de ver los cuadros?",
+   "ops": [
+    "Tomaron café",
+    "Se fueron a casa",
+    "Compraron un cuadro"
+   ],
+   "exp": "пи́ли ко́фе.",
+   "pat": null,
+   "texto": "Вчера́ в музе́е бы́ло ма́ло люде́й. Мы до́лго смотре́ли карти́ны, а пото́м пи́ли ко́фе в ма́леньком кафе́ на пе́рвом этаже́.",
+   "hab": "lectura",
+   "id": "sim-a2-23"
+  },
+  {
+   "tipo": "opcion",
+   "q": "¿Qué pasa con el tren?",
+   "ops": [
+    "Llega con 40 minutos de retraso",
+    "Sale en 20 minutos",
+    "Está cancelado"
+   ],
+   "exp": "опа́здывает на со́рок мину́т.",
+   "pat": null,
+   "texto": "Уважа́емые пассажи́ры! По́езд но́мер два́дцать опа́здывает на со́рок мину́т.",
+   "hab": "lectura",
+   "id": "sim-a2-24"
+  },
+  {
+   "tipo": "opcion",
+   "q": "¿Qué le pasa a quien escribe?",
+   "ops": [
+    "Le duele un diente",
+    "Tiene fiebre",
+    "Se rompió un brazo"
+   ],
+   "exp": "боли́т зуб.",
+   "pat": null,
+   "texto": "Ми́ша, я у врача́. Ничего́ стра́шного, про́сто боли́т зуб. Ве́чером бу́ду до́ма. Суп в холоди́льнике.",
+   "hab": "lectura",
+   "id": "sim-a2-25"
+  },
+  {
+   "tipo": "opcion",
+   "q": "¿Cómo va ahora?",
+   "ops": [
+    "Entiende canciones y habla un poco",
+    "No entiende nada",
+    "Dejó de estudiar"
+   ],
+   "exp": "тепе́рь я понима́ю пе́сни.",
+   "pat": null,
+   "texto": "Я учу́ ру́сский уже́ год. Снача́ла бы́ло о́чень тру́дно, а тепе́рь я понима́ю пе́сни и немно́го говорю́.",
+   "hab": "lectura",
+   "id": "sim-a2-26"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Извини́те, вы не зна́ете, где остано́вка? – Вон там, спра́ва от магази́на.",
+   "v": "f",
+   "q": "¿Dónde está la parada?",
+   "ops": [
+    "A la derecha de la tienda",
+    "A la izquierda de la tienda",
+    "Detrás de la tienda"
+   ],
+   "exp": "спра́ва от магази́на.",
+   "pat": null,
+   "hab": "escucha",
+   "id": "sim-a2-27"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Дава́й пойдём не в кино́, а в парк. Сего́дня тако́е со́лнце!",
+   "v": "m",
+   "q": "¿A dónde quiere ir?",
+   "ops": [
+    "Al parque",
+    "Al cine",
+    "A casa"
+   ],
+   "exp": "не в кино́, а в парк.",
+   "pat": null,
+   "hab": "escucha",
+   "id": "sim-a2-28"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Я сего́дня не обе́дал: не́ было вре́мени.",
+   "v": "m",
+   "q": "¿Por qué no almorzó?",
+   "ops": [
+    "No tuvo tiempo",
+    "No tenía hambre",
+    "No había comida"
+   ],
+   "exp": "не́ было вре́мени.",
+   "pat": null,
+   "hab": "escucha",
+   "id": "sim-a2-29"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Мой сын хо́чет стать врачо́м, а дочь ещё не зна́ет.",
+   "v": "f",
+   "q": "¿Quién quiere ser médico?",
+   "ops": [
+    "El hijo",
+    "La hija",
+    "Los dos"
+   ],
+   "exp": "сын хо́чет стать врачо́м.",
+   "pat": null,
+   "hab": "escucha",
+   "id": "sim-a2-30"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Магази́н рабо́тает с девяти́ до восьми́, а в воскресе́нье закры́т.",
+   "v": "f",
+   "q": "¿Qué día no abre?",
+   "ops": [
+    "El domingo",
+    "El sábado",
+    "El lunes"
+   ],
+   "exp": "в воскресе́нье закры́т.",
+   "pat": null,
+   "hab": "escucha",
+   "id": "sim-a2-31"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Я звони́ла тебе́ весь день! – Прости́, телефо́н был до́ма.",
+   "v": "f",
+   "q": "¿Por qué no contestó?",
+   "ops": [
+    "Dejó el teléfono en casa",
+    "Perdió el teléfono",
+    "Estaba durmiendo"
+   ],
+   "exp": "телефо́н был до́ма.",
+   "pat": null,
+   "hab": "escucha",
+   "id": "sim-a2-32"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Снача́ла иди́те пря́мо, пото́м нале́во. Библиоте́ка бу́дет ря́дом с ба́нком.",
+   "v": "m",
+   "q": "¿Junto a qué está la biblioteca?",
+   "ops": [
+    "Al banco",
+    "A la farmacia",
+    "Al parque"
+   ],
+   "exp": "ря́дом с ба́нком.",
+   "pat": null,
+   "hab": "escucha",
+   "id": "sim-a2-33"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "За́втра бу́дет тепло́, но ве́чером пойдёт дождь.",
+   "v": "f",
+   "q": "¿Cómo será la noche de mañana?",
+   "ops": [
+    "Lluviosa",
+    "Fría y seca",
+    "Con nieve"
+   ],
+   "exp": "ве́чером пойдёт дождь.",
+   "pat": null,
+   "hab": "escucha",
+   "id": "sim-a2-34"
+  }
+ ]
+}

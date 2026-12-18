@@ -66,145 +66,449 @@
  ],
  "videos": [
   {
-   "id": "360aIXlm6fI",
-   "t": "Why Russian words change so much",
-   "s": 968,
-   "c": "bf",
-   "nivel": "A2",
-   "corto": false
-  },
-  {
-   "id": "1f3nW9Xop9o",
-   "t": "Quick way to start making sentences",
-   "s": 522,
-   "c": "bf",
-   "nivel": "A1",
-   "corto": false
-  },
-  {
-   "id": "eVlWiE5JeOU",
-   "t": "This stops 95% of learners from speaking",
-   "s": 304,
-   "c": "bf",
-   "nivel": "A2",
-   "corto": false
-  },
-  {
-   "id": "hrnOcBAMCN4",
-   "t": "50 conversational phrases",
-   "s": 836,
-   "c": "bf",
-   "nivel": "A1",
-   "corto": false
-  },
-  {
-   "id": "_4eoFu-hAL8",
-   "t": "The basics of cases",
-   "s": 517,
-   "c": "bf",
-   "nivel": "A1",
-   "corto": false
-  },
-  {
-   "id": "lnD9fmmgv0U",
-   "t": "The logic of the Russian language",
-   "s": 1203,
-   "c": "bf",
-   "nivel": "A2",
-   "corto": false
-  },
-  {
-   "id": "3dgd9as5Fdk",
-   "t": "Russian verbs of motion",
-   "s": 498,
-   "c": "bf",
-   "nivel": "A2",
-   "corto": false
-  },
-  {
-   "id": "_L5cFo3ij6s",
-   "t": "Simple story podcast",
-   "s": 1151,
-   "c": "bf",
-   "nivel": "A2",
-   "corto": false
-  },
-  {
    "id": "ntR7FzDPFxI",
-   "t": "Past tense: what happened yesterday?",
-   "s": 480,
+   "t": "Tiempo pasado: ¿qué pasó ayer? Lección 19",
+   "s": 481,
+   "c": "bf",
+   "nivel": "A1",
+   "corto": false
+  },
+  {
+   "id": "e0TezjUUqd4",
+   "t": "Tiempo pasado: el tema más fácil. Lección 18",
+   "s": 463,
+   "c": "bf",
+   "nivel": "A1",
+   "corto": false
+  },
+  {
+   "id": "ZZIMQ2GfnGo",
+   "t": "Quiero, puedo, tengo que. Lección 16",
+   "s": 621,
+   "c": "bf",
+   "nivel": "A1",
+   "corto": false
+  },
+  {
+   "id": "MoORHj_7hww",
+   "t": "Cómo describir a las personas. Lección 12",
+   "s": 553,
+   "c": "bf",
+   "nivel": "A1",
+   "corto": false
+  },
+  {
+   "id": "roiCxIVFsro",
+   "t": "Hablar sobre tu trabajo. Lección 13",
+   "s": 509,
    "c": "bf",
    "nivel": "A1",
    "corto": false
   },
   {
    "id": "-jQH2sdNAqU",
-   "t": "Slang that Russians use",
+   "t": "Jerga que usan los rusos. Lección 20",
    "s": 430,
    "c": "bf",
    "nivel": "A2",
    "corto": false
   },
   {
-   "id": "GA5Uu3s9tWg",
-   "t": "Slang vs regular Russian 5",
-   "s": 34,
+   "id": "H83RSH509j4",
+   "t": "Lógica y frases sobre emociones",
+   "s": 700,
    "c": "bf",
-   "nivel": "",
-   "corto": true
+   "nivel": "A2",
+   "corto": false
   },
   {
-   "id": "pFqdiIzef-Q",
-   "t": "Slang vs regular Russian 4",
-   "s": 42,
+   "id": "lnD9fmmgv0U",
+   "t": "La lógica del idioma ruso",
+   "s": 1204,
    "c": "bf",
-   "nivel": "",
-   "corto": true
+   "nivel": "A2",
+   "corto": false
   },
   {
-   "id": "MXeUVOxS7bw",
-   "t": "Slang vs regular Russian 3",
-   "s": 52,
+   "id": "O9J88hfcpfY",
+   "t": "Leyendo un libro infantil: Телефон",
+   "s": 2119,
    "c": "bf",
-   "nivel": "",
-   "corto": true
+   "nivel": "A2",
+   "corto": false
   },
   {
-   "id": "ACCk5TZV6aA",
-   "t": "Slang vs regular Russian 2",
-   "s": 38,
+   "id": "xsUbZSHDJAw",
+   "t": "Leyendo un libro infantil: Мойдодыр",
+   "s": 2049,
    "c": "bf",
-   "nivel": "",
-   "corto": true
+   "nivel": "A2",
+   "corto": false
   },
   {
-   "id": "lkaR8PzrhT8",
-   "t": "Slang: «How are you?» and «No problem»",
-   "s": 54,
+   "id": "o7AHq0TUNhA",
+   "t": "El poema que todos los niños rusos se saben",
+   "s": 1448,
    "c": "bf",
-   "nivel": "",
-   "corto": true
+   "nivel": "A2",
+   "corto": false
   },
   {
-   "id": "iHrGZUOj_W8",
-   "t": "«Have you been in Russia long?»",
-   "s": 24,
+   "id": "EjCQfxVwtgQ",
+   "t": "Podcast: hablar del clima",
+   "s": 636,
    "c": "bf",
-   "nivel": "",
-   "corto": true
+   "nivel": "B1",
+   "corto": false
+  },
+  {
+   "id": "16Olr92SNyU",
+   "t": "Podcast: hablar de la gente",
+   "s": 798,
+   "c": "bf",
+   "nivel": "B1",
+   "corto": false
+  },
+  {
+   "id": "Z8OHOMo8vvk",
+   "t": "Podcast: hablar de viajes",
+   "s": 865,
+   "c": "bf",
+   "nivel": "B1",
+   "corto": false
+  },
+  {
+   "id": "pruxU7AklDE",
+   "t": "Podcast: las fiestas rusas",
+   "s": 814,
+   "c": "bf",
+   "nivel": "B1",
+   "corto": false
+  },
+  {
+   "id": "WgsNALBfokI",
+   "t": "Podcast: cómo Dostoievski conoció a su esposa",
+   "s": 875,
+   "c": "bf",
+   "nivel": "B1",
+   "corto": false
+  },
+  {
+   "id": "Yo97Vvpk3s8",
+   "t": "Leyendo clásicos: Guerra y paz",
+   "s": 1862,
+   "c": "bf",
+   "nivel": "B1",
+   "corto": false
+  },
+  {
+   "id": "URzX4cJHSFo",
+   "t": "La misma historia en tres niveles de dificultad",
+   "s": 890,
+   "c": "bf",
+   "nivel": "A2",
+   "corto": false
   },
   {
    "id": "VO1uB_z-_lQ",
-   "t": "Russian roots: БОР",
-   "s": 62,
+   "t": "Raíces rusas: БОР",
+   "s": 0,
    "c": "bf",
    "nivel": "",
    "corto": true
   },
   {
    "id": "Z95gLHiPdm0",
-   "t": "Russian roots: КУС",
-   "s": 61,
+   "t": "Raíces rusas: КУС",
+   "s": 0,
+   "c": "bf",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "GA5Uu3s9tWg",
+   "t": "Jerga y ruso normal, 5",
+   "s": 0,
+   "c": "bf",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "pFqdiIzef-Q",
+   "t": "Jerga y ruso normal, 4",
+   "s": 0,
+   "c": "bf",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "MXeUVOxS7bw",
+   "t": "Jerga y ruso normal, 3",
+   "s": 0,
+   "c": "bf",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "ACCk5TZV6aA",
+   "t": "Jerga y ruso normal, 2",
+   "s": 0,
+   "c": "bf",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "lkaR8PzrhT8",
+   "t": "Jerga: «¿cómo estás?» y «no hay problema»",
+   "s": 0,
+   "c": "bf",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "iHrGZUOj_W8",
+   "t": "Cómo responder a «¿llevas mucho en Rusia?»",
+   "s": 0,
+   "c": "bf",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "WNSNCEfN6YA",
+   "t": "Ruso normal y jerga: edición GTA",
+   "s": 0,
+   "c": "bf",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "37tRFR2LEic",
+   "t": "Jerga rusa: edición GTA",
+   "s": 0,
+   "c": "bf",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "CzKC-Qr5UVE",
+   "t": "Cómo empecé a jugar GTA de niño",
+   "s": 0,
+   "c": "bf",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "pwlDyRMaZOs",
+   "t": "Así dicen los rusos «por supuesto»",
+   "s": 0,
+   "c": "bf",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "ZKrM_oR9i9s",
+   "t": "Qué responden los rusos a «спасибо»",
+   "s": 0,
+   "c": "bf",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "A0nFO9K0ctw",
+   "t": "Cómo se dice «salud» al estornudar",
+   "s": 0,
+   "c": "bf",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "fzZPCjlASj0",
+   "t": "Cómo dicen los rusos «da igual»",
+   "s": 0,
+   "c": "bf",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "1gfke96ZEE0",
+   "t": "Cómo se dice «te extraño»",
+   "s": 0,
+   "c": "bf",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "848NtDhFq-A",
+   "t": "Cómo decir «no podemos esperar»",
+   "s": 0,
+   "c": "bf",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "A0mpOxEWJ0I",
+   "t": "Monstruos del folclore ruso",
+   "s": 0,
+   "c": "bf",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "Q2IXPDq5yAI",
+   "t": "«Для кого?»: cómo preguntar para quién",
+   "s": 0,
+   "c": "bf",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "jXh4ajEGftA",
+   "t": "«Что вам надо?» «Шоколада!»",
+   "s": 0,
+   "c": "bf",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "hefzUI0FWCw",
+   "t": "«От верблюда!»: cómo esquivar una pregunta",
+   "s": 0,
+   "c": "bf",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "gkLp3AB4KBY",
+   "t": "Cómo quejarse sin sonar grosero",
+   "s": 0,
+   "c": "bf",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "wlp250bAfko",
+   "t": "Cómo no sonar como un libro de texto",
+   "s": 0,
+   "c": "bf",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "W8s8BiCAV7Y",
+   "t": "La charla casual en ruso",
+   "s": 0,
+   "c": "bf",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "PLLUH3T3GA8",
+   "t": "Frases para un restaurante",
+   "s": 0,
+   "c": "bf",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "ecRqFsGNS0E",
+   "t": "Cómo dicen los rusos «no sé»",
+   "s": 0,
+   "c": "bf",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "TRlbFkslQ9M",
+   "t": "Por qué siempre dicen «нормально»",
+   "s": 0,
+   "c": "bf",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "k9iD8q_QkRs",
+   "t": "Por qué dicen «давай» todo el tiempo",
+   "s": 0,
+   "c": "bf",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "MiFBmT-f_Rs",
+   "t": "Frases que nunca verás en un libro",
+   "s": 0,
+   "c": "bf",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "5ju1Gap1dm4",
+   "t": "Qué dicen para «estoy cansado»",
+   "s": 0,
+   "c": "bf",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "IiAyjFKqMY8",
+   "t": "La raíz de las palabras es la clave",
+   "s": 0,
+   "c": "bf",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "XlyPNOyq_no",
+   "t": "3 palabras que nunca has oído",
+   "s": 0,
+   "c": "bf",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "K6t7tQ7KE3I",
+   "t": "Practica tu ruso",
+   "s": 0,
+   "c": "bf",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "AbYncyi7GsQ",
+   "t": "«Мне можно говорить!»",
+   "s": 0,
+   "c": "bf",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "KYCaYIy5ibs",
+   "t": "Можно y нельзя",
+   "s": 0,
+   "c": "bf",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "T6t3FEA39pE",
+   "t": "Cómo decir «necesitas dormir»",
+   "s": 0,
+   "c": "bf",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "YMjNfZWBKt8",
+   "t": "Cómo decir «tengo que dormir»",
+   "s": 0,
+   "c": "bf",
+   "nivel": "",
+   "corto": true
+  },
+  {
+   "id": "38dydRryUpM",
+   "t": "Надо y нужно",
+   "s": 0,
    "c": "bf",
    "nivel": "",
    "corto": true
@@ -465,5 +769,31 @@
    "nivel": "nativo",
    "corto": false
   }
+ ],
+ "fuera": [
+  "LvhcYOCsBoQ",
+  "U8Yq3oZ2SuM",
+  "hr-MzJr0YUc",
+  "ayGuRvhuDpA",
+  "rGFz2c0Jkbk",
+  "a7TgmDw-ORE",
+  "mrcjXhxLPCk",
+  "e6mzBVK-t8w",
+  "r53eCDYZnfE",
+  "zm_glczJ088",
+  "Iltk34Qesp0",
+  "8hwMFk6xngQ",
+  "2hwIZgaWy4A",
+  "kEyWkuStCwA",
+  "BZjTROiYxUA",
+  "gs6wcHABnkY",
+  "pyo6Dbn1B8U",
+  "EaSDglGPqtA",
+  "UIWkAgLgj28",
+  "3g3Lufr11Rg",
+  "Jh0V0wMh0v0",
+  "TUAvKKK9hys",
+  "78t3HI-NQc0",
+  "xbXXQP1TBTw"
  ]
 }

@@ -1,0 +1,320 @@
+[
+ {
+  "id": "acento",
+  "t": "La vocal que manda",
+  "idea": "En ruso una sílaba suena más larga y fuerte, y las demás se encogen. Por eso la о sin acento se oye casi como una a: молоко́ suena «malakó».",
+  "truco": "Di la sílaba con acento un poco más larga de lo que te pide el cuerpo.",
+  "pares": [],
+  "frases": [
+   {
+    "ru": "молоко́",
+    "es": "leche",
+    "v": "f"
+   },
+   {
+    "ru": "хорошо́",
+    "es": "bien",
+    "v": "f"
+   },
+   {
+    "ru": "Мо́жно окно́?",
+    "es": "¿Puedo (abrir) la ventana?",
+    "v": "f"
+   },
+   {
+    "ru": "Она́ говори́т о́чень хорошо́.",
+    "es": "Ella habla muy bien.",
+    "v": "f"
+   }
+  ]
+ },
+ {
+  "id": "y",
+  "t": "La ы",
+  "idea": "No existe en español. Pon la boca como para decir «i», pero lleva la lengua hacia atrás, como si fueras a decir «u» sin redondear los labios.",
+  "truco": "Di «u», deja la lengua quieta y estira los labios en una sonrisa.",
+  "pares": [
+   {
+    "a": {
+     "ru": "мы",
+     "es": "nosotros",
+     "v": "f"
+    },
+    "b": {
+     "ru": "ми",
+     "es": "mi (nota musical)",
+     "v": "f"
+    }
+   },
+   {
+    "a": {
+     "ru": "был",
+     "es": "estuvo",
+     "v": "f"
+    },
+    "b": {
+     "ru": "бил",
+     "es": "golpeaba",
+     "v": "f"
+    }
+   },
+   {
+    "a": {
+     "ru": "мы́ло",
+     "es": "jabón",
+     "v": "f"
+    },
+    "b": {
+     "ru": "ми́ло",
+     "es": "con gracia, qué lindo",
+     "v": "f"
+    }
+   },
+   {
+    "a": {
+     "ru": "ты́кать",
+     "es": "señalar",
+     "v": "f"
+    },
+    "b": {
+     "ru": "ти́кать",
+     "es": "hacer tic-tac",
+     "v": "f"
+    }
+   }
+  ],
+  "frases": [
+   {
+    "ru": "Мы бы́ли там.",
+    "es": "Estuvimos allí.",
+    "v": "f"
+   },
+   {
+    "ru": "Ты слы́шишь?",
+    "es": "¿Oyes?",
+    "v": "f"
+   },
+   {
+    "ru": "Вы́ход здесь.",
+    "es": "La salida está aquí.",
+    "v": "m"
+   }
+  ]
+ },
+ {
+  "id": "blandas",
+  "t": "Consonantes blandas",
+  "idea": "La ь no suena: ablanda la consonante de antes. La lengua sube hacia el paladar, como en la ñ de «año» o en «mario» dicho rápido. Cambia el significado.",
+  "truco": "Piensa en una «i» muy cortita pegada al final, sin llegar a decirla.",
+  "pares": [
+   {
+    "a": {
+     "ru": "брат",
+     "es": "hermano",
+     "v": "f"
+    },
+    "b": {
+     "ru": "брать",
+     "es": "tomar",
+     "v": "f"
+    }
+   },
+   {
+    "a": {
+     "ru": "у́гол",
+     "es": "rincón",
+     "v": "f"
+    },
+    "b": {
+     "ru": "у́голь",
+     "es": "carbón",
+     "v": "f"
+    }
+   },
+   {
+    "a": {
+     "ru": "мел",
+     "es": "tiza",
+     "v": "f"
+    },
+    "b": {
+     "ru": "мель",
+     "es": "banco de arena",
+     "v": "f"
+    }
+   },
+   {
+    "a": {
+     "ru": "стал",
+     "es": "se volvió",
+     "v": "f"
+    },
+    "b": {
+     "ru": "сталь",
+     "es": "acero",
+     "v": "f"
+    }
+   },
+   {
+    "a": {
+     "ru": "мат",
+     "es": "jaque mate",
+     "v": "f"
+    },
+    "b": {
+     "ru": "мать",
+     "es": "madre",
+     "v": "f"
+    }
+   }
+  ],
+  "frases": [
+   {
+    "ru": "Пять рубле́й.",
+    "es": "Cinco rublos.",
+    "v": "f"
+   },
+   {
+    "ru": "Моя́ мать не спит.",
+    "es": "Mi madre no duerme.",
+    "v": "m"
+   },
+   {
+    "ru": "О́чень жаль.",
+    "es": "Qué lástima.",
+    "v": "f"
+   }
+  ]
+ },
+ {
+  "id": "sh",
+  "t": "ш, щ, ч, ж",
+  "idea": "ш es una «sh» grave, con la lengua atrás. щ es más larga y sonriente, como pidiendo silencio con suavidad. ч es nuestra «ch». ж es la vibrante de ш: como una abeja.",
+  "truco": "Para ш baja el tono; para щ, sonríe.",
+  "pares": [
+   {
+    "a": {
+     "ru": "прошу́",
+     "es": "pido",
+     "v": "f"
+    },
+    "b": {
+     "ru": "прощу́",
+     "es": "perdonaré",
+     "v": "f"
+    }
+   },
+   {
+    "a": {
+     "ru": "плач",
+     "es": "llanto",
+     "v": "f"
+    },
+    "b": {
+     "ru": "плащ",
+     "es": "impermeable",
+     "v": "f"
+    }
+   },
+   {
+    "a": {
+     "ru": "шар",
+     "es": "globo, bola",
+     "v": "f"
+    },
+    "b": {
+     "ru": "жар",
+     "es": "calor, fiebre",
+     "v": "f"
+    }
+   },
+   {
+    "a": {
+     "ru": "шить",
+     "es": "coser",
+     "v": "f"
+    },
+    "b": {
+     "ru": "жить",
+     "es": "vivir",
+     "v": "f"
+    }
+   }
+  ],
+  "frases": [
+   {
+    "ru": "Что ещё?",
+    "es": "¿Qué más?",
+    "v": "f"
+   },
+   {
+    "ru": "Я живу́ на тре́тьем этаже́.",
+    "es": "Vivo en el tercer piso.",
+    "v": "m"
+   },
+   {
+    "ru": "Хорошо́, жду тебя́.",
+    "es": "Bien, te espero.",
+    "v": "f"
+   }
+  ]
+ },
+ {
+  "id": "finales",
+  "t": "El final se apaga",
+  "idea": "Al final de palabra, б, д, г, в, з, ж pierden la voz: друг suena «druk», хлеб suena «jlep». Por eso код y кот suenan igual.",
+  "truco": "No fuerces la consonante final: déjala seca y corta.",
+  "pares": [],
+  "frases": [
+   {
+    "ru": "друг",
+    "es": "amigo",
+    "v": "f"
+   },
+   {
+    "ru": "хлеб",
+    "es": "pan",
+    "v": "f"
+   },
+   {
+    "ru": "Мой друг ест хлеб.",
+    "es": "Mi amigo come pan.",
+    "v": "m"
+   },
+   {
+    "ru": "Сне́га нет, но есть лёд.",
+    "es": "No hay nieve, pero hay hielo.",
+    "v": "f"
+   }
+  ]
+ },
+ {
+  "id": "preguntas",
+  "t": "Preguntar con la voz",
+  "idea": "Muchas preguntas se escriben igual que la frase. Solo cambia la voz: sube de golpe en la palabra que preguntas y luego cae. En español subimos al final; en ruso, en la palabra clave.",
+  "truco": "Salta en la sílaba con acento de la palabra importante y suelta el resto.",
+  "pares": [],
+  "frases": [
+   {
+    "ru": "Ты до́ма.",
+    "es": "Estás en casa.",
+    "v": "f"
+   },
+   {
+    "ru": "Ты до́ма?",
+    "es": "¿Estás en casa?",
+    "v": "f"
+   },
+   {
+    "ru": "Он пришёл?",
+    "es": "¿Llegó?",
+    "v": "m"
+   },
+   {
+    "ru": "Ты зна́ешь А́нну?",
+    "es": "¿Conoces a Anna?",
+    "v": "f"
+   }
+  ]
+ }
+]

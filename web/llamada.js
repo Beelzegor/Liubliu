@@ -50,9 +50,9 @@ async function lista(){
   const vivo=l.filter(m=>tiene(m,"bidiGenerateContent")).map(n).filter(x=>!/translate|transcri|duplex|thinking|image|robot/.test(x)).sort((a,b)=>pos(a)-pos(b)||b.localeCompare(a));
   const ver=x=>parseFloat(x.split("-")[1])||0,txt=l.filter(m=>tiene(m,"generateContent")).map(n).filter(x=>/^gemini-[\d.]+-flash(-lite)?$/.test(x)).sort((a,b)=>ver(b)-ver(a)||a.length-b.length);
   return modelos={vivo:vivo.length?vivo:orden,txt:txt.length?txt:["gemini-3.5-flash","gemini-2.5-flash"]}}
-async function pide(txt,esquema){
+async function pide(txt,esquema){const partes=Array.isArray(txt)?txt:[{text:txt}];
   const {txt:ms}=await lista();let err;
-  for(const m of ms.slice(0,4)){try{const j=await rest("models/"+m+":generateContent",{contents:[{role:"user",parts:[{text:txt}]}],generationConfig:{temperature:.3,responseMimeType:"application/json",responseSchema:esquema}});
+  for(const m of ms.slice(0,4)){try{const j=await rest("models/"+m+":generateContent",{contents:[{role:"user",parts:partes}],generationConfig:{temperature:.3,responseMimeType:"application/json",responseSchema:esquema}});
     const t=(j.candidates?.[0]?.content?.parts||[]).filter(p=>!p.thought).map(p=>p.text||"").join("");return JSON.parse(t)}catch(e){err=e;if(e.mala)throw e}}
   throw err}
 
@@ -164,4 +164,20 @@ En todo el ruso de «bien», «mejor» y «palabras» marca el acento con U+0301
 /* significado de una palabra que no está en el glosario */
 const dic=new Map();
 async function significado(p,frase){if(!clave()||navigator.onLine===false)return null;const k=p.toLowerCase();if(!dic.has(k))dic.set(k,pide(`¿Qué significa la palabra rusa «${p}»${frase?` en la frase «${frase.slice(0,200)}»`:""}? Responde en español, en menos de 8 palabras, con el significado en este contexto. Si está declinada o conjugada, indica entre paréntesis su forma de diccionario.`,{type:"OBJECT",properties:{es:{type:"STRING"}},required:["es"]}).then(x=>x.es).catch(()=>{dic.delete(k);return null}));return dic.get(k)}
-return {tarjetas,pantalla,significado}})();
+/* lo que se entiende de una grabación, sin decirle cuál era la frase */
+async function transcribe(blob){
+  const c=new (window.AudioContext||window.webkitAudioContext)();let a;try{a=await c.decodeAudioData(await blob.arrayBuffer())}finally{c.close().catch(()=>{})}
+  const n=Math.max(1,Math.ceil(a.duration*16000)),of=new OfflineAudioContext(1,n,16000),s=of.createBufferSource();s.buffer=a;s.connect(of.destination);s.start();const f=(await of.startRendering()).getChannelData(0);
+  const b=new DataView(new ArrayBuffer(44+n*2)),w=(o,t)=>[...t].forEach((x,i)=>b.setUint8(o+i,x.charCodeAt(0)));w(0,"RIFF");b.setUint32(4,36+n*2,true);w(8,"WAVEfmt ");b.setUint32(16,16,true);b.setUint16(20,1,true);b.setUint16(22,1,true);b.setUint32(24,16000,true);b.setUint32(28,32000,true);b.setUint16(32,2,true);b.setUint16(34,16,true);w(36,"data");b.setUint32(40,n*2,true);
+  for(let i=0;i<n;i++)b.setInt16(44+i*2,Math.max(-1,Math.min(1,f[i]))*32767,true);
+  return (await pide([{inlineData:{mimeType:"audio/wav",data:b64(b.buffer)}},{text:"Es una persona que aprende ruso. Transcribe en ruso, en cirílico, exactamente lo que se oye, aunque la palabra sea rara o esté mal pronunciada. No corrijas ni adivines la intención. Si no hay habla, devuelve una cadena vacía."}],{type:"OBJECT",properties:{ru:{type:"STRING"}},required:["ru"]})).ru.trim()}
+const corrige=(t,tarea)=>pide(`Un hispanohablante que aprende ruso (A1-A2) escribió esto.
+Tarea: ${tarea}
+Texto: ${t}
+
+Responde en español, tuteando y con sinceridad.
+- entiende: una frase: ¿se entiende y cumple la tarea?
+- version: el texto corregido en ruso, cambiando lo mínimo.
+- errores: hasta 3, los que más importan. «dijiste» textual, «mejor» corregido, «porque» en una frase sencilla. Vacío si no hay.`,{type:"OBJECT",properties:{entiende:{type:"STRING"},version:{type:"STRING"},errores:{type:"ARRAY",items:ESQ.properties.correcciones.items}},required:["entiende","version","errores"]});
+const vistaC=c=>`<div class="exp" role="status"><b>${h(c.entiende)}</b><div style="font-size:19px;margin:8px 0">${ru(c.version)}</div>${c.errores.map(x=>`<div style="margin-top:8px"><s lang="ru">${h(x.dijiste)}</s> → <b style="display:inline" lang="ru">${h(x.mejor)}</b><br>${h(x.porque)}</div>`).join("")}</div>`;
+return {tarjetas,pantalla,significado,transcribe,corrige,vistaC,lista:()=>!!clave()}})();

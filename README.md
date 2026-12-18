@@ -6,7 +6,7 @@
 
 Se aprende con historias, audio, conversaciones y videos. Sin rachas, sin puntos y sin avisos que te persigan.
 
-Está en construcción: por ahora tiene la primera unidad, dos historias, conversaciones, llamadas por voz con IA (con tu propia clave gratuita de Gemini), Descubrir (tarjetas y videos cortos, uno por pantalla) y Videos (largos, con el punto donde te quedaste).
+Por ahora cubre de A1 a A2: cinco unidades con una historia de misterio, 241 palabras con repaso espaciado, pronunciación, unos 300 ejercicios sueltos, llamadas por voz con IA (con tu propia clave gratuita de Gemini), videos cortos y largos, y un simulacro A2. Las unidades 6 a 12, camino a B1, están pendientes.
 
 ## Instalarla
 
@@ -16,7 +16,8 @@ Está en construcción: por ahora tiene la primera unidad, dos historias, conver
 
 ## Archivos
 
-- `contenido/`: unidades, historias, tarjetas, diálogos, glosario y videos
+- `fuente/`: donde se escribe el contenido; `python fuente/generar.py` crea los `.json`
+- `contenido/`: unidades, historias, palabras, ejercicios, glosario y videos
 - `web/`: la app
 - `audio/`: audios generados automáticamente
 - `construir.py`: genera los audios que falten y arma el sitio

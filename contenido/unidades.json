@@ -518,5 +518,1966 @@
     ]
    }
   ]
+ },
+ {
+  "id": "u02",
+  "n": 2,
+  "ru": "Мне нра́вится!",
+  "es": "Decir qué te gusta, qué necesitas y cómo te sientes",
+  "puedes": [
+   "Decir qué te gusta y qué no",
+   "Decir qué necesitas o tienes que hacer",
+   "Contar si tienes frío, miedo o aburrimiento"
+  ],
+  "escenas": [
+   {
+    "id": "historia",
+    "t": "Escucha la historia",
+    "tipo": "historia",
+    "historia": "cap2"
+   },
+   {
+    "id": "patron",
+    "t": "Nota el patrón",
+    "tipo": "patron",
+    "intro": "Tres frases del sótano. Se arman casi igual que en español.",
+    "ejemplos": [
+     {
+      "ru": "Мне не нра́вится э́то ме́сто.",
+      "es": "No me gusta este lugar.",
+      "marca": "нра́вится",
+      "grupo": 0
+     },
+     {
+      "ru": "Мне нра́вятся ста́рые подва́лы.",
+      "es": "Me gustan los sótanos viejos.",
+      "marca": "нра́вятся",
+      "grupo": 1
+     },
+     {
+      "ru": "Ма́рку нра́вится её го́лос.",
+      "es": "A Mark le gusta su voz.",
+      "marca": "Ма́рку",
+      "grupo": 2
+     }
+    ],
+    "pregunta": {
+     "q": "Тебе́ … э́ти пе́сни?",
+     "ops": [
+      "нра́вятся",
+      "нра́вится",
+      "нра́вишься"
+     ],
+     "exp": "Las canciones son varias: нра́вятся."
+    },
+    "idea": "Es como en español: «a mí me gusta la canción», «me gustan las canciones». La persona va como «a mí» (мне) y manda lo que gusta. Con la misma fórmula dices qué necesitas (мне на́до) y cómo te sientes (мне хо́лодно).",
+    "tabla": [
+     [
+      "",
+      "A mí, a ti…",
+      "Ejemplo"
+     ],
+     [
+      "yo",
+      "мне",
+      "Мне нра́вится чай."
+     ],
+     [
+      "tú",
+      "тебе́",
+      "Тебе́ нра́вится чай?"
+     ],
+     [
+      "él / ella",
+      "ему́ / ей",
+      "Ей нра́вятся ко́шки."
+     ],
+     [
+      "nosotros",
+      "нам",
+      "Нам на́до идти́."
+     ],
+     [
+      "usted, ustedes",
+      "вам",
+      "Вам не хо́лодно?"
+     ],
+     [
+      "Mark / Anna",
+      "Ма́рку / А́нне",
+      "А́нне нра́вится Москва́."
+     ]
+    ],
+    "mas": [
+     "En pasado manda lo que gustó: фильм понра́вился, пе́сня понра́вилась, кафе́ понра́вилось, фи́льмы понра́вились.",
+     "Para actividades usa el infinitivo: Мне нра́вится гуля́ть.",
+     "люби́ть es más fuerte y se arma distinto: Я люблю́ му́зыку. Ahí la música sí cambia."
+    ]
+   },
+   {
+    "id": "practica",
+    "t": "Practica",
+    "tipo": "practica",
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Мне … э́та му́зыка.",
+      "ops": [
+       "нра́вится",
+       "нра́вятся",
+       "нра́влюсь"
+      ],
+      "exp": "Una música: нра́вится.",
+      "pat": "gustar",
+      "id": "u02-practica-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Нам … ру́сские фи́льмы.",
+      "ops": [
+       "нра́вятся",
+       "нра́вится",
+       "нра́вимся"
+      ],
+      "exp": "Varias películas: нра́вятся.",
+      "pat": "gustar",
+      "id": "u02-practica-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "… нра́вится э́тот го́род. (я)",
+      "ops": [
+       "Мне",
+       "Я",
+       "Меня́"
+      ],
+      "exp": "La persona va en «a mí»: мне.",
+      "pat": "gustar",
+      "id": "u02-practica-3"
+     },
+     {
+      "tipo": "escucha",
+      "ru": "Ей не нра́вится ко́фе.",
+      "v": "m",
+      "q": "¿Qué dice?",
+      "ops": [
+       "A ella no le gusta el café",
+       "Ella no quiere té",
+       "A él no le gusta el café"
+      ],
+      "exp": "ей: a ella.",
+      "pat": "gustar",
+      "id": "u02-practica-4"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Вчера́ мы смотре́ли фильм. Он мне о́чень … .",
+      "ops": [
+       "понра́вился",
+       "понра́вилась",
+       "понра́вилось"
+      ],
+      "exp": "фильм es masculino: понра́вился.",
+      "pat": "gustar",
+      "id": "u02-practica-5"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Я слу́шал но́вую пе́сню. Она́ мне … .",
+      "ops": [
+       "понра́вилась",
+       "понра́вился",
+       "понра́вились"
+      ],
+      "exp": "пе́сня es femenina: понра́вилась.",
+      "pat": "gustar",
+      "id": "u02-practica-6"
+     },
+     {
+      "tipo": "ordenar",
+      "ru": "Мне нра́вится твоя́ ко́мната.",
+      "es": "Me gusta tu habitación.",
+      "alt": [
+       "Твоя́ ко́мната мне нра́вится."
+      ],
+      "pat": "gustar",
+      "id": "u02-practica-7"
+     },
+     {
+      "tipo": "responder",
+      "ru": "Тебе́ хо́лодно?",
+      "v": "f",
+      "ops": [
+       "Нет, мне тепло́.",
+       "Нет, я тепло́.",
+       "Нет, меня́ тепло́."
+      ],
+      "exp": "Las sensaciones también van con мне.",
+      "pat": "gustar",
+      "id": "u02-practica-8"
+     },
+     {
+      "tipo": "responder",
+      "ru": "Что тебе́ на́до купи́ть?",
+      "v": "f",
+      "ops": [
+       "Мне на́до купи́ть хлеб.",
+       "Я на́до купи́ть хлеб.",
+       "Мне на́до куплю́ хлеб."
+      ],
+      "exp": "мне на́до y el verbo en infinitivo.",
+      "pat": "gustar",
+      "id": "u02-practica-9"
+     },
+     {
+      "tipo": "dictado",
+      "ru": "Мне на́до идти́.",
+      "es": "Tengo que irme.",
+      "v": "m",
+      "pat": "gustar",
+      "id": "u02-practica-10"
+     },
+     {
+      "tipo": "texto",
+      "q": "… нра́вится Москва́? (ты)",
+      "ok": [
+       "Тебе"
+      ],
+      "exp": "A ti: тебе́.",
+      "pat": "gustar",
+      "id": "u02-practica-11"
+     },
+     {
+      "tipo": "texto",
+      "q": "Dilo en ruso: me gusta este lugar.",
+      "ok": [
+       "Мне нравится это место",
+       "Это место мне нравится"
+      ],
+      "exp": "ме́сто es neutro: э́то ме́сто.",
+      "pat": "gustar",
+      "id": "u02-practica-12"
+     }
+    ]
+   },
+   {
+    "id": "dialogo",
+    "t": "Planea el sábado",
+    "tipo": "dialogo",
+    "dialogo": "gusto"
+   },
+   {
+    "id": "usalo",
+    "t": "Cuéntalo tú",
+    "tipo": "usalo",
+    "habla": [
+     {
+      "ru": "Что тебе́ нра́вится де́лать ве́чером?",
+      "v": "f",
+      "es": "¿Qué te gusta hacer por la noche?",
+      "modelo": "Мне нра́вится смотре́ть ви́део и игра́ть.",
+      "mes": "Me gusta ver videos y jugar."
+     },
+     {
+      "ru": "Что тебе́ не нра́вится?",
+      "v": "f",
+      "es": "¿Qué no te gusta?",
+      "modelo": "Мне не нра́вится хо́лод. И мне не нра́вятся дли́нные о́череди.",
+      "mes": "No me gusta el frío. Y no me gustan las filas largas."
+     },
+     {
+      "ru": "Что тебе́ на́до сде́лать за́втра?",
+      "v": "f",
+      "es": "¿Qué tienes que hacer mañana?",
+      "modelo": "За́втра мне на́до рабо́тать, а пото́м купи́ть еду́.",
+      "mes": "Mañana tengo que trabajar y luego comprar comida."
+     }
+    ],
+    "escribe": {
+     "id": "u02-e",
+     "t": "Recomienda un video o un juego",
+     "pide": "Tres o cuatro frases: cómo se llama, qué te gusta, qué no te gusta tanto y a quién más le gusta.",
+     "modelo": "Мне о́чень нра́вится э́та игра́. Мне нра́вится му́зыка, но не нра́вятся мо́нстры. Моему́ дру́гу то́же нра́вится. Нам на́до игра́ть вме́сте!",
+     "mes": "Me gusta mucho este juego. Me gusta la música, pero no me gustan los monstruos. A mi amigo también le gusta. ¡Tenemos que jugar juntos!"
+    }
+   },
+   {
+    "id": "reto",
+    "t": "Pruébalo con frases nuevas",
+    "tipo": "reto",
+    "n": 9,
+    "items": [
+     {
+      "tipo": "escucha",
+      "ru": "Моему́ бра́ту не нра́вится зима́.",
+      "v": "f",
+      "q": "¿A quién no le gusta el invierno?",
+      "ops": [
+       "A mi hermano",
+       "A mí",
+       "A mi hermana"
+      ],
+      "exp": "моему́ бра́ту: a mi hermano.",
+      "pat": "gustar",
+      "hab": "escucha",
+      "id": "u02-reto-1"
+     },
+     {
+      "tipo": "escucha",
+      "ru": "Нам о́чень понра́вился ваш го́род.",
+      "v": "m",
+      "q": "¿Qué dicen?",
+      "ops": [
+       "Les gustó la ciudad",
+       "Quieren ir a la ciudad",
+       "No conocen la ciudad"
+      ],
+      "exp": "понра́вился: gustó.",
+      "pat": "gustar",
+      "hab": "escucha",
+      "id": "u02-reto-2"
+     },
+     {
+      "tipo": "escucha",
+      "ru": "Мне ску́чно. Дава́й посмо́трим что́-нибудь.",
+      "v": "m",
+      "q": "¿Qué le pasa?",
+      "ops": [
+       "Está aburrido",
+       "Tiene frío",
+       "Tiene sueño"
+      ],
+      "exp": "мне ску́чно: estoy aburrido.",
+      "pat": "gustar",
+      "hab": "escucha",
+      "id": "u02-reto-3"
+     },
+     {
+      "tipo": "escucha",
+      "ru": "А́нне на́до позвони́ть врачу́.",
+      "v": "f",
+      "q": "¿Qué tiene que hacer Anna?",
+      "ops": [
+       "Llamar al médico",
+       "Ir a la tienda",
+       "Esperar a su amiga"
+      ],
+      "exp": "позвони́ть врачу́.",
+      "pat": "gustar",
+      "hab": "escucha",
+      "id": "u02-reto-4"
+     },
+     {
+      "tipo": "dictado",
+      "ru": "Мне нра́вятся ко́шки.",
+      "es": "Me gustan los gatos.",
+      "v": "m",
+      "pat": "gustar",
+      "hab": "escucha",
+      "id": "u02-reto-5"
+     },
+     {
+      "tipo": "opcion",
+      "q": "¿Qué tal le pareció el hotel?",
+      "ops": [
+       "Le gustó la habitación, pero no el desayuno",
+       "Le gustó todo",
+       "No le gustó nada"
+      ],
+      "exp": "но́мер понра́вился, за́втрак не понра́вился.",
+      "pat": "gustar",
+      "hab": "lectura",
+      "texto": "Оте́ль в це́нтре. Но́мер мне понра́вился: большо́й и ти́хий. Но за́втрак не понра́вился: ко́фе был холо́дный.",
+      "id": "u02-reto-6"
+     },
+     {
+      "tipo": "opcion",
+      "q": "¿Por qué Olga no irá al cine?",
+      "ops": [
+       "Tiene que estudiar",
+       "No le gusta el cine",
+       "Está enferma"
+      ],
+      "exp": "мне на́до занима́ться.",
+      "pat": "gustar",
+      "hab": "lectura",
+      "texto": "Спаси́бо, но сего́дня не могу́. Мне о́чень нра́вится э́тот режиссёр, но за́втра экза́мен, и мне на́до занима́ться. О́льга",
+      "id": "u02-reto-7"
+     },
+     {
+      "tipo": "opcion",
+      "q": "¿Qué regalo conviene para Iván?",
+      "ops": [
+       "Un libro",
+       "Una camisa",
+       "Un juego de computadora"
+      ],
+      "exp": "Ему́ нра́вится чита́ть.",
+      "pat": "gustar",
+      "hab": "lectura",
+      "texto": "У Ива́на день рожде́ния. Ему́ не нра́вятся и́гры, и оде́жду он покупа́ет сам. Но ему́ о́чень нра́вится чита́ть.",
+      "id": "u02-reto-8"
+     },
+     {
+      "tipo": "opcion",
+      "q": "¿Qué se puede hacer en el parque?",
+      "ops": [
+       "Pasear con el perro",
+       "Nadar",
+       "Hacer fuego"
+      ],
+      "exp": "мо́жно гуля́ть с соба́кой.",
+      "pat": "gustar",
+      "hab": "lectura",
+      "texto": "В па́рке мо́жно гуля́ть с соба́кой. Нельзя́ купа́ться и де́лать костёр.",
+      "id": "u02-reto-9"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Вам … на́ши пироги́?",
+      "ops": [
+       "понра́вились",
+       "понра́вился",
+       "понра́вилась"
+      ],
+      "exp": "Varios: понра́вились.",
+      "pat": "gustar",
+      "hab": "gramatica",
+      "id": "u02-reto-10"
+     },
+     {
+      "tipo": "opcion",
+      "q": "… не нра́вится э́та рабо́та.",
+      "ops": [
+       "Моему́ дру́гу",
+       "Мой друг",
+       "Моего́ дру́га"
+      ],
+      "exp": "A mi amigo: моему́ дру́гу.",
+      "pat": "gustar",
+      "hab": "gramatica",
+      "id": "u02-reto-11"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Мне нра́вится … у́тром.",
+      "ops": [
+       "бе́гать",
+       "бе́гаю",
+       "бе́гал"
+      ],
+      "exp": "Actividad: infinitivo.",
+      "pat": "gustar",
+      "hab": "gramatica",
+      "id": "u02-reto-12"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Ей нра́вится … .",
+      "ops": [
+       "э́та кни́га",
+       "э́ту кни́гу",
+       "э́той кни́ги"
+      ],
+      "exp": "Lo que gusta no cambia.",
+      "pat": "gustar",
+      "hab": "gramatica",
+      "id": "u02-reto-13"
+     },
+     {
+      "tipo": "texto",
+      "q": "… на́до спать. (он)",
+      "ok": [
+       "Ему"
+      ],
+      "exp": "A él: ему́.",
+      "pat": "gustar",
+      "hab": "gramatica",
+      "id": "u02-reto-14"
+     },
+     {
+      "tipo": "texto",
+      "q": "Мне … э́ти цветы́. (нра́виться, presente)",
+      "ok": [
+       "нравятся"
+      ],
+      "exp": "Varias flores: нра́вятся.",
+      "pat": "gustar",
+      "hab": "gramatica",
+      "id": "u02-reto-15"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "u03",
+  "n": 3,
+  "ru": "Что случи́лось?",
+  "es": "Contar lo que pasó, lo que hacías y lo que harás",
+  "puedes": [
+   "Contar algo que te pasó",
+   "Distinguir lo que hacías de lo que terminaste",
+   "Hablar de planes para mañana"
+  ],
+  "escenas": [
+   {
+    "id": "historia",
+    "t": "Escucha la historia",
+    "tipo": "historia",
+    "historia": "cap3"
+   },
+   {
+    "id": "patron",
+    "t": "Nota el patrón",
+    "tipo": "patron",
+    "intro": "Tres momentos: costumbre, algo que pasó una vez y un plan.",
+    "ejemplos": [
+     {
+      "ru": "Ка́ждый ве́чер он что́-то стро́ил.",
+      "es": "Cada noche construía algo.",
+      "marca": "стро́ил",
+      "grupo": 0
+     },
+     {
+      "ru": "Одна́жды он показа́л мне дверь.",
+      "es": "Un día me mostró una puerta.",
+      "marca": "показа́л",
+      "grupo": 1
+     },
+     {
+      "ru": "За́втра мы откро́ем дверь.",
+      "es": "Mañana abriremos la puerta.",
+      "marca": "откро́ем",
+      "grupo": 2
+     }
+    ],
+    "pregunta": {
+     "q": "Вчера́ я … письмо́ и сра́зу посла́л его́.",
+     "ops": [
+      "написа́л",
+      "писа́л",
+      "пишу́"
+     ],
+     "exp": "La terminé y la mandé: написа́л."
+    },
+    "idea": "Ya lo haces en español: «escribía» y «escribí» no son lo mismo. El ruso tiene un verbo para cada uno. Uno mira la acción (писа́л: escribía, estuve escribiendo) y el otro mira el resultado (написа́л: escribí, ya está).",
+    "tabla": [
+     [
+      "",
+      "Acción, costumbre",
+      "Una vez, resultado"
+     ],
+     [
+      "pasado",
+      "Я писа́л ка́ждый день.",
+      "Я написа́л письмо́."
+     ],
+     [
+      "presente",
+      "Я пишу́.",
+      "no existe"
+     ],
+     [
+      "futuro",
+      "Я бу́ду писа́ть.",
+      "Я напишу́."
+     ]
+    ],
+    "mas": [
+     "El pasado solo mira quién: он чита́л, она́ чита́ла, они́ чита́ли.",
+     "Pistas de costumbre: ка́ждый день, ча́сто, всегда́, до́лго. Pistas de resultado: уже́, вдруг, одна́жды, наконе́ц.",
+     "Muchos pares solo añaden un prefijo: писа́ть y написа́ть, де́лать y сде́лать, чита́ть y прочита́ть. Otros cambian: говори́ть y сказа́ть, покупа́ть y купи́ть."
+    ]
+   },
+   {
+    "id": "practica",
+    "t": "Practica",
+    "tipo": "practica",
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Ка́ждый день я … но́вости.",
+      "ops": [
+       "чита́ю",
+       "прочита́л",
+       "прочита́ю"
+      ],
+      "exp": "Costumbre: чита́ю.",
+      "pat": "tiempo",
+      "id": "u03-practica-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Я уже́ … э́ту кни́гу. Мо́жешь взять её.",
+      "ops": [
+       "прочита́л",
+       "чита́ю",
+       "бу́ду чита́ть"
+      ],
+      "exp": "уже́ y resultado: прочита́л.",
+      "pat": "tiempo",
+      "id": "u03-practica-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "За́втра я … тебе́.",
+      "ops": [
+       "позвоню́",
+       "позвони́л",
+       "звони́л"
+      ],
+      "exp": "Mañana, una vez: позвоню́.",
+      "pat": "tiempo",
+      "id": "u03-practica-3"
+     },
+     {
+      "tipo": "escucha",
+      "ru": "Она́ до́лго гото́вила у́жин.",
+      "v": "m",
+      "q": "¿Qué pasó?",
+      "ops": [
+       "Estuvo mucho rato preparando la cena",
+       "Ya va a preparar la cena",
+       "Nunca prepara la cena"
+      ],
+      "exp": "до́лго y гото́вила: miramos la acción.",
+      "pat": "tiempo",
+      "id": "u03-practica-4"
+     },
+     {
+      "tipo": "escucha",
+      "ru": "Я наконе́ц купи́л биле́ты.",
+      "v": "m",
+      "q": "¿Tiene los boletos?",
+      "ops": [
+       "Sí, ya los compró",
+       "No, los va a comprar",
+       "No, no quiere comprarlos"
+      ],
+      "exp": "купи́л: resultado.",
+      "pat": "tiempo",
+      "id": "u03-practica-5"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Ма́ма … , а па́па смотре́л телеви́зор.",
+      "ops": [
+       "гото́вила",
+       "гото́вил",
+       "гото́вили"
+      ],
+      "exp": "ма́ма es ella: гото́вила.",
+      "pat": "tiempo",
+      "id": "u03-practica-6"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Вчера́ … плоха́я пого́да.",
+      "ops": [
+       "была́",
+       "был",
+       "бу́дет"
+      ],
+      "exp": "пого́да es femenina: была́.",
+      "pat": "tiempo",
+      "id": "u03-practica-7"
+     },
+     {
+      "tipo": "responder",
+      "ru": "Что ты де́лал вчера́ ве́чером?",
+      "v": "f",
+      "ops": [
+       "Я смотре́л фильм.",
+       "Я посмотрю́ фильм.",
+       "Я смотрю́ фильм."
+      ],
+      "exp": "вчера́: pasado.",
+      "pat": "tiempo",
+      "id": "u03-practica-8"
+     },
+     {
+      "tipo": "responder",
+      "ru": "Ты уже́ сде́лал уро́ки?",
+      "v": "f",
+      "ops": [
+       "Да, уже́ сде́лал.",
+       "Да, сде́лаю.",
+       "Да, де́лаю вчера́."
+      ],
+      "exp": "Te preguntan por el resultado.",
+      "pat": "tiempo",
+      "id": "u03-practica-9"
+     },
+     {
+      "tipo": "ordenar",
+      "ru": "В про́шлом году́ я жил в Ме́ксике.",
+      "es": "El año pasado viví en México.",
+      "alt": [
+       "Я жил в Ме́ксике в про́шлом году́.",
+       "В Ме́ксике я жил в про́шлом году́."
+      ],
+      "pat": "tiempo",
+      "id": "u03-practica-10"
+     },
+     {
+      "tipo": "dictado",
+      "ru": "За́втра мы всё узна́ем.",
+      "es": "Mañana lo sabremos todo.",
+      "v": "m",
+      "pat": "tiempo",
+      "id": "u03-practica-11"
+     },
+     {
+      "tipo": "texto",
+      "q": "Dilo en ruso: ayer vi una película. (hombre)",
+      "ok": [
+       "Вчера я смотрел фильм",
+       "Вчера я посмотрел фильм",
+       "Я вчера смотрел фильм",
+       "Я вчера посмотрел фильм",
+       "Я смотрел фильм вчера",
+       "Я посмотрел фильм вчера"
+      ],
+      "exp": "Valen las dos: смотре́л cuenta qué hiciste; посмотре́л, que la viste entera.",
+      "pat": "tiempo",
+      "id": "u03-practica-12"
+     }
+    ]
+   },
+   {
+    "id": "dialogo",
+    "t": "Cuenta qué pasó anoche",
+    "tipo": "dialogo",
+    "dialogo": "anoche"
+   },
+   {
+    "id": "usalo",
+    "t": "Cuéntalo tú",
+    "tipo": "usalo",
+    "habla": [
+     {
+      "ru": "Что ты де́лал вчера́?",
+      "v": "f",
+      "es": "¿Qué hiciste ayer?",
+      "modelo": "Вчера́ я рабо́тал, а пото́м встре́тил дру́га.",
+      "mes": "Ayer trabajé y luego me encontré con un amigo."
+     },
+     {
+      "ru": "Что интере́сного случи́лось на э́той неде́ле?",
+      "v": "f",
+      "es": "¿Qué pasó de interesante esta semana?",
+      "modelo": "На э́той неде́ле я на́чал но́вый курс и посмотре́л хоро́ший фильм.",
+      "mes": "Esta semana empecé un curso nuevo y vi una buena película."
+     },
+     {
+      "ru": "Что ты бу́дешь де́лать за́втра?",
+      "v": "f",
+      "es": "¿Qué harás mañana?",
+      "modelo": "За́втра я бу́ду отдыха́ть. Мо́жет быть, позвоню́ ма́ме.",
+      "mes": "Mañana voy a descansar. Quizás llame a mi mamá."
+     }
+    ],
+    "escribe": {
+     "id": "u03-e",
+     "t": "Algo raro que te pasó",
+     "pide": "Cuatro o cinco frases: cuándo fue, qué hacías, qué pasó de pronto y cómo terminó. Puede ser inventado.",
+     "modelo": "Вчера́ но́чью я смотре́л ви́део. Вдруг я услы́шал шум на ку́хне. Я пошёл туда́ и уви́дел кота́. Он ел мою́ ры́бу!",
+     "mes": "Anoche estaba viendo un video. De pronto oí un ruido en la cocina. Fui allá y vi al gato. ¡Se estaba comiendo mi pescado!"
+    }
+   },
+   {
+    "id": "reto",
+    "t": "Pruébalo con frases nuevas",
+    "tipo": "reto",
+    "n": 9,
+    "items": [
+     {
+      "tipo": "escucha",
+      "ru": "Ра́ньше он ча́сто игра́л в футбо́л.",
+      "v": "f",
+      "q": "¿Juega ahora al fútbol?",
+      "ops": [
+       "Antes jugaba mucho; ahora no se sabe o ya no",
+       "Juega todos los días",
+       "Va a empezar a jugar"
+      ],
+      "exp": "ра́ньше: antes.",
+      "pat": "tiempo",
+      "hab": "escucha",
+      "id": "u03-reto-1"
+     },
+     {
+      "tipo": "escucha",
+      "ru": "По́езд ушёл пять мину́т наза́д.",
+      "v": "m",
+      "q": "¿Qué pasó con el tren?",
+      "ops": [
+       "Se fue hace cinco minutos",
+       "Sale en cinco minutos",
+       "Llegó hace cinco minutos"
+      ],
+      "exp": "ушёл … наза́д.",
+      "pat": "tiempo",
+      "hab": "escucha",
+      "id": "u03-reto-2"
+     },
+     {
+      "tipo": "escucha",
+      "ru": "Мы бу́дем ждать тебя́ у теа́тра.",
+      "v": "f",
+      "q": "¿Cuándo esperan?",
+      "ops": [
+       "En el futuro",
+       "Ayer",
+       "Ahora mismo, sin parar"
+      ],
+      "exp": "бу́дем ждать: esperaremos.",
+      "pat": "tiempo",
+      "hab": "escucha",
+      "id": "u03-reto-3"
+     },
+     {
+      "tipo": "escucha",
+      "ru": "Она́ забы́ла су́мку в такси́.",
+      "v": "m",
+      "q": "¿Qué pasó?",
+      "ops": [
+       "Olvidó el bolso en el taxi",
+       "Compró un bolso",
+       "Encontró un bolso en el taxi"
+      ],
+      "exp": "забы́ла: olvidó.",
+      "pat": "tiempo",
+      "hab": "escucha",
+      "id": "u03-reto-4"
+     },
+     {
+      "tipo": "dictado",
+      "ru": "Он уже́ ушёл домо́й.",
+      "es": "Él ya se fue a casa.",
+      "v": "m",
+      "pat": "tiempo",
+      "hab": "escucha",
+      "id": "u03-reto-5"
+     },
+     {
+      "tipo": "opcion",
+      "q": "¿Qué hizo Ana primero?",
+      "ops": [
+       "Trabajó",
+       "Compró comida",
+       "Vio una serie"
+      ],
+      "exp": "Снача́ла рабо́тала.",
+      "pat": "tiempo",
+      "hab": "lectura",
+      "texto": "Вчера́ был дли́нный день. Снача́ла я рабо́тала, пото́м купи́ла еду́. Ве́чером хоте́ла смотре́ть сериа́л, но сра́зу засну́ла. А́нна",
+      "id": "u03-reto-6"
+     },
+     {
+      "tipo": "opcion",
+      "q": "¿Cuándo volverá a abrir la tienda?",
+      "ops": [
+       "El lunes",
+       "Hoy por la tarde",
+       "Ya está abierta"
+      ],
+      "exp": "откро́ется в понеде́льник.",
+      "pat": "tiempo",
+      "hab": "lectura",
+      "texto": "Магази́н закры́т. Мы откро́емся в понеде́льник в де́вять часо́в.",
+      "id": "u03-reto-7"
+     },
+     {
+      "tipo": "opcion",
+      "q": "¿Qué le pasó a Iván?",
+      "ops": [
+       "Perdió el autobús y llegó tarde",
+       "Se quedó dormido en el trabajo",
+       "Cambió de trabajo"
+      ],
+      "exp": "опозда́л на авто́бус.",
+      "pat": "tiempo",
+      "hab": "lectura",
+      "texto": "Ива́н всегда́ прихо́дит на рабо́ту в во́семь. Но вчера́ он опозда́л на авто́бус и пришёл то́лько в де́вять.",
+      "id": "u03-reto-8"
+     },
+     {
+      "tipo": "opcion",
+      "q": "¿Qué tiene que hacer Masha?",
+      "ops": [
+       "Comprar leche cuando salga",
+       "Llamar a su mamá",
+       "Preparar la cena"
+      ],
+      "exp": "купи́ молоко́.",
+      "pat": "tiempo",
+      "hab": "lectura",
+      "texto": "Ма́ша, я уже́ пригото́вила у́жин. Когда́ пойдёшь домо́й, купи́, пожа́луйста, молоко́. Ма́ма",
+      "id": "u03-reto-9"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Он ча́сто … мне пи́сьма.",
+      "ops": [
+       "писа́л",
+       "написа́л",
+       "напи́шет"
+      ],
+      "exp": "ча́сто: costumbre, писа́л.",
+      "pat": "tiempo",
+      "hab": "gramatica",
+      "id": "u03-reto-10"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Наконе́ц я … ключи́!",
+      "ops": [
+       "нашёл",
+       "иска́л",
+       "ищу́"
+      ],
+      "exp": "наконе́ц: resultado.",
+      "pat": "tiempo",
+      "hab": "gramatica",
+      "id": "u03-reto-11"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Сейча́с она́ … ко́фе.",
+      "ops": [
+       "пьёт",
+       "вы́пила",
+       "вы́пьет"
+      ],
+      "exp": "сейча́с: presente.",
+      "pat": "tiempo",
+      "hab": "gramatica",
+      "id": "u03-reto-12"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Когда́ я шёл домо́й, я … дру́га.",
+      "ops": [
+       "встре́тил",
+       "встреча́л",
+       "встре́чу"
+      ],
+      "exp": "Pasó una vez: встре́тил.",
+      "pat": "tiempo",
+      "hab": "gramatica",
+      "id": "u03-reto-13"
+     },
+     {
+      "tipo": "texto",
+      "q": "Вчера́ А́нна … но́вую кни́гу. (купи́ть)",
+      "ok": [
+       "купила"
+      ],
+      "exp": "Ella: купи́ла.",
+      "pat": "tiempo",
+      "hab": "gramatica",
+      "id": "u03-reto-14"
+     },
+     {
+      "tipo": "texto",
+      "q": "За́втра я … рабо́тать. (быть)",
+      "ok": [
+       "буду"
+      ],
+      "exp": "Futuro: бу́ду рабо́тать.",
+      "pat": "tiempo",
+      "hab": "gramatica",
+      "id": "u03-reto-15"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "u04",
+  "n": 4,
+  "ru": "Чей э́то ключ?",
+  "es": "Describir cosas y personas, y decir de quién son",
+  "puedes": [
+   "Describir una habitación, una persona o un objeto",
+   "Preguntar y decir de quién es algo",
+   "Reconocer el género de una palabra por su final"
+  ],
+  "escenas": [
+   {
+    "id": "historia",
+    "t": "Escucha la historia",
+    "tipo": "historia",
+    "historia": "cap4"
+   },
+   {
+    "id": "patron",
+    "t": "Nota el patrón",
+    "tipo": "patron",
+    "intro": "Tres cosas del 47. Mira cómo el adjetivo copia a su palabra.",
+    "ejemplos": [
+     {
+      "ru": "Вот его́ большо́й стол.",
+      "es": "Aquí está su mesa grande.",
+      "marca": "большо́й",
+      "grupo": 0
+     },
+     {
+      "ru": "Э́то ма́ленькая ко́мната.",
+      "es": "Es una habitación pequeña.",
+      "marca": "ма́ленькая",
+      "grupo": 1
+     },
+     {
+      "ru": "Э́то его́ ста́рое ра́дио.",
+      "es": "Es su radio vieja.",
+      "marca": "ста́рое",
+      "grupo": 2
+     }
+    ],
+    "pregunta": {
+     "q": "… э́то су́мка?",
+     "ops": [
+      "Чья",
+      "Чей",
+      "Чьё"
+     ],
+     "exp": "су́мка termina en -а: чья."
+    },
+    "idea": "Como en español: «mesa vieja», «libro viejo». El ruso tiene un tercer grupo, el neutro, que casi siempre termina en -о o -е. Miras el final de la palabra y el adjetivo, мой y чей lo siguen.",
+    "tabla": [
+     [
+      "",
+      "Termina en…",
+      "Adjetivo",
+      "Mío",
+      "¿De quién?"
+     ],
+     [
+      "masculino",
+      "consonante, -й",
+      "но́вый дом",
+      "мой",
+      "чей?"
+     ],
+     [
+      "femenino",
+      "-а, -я",
+      "но́вая ко́мната",
+      "моя́",
+      "чья?"
+     ],
+     [
+      "neutro",
+      "-о, -е",
+      "но́вое окно́",
+      "моё",
+      "чьё?"
+     ],
+     [
+      "plural",
+      "-ы, -и",
+      "но́вые дома́",
+      "мои́",
+      "чьи?"
+     ]
+    ],
+    "mas": [
+     "Con -ь hay que recordarlo: ночь y дверь son femeninas; день y слова́рь, masculinas.",
+     "его́ (de él), её (de ella) y их (de ellos) no cambian nunca.",
+     "кто pide masculino: кто пришёл? что pide neutro: что случи́лось?",
+     "па́па, де́душка y мужчи́на terminan en -а, pero son hombres: мой па́па."
+    ]
+   },
+   {
+    "id": "practica",
+    "t": "Practica",
+    "tipo": "practica",
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Э́то … маши́на.",
+      "ops": [
+       "но́вая",
+       "но́вый",
+       "но́вое"
+      ],
+      "exp": "маши́на termina en -а.",
+      "pat": "concordancia",
+      "id": "u04-practica-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "У нас … окно́.",
+      "ops": [
+       "большо́е",
+       "больша́я",
+       "большо́й"
+      ],
+      "exp": "окно́ termina en -о: neutro.",
+      "pat": "concordancia",
+      "id": "u04-practica-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "… э́то телефо́н?",
+      "ops": [
+       "Чей",
+       "Чья",
+       "Чьё"
+      ],
+      "exp": "телефо́н termina en consonante.",
+      "pat": "concordancia",
+      "id": "u04-practica-3"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Э́то … роди́тели.",
+      "ops": [
+       "мои́",
+       "мой",
+       "моя́"
+      ],
+      "exp": "Son varios: мои́.",
+      "pat": "concordancia",
+      "id": "u04-practica-4"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Где … пальто́?",
+      "ops": [
+       "моё",
+       "мой",
+       "моя́"
+      ],
+      "exp": "пальто́ es neutro.",
+      "pat": "concordancia",
+      "id": "u04-practica-5"
+     },
+     {
+      "tipo": "opcion",
+      "q": "… де́душка был инжене́ром.",
+      "ops": [
+       "Мой",
+       "Моя́",
+       "Моё"
+      ],
+      "exp": "Termina en -а, pero es un hombre.",
+      "pat": "concordancia",
+      "id": "u04-practica-6"
+     },
+     {
+      "tipo": "escucha",
+      "ru": "У неё дли́нные тёмные во́лосы.",
+      "v": "m",
+      "q": "¿Cómo tiene el pelo?",
+      "ops": [
+       "Largo y oscuro",
+       "Corto y oscuro",
+       "Largo y claro"
+      ],
+      "exp": "дли́нные: largos; тёмные: oscuros.",
+      "pat": "concordancia",
+      "id": "u04-practica-7"
+     },
+     {
+      "tipo": "responder",
+      "ru": "Чья э́то кни́га?",
+      "v": "f",
+      "ops": [
+       "Моя́.",
+       "Мой.",
+       "Я."
+      ],
+      "exp": "кни́га es femenina: моя́.",
+      "pat": "concordancia",
+      "id": "u04-practica-8"
+     },
+     {
+      "tipo": "responder",
+      "ru": "Кака́я у тебя́ кварти́ра?",
+      "v": "f",
+      "ops": [
+       "Ма́ленькая, но све́тлая.",
+       "Ма́ленький, но све́тлый.",
+       "Ма́ленько."
+      ],
+      "exp": "кварти́ра es femenina.",
+      "pat": "concordancia",
+      "id": "u04-practica-9"
+     },
+     {
+      "tipo": "ordenar",
+      "ru": "Э́то о́чень краси́вый го́род.",
+      "es": "Es una ciudad muy bonita.",
+      "alt": [],
+      "pat": "concordancia",
+      "id": "u04-practica-10"
+     },
+     {
+      "tipo": "dictado",
+      "ru": "Чьи э́то ключи́?",
+      "es": "¿De quién son estas llaves?",
+      "v": "m",
+      "pat": "concordancia",
+      "id": "u04-practica-11"
+     },
+     {
+      "tipo": "texto",
+      "q": "Э́то … у́лица. (ста́рый)",
+      "ok": [
+       "старая"
+      ],
+      "exp": "у́лица: ста́рая.",
+      "pat": "concordancia",
+      "id": "u04-practica-12"
+     }
+    ]
+   },
+   {
+    "id": "dialogo",
+    "t": "Recupera tu mochila",
+    "tipo": "dialogo",
+    "dialogo": "perdido"
+   },
+   {
+    "id": "usalo",
+    "t": "Cuéntalo tú",
+    "tipo": "usalo",
+    "habla": [
+     {
+      "ru": "Кака́я у тебя́ ко́мната?",
+      "v": "f",
+      "es": "¿Cómo es tu habitación?",
+      "modelo": "У меня́ ма́ленькая све́тлая ко́мната и большо́й стол.",
+      "mes": "Tengo una habitación pequeña y luminosa y una mesa grande."
+     },
+     {
+      "ru": "Како́й у тебя́ друг?",
+      "v": "f",
+      "es": "¿Cómo es tu amigo?",
+      "modelo": "Мой друг высо́кий и весёлый. У него́ коро́ткие во́лосы.",
+      "mes": "Mi amigo es alto y alegre. Tiene el pelo corto."
+     },
+     {
+      "ru": "Что лежи́т на твоём столе́?",
+      "v": "f",
+      "es": "¿Qué hay en tu mesa?",
+      "modelo": "На столе́ мой ста́рый компью́тер, чёрная ча́шка и кни́ги.",
+      "mes": "En la mesa están mi computadora vieja, una taza negra y libros."
+     }
+    ],
+    "escribe": {
+     "id": "u04-e",
+     "t": "Describe una foto tuya",
+     "pide": "Cuatro frases: quién o qué se ve, cómo es y de quién es cada cosa.",
+     "modelo": "Э́то моя́ семья́. Вот моя́ мла́дшая сестра́, у неё тёмные во́лосы. Э́то наш ста́рый дом и на́ша чёрная соба́ка.",
+     "mes": "Esta es mi familia. Aquí está mi hermana menor, tiene el pelo oscuro. Esta es nuestra casa vieja y nuestra perra negra."
+    }
+   },
+   {
+    "id": "reto",
+    "t": "Pruébalo con frases nuevas",
+    "tipo": "reto",
+    "n": 9,
+    "items": [
+     {
+      "tipo": "escucha",
+      "ru": "Э́то не моя́ ку́ртка. Моя́ си́няя.",
+      "v": "f",
+      "q": "¿De qué color es su chaqueta?",
+      "ops": [
+       "Azul",
+       "Negra",
+       "Roja"
+      ],
+      "exp": "Моя́ си́няя.",
+      "pat": "concordancia",
+      "hab": "escucha",
+      "id": "u04-reto-1"
+     },
+     {
+      "tipo": "escucha",
+      "ru": "Наш но́вый сосе́д молодо́й и о́чень ти́хий.",
+      "v": "m",
+      "q": "¿Cómo es el vecino?",
+      "ops": [
+       "Joven y callado",
+       "Viejo y callado",
+       "Joven y ruidoso"
+      ],
+      "exp": "молодо́й, ти́хий.",
+      "pat": "concordancia",
+      "hab": "escucha",
+      "id": "u04-reto-2"
+     },
+     {
+      "tipo": "escucha",
+      "ru": "Мне нужна́ друга́я руба́шка. Э́та сли́шком больша́я.",
+      "v": "m",
+      "q": "¿Qué problema tiene la camisa?",
+      "ops": [
+       "Es demasiado grande",
+       "Es demasiado cara",
+       "Está sucia"
+      ],
+      "exp": "сли́шком больша́я.",
+      "pat": "concordancia",
+      "hab": "escucha",
+      "id": "u04-reto-3"
+     },
+     {
+      "tipo": "escucha",
+      "ru": "Чьё э́то ме́сто? – Моё, извини́те.",
+      "v": "f",
+      "q": "¿Qué pasa?",
+      "ops": [
+       "Alguien está ocupando su asiento",
+       "Busca un lugar para comer",
+       "Perdió una cosa"
+      ],
+      "exp": "ме́сто: lugar, asiento.",
+      "pat": "concordancia",
+      "hab": "escucha",
+      "id": "u04-reto-4"
+     },
+     {
+      "tipo": "dictado",
+      "ru": "Э́то на́ша но́вая кварти́ра.",
+      "es": "Este es nuestro apartamento nuevo.",
+      "v": "m",
+      "pat": "concordancia",
+      "hab": "escucha",
+      "id": "u04-reto-5"
+     },
+     {
+      "tipo": "opcion",
+      "q": "¿Qué apartamento se ofrece?",
+      "ops": [
+       "Pequeño, luminoso y cerca del metro",
+       "Grande y en el centro",
+       "Pequeño y sin muebles"
+      ],
+      "exp": "небольша́я, све́тлая, ря́дом метро́.",
+      "pat": "concordancia",
+      "hab": "lectura",
+      "texto": "Небольша́я све́тлая кварти́ра, пя́тый эта́ж. Но́вая ме́бель, ти́хий двор, ря́дом метро́. Без живо́тных.",
+      "id": "u04-reto-6"
+     },
+     {
+      "tipo": "opcion",
+      "q": "¿Qué gato buscan?",
+      "ops": [
+       "Negro con una pata blanca",
+       "Blanco con ojos verdes",
+       "Gris y viejo"
+      ],
+      "exp": "чёрный, бе́лая ла́па.",
+      "pat": "concordancia",
+      "hab": "lectura",
+      "texto": "Потеря́лся кот! Большо́й, чёрный, одна́ бе́лая ла́па, зелёные глаза́. Его́ зову́т Ты́ква.",
+      "id": "u04-reto-7"
+     },
+     {
+      "tipo": "opcion",
+      "q": "¿De quién es el paraguas rojo?",
+      "ops": [
+       "De la hermana de Pável",
+       "De Pável",
+       "De Olga"
+      ],
+      "exp": "кра́сный — мое́й сестры́.",
+      "pat": "concordancia",
+      "hab": "lectura",
+      "texto": "О́ля, ты забы́ла у нас зонт! То́лько кра́сный — не твой, он мое́й сестры́. Твой чёрный. Па́вел",
+      "id": "u04-reto-8"
+     },
+     {
+      "tipo": "opcion",
+      "q": "¿Cómo es el nuevo profesor?",
+      "ops": [
+       "Estricto pero interesante",
+       "Aburrido",
+       "Joven y divertido"
+      ],
+      "exp": "стро́гий, но интере́сный.",
+      "pat": "concordancia",
+      "hab": "lectura",
+      "texto": "У нас но́вый преподава́тель. Он уже́ немолодо́й, стро́гий, но его́ уро́ки о́чень интере́сные.",
+      "id": "u04-reto-9"
+     },
+     {
+      "tipo": "opcion",
+      "q": "… оши́бка была́ в упражне́нии?",
+      "ops": [
+       "Кака́я",
+       "Како́й",
+       "Како́е"
+      ],
+      "exp": "оши́бка: femenino.",
+      "pat": "concordancia",
+      "hab": "gramatica",
+      "id": "u04-reto-10"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Я купи́л … кроссо́вки.",
+      "ops": [
+       "но́вые",
+       "но́вый",
+       "но́вую"
+      ],
+      "exp": "Plural: но́вые.",
+      "pat": "concordancia",
+      "hab": "gramatica",
+      "id": "u04-reto-11"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Кто … окно́?",
+      "ops": [
+       "откры́л",
+       "откры́ла",
+       "откры́ли"
+      ],
+      "exp": "кто va con masculino.",
+      "pat": "concordancia",
+      "hab": "gramatica",
+      "id": "u04-reto-12"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Сего́дня … день.",
+      "ops": [
+       "хоро́ший",
+       "хоро́шая",
+       "хоро́шее"
+      ],
+      "exp": "день es masculino.",
+      "pat": "concordancia",
+      "hab": "gramatica",
+      "id": "u04-reto-13"
+     },
+     {
+      "tipo": "texto",
+      "q": "Э́то … письмо́? (твой)",
+      "ok": [
+       "твоё",
+       "твое"
+      ],
+      "exp": "письмо́ es neutro: твоё.",
+      "pat": "concordancia",
+      "hab": "gramatica",
+      "id": "u04-reto-14"
+     },
+     {
+      "tipo": "texto",
+      "q": "Кака́я … ночь! (тёмный)",
+      "ok": [
+       "тёмная",
+       "темная"
+      ],
+      "exp": "ночь es femenina.",
+      "pat": "concordancia",
+      "hab": "gramatica",
+      "id": "u04-reto-15"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "u05",
+  "n": 5,
+  "ru": "Ско́лько сто́ит?",
+  "es": "Comprar, contar cosas y decir qué hay y qué falta",
+  "puedes": [
+   "Comprar en una tienda o un mercado",
+   "Decir que algo no hay o que no tienes",
+   "Contar cosas con números"
+  ],
+  "escenas": [
+   {
+    "id": "historia",
+    "t": "Escucha la historia",
+    "tipo": "historia",
+    "historia": "cap5"
+   },
+   {
+    "id": "patron",
+    "t": "Nota el patrón",
+    "tipo": "patron",
+    "intro": "Tener, no tener y contar.",
+    "ejemplos": [
+     {
+      "ru": "У неё нет фонаря́.",
+      "es": "No tiene linterna.",
+      "marca": "фонаря́",
+      "grupo": 0
+     },
+     {
+      "ru": "На столе́ пять пирожко́в.",
+      "es": "En la mesa hay cinco empanaditas.",
+      "marca": "пирожко́в",
+      "grupo": 1
+     },
+     {
+      "ru": "У меня́ есть свеча́.",
+      "es": "Tengo una vela.",
+      "marca": "свеча́",
+      "grupo": 2
+     }
+    ],
+    "pregunta": {
+     "q": "У меня́ нет … .",
+     "ops": [
+      "вре́мени",
+      "вре́мя",
+      "вре́менем"
+     ],
+     "exp": "Después de нет la palabra cambia: вре́мени."
+    },
+    "idea": "Cuando algo falta o se cuenta, la palabra rusa cambia, como si dijeras «no hay de pan», «cinco de manzanas». Con 1 no cambia, con 2, 3 y 4 cambia un poco, y desde 5 cambia del todo.",
+    "tabla": [
+     [
+      "",
+      "masculino",
+      "femenino"
+     ],
+     [
+      "есть (hay)",
+      "есть биле́т",
+      "есть кни́га"
+     ],
+     [
+      "нет (no hay)",
+      "нет биле́та",
+      "нет кни́ги"
+     ],
+     [
+      "1",
+      "оди́н биле́т",
+      "одна́ кни́га"
+     ],
+     [
+      "2, 3, 4",
+      "два биле́та",
+      "две кни́ги"
+     ],
+     [
+      "5 a 20",
+      "пять биле́тов",
+      "пять книг"
+     ]
+    ],
+    "mas": [
+     "La cuenta mira la última cifra: два́дцать оди́н рубль, два́дцать два рубля́, два́дцать пять рубле́й. Del 11 al 14, siempre como 5.",
+     "мно́го, ма́ло y ско́лько van como 5: мно́го книг, ско́лько биле́тов?",
+     "Lo que no se cuenta usa la forma de нет: мно́го воды́, стака́н молока́, килогра́мм са́хара.",
+     "Para la edad: год, го́да, лет. Оди́н год, два го́да, пять лет."
+    ]
+   },
+   {
+    "id": "practica",
+    "t": "Practica",
+    "tipo": "practica",
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "В холоди́льнике нет … .",
+      "ops": [
+       "молока́",
+       "молоко́",
+       "молоку́"
+      ],
+      "exp": "нет y молока́.",
+      "pat": "genitivo",
+      "id": "u05-practica-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "У меня́ есть … .",
+      "ops": [
+       "биле́т",
+       "биле́та",
+       "биле́ту"
+      ],
+      "exp": "Con есть no cambia.",
+      "pat": "genitivo",
+      "id": "u05-practica-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Да́йте, пожа́луйста, два … .",
+      "ops": [
+       "биле́та",
+       "биле́тов",
+       "биле́т"
+      ],
+      "exp": "Con 2: биле́та.",
+      "pat": "genitivo",
+      "id": "u05-practica-3"
+     },
+     {
+      "tipo": "opcion",
+      "q": "В кла́ссе де́сять … .",
+      "ops": [
+       "студе́нтов",
+       "студе́нта",
+       "студе́нты"
+      ],
+      "exp": "Desde 5: студе́нтов.",
+      "pat": "genitivo",
+      "id": "u05-practica-4"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Э́то сто́ит сто … .",
+      "ops": [
+       "рубле́й",
+       "рубля́",
+       "рубль"
+      ],
+      "exp": "сто: como 5, рубле́й.",
+      "pat": "genitivo",
+      "id": "u05-practica-5"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Моему́ бра́ту три … .",
+      "ops": [
+       "го́да",
+       "лет",
+       "год"
+      ],
+      "exp": "2, 3, 4: го́да.",
+      "pat": "genitivo",
+      "id": "u05-practica-6"
+     },
+     {
+      "tipo": "escucha",
+      "ru": "Хле́ба нет, но есть бу́лочки.",
+      "v": "f",
+      "q": "¿Qué queda?",
+      "ops": [
+       "Panecillos",
+       "Pan",
+       "Nada"
+      ],
+      "exp": "есть бу́лочки.",
+      "pat": "genitivo",
+      "id": "u05-practica-7"
+     },
+     {
+      "tipo": "escucha",
+      "ru": "С вас три́ста пятьдеся́т рубле́й.",
+      "v": "f",
+      "q": "¿Cuánto hay que pagar?",
+      "ops": [
+       "350",
+       "250",
+       "530"
+      ],
+      "exp": "три́ста пятьдеся́т: 350.",
+      "pat": "genitivo",
+      "id": "u05-practica-8"
+     },
+     {
+      "tipo": "responder",
+      "ru": "У тебя́ есть брат?",
+      "v": "f",
+      "ops": [
+       "Нет, у меня́ нет бра́та.",
+       "Нет, у меня́ нет брат.",
+       "Нет, я не брат."
+      ],
+      "exp": "нет y бра́та.",
+      "pat": "genitivo",
+      "id": "u05-practica-9"
+     },
+     {
+      "tipo": "responder",
+      "ru": "Ско́лько сто́ят я́блоки?",
+      "v": "f",
+      "ops": [
+       "Сто рубле́й килогра́мм.",
+       "Два я́блока.",
+       "Да, сто́ят."
+      ],
+      "exp": "Te preguntan el precio.",
+      "pat": "genitivo",
+      "id": "u05-practica-10"
+     },
+     {
+      "tipo": "dictado",
+      "ru": "У меня́ нет вре́мени.",
+      "es": "No tengo tiempo.",
+      "v": "m",
+      "pat": "genitivo",
+      "id": "u05-practica-11"
+     },
+     {
+      "tipo": "texto",
+      "q": "В го́роде нет … . (метро́)",
+      "ok": [
+       "метро"
+      ],
+      "exp": "метро́ no cambia nunca.",
+      "pat": "genitivo",
+      "id": "u05-practica-12"
+     }
+    ]
+   },
+   {
+    "id": "dialogo",
+    "t": "Compra en el mercado",
+    "tipo": "dialogo",
+    "dialogo": "mercado"
+   },
+   {
+    "id": "usalo",
+    "t": "Cuéntalo tú",
+    "tipo": "usalo",
+    "habla": [
+     {
+      "ru": "Что есть в твоём холоди́льнике?",
+      "v": "f",
+      "es": "¿Qué hay en tu nevera?",
+      "modelo": "У меня́ есть сыр и я́йца, но нет молока́.",
+      "mes": "Tengo queso y huevos, pero no hay leche."
+     },
+     {
+      "ru": "Ско́лько у тебя́ бра́тьев и сестёр?",
+      "v": "f",
+      "es": "¿Cuántos hermanos tienes?",
+      "modelo": "У меня́ одна́ сестра́ и два бра́та.",
+      "mes": "Tengo una hermana y dos hermanos."
+     },
+     {
+      "ru": "Чего́ нет в твоём го́роде?",
+      "v": "f",
+      "es": "¿Qué no hay en tu ciudad?",
+      "modelo": "В моём го́роде нет метро́ и ма́ло па́рков.",
+      "mes": "En mi ciudad no hay metro y hay pocos parques."
+     }
+    ],
+    "escribe": {
+     "id": "u05-e",
+     "t": "Escribe una lista de compras con explicación",
+     "pide": "Tres o cuatro frases: qué tienes en casa, qué falta y cuánto vas a comprar.",
+     "modelo": "У меня́ есть рис и мя́со, но нет воды́ и са́хара. Мне на́до купи́ть две буты́лки воды́, килогра́мм са́хара и пять я́блок.",
+     "mes": "Tengo arroz y carne, pero no hay agua ni azúcar. Tengo que comprar dos botellas de agua, un kilo de azúcar y cinco manzanas."
+    }
+   },
+   {
+    "id": "reto",
+    "t": "Pruébalo con frases nuevas",
+    "tipo": "reto",
+    "n": 9,
+    "items": [
+     {
+      "tipo": "escucha",
+      "ru": "Извини́те, биле́тов уже́ нет.",
+      "v": "f",
+      "q": "¿Qué dice?",
+      "ops": [
+       "Ya no quedan boletos",
+       "Los boletos son caros",
+       "Los boletos están aquí"
+      ],
+      "exp": "биле́тов нет.",
+      "pat": "genitivo",
+      "hab": "escucha",
+      "id": "u05-reto-1"
+     },
+     {
+      "tipo": "escucha",
+      "ru": "Да́йте, пожа́луйста, полкило́ сы́ра и буты́лку воды́.",
+      "v": "m",
+      "q": "¿Qué compra?",
+      "ops": [
+       "Queso y agua",
+       "Queso y leche",
+       "Salchicha y agua"
+      ],
+      "exp": "сы́ра, воды́.",
+      "pat": "genitivo",
+      "hab": "escucha",
+      "id": "u05-reto-2"
+     },
+     {
+      "tipo": "escucha",
+      "ru": "Мне два́дцать три го́да, а сестре́ восемна́дцать лет.",
+      "v": "m",
+      "q": "¿Qué edad tiene la hermana?",
+      "ops": [
+       "18",
+       "23",
+       "28"
+      ],
+      "exp": "восемна́дцать: 18.",
+      "pat": "genitivo",
+      "hab": "escucha",
+      "id": "u05-reto-3"
+     },
+     {
+      "tipo": "escucha",
+      "ru": "Авто́бус бу́дет че́рез пятна́дцать мину́т.",
+      "v": "f",
+      "q": "¿Cuánto falta para el autobús?",
+      "ops": [
+       "15 minutos",
+       "5 minutos",
+       "50 minutos"
+      ],
+      "exp": "пятна́дцать: 15.",
+      "pat": "genitivo",
+      "hab": "escucha",
+      "id": "u05-reto-4"
+     },
+     {
+      "tipo": "dictado",
+      "ru": "В до́ме пять этаже́й.",
+      "es": "El edificio tiene cinco pisos.",
+      "v": "m",
+      "pat": "genitivo",
+      "hab": "escucha",
+      "id": "u05-reto-5"
+     },
+     {
+      "tipo": "opcion",
+      "q": "¿Qué falta para hacer la sopa?",
+      "ops": [
+       "Papas",
+       "Carne",
+       "Cebolla"
+      ],
+      "exp": "нет карто́шки.",
+      "pat": "genitivo",
+      "hab": "lectura",
+      "texto": "Хочу́ свари́ть суп. Есть мя́со, лук и морко́вь, но нет карто́шки. Купи́, пожа́луйста, килогра́мм!",
+      "id": "u05-reto-6"
+     },
+     {
+      "tipo": "opcion",
+      "q": "¿Cuánto cuesta la entrada para un niño de 5 años?",
+      "ops": [
+       "Nada",
+       "250 rublos",
+       "500 rublos"
+      ],
+      "exp": "де́ти до семи́ лет — беспла́тно.",
+      "pat": "genitivo",
+      "hab": "lectura",
+      "texto": "Музе́й. Взро́слый биле́т — 500 рубле́й, студе́нты — 250 рубле́й, де́ти до семи́ лет — беспла́тно.",
+      "id": "u05-reto-7"
+     },
+     {
+      "tipo": "opcion",
+      "q": "¿Cuándo no hay clases?",
+      "ops": [
+       "El miércoles",
+       "El viernes",
+       "Nunca"
+      ],
+      "exp": "В сре́ду уро́ков нет.",
+      "pat": "genitivo",
+      "hab": "lectura",
+      "texto": "Расписа́ние: понеде́льник — три уро́ка, вто́рник — два уро́ка. В сре́ду уро́ков нет. Пя́тница — четы́ре уро́ка.",
+      "id": "u05-reto-8"
+     },
+     {
+      "tipo": "opcion",
+      "q": "¿Por qué no salieron a pasear?",
+      "ops": [
+       "No tenían paraguas",
+       "No tenían tiempo",
+       "No había autobuses"
+      ],
+      "exp": "у нас не́ было зонта́.",
+      "pat": "genitivo",
+      "hab": "lectura",
+      "texto": "Вчера́ мы хоте́ли гуля́ть, но пошёл дождь, а у нас не́ было зонта́. Мы сиде́ли до́ма и пи́ли чай.",
+      "id": "u05-reto-9"
+     },
+     {
+      "tipo": "opcion",
+      "q": "На у́лице мно́го … .",
+      "ops": [
+       "маши́н",
+       "маши́ны",
+       "маши́на"
+      ],
+      "exp": "мно́го, como 5: маши́н.",
+      "pat": "genitivo",
+      "hab": "gramatica",
+      "id": "u05-reto-10"
+     },
+     {
+      "tipo": "opcion",
+      "q": "У них две … .",
+      "ops": [
+       "ко́шки",
+       "ко́шек",
+       "ко́шка"
+      ],
+      "exp": "Con 2: ко́шки.",
+      "pat": "genitivo",
+      "hab": "gramatica",
+      "id": "u05-reto-11"
+     },
+     {
+      "tipo": "opcion",
+      "q": "У А́нны нет … .",
+      "ops": [
+       "сестры́",
+       "сестра́",
+       "сестре́"
+      ],
+      "exp": "нет сестры́.",
+      "pat": "genitivo",
+      "hab": "gramatica",
+      "id": "u05-reto-12"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Ско́лько … ты зна́ешь?",
+      "ops": [
+       "слов",
+       "слова́",
+       "сло́во"
+      ],
+      "exp": "ско́лько, como 5: слов.",
+      "pat": "genitivo",
+      "hab": "gramatica",
+      "id": "u05-reto-13"
+     },
+     {
+      "tipo": "texto",
+      "q": "У меня́ нет … . (брат)",
+      "ok": [
+       "брата"
+      ],
+      "exp": "нет бра́та.",
+      "pat": "genitivo",
+      "hab": "gramatica",
+      "id": "u05-reto-14"
+     },
+     {
+      "tipo": "texto",
+      "q": "Ему́ пять … . (год)",
+      "ok": [
+       "лет"
+      ],
+      "exp": "Desde 5: лет.",
+      "pat": "genitivo",
+      "hab": "gramatica",
+      "id": "u05-reto-15"
+     }
+    ]
+   }
+  ]
  }
 ]
