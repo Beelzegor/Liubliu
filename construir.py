@@ -90,6 +90,9 @@ def main():
     with open(os.path.join(SITIO, "sw.js"), "a", encoding="utf-8") as f:
         f.write("// " + v + "\n")
     print("Versión %s: %d audios, faltan %d." % (v, len(audios), faltan))
+    if os.environ.get("GITHUB_OUTPUT"):
+        with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+            f.write("faltan=%d\n" % faltan)
 
 
 main()

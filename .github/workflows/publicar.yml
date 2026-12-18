@@ -10,6 +10,7 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  actions: write
 concurrency:
   group: publicar
   cancel-in-progress: false
@@ -25,16 +26,23 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install edge-tts
-      - run: python construir.py
+      - id: construir
+        run: python -u construir.py
       - name: Guardar audios nuevos
+        id: audios
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add audio/*.mp3
-          git diff --cached --quiet || (git commit -m "Audios nuevos" && git pull --rebase && git push)
+          if ! git diff --cached --quiet; then git commit -qm "Audios nuevos" && git pull -q --rebase && git push -q && echo "nuevos=1" >> "$GITHUB_OUTPUT"; fi
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
           path: sitio
       - id: sitio
         uses: actions/deploy-pages@v4
+      - name: Seguir con los audios que falten
+        if: steps.construir.outputs.faltan != '0' && steps.audios.outputs.nuevos == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run publicar.yml --repo ${{ github.repository }} --ref main

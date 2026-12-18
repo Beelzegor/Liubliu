@@ -61,7 +61,7 @@ def crear_audio(t, voz):
         try:
 
             async def generar():
-                await asyncio.wait_for(edge_tts.Communicate(limpio(t), VOCES[voz], rate="-8%").save(tmp), 20)
+                await asyncio.wait_for(edge_tts.Communicate(limpio(t), VOCES[voz], rate="-8%").save(tmp), 12)
 
             asyncio.run(generar())
             if os.path.getsize(tmp) < 500:
@@ -99,7 +99,7 @@ def frases_del_curso(archivos=ARCHIVOS):
                     yield par
 
 
-def preparar_audios():
+def preparar_audios(limite=240):
     if not hay_edge():
         print("Voz: usaré la del navegador (falta edge-tts).")
         return
@@ -107,15 +107,23 @@ def preparar_audios():
     if not faltan:
         return
     print("Preparando %d audios en segundo plano. Solo pasa una vez." % len(faltan))
-    for vuelta in range(3):
-        with ThreadPoolExecutor(3) as ex:
-            list(ex.map(lambda p: crear_audio(*p), faltan))
-        faltan = [(t, v) for t, v in faltan if not os.path.exists(ruta_audio(t, v))]
-        if not faltan:
-            break
-        time.sleep(4)
-    if faltan:
-        print("Quedaron %d audios sin crear; se intentará la próxima vez." % len(faltan))
+    fin = time.time() + limite
+    racha = [0]
+
+    def uno(p):
+        if time.time() > fin or racha[0] >= 12:
+            return
+        if crear_audio(*p):
+            racha[0] = 0
+        else:
+            racha[0] += 1
+            time.sleep(2)
+
+    with ThreadPoolExecutor(3) as ex:
+        list(ex.map(uno, faltan))
+    quedan = [(t, v) for t, v in faltan if not os.path.exists(ruta_audio(t, v))]
+    if quedan:
+        print("Creados %d audios; quedan %d para la próxima tanda. %s" % (len(faltan) - len(quedan), len(quedan), EDGE.get("error", "")))
         return
     print("Audios listos.")
 
