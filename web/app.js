@@ -110,12 +110,12 @@ const canal=v=>D.videos.canales.find(x=>x.k===v.c)?.nombre||"";
 function reproductor(caja,v,o={}){
   const f=document.createElement("iframe");let est=-1,pos=null,vivo=true,oido=false,pend=0;
   f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.referrerPolicy="strict-origin-when-cross-origin";f.title=v.t;
-  f.src=`https://www.youtube.com/embed/${v.id}?autoplay=${o.auto?1:0}&rel=0&playsinline=1&cc_load_policy=1&cc_lang_pref=ru&enablejsapi=1${o.desde?"&start="+Math.floor(o.desde):""}${o.bucle?"&loop=1&playlist="+v.id:""}&origin=${encodeURIComponent(location.origin)}`;
+  f.src=`https://www.youtube.com/embed/${v.id}?autoplay=${o.auto?1:0}${o.mudo?"&mute=1":""}&rel=0&playsinline=1&cc_load_policy=1&cc_lang_pref=ru&enablejsapi=1${o.desde?"&start="+Math.floor(o.desde):""}${o.bucle?"&loop=1&playlist="+v.id:""}&origin=${encodeURIComponent(location.origin)}`;
   const di=m=>f.contentWindow&&f.contentWindow.postMessage(JSON.stringify(m),"https://www.youtube.com");
   const cmd=(func,args=[])=>di({event:"command",func,args});
   const apunta=()=>{if(pend>=1){const n=pend;pend=0;anotaVideo(v,n,o.largo?pos:null,o.largo?R.dura:null)}};
   const R={cmd,get estado(){return est},dura:v.s||0,quitar(){if(!vivo)return;vivo=false;apunta();clearInterval(sal);clearInterval(gua);removeEventListener("message",oye);f.remove()}};
-  const oye=e=>{if(e.source!==f.contentWindow)return;let d;try{d=JSON.parse(e.data)}catch(x){return}oido=true;
+  const oye=e=>{if(e.source!==f.contentWindow)return;let d;try{d=JSON.parse(e.data)}catch(x){return}if(!oido){oido=true;o.listo&&o.listo()}if(d.event==="onReady")o.listo&&o.listo();
     if(d.event==="onError")o.error&&o.error(d.info);const i=d.info;if(!i||typeof i!=="object")return;if(i.duration)R.dura=i.duration;
     if(typeof i.currentTime==="number"){const dt=pos===null?0:i.currentTime-pos;if(est===1&&dt>0&&dt<3)pend+=dt;pos=i.currentTime}
     if(typeof i.playerState==="number"&&i.playerState!==est){est=i.playerState;if(est!==1)apunta();o.cambio&&o.cambio(est)}};
@@ -130,20 +130,26 @@ function anotaVideo(v,seg,pos,dura){
 const solo=()=>mem.get("solo",true);
 function pantallaVideo(v){
   const a=document.createElement("article");a.className="s s-v";a.v=v;
-  a.innerHTML=`<div class="vert"><img alt="" src="https://i.ytimg.com/vi/${v.id}/oardefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${v.id}/hqdefault.jpg'"><div class="rep"></div><button class="gesto" aria-label="Reproducir o pausar: ${h(v.t)}"><span class="play">${ICO.play}</span></button><button class="sonido" hidden>Activar sonido</button></div><div class="bajo"><div><b>${h(v.t)}</b><span>${h(canal(v))}</span></div><button data-gv>${tiene("video",v.id)?"Guardado":"Guardar"}</button><button data-no>No me interesa</button></div>`;
-  let r=null,t1,quiere=false;const g=$(".gesto",a),pl=$(".play",a),so=$(".sonido",a);
-  const pinta=e=>{pl.hidden=e===1||e===3;a.classList.toggle("va",e===1);if(e===1)clearTimeout(t1)};
-  a.preparar=()=>{if(!r&&navigator.onLine!==false)r=reproductor($(".rep",a),v,{bucle:true,cambio:e=>{pinta(e);if(quiere&&(e===5||e===-1))r.cmd("playVideo")},error:()=>{pl.hidden=true;$(".bajo span",a).innerHTML=`Este video no se puede ver aquí. <a href="https://www.youtube.com/shorts/${v.id}" target="_blank" rel="noopener">Abrir en YouTube</a>`}})};
-  const toca=()=>{a.preparar();if(!r)return;quiere=true;r.cmd("playVideo");clearTimeout(t1);t1=setTimeout(()=>{if(r&&r.estado!==1&&r.estado!==3){r.cmd("mute");r.cmd("playVideo");so.hidden=false;t1=setTimeout(()=>{if(r&&r.estado!==1&&r.estado!==3){so.hidden=true;r.cmd("unMute");a.classList.add("libre");pl.hidden=true}},2200)}},3200)};
-  a.entra=()=>{a.preparar();if(solo()&&activo())toca()};
+  a.innerHTML=`<div class="vert"><img alt="" src="https://i.ytimg.com/vi/${v.id}/oardefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${v.id}/hqdefault.jpg'"><div class="rep"></div><button class="gesto" aria-label="Reproducir o pausar: ${h(v.t)}"><span class="play">${ICO.play}</span></button><button class="sonido" hidden>Toca para oírlo</button></div><div class="bajo"><div><b>${h(v.t)}</b><span>${h(canal(v))}</span></div><button data-gv>${tiene("video",v.id)?"Guardado":"Guardar"}</button><button data-no>No me interesa</button></div>`;
+  /* Arranca siempre solo. Sin un toque previo el navegador solo permite video en silencio: empieza así y suena al primer toque. */
+  let r=null,t1,quiere=false,mudo=false,n=0;const g=$(".gesto",a),pl=$(".play",a),so=$(".sonido",a);
+  const corre=()=>r&&(r.estado===1||r.estado===3);
+  const pinta=e=>{pl.hidden=quiere||e===1||e===3;a.classList.toggle("va",e===1);so.hidden=!(mudo&&e===1)};
+  const calla=x=>{mudo=x;if(r){r.cmd(x?"mute":"unMute");if(!x)r.cmd("setVolume",[100])}};
+  const insiste=()=>{clearTimeout(t1);if(!quiere||!r||r.estado===1)return;n++;if(n===4&&!mudo)calla(true);if(n>14){quiere=false;a.classList.add("libre");pl.hidden=true;return}if(r.estado!==3)r.cmd("playVideo");t1=setTimeout(insiste,500)};
+  const crea=auto=>{if(r||navigator.onLine===false)return;mudo=!activo();r=reproductor($(".rep",a),v,{bucle:true,auto,mudo,listo:()=>{if(quiere)insiste()},cambio:pinta,error:()=>{quiere=false;clearTimeout(t1);pl.hidden=true;$(".bajo span",a).innerHTML=`Este video no se puede ver aquí. <a href="https://www.youtube.com/shorts/${v.id}" target="_blank" rel="noopener">Abrir en YouTube</a>`}})};
+  a.preparar=()=>crea(false);
+  const toca=()=>{quiere=true;n=0;pl.hidden=true;if(!r)crea(true);if(!r){quiere=false;pl.hidden=false;return}if(mudo===activo())calla(!activo());insiste()};
+  a.entra=()=>{if(solo())toca();else crea(false)};
   a.sale=()=>{quiere=false;clearTimeout(t1);if(r)r.cmd("pauseVideo")};
   a.suelta=()=>{a.sale();if(r){r.quitar();r=null}pl.hidden=false;so.hidden=true;a.classList.remove("va","libre")};
-  g.onclick=()=>{if(r&&r.estado===1){quiere=false;r.cmd("pauseVideo")}else toca()};
-  so.onclick=()=>{r.cmd("unMute");r.cmd("setVolume",[100]);so.hidden=true;setTimeout(()=>{if(r&&r.estado!==1)a.classList.add("libre")},900)};
+  const suena=()=>{calla(false);so.hidden=true;setTimeout(()=>{if(r&&!corre()){calla(true);a.classList.add("libre");r.cmd("playVideo")}},1200)};
+  g.onclick=()=>{if(r&&r.estado===1){if(mudo)suena();else{quiere=false;r.cmd("pauseVideo")}}else toca()};
+  so.onclick=suena;a.despierta=()=>{if(mudo&&r)suena()};
   $("[data-gv]",a).onclick=e=>{const on=!tiene("video",v.id);poner("video",v.id,on,{t:v.t,c:v.c});e.target.textContent=on?"Guardado":"Guardar"};
   $("[data-no]",a).onclick=()=>{poner("ocultar",v.id,true,null);aviso("Listo, ese video no vuelve a salir.");mueve(1)};
   return a}
-const activo=()=>navigator.userActivation?navigator.userActivation.hasBeenActive:tocado;let tocado=false;addEventListener("pointerdown",()=>tocado=true,{once:true});
+const activo=()=>navigator.userActivation?navigator.userActivation.hasBeenActive:tocado;let tocado=false;addEventListener("click",()=>tocado=true,{once:true,capture:true});
 function pantallaTarjeta(c,otra){
   const a=document.createElement("article");a.className="s s-t";a.append(tarjeta(c,otra));
   const suena=["frase","palabra","jerga","trampa","oido"].includes(c.tipo);
