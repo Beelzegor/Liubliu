@@ -388,11 +388,11 @@ function archivo(A){return `<p style="margin:10px 0 18px">Tus hojas en PDF y tu 
 /* ================= RUTAS ================= */
 function ir(){
   limpiar.forEach(f=>f());limpiar=[];parar();soltarMicro();usaCampo(null);$("#globo").hidden=$("#aviso").hidden=true;M.onclick=null;
-  const [r,a,b]=(location.hash.slice(1)||"descubrir").split("/");const sec={escena:"camino",palabras:"camino",pronunciar:"camino",tema:"camino",llamar:"hablar",simulacro:"mio"}[r]||r;
+  const [r,a,b]=(location.hash.slice(1)||"descubrir").split("/");const sec={escena:"camino",palabras:"camino",pronunciar:"camino",gramatica:"camino",tema:"camino",llamar:"hablar",simulacro:"mio"}[r]||r;
   document.querySelectorAll("#nav a").forEach(x=>x.hash==="#"+sec?x.setAttribute("aria-current","page"):x.removeAttribute("aria-current"));
-  scrollTo(0,0);({descubrir,camino,videos:videosL,historias,hablar,mio,escena,llamar:k=>VOZIA.pantalla(k),palabras:ESTUDIO.palabras,pronunciar:ESTUDIO.pronuncia,tema:ESTUDIO.tema,simulacro:ESTUDIO.simulacro}[r]||descubrir)(a,b);M.focus({preventScroll:true})}
+  scrollTo(0,0);({descubrir,camino,videos:videosL,historias,hablar,mio,escena,llamar:k=>VOZIA.pantalla(k),palabras:ESTUDIO.palabras,pronunciar:ESTUDIO.pronuncia,gramatica:ESTUDIO.gramatica,tema:ESTUDIO.tema,simulacro:ESTUDIO.simulacro}[r]||descubrir)(a,b);M.focus({preventScroll:true})}
 (async()=>{try{
-  const n=["unidades","historias","tarjetas","dialogos","glosario","palabras","banco","pronunciacion"];
+  const n=["unidades","historias","tarjetas","dialogos","glosario","palabras","banco","pronunciacion","gramatica"];
   const r=await Promise.all([...n.map(x=>api(`/contenido/${x}.json`)),api("/api/videos"),api("/api/estado")]);n.forEach((x,i)=>D[x]=r[i]);D.videos=r[n.length];S=r[n.length+1];S.repaso||={};S.simulacros||=[];S.videos||={};S.llamadas||=[];
   addEventListener("hashchange",ir);ir();
   if(window.LOCAL)LOCAL.iniciar(()=>{S=LOCAL.estado();if(/^#?(camino|mio)?$/.test(location.hash.slice(1))&&!campo&&location.hash)ir()});

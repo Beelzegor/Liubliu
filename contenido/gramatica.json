@@ -1,0 +1,639 @@
+[
+ {
+  "id": "lugar",
+  "t": "Dónde, a dónde, de dónde",
+  "idea": "En español cambias la palabrita: en, a, de. En ruso cambias la palabrita y también el final del lugar. Todo depende de una pregunta: ¿está, va o viene?",
+  "tabla": [
+   [
+    "",
+    "Un lugar",
+    "Una persona"
+   ],
+   [
+    "Está: где?",
+    "в Москве́, на столе́",
+    "у ба́бушки"
+   ],
+   [
+    "Va: куда́?",
+    "в Москву́, на стол",
+    "к ба́бушке"
+   ],
+   [
+    "Viene: отку́да?",
+    "из Москвы́, со стола́",
+    "от ба́бушки"
+   ]
+  ],
+  "ejemplos": [
+   {
+    "ru": "Марк сиди́т на ку́хне.",
+    "es": "Está en la cocina.",
+    "v": "f"
+   },
+   {
+    "ru": "Марк кладёт запи́ску на стол.",
+    "es": "La pone en la mesa.",
+    "v": "m"
+   },
+   {
+    "ru": "Ве́ра уе́хала из Москвы́.",
+    "es": "Se fue de Moscú.",
+    "v": "f"
+   }
+  ],
+  "mas": [
+   "Las parejas son fijas: si vas в, vuelves из; si vas на, vuelves с. В магази́н, из магази́на. На рабо́ту, с рабо́ты.",
+   "«En casa» y «a casa» tienen palabra propia: Я до́ма (estoy), Я иду́ домо́й (voy), Я из до́ма (vengo).",
+   "Si algo ya está puesto, es где: кни́га лежи́т на столе́. Si lo estás poniendo, es куда́: положи́ кни́гу на стол."
+  ],
+  "tema": "lugar",
+  "piso": "u01"
+ },
+ {
+  "id": "gustar",
+  "t": "Gustar, necesitar, sentir",
+  "idea": "Es como en español: «a mí me gusta la canción», «me gustan las canciones». La persona va como «a mí» (мне) y manda lo que gusta. Con la misma fórmula dices qué necesitas (мне на́до) y cómo te sientes (мне хо́лодно).",
+  "tabla": [
+   [
+    "",
+    "A mí, a ti…",
+    "Ejemplo"
+   ],
+   [
+    "yo",
+    "мне",
+    "Мне нра́вится чай."
+   ],
+   [
+    "tú",
+    "тебе́",
+    "Тебе́ нра́вится чай?"
+   ],
+   [
+    "él / ella",
+    "ему́ / ей",
+    "Ей нра́вятся ко́шки."
+   ],
+   [
+    "nosotros",
+    "нам",
+    "Нам на́до идти́."
+   ],
+   [
+    "usted, ustedes",
+    "вам",
+    "Вам не хо́лодно?"
+   ],
+   [
+    "Mark / Anna",
+    "Ма́рку / А́нне",
+    "А́нне нра́вится Москва́."
+   ]
+  ],
+  "ejemplos": [
+   {
+    "ru": "Мне не нра́вится э́то ме́сто.",
+    "es": "No me gusta este lugar.",
+    "v": "f"
+   },
+   {
+    "ru": "Мне нра́вятся ста́рые подва́лы.",
+    "es": "Me gustan los sótanos viejos.",
+    "v": "m"
+   },
+   {
+    "ru": "Ма́рку нра́вится её го́лос.",
+    "es": "A Mark le gusta su voz.",
+    "v": "f"
+   }
+  ],
+  "mas": [
+   "En pasado manda lo que gustó: фильм понра́вился, пе́сня понра́вилась, кафе́ понра́вилось, фи́льмы понра́вились.",
+   "Para actividades usa el infinitivo: Мне нра́вится гуля́ть.",
+   "люби́ть es más fuerte y se arma distinto: Я люблю́ му́зыку. Ahí la música sí cambia."
+  ],
+  "tema": "gustar",
+  "piso": "u02"
+ },
+ {
+  "id": "tiempo",
+  "t": "Hacía y hice: los dos verbos",
+  "idea": "Ya lo haces en español: «escribía» y «escribí» no son lo mismo. El ruso tiene un verbo para cada uno. Uno mira la acción (писа́л: escribía, estuve escribiendo) y el otro mira el resultado (написа́л: escribí, ya está).",
+  "tabla": [
+   [
+    "",
+    "Acción, costumbre",
+    "Una vez, resultado"
+   ],
+   [
+    "pasado",
+    "Я писа́л ка́ждый день.",
+    "Я написа́л письмо́."
+   ],
+   [
+    "presente",
+    "Я пишу́.",
+    "no existe"
+   ],
+   [
+    "futuro",
+    "Я бу́ду писа́ть.",
+    "Я напишу́."
+   ]
+  ],
+  "ejemplos": [
+   {
+    "ru": "Ка́ждый ве́чер он что́-то стро́ил.",
+    "es": "Cada noche construía algo.",
+    "v": "f"
+   },
+   {
+    "ru": "Одна́жды он показа́л мне дверь.",
+    "es": "Un día me mostró una puerta.",
+    "v": "m"
+   },
+   {
+    "ru": "За́втра мы откро́ем дверь.",
+    "es": "Mañana abriremos la puerta.",
+    "v": "f"
+   }
+  ],
+  "mas": [
+   "El pasado solo mira quién: он чита́л, она́ чита́ла, они́ чита́ли.",
+   "Pistas de costumbre: ка́ждый день, ча́сто, всегда́, до́лго. Pistas de resultado: уже́, вдруг, одна́жды, наконе́ц.",
+   "Muchos pares solo añaden un prefijo: писа́ть y написа́ть, де́лать y сде́лать, чита́ть y прочита́ть. Otros cambian: говори́ть y сказа́ть, покупа́ть y купи́ть."
+  ],
+  "tema": "tiempo",
+  "piso": "u03"
+ },
+ {
+  "id": "concordancia",
+  "t": "Género, adjetivos y de quién es",
+  "idea": "Como en español: «mesa vieja», «libro viejo». El ruso tiene un tercer grupo, el neutro, que casi siempre termina en -о o -е. Miras el final de la palabra y el adjetivo, мой y чей lo siguen.",
+  "tabla": [
+   [
+    "",
+    "Termina en…",
+    "Adjetivo",
+    "Mío",
+    "¿De quién?"
+   ],
+   [
+    "masculino",
+    "consonante, -й",
+    "но́вый дом",
+    "мой",
+    "чей?"
+   ],
+   [
+    "femenino",
+    "-а, -я",
+    "но́вая ко́мната",
+    "моя́",
+    "чья?"
+   ],
+   [
+    "neutro",
+    "-о, -е",
+    "но́вое окно́",
+    "моё",
+    "чьё?"
+   ],
+   [
+    "plural",
+    "-ы, -и",
+    "но́вые дома́",
+    "мои́",
+    "чьи?"
+   ]
+  ],
+  "ejemplos": [
+   {
+    "ru": "Вот его́ большо́й стол.",
+    "es": "Aquí está su mesa grande.",
+    "v": "f"
+   },
+   {
+    "ru": "Э́то ма́ленькая ко́мната.",
+    "es": "Es una habitación pequeña.",
+    "v": "m"
+   },
+   {
+    "ru": "Э́то его́ ста́рое ра́дио.",
+    "es": "Es su radio vieja.",
+    "v": "f"
+   }
+  ],
+  "mas": [
+   "Con -ь hay que recordarlo: ночь y дверь son femeninas; день y слова́рь, masculinas.",
+   "его́ (de él), её (de ella) y их (de ellos) no cambian nunca.",
+   "кто pide masculino: кто пришёл? что pide neutro: что случи́лось?",
+   "па́па, де́душка y мужчи́на terminan en -а, pero son hombres: мой па́па."
+  ],
+  "tema": "concordancia",
+  "piso": "u04"
+ },
+ {
+  "id": "genitivo",
+  "t": "No hay, no tengo y los números",
+  "idea": "Cuando algo falta o se cuenta, la palabra rusa cambia, como si dijeras «no hay de pan», «cinco de manzanas». Con 1 no cambia, con 2, 3 y 4 cambia un poco, y desde 5 cambia del todo.",
+  "tabla": [
+   [
+    "",
+    "masculino",
+    "femenino"
+   ],
+   [
+    "есть (hay)",
+    "есть биле́т",
+    "есть кни́га"
+   ],
+   [
+    "нет (no hay)",
+    "нет биле́та",
+    "нет кни́ги"
+   ],
+   [
+    "1",
+    "оди́н биле́т",
+    "одна́ кни́га"
+   ],
+   [
+    "2, 3, 4",
+    "два биле́та",
+    "две кни́ги"
+   ],
+   [
+    "5 a 20",
+    "пять биле́тов",
+    "пять книг"
+   ]
+  ],
+  "ejemplos": [
+   {
+    "ru": "У неё нет фонаря́.",
+    "es": "No tiene linterna.",
+    "v": "f"
+   },
+   {
+    "ru": "На столе́ пять пирожко́в.",
+    "es": "En la mesa hay cinco empanaditas.",
+    "v": "m"
+   },
+   {
+    "ru": "У меня́ есть свеча́.",
+    "es": "Tengo una vela.",
+    "v": "f"
+   }
+  ],
+  "mas": [
+   "La cuenta mira la última cifra: два́дцать оди́н рубль, два́дцать два рубля́, два́дцать пять рубле́й. Del 11 al 14, siempre como 5.",
+   "мно́го, ма́ло y ско́лько van como 5: мно́го книг, ско́лько биле́тов?",
+   "Lo que no se cuenta usa la forma de нет: мно́го воды́, стака́н молока́, килогра́мм са́хара.",
+   "Para la edad: год, го́да, лет. Оди́н год, два го́да, пять лет."
+  ],
+  "tema": "genitivo",
+  "piso": "u05"
+ },
+ {
+  "id": "casos",
+  "t": "Mapa de los seis casos",
+  "idea": "El ruso cambia el final de la palabra según su papel en la frase. No hace falta aprenderlos como lista: cada uno contesta a una pregunta. Vuelve aquí cuando quieras ubicarte.",
+  "tabla": [
+   [
+    "Caso y para qué sirve",
+    "сестра́",
+    "брат"
+   ],
+   [
+    "Nominativo: quién hace, lo que gusta",
+    "сестра́",
+    "брат"
+   ],
+   [
+    "Genitivo: de quién, no hay, desde",
+    "сестры́",
+    "бра́та"
+   ],
+   [
+    "Dativo: a quién, hacia quién",
+    "сестре́",
+    "бра́ту"
+   ],
+   [
+    "Acusativo: a quién ves, a dónde",
+    "сестру́",
+    "бра́та"
+   ],
+   [
+    "Instrumental: con quién, con qué",
+    "сестро́й",
+    "бра́том"
+   ],
+   [
+    "Preposicional: dónde, sobre qué",
+    "о сестре́",
+    "о бра́те"
+   ]
+  ],
+  "ejemplos": [
+   {
+    "ru": "Сестра́ спит.",
+    "es": "La hermana duerme.",
+    "v": "f"
+   },
+   {
+    "ru": "У меня́ нет сестры́.",
+    "es": "No tengo hermana.",
+    "v": "m"
+   },
+   {
+    "ru": "Я звоню́ сестре́.",
+    "es": "Llamo a mi hermana.",
+    "v": "f"
+   },
+   {
+    "ru": "Я ви́жу сестру́.",
+    "es": "Veo a mi hermana.",
+    "v": "m"
+   },
+   {
+    "ru": "Я живу́ с сестро́й.",
+    "es": "Vivo con mi hermana.",
+    "v": "f"
+   },
+   {
+    "ru": "Я ду́маю о сестре́.",
+    "es": "Pienso en mi hermana.",
+    "v": "m"
+   }
+  ],
+  "mas": [
+   "Los finales -а y -я se parecen entre sí: -я suele tener la versión «suave» (неде́ля, неде́лю).",
+   "Las palabras en -ия hacen -ии: в Росси́и, в Испа́нии.",
+   "Algunas palabras extranjeras no cambian nunca: метро́, кафе́, пальто́, ра́дио."
+  ],
+  "tema": null,
+  "piso": null
+ },
+ {
+  "id": "presente",
+  "t": "Verbos en presente",
+  "idea": "Hay dos familias. Casi todo depende de la vocal de en medio: е o и. La forma de «yo» y la de «ellos» son las que conviene fijar; las demás salen de ahí.",
+  "tabla": [
+   [
+    "",
+    "чита́ть (е)",
+    "говори́ть (и)"
+   ],
+   [
+    "я",
+    "чита́ю",
+    "говорю́"
+   ],
+   [
+    "ты",
+    "чита́ешь",
+    "говори́шь"
+   ],
+   [
+    "он, она́",
+    "чита́ет",
+    "говори́т"
+   ],
+   [
+    "мы",
+    "чита́ем",
+    "говори́м"
+   ],
+   [
+    "вы",
+    "чита́ете",
+    "говори́те"
+   ],
+   [
+    "они́",
+    "чита́ют",
+    "говоря́т"
+   ]
+  ],
+  "ejemplos": [
+   {
+    "ru": "Я мно́го чита́ю.",
+    "es": "Leo mucho.",
+    "v": "f"
+   },
+   {
+    "ru": "Ты хорошо́ говори́шь.",
+    "es": "Hablas bien.",
+    "v": "m"
+   },
+   {
+    "ru": "Они́ живу́т ря́дом.",
+    "es": "Viven al lado.",
+    "v": "f"
+   },
+   {
+    "ru": "Что ты хо́чешь?",
+    "es": "¿Qué quieres?",
+    "v": "m"
+   }
+  ],
+  "mas": [
+   "En muchos verbos en и, la forma «yo» cambia la consonante: ходи́ть, я хожу́; люби́ть, я люблю́; ви́деть, я ви́жу; плати́ть, я плачу́.",
+   "Irregulares que usarás a diario: хоте́ть: я хочу́, ты хо́чешь, он хо́чет, мы хоти́м, вы хоти́те, они́ хотя́т. Мочь: я могу́, ты мо́жешь, они́ мо́гут.",
+   "«Ser» no se dice en presente: Я студе́нт."
+  ],
+  "tema": null,
+  "piso": null
+ },
+ {
+  "id": "movimiento",
+  "t": "Ir: идти́, ходи́ть, е́хать, е́здить",
+  "idea": "Hazte dos preguntas. ¿A pie o en transporte? ¿Un viaje concreto, ahora, en una dirección, o algo que se repite o va y vuelve?",
+  "tabla": [
+   [
+    "",
+    "Un viaje, una dirección",
+    "Costumbre, ida y vuelta"
+   ],
+   [
+    "a pie",
+    "идти́: я иду́, ты идёшь",
+    "ходи́ть: я хожу́, ты хо́дишь"
+   ],
+   [
+    "en transporte",
+    "е́хать: я е́ду, ты е́дешь",
+    "е́здить: я е́зжу, ты е́здишь"
+   ]
+  ],
+  "ejemplos": [
+   {
+    "ru": "Сейча́с я иду́ в магази́н.",
+    "es": "Ahora voy a la tienda.",
+    "v": "f"
+   },
+   {
+    "ru": "Ка́ждый день я хожу́ в парк.",
+    "es": "Cada día voy al parque.",
+    "v": "m"
+   },
+   {
+    "ru": "За́втра мы е́дем в Каза́нь.",
+    "es": "Mañana vamos a Kazán.",
+    "v": "f"
+   },
+   {
+    "ru": "Ле́том мы е́здим на мо́ре.",
+    "es": "En verano vamos al mar.",
+    "v": "m"
+   },
+   {
+    "ru": "Вчера́ я ходи́л в кино́.",
+    "es": "Ayer fui al cine (y volví).",
+    "v": "f"
+   }
+  ],
+  "mas": [
+   "Con prefijo cambia el sentido: при- es llegar (он пришёл), у- es irse (он ушёл), вы- es salir (он вы́шел).",
+   "пойти́ y пое́хать marcan que te pones en camino, y sirven para el futuro: За́втра я пойду́ в музе́й.",
+   "Pasado de идти́: он шёл, она́ шла, они́ шли."
+  ],
+  "tema": null,
+  "piso": null
+ },
+ {
+  "id": "imperativo",
+  "t": "Pedir y mandar",
+  "idea": "Parte de la forma «ellos», quita el final y añade й después de vocal o и después de consonante. Para «usted» o para varios, suma -те.",
+  "tabla": [
+   [
+    "Verbo",
+    "ellos",
+    "tú",
+    "usted, ustedes"
+   ],
+   [
+    "чита́ть",
+    "чита́ют",
+    "чита́й",
+    "чита́йте"
+   ],
+   [
+    "говори́ть",
+    "говоря́т",
+    "говори́",
+    "говори́те"
+   ],
+   [
+    "смотре́ть",
+    "смо́трят",
+    "смотри́",
+    "смотри́те"
+   ],
+   [
+    "дать",
+    "даду́т",
+    "дай",
+    "да́йте"
+   ]
+  ],
+  "ejemplos": [
+   {
+    "ru": "Скажи́те, пожа́луйста, где метро́?",
+    "es": "Dígame, por favor, ¿dónde está el metro?",
+    "v": "f"
+   },
+   {
+    "ru": "Подожди́ мину́ту.",
+    "es": "Espera un minuto.",
+    "v": "m"
+   },
+   {
+    "ru": "Не бо́йся!",
+    "es": "¡No tengas miedo!",
+    "v": "f"
+   },
+   {
+    "ru": "Дава́й посмо́трим фильм.",
+    "es": "Veamos una película.",
+    "v": "m"
+   }
+  ],
+  "mas": [
+   "Para pedir algo una vez se usa el verbo de resultado: Закро́й дверь. Para prohibir, casi siempre el de acción: Не закрыва́й дверь.",
+   "пожа́луйста suaviza cualquier orden.",
+   "Дава́й y la forma «nosotros» es «vamos a…»: Дава́й пойдём!"
+  ],
+  "tema": null,
+  "piso": null
+ },
+ {
+  "id": "acusativo",
+  "t": "A quién ves: personas y pronombres",
+  "idea": "Cuando la acción cae sobre alguien o algo, las palabras en -а y -я cambian. Las masculinas solo cambian si son seres vivos.",
+  "tabla": [
+   [
+    "",
+    "Nominativo",
+    "Acusativo"
+   ],
+   [
+    "cosa masculina",
+    "фильм",
+    "Я смотрю́ фильм."
+   ],
+   [
+    "persona masculina",
+    "брат",
+    "Я ви́жу бра́та."
+   ],
+   [
+    "femenina -а",
+    "сестра́",
+    "Я ви́жу сестру́."
+   ],
+   [
+    "femenina -я",
+    "Та́ня",
+    "Я зна́ю Та́ню."
+   ],
+   [
+    "neutra",
+    "письмо́",
+    "Я чита́ю письмо́."
+   ]
+  ],
+  "ejemplos": [
+   {
+    "ru": "Я тебя́ понима́ю.",
+    "es": "Te entiendo.",
+    "v": "f"
+   },
+   {
+    "ru": "Ты зна́ешь его́ сестру́?",
+    "es": "¿Conoces a su hermana?",
+    "v": "m"
+   },
+   {
+    "ru": "Меня́ зову́т Марк.",
+    "es": "Me llamo Mark.",
+    "v": "f"
+   },
+   {
+    "ru": "Мы ждём Ива́на.",
+    "es": "Esperamos a Iván.",
+    "v": "m"
+   }
+  ],
+  "mas": [
+   "Los pronombres: я, меня́; ты, тебя́; он, его́; она́, её; мы, нас; вы, вас; они́, их.",
+   "Verbos que piden «a mí» (мне) y no меня́: звони́ть, помога́ть, говори́ть. Я звоню́ тебе́.",
+   "Con в y на para decir a dónde vas también es acusativo: в шко́лу."
+  ],
+  "tema": null,
+  "piso": null
+ }
+]

@@ -14,7 +14,7 @@ CONTENIDO = os.path.join(BASE, "contenido")
 AUDIO = os.path.join(BASE, "audio")
 VIDEOS_CACHE = os.path.join(AUDIO, "videos_canales.json")
 LOCK = threading.RLock()
-ARCHIVOS = ("unidades.json", "historias.json", "tarjetas.json", "dialogos.json", "pronunciacion.json", "banco.json", "palabras.json")
+ARCHIVOS = ("unidades.json", "historias.json", "tarjetas.json", "dialogos.json", "gramatica.json", "pronunciacion.json", "banco.json", "palabras.json")
 VOCES = {"f": "ru-RU-SvetlanaNeural", "n": "ru-RU-SvetlanaNeural", "m": "ru-RU-DmitryNeural"}
 
 

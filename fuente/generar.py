@@ -1,11 +1,12 @@
 """Crea los .json de contenido/. Uso: python fuente/generar.py"""
 import collections,sys
-import unidades as u, palabras as p, banco as b
+import unidades as u, palabras as p, banco as b, gramatica as gm
 from base import *
 b.nuevas()
 save('unidades.json',u.UNIDADES); save('historias.json',hist); save('dialogos.json',dial); save('tarjetas.json',C)
 save('palabras.json',p.PAL); save('banco.json',{"temas":b.B,"simulacro":b.S}); save('pronunciacion.json',b.PRON)
-TODO=[u.UNIDADES,hist,dial,C,p.PAL,b.B,b.S,b.PRON]
+save('gramatica.json',gm.HOJAS)
+TODO=[gm.HOJAS,u.UNIDADES,hist,dial,C,p.PAL,b.B,b.S,b.PRON]
 CY=r"[а-яёА-ЯЁ\u0301]+"
 bad=collections.Counter(); doble=collections.Counter(); formas={}
 def z(o,k=None):
