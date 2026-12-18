@@ -186,8 +186,10 @@ body.inm #main{padding:0;max-width:none;height:100dvh;position:relative}
 .s-t .senal{flex:1;margin:0;border-radius:0;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
 .s-v{background:#0d171d;color:#e7f0f1}
 .vert{position:relative;flex:1;min-height:0;height:calc(100dvh - var(--nav) - 84px);width:100%;display:grid;place-items:center;overflow:hidden;background:#000}
-.vert>img,.rep,.rep iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vert>img,.rep iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+#muro{position:relative}.rep{position:absolute;left:0;right:0;margin:0 auto;max-width:500px;z-index:1;opacity:0;pointer-events:none}.rep.ya{opacity:1;pointer-events:auto}
 .vert>img{object-fit:cover}
+.gesto,.sonido{z-index:2}
 .gesto{position:absolute;inset:0 0 21% 0;background:none;border:0;display:grid;place-items:center;padding:21% 0 0;touch-action:pan-y}
 .gesto .play{width:78px;height:78px;background:var(--ventana);color:#2b2005;border-radius:50%;display:grid;place-items:center}
 .gesto .play svg{width:36px;height:36px}

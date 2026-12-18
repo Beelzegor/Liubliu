@@ -110,16 +110,20 @@ const dur=s=>s?(s<60?s+" s":s<3600?Math.round(s/60)+" min":Math.floor(s/3600)+" 
 const canal=v=>D.videos.canales.find(x=>x.k===v.c)?.nombre||"";
 /* ---- reproductor de YouTube: lo maneja la página y cuenta el tiempo visto de verdad ---- */
 function reproductor(caja,v,o={}){
-  const f=document.createElement("iframe");let est=-1,pos=null,vivo=true,oido=false,pend=0;
+  const f=document.createElement("iframe");let est=-1,pos=null,vivo=true,oido=false,pend=0,cambia=0;
   f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.referrerPolicy="strict-origin-when-cross-origin";f.title=v.t;
-  f.src=`https://www.youtube.com/embed/${v.id}?autoplay=${o.auto?1:0}${o.mudo?"&mute=1":""}&rel=0&playsinline=1&cc_load_policy=1&cc_lang_pref=ru&enablejsapi=1${o.desde?"&start="+Math.floor(o.desde):""}${o.bucle?"&loop=1&playlist="+v.id:""}&origin=${encodeURIComponent(location.origin)}`;
+  f.src=`https://www.youtube.com/embed/${v.id}?autoplay=${o.auto?1:0}${o.mudo?"&mute=1":""}&rel=0&playsinline=1&cc_load_policy=1&cc_lang_pref=ru&enablejsapi=1${o.desde?"&start="+Math.floor(o.desde):""}&origin=${encodeURIComponent(location.origin)}`;
   const di=m=>f.contentWindow&&f.contentWindow.postMessage(JSON.stringify(m),"https://www.youtube.com");
   const cmd=(func,args=[])=>di({event:"command",func,args});
   const apunta=()=>{if(pend>=1){const n=pend;pend=0;anotaVideo(v,n,o.largo?pos:null,o.largo?R.dura:null)}};
-  const R={cmd,get estado(){return est},dura:v.s||0,quitar(){if(!vivo)return;vivo=false;apunta();clearInterval(sal);clearInterval(gua);removeEventListener("message",oye);f.remove()}};
+  const R={cmd,cuenta:!o.bucle,get estado(){return est},set estado(x){est=x},get oido(){return oido},dura:v.s||0,
+    carga(n){apunta();pend=0;v=n;f.title=n.t;pos=null;est=-1;R.dura=n.s||0;cambia=Date.now();cmd("loadVideoById",[n.id])},quitar(){if(!vivo)return;vivo=false;apunta();clearInterval(sal);clearInterval(gua);removeEventListener("message",oye);f.remove()}};
   const oye=e=>{if(e.source!==f.contentWindow)return;let d;try{d=JSON.parse(e.data)}catch(x){return}if(!oido){oido=true;o.listo&&o.listo()}if(d.event==="onReady")o.listo&&o.listo();
-    if(d.event==="onError")o.error&&o.error(d.info);const i=d.info;if(!i||typeof i!=="object")return;if(i.duration)R.dura=i.duration;
-    if(typeof i.currentTime==="number"){const dt=pos===null?0:i.currentTime-pos;if(est===1&&dt>0&&dt<3)pend+=dt;pos=i.currentTime}
+    if(d.event==="onError")o.error&&o.error(d.info);const i=d.info;if(!i||typeof i!=="object")return;
+    /* al cambiar de video pueden llegar avisos atrasados del anterior */
+    if(cambia){const q=i.videoData&&i.videoData.video_id;if(q?q===v.id:([-1,3,5].includes(i.playerState)||Date.now()-cambia>2500))cambia=0;else return}
+    if(i.duration)R.dura=i.duration;
+    if(typeof i.currentTime==="number"){const dt=pos===null?0:i.currentTime-pos;if(R.cuenta&&est===1&&dt>0&&dt<3)pend+=dt;pos=i.currentTime;if(o.bucle&&R.cuenta&&est===1&&R.dura>3&&pos>R.dura-.45){pos=0;cmd("seekTo",[0,true])}}
     if(typeof i.playerState==="number"&&i.playerState!==est){est=i.playerState;if(est!==1)apunta();o.cambio&&o.cambio(est)}};
   addEventListener("message",oye);const sal=setInterval(()=>{if(!oido)di({event:"listening",id:1});},400),gua=setInterval(apunta,8000);
   caja.append(f);return R}
@@ -132,51 +136,79 @@ function anotaVideo(v,seg,pos,dura){
 const solo=()=>mem.get("solo",true);
 function pantallaVideo(v){
   const a=document.createElement("article");a.className="s s-v";a.v=v;
-  a.innerHTML=`<div class="vert"><img alt="" src="https://i.ytimg.com/vi/${v.id}/oardefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${v.id}/hqdefault.jpg'"><div class="rep"></div><button class="gesto" aria-label="Reproducir o pausar: ${h(v.t)}"><span class="play">${ICO.play}</span></button><button class="sonido" hidden>Toca para oírlo</button></div><div class="bajo"><div><b>${h(v.t)}</b><span>${h(canal(v))}</span></div><button data-gv>${tiene("video",v.id)?"Guardado":"Guardar"}</button><button data-no>No me interesa</button></div>`;
-  /* Arranca en silencio, que siempre está permitido, y en cuanto corre se activa el sonido. Si el teléfono lo frena, vuelve a silencio y espera un toque. */
-  let r=null,t1,t2,quiere=false,mudo=true,listo=false,n=0;const g=$(".gesto",a),pl=$(".play",a),so=$(".sonido",a);
+  a.innerHTML=`<div class="vert"><img alt="" src="https://i.ytimg.com/vi/${v.id}/oardefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${v.id}/hqdefault.jpg'"><button class="gesto" aria-label="Reproducir o pausar: ${h(v.t)}"><span class="play">${ICO.play}</span></button><button class="sonido" hidden>Toca para oírlo</button></div><div class="bajo"><div><b>${h(v.t)}</b><span>${h(canal(v))}</span></div><button data-gv>${tiene("video",v.id)?"Guardado":"Guardar"}</button><button data-no>No me interesa</button></div>`;
+  /* El reproductor es prestado (ver piscina). Antes de que llegues, el video corre un instante en silencio y se queda parado al principio, ya descargado.
+     Al entrar arranca en silencio, que siempre está permitido, y enseguida se activa el sonido. Si el teléfono lo frena, vuelve a silencio y espera un toque. */
+  let r=null,t1,t2,t3,quiere=false,ceba=false,n=0;const g=$(".gesto",a),pl=$(".play",a),so=$(".sonido",a);a.lista=false;
   const corre=()=>r&&(r.estado===1||r.estado===3);
-  const voz=x=>{mudo=!x;if(!r)return;r.cmd(x?"unMute":"mute");if(x)r.cmd("setVolume",[100])};
-  const suena=toque=>{if(!r||!mudo)return;clearTimeout(t2);voz(true);so.hidden=true;t2=setTimeout(()=>{if(!r||!quiere)return;if(corre()){if(toque)vetado=false;return}
-    vetado=true;voz(false);r.cmd("playVideo");if(toque)a.classList.add("libre");else so.hidden=false},900)};
-  const pinta=e=>{pl.hidden=quiere||e===1||e===3;a.classList.toggle("va",e===1);if(e!==1||!quiere||!mudo)return;if(activo()&&!vetado)suena(false);else so.hidden=false};
-  const insiste=()=>{clearTimeout(t1);if(!quiere||!r||r.estado===1)return;if(listo&&++n>24){quiere=false;a.classList.add("libre");pl.hidden=true;return}if(listo&&r.estado!==3)r.cmd("playVideo");t1=setTimeout(insiste,500)};
-  const crea=auto=>{if(r||navigator.onLine===false)return;mudo=true;listo=false;r=reproductor($(".rep",a),v,{bucle:true,auto,mudo:true,listo:()=>{listo=true;if(quiere)insiste()},cambio:pinta,error:()=>{quiere=false;clearTimeout(t1);pl.hidden=true;$(".bajo span",a).innerHTML=`Este video no se puede ver aquí. <a href="https://www.youtube.com/shorts/${v.id}" target="_blank" rel="noopener">Abrir en YouTube</a>`}})};
-  a.preparar=()=>crea(false);
-  const toca=()=>{quiere=true;n=0;pl.hidden=true;if(!r)crea(true);if(!r){quiere=false;pl.hidden=false;return}if(r.estado===1)pinta(1);else insiste()};
-  a.entra=()=>{if(solo())toca();else crea(false)};
-  a.sale=()=>{quiere=false;clearTimeout(t1);clearTimeout(t2);if(r)r.cmd("pauseVideo")};
-  a.suelta=()=>{a.sale();if(r){r.quitar();r=null}pl.hidden=false;so.hidden=true;a.classList.remove("va","libre")};
-  g.onclick=()=>{if(r&&r.estado===1){if(mudo)suena(true);else{quiere=false;r.cmd("pauseVideo")}}else toca()};
+  const voz=x=>{if(!r)return;r.mudo=!x;r.cmd(x?"unMute":"mute");if(x)r.cmd("setVolume",[100])};
+  const suena=toque=>{if(!r||!r.mudo)return;clearTimeout(t2);voz(true);so.hidden=true;t2=setTimeout(()=>{if(!r||!quiere)return;if(corre()){r.vetado=false;return}
+    r.vetado=true;voz(false);r.cmd("playVideo");if(toque)libre();else so.hidden=false},900)};
+  const libre=()=>{a.classList.add("libre");if(r)r.caja.classList.add("ya")};
+  const lista=()=>{if(a.lista)return;a.lista=true;a.alListo&&a.alListo()};
+  const pinta=e=>{
+    if(ceba&&e===1){ceba=false;r.cmd("pauseVideo");r.cmd("seekTo",[0,true]);r.estado=2;return lista()}
+    if(e===1&&!quiere&&!a.classList.contains("libre")){r.cmd("pauseVideo");r.cmd("seekTo",[0,true]);r.estado=2;return lista()}
+    if(e===0&&quiere){r.cmd("seekTo",[0,true]);r.cmd("playVideo");return}
+    pl.hidden=quiere||e===1||e===3;a.classList.toggle("va",e===1);if(e!==1||!quiere)return;
+    r.caja.classList.add("ya");lista();if(!r.mudo)return;if(activo()&&!r.vetado)suena(false);else so.hidden=false};
+  const insiste=()=>{clearTimeout(t1);if(!quiere||!r||r.estado===1)return;if(r.oido&&++n>24){quiere=false;libre();pl.hidden=true;return}if(r.oido&&r.estado!==3)r.cmd("playVideo");t1=setTimeout(insiste,500)};
+  const crea=()=>{if(r||navigator.onLine===false)return;a.lista=false;r=piscina.presta(a,v)};
+  a.cambio=pinta;a.listo=()=>{if(quiere)insiste()};
+  a.fallo=()=>{quiere=ceba=false;clearTimeout(t1);pl.hidden=true;lista();$(".bajo span",a).innerHTML=`Este video no se puede ver aquí. <a href="https://www.youtube.com/shorts/${v.id}" target="_blank" rel="noopener">Abrir en YouTube</a>`};
+  a.prepara=()=>{if(r)return;ceba=true;crea();if(!r)ceba=false};
+  const toca=()=>{ceba=false;quiere=true;n=0;pl.hidden=true;crea();if(!r){quiere=false;pl.hidden=false;return}r.cuenta=true;clearTimeout(t3);t3=setTimeout(()=>{if(quiere&&r)r.caja.classList.add("ya")},7000);if(r.estado===1)pinta(1);else insiste()};
+  a.entra=()=>{if(solo())toca();else a.prepara()};
+  a.inicio=()=>{if(r)r.cmd("seekTo",[0,true])};
+  a.sale=()=>{quiere=false;clearTimeout(t1);clearTimeout(t2);clearTimeout(t3);if(r&&!ceba){r.cmd("pauseVideo");r.cuenta=false}};
+  a.suelta=()=>{ceba=false;a.sale();r=null;a.lista=false;pl.hidden=false;so.hidden=true;a.classList.remove("va","libre")};
+  g.onclick=()=>{if(r&&r.estado===1){if(r.mudo)suena(true);else{quiere=false;r.cmd("pauseVideo")}}else toca()};
   so.onclick=()=>suena(true);
   $("[data-gv]",a).onclick=e=>{const on=!tiene("video",v.id);poner("video",v.id,on,{t:v.t,c:v.c});e.target.textContent=on?"Guardado":"Guardar"};
   $("[data-no]",a).onclick=()=>{poner("ocultar",v.id,true,null);aviso("Listo, ese video no vuelve a salir.");mueve(1)};
   return a}
-const activo=()=>navigator.userActivation?navigator.userActivation.hasBeenActive:tocado;let vetado=false;let tocado=false;addEventListener("click",()=>tocado=true,{once:true,capture:true});
+const activo=()=>navigator.userActivation?navigator.userActivation.hasBeenActive:tocado;let tocado=false;addEventListener("click",()=>tocado=true,{once:true,capture:true});
 function pantallaTarjeta(c,otra){
   const a=document.createElement("article");a.className="s s-t";a.append(tarjeta(c,otra));
   const suena=["frase","palabra","jerga","trampa","oido"].includes(c.tipo);
   a.entra=()=>{if(suena&&solo()&&activo())decir(c.tipo==="palabra"?c.ru:c.ru,c.v)};a.sale=()=>parar();a.suelta=()=>{};return a}
+/* Tres reproductores para todo Descubrir: el que miras y los dos que vienen. Abrir uno cuesta segundos; cambiarle el video, casi nada. */
+let piscina=null;
+function crearPiscina(W){
+  const js=[],pos=a=>[...W.children].indexOf(a);
+  const coloca=()=>js.forEach(j=>{if(!j.a)return;const b=$(".vert",j.a);j.caja.style.top=j.a.offsetTop+"px";j.caja.style.height=b.offsetHeight+"px"});
+  return{coloca,
+    presta(a,v){
+      let j=js.length<3?null:js.filter(x=>!x.a||x.a!==W.act).sort((x,y)=>{const p=pos(W.act),d=z=>!z.a?1e9:pos(z.a)<p?1e6+p-pos(z.a):pos(z.a)-p;return d(y)-d(x)})[0];
+      if(j){if(j.a)j.a.suelta();j.a=a;j.caja.classList.remove("ya");coloca();j.r.cuenta=false;j.r.mudo=true;j.r.cmd("mute");j.r.carga(v);return j.r}
+      j={a,caja:document.createElement("div")};j.caja.className="rep";W.append(j.caja);js.push(j);coloca();
+      j.r=reproductor(j.caja,v,{bucle:true,auto:true,mudo:true,listo:()=>j.a&&j.a.listo(),cambio:e=>j.a&&j.a.cambio(e),error:()=>j.a&&j.a.fallo()});
+      j.r.caja=j.caja;j.r.mudo=true;j.r.vetado=false;return j.r},
+    cierra(){js.forEach(j=>{j.r.quitar();j.caja.remove()});js.length=0}}}
 let mueve=()=>{};
 function descubrir(){
   document.body.classList.add("inm");
   M.innerHTML=`<h1 class="oculto">Descubrir</h1><div id="muro" tabindex="0" aria-label="Desliza para ver lo siguiente"></div><div class="flechas"><button aria-label="Anterior" data-m="-1"><svg viewBox="0 0 24 24"><path d="M5 15l7-7 7 7" fill="none" stroke="currentColor" stroke-width="3"/></svg></button><button aria-label="Siguiente" data-m="1"><svg viewBox="0 0 24 24"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="3"/></svg></button></div>`;
-  const W=$("#muro");let act=null,tm;
+  const W=$("#muro");let act=null,tm,tp;const hojas=()=>[...W.children].filter(x=>x.classList.contains("s"));
+  piscina=crearPiscina(W);const ro=new ResizeObserver(()=>piscina&&piscina.coloca());ro.observe(W);
   if(avisoA2()){const a=document.createElement("article");a.className="s s-t";a.innerHTML=avisoA2();a.entra=a.sale=a.suelta=()=>{};a.dataset.id="";W.append(a)}
-  const pon=()=>{const n=siguiente();if(!n)return;const a=n.voc?ESTUDIO.enFeed():n.video?pantallaVideo(n.video):pantallaTarjeta(n.tarjeta,n.otra);if(!a)return pon();a.dataset.id=n.voc?"":n.video?"v"+n.video.id:n.tarjeta.id;W.append(a);ob.observe(a)};
-  const entra=a=>{if(a===act)return;if(act)act.sale();parar();act=a;const id=a.dataset.id;if(id&&!a.dataset.v){a.dataset.v=1;S.vistos[id]=[(S.vistos[id]?.[0]||0)+1,Date.now()/1e3];manda("/api/visto",{id})}
-    const l=[...W.children],i=l.indexOf(a);for(let k=l.length-i-1;k<4;k++)pon();
-    [...W.children].forEach((x,k)=>{if(x.v&&(k<i-1||k>i+2))x.suelta()});a.entra();const sg=W.children[i+1],s2=W.children[i+2];setTimeout(()=>{if(act===a){const p=[sg,s2].find(x=>x&&x.v);if(p)p.preparar()}},900)};
-  const ob=new IntersectionObserver(es=>{const e=es.filter(x=>x.isIntersecting).sort((a,b)=>b.intersectionRatio-a.intersectionRatio)[0];if(e){clearTimeout(tm);tm=setTimeout(()=>entra(e.target),140)}},{root:W,threshold:[.55,.8]});
+  const pon=()=>{const n=siguiente();if(!n)return;const a=n.voc?ESTUDIO.enFeed():n.video?pantallaVideo(n.video):pantallaTarjeta(n.tarjeta,n.otra);if(!a)return pon();a.dataset.id=n.voc?"":n.video?"v"+n.video.id:n.tarjeta.id;W.append(a);ob.observe(a);ro.observe(a)};
+  const entra=a=>{if(a===act)return;if(act)act.sale();parar();act=W.act=a;const id=a.dataset.id;if(id&&!a.dataset.v){a.dataset.v=1;S.vistos[id]=[(S.vistos[id]?.[0]||0)+1,Date.now()/1e3];manda("/api/visto",{id})}
+    const l=hojas(),i=l.indexOf(a);for(let k=l.length-i-1;k<4;k++)pon();
+    a.entra();clearTimeout(tp);if(a.v&&!a.lista){a.alListo=()=>{if(act===a)adelanta()};tp=setTimeout(()=>{if(act===a)adelanta()},2500)}else tp=setTimeout(()=>{if(act===a)adelanta()},150)};
+  /* Descarga los siguientes de uno en uno, cuando el actual ya corre, para no quitarle conexión. */
+  const adelanta=()=>{clearTimeout(tp);const l=hojas(),i=l.indexOf(act),ahorro=navigator.connection&&navigator.connection.saveData;
+    const p=l.slice(i+1,i+5).filter(x=>x.v).slice(0,ahorro?1:2),f=p.find(x=>!x.lista);if(!f)return;f.alListo=()=>adelanta();f.prepara()};
+  const ob=new IntersectionObserver(es=>{const e=es.filter(x=>x.isIntersecting).sort((a,b)=>b.intersectionRatio-a.intersectionRatio)[0];if(e){clearTimeout(tm);tm=setTimeout(()=>entra(e.target),50)}},{root:W,threshold:[.55,.8]});
   if(W.firstChild)ob.observe(W.firstChild);for(let i=0;i<4;i++)pon();
   /* Un toque al abrir la app basta para que el resto suene solo: el navegador no cuenta deslizar como toque. */
-  if(solo()&&!activo()&&!avisoA2()){const e=document.createElement("button");e.className="emp";e.innerHTML=`<span class="vtn" style="--luz:.5" aria-hidden="true"><i></i></span><b lang="ru">Люблю</b><span>Toca para empezar con sonido</span>`;e.onclick=()=>{e.remove();W.focus({preventScroll:true});if(act)act.entra()};M.append(e)}
-  mueve=d=>{const l=[...W.children],i=Math.max(0,l.indexOf(act)),x=l[i+d];if(x)x.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"start"})};
+  if(solo()&&!activo()&&!avisoA2()){const e=document.createElement("button");e.className="emp";e.innerHTML=`<span class="vtn" style="--luz:.5" aria-hidden="true"><i></i></span><b lang="ru">Люблю</b><span>Toca para empezar con sonido</span>`;e.onclick=()=>{e.remove();W.focus({preventScroll:true});if(act){if(act.inicio)act.inicio();act.entra()}};M.append(e)}
+  mueve=d=>{const l=hojas(),i=Math.max(0,l.indexOf(act)),x=l[i+d];if(x)x.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"start"})};
   const tec=e=>{if(/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))return;if(["ArrowDown","PageDown","j"].includes(e.key)){e.preventDefault();mueve(1)}else if(["ArrowUp","PageUp","k"].includes(e.key)){e.preventDefault();mueve(-1)}else if(e.key===" "&&act&&act.v&&e.target.tagName!=="BUTTON"){e.preventDefault();$(".gesto",act).click()}};
   /* rueda del ratón: un gesto, una pantalla */
   let quieto=true,tq;W.addEventListener("wheel",e=>{if(act&&act.offsetHeight>W.clientHeight+4)return;e.preventDefault();clearTimeout(tq);tq=setTimeout(()=>quieto=true,160);if(quieto&&Math.abs(e.deltaY)>6){quieto=false;mueve(e.deltaY>0?1:-1)}},{passive:false});
   addEventListener("keydown",tec);const esc=()=>{if(document.hidden&&act)act.sale()};document.addEventListener("visibilitychange",esc);
-  limpiar.push(()=>{clearTimeout(tm);ob.disconnect();[...W.children].forEach(x=>x.suelta());removeEventListener("keydown",tec);document.removeEventListener("visibilitychange",esc);document.body.classList.remove("inm");mueve=()=>{}});
+  limpiar.push(()=>{clearTimeout(tm);clearTimeout(tp);ob.disconnect();ro.disconnect();hojas().forEach(x=>x.suelta());piscina.cierra();piscina=null;removeEventListener("keydown",tec);document.removeEventListener("visibilitychange",esc);document.body.classList.remove("inm");mueve=()=>{}});
   M.onclick=e=>{const m=e.target.closest("[data-m]");if(m)return mueve(+m.dataset.m);
     const g=e.target.closest("[data-guarda]");if(g){const on=!tiene("tarjeta",g.dataset.guarda);const c=D.tarjetas.find(x=>x.id===g.dataset.guarda);poner("tarjeta",c.id,on,{ru:c.ru||c.t,es:c.ru?c.es:""});g.textContent=on?"Guardada":"Guardar"}
     const tp=e.target.closest(".tapa");if(tp)tp.classList.remove("tapa")};
