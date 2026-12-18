@@ -136,20 +136,20 @@ function pantallaVideo(v){
   const corre=()=>r&&(r.estado===1||r.estado===3);
   const pinta=e=>{pl.hidden=quiere||e===1||e===3;a.classList.toggle("va",e===1);so.hidden=!(mudo&&e===1)};
   const calla=x=>{mudo=x;if(r){r.cmd(x?"mute":"unMute");if(!x)r.cmd("setVolume",[100])}};
-  const insiste=()=>{clearTimeout(t1);if(!quiere||!r||r.estado===1)return;n++;if(n===4&&!mudo)calla(true);if(n>14){quiere=false;a.classList.add("libre");pl.hidden=true;return}if(r.estado!==3)r.cmd("playVideo");t1=setTimeout(insiste,500)};
-  const crea=auto=>{if(r||navigator.onLine===false)return;mudo=!activo();r=reproductor($(".rep",a),v,{bucle:true,auto,mudo,listo:()=>{if(quiere)insiste()},cambio:pinta,error:()=>{quiere=false;clearTimeout(t1);pl.hidden=true;$(".bajo span",a).innerHTML=`Este video no se puede ver aquí. <a href="https://www.youtube.com/shorts/${v.id}" target="_blank" rel="noopener">Abrir en YouTube</a>`}})};
+  const insiste=()=>{clearTimeout(t1);if(!quiere||!r||r.estado===1)return;n++;if(n===3&&!mudo){vetado=true;calla(true)};if(n>14){quiere=false;a.classList.add("libre");pl.hidden=true;return}if(r.estado!==3)r.cmd("playVideo");t1=setTimeout(insiste,500)};
+  const crea=auto=>{if(r||navigator.onLine===false)return;mudo=calladito();r=reproductor($(".rep",a),v,{bucle:true,auto,mudo,listo:()=>{if(quiere)insiste()},cambio:pinta,error:()=>{quiere=false;clearTimeout(t1);pl.hidden=true;$(".bajo span",a).innerHTML=`Este video no se puede ver aquí. <a href="https://www.youtube.com/shorts/${v.id}" target="_blank" rel="noopener">Abrir en YouTube</a>`}})};
   a.preparar=()=>crea(false);
-  const toca=()=>{quiere=true;n=0;pl.hidden=true;if(!r)crea(true);if(!r){quiere=false;pl.hidden=false;return}if(mudo===activo())calla(!activo());insiste()};
+  const toca=()=>{quiere=true;n=0;pl.hidden=true;if(!r)crea(true);if(!r){quiere=false;pl.hidden=false;return}if(mudo!==calladito())calla(calladito());insiste()};
   a.entra=()=>{if(solo())toca();else crea(false)};
   a.sale=()=>{quiere=false;clearTimeout(t1);if(r)r.cmd("pauseVideo")};
   a.suelta=()=>{a.sale();if(r){r.quitar();r=null}pl.hidden=false;so.hidden=true;a.classList.remove("va","libre")};
-  const suena=()=>{calla(false);so.hidden=true;setTimeout(()=>{if(r&&!corre()){calla(true);a.classList.add("libre");r.cmd("playVideo")}},1200)};
+  const suena=()=>{calla(false);so.hidden=true;setTimeout(()=>{if(corre())vetado=false;else if(r){vetado=true;calla(true);a.classList.add("libre");r.cmd("playVideo")}},1200)};
   g.onclick=()=>{if(r&&r.estado===1){if(mudo)suena();else{quiere=false;r.cmd("pauseVideo")}}else toca()};
   so.onclick=suena;a.despierta=()=>{if(mudo&&r)suena()};
   $("[data-gv]",a).onclick=e=>{const on=!tiene("video",v.id);poner("video",v.id,on,{t:v.t,c:v.c});e.target.textContent=on?"Guardado":"Guardar"};
   $("[data-no]",a).onclick=()=>{poner("ocultar",v.id,true,null);aviso("Listo, ese video no vuelve a salir.");mueve(1)};
   return a}
-const activo=()=>navigator.userActivation?navigator.userActivation.hasBeenActive:tocado;let tocado=false;addEventListener("click",()=>tocado=true,{once:true,capture:true});
+const activo=()=>navigator.userActivation?navigator.userActivation.hasBeenActive:tocado;let vetado=false;const calladito=()=>vetado||!activo();let tocado=false;addEventListener("click",()=>tocado=true,{once:true,capture:true});
 function pantallaTarjeta(c,otra){
   const a=document.createElement("article");a.className="s s-t";a.append(tarjeta(c,otra));
   const suena=["frase","palabra","jerga","trampa","oido"].includes(c.tipo);
