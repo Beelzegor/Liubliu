@@ -1,8 +1,8 @@
-name: Publicar curso de ruso
+name: Publicar
 on:
   push:
     branches: [main]
-    paths: ["curso-ruso/**", ".github/workflows/publicar.yml"]
+    paths: ["web/**", "contenido/**", "*.py", ".github/workflows/publicar.yml"]
   schedule:
     - cron: "17 9 * * *"
   workflow_dispatch:
@@ -26,16 +26,15 @@ jobs:
           python-version: "3.12"
       - run: pip install edge-tts
       - run: python construir.py
-        working-directory: curso-ruso
       - name: Guardar audios nuevos
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add curso-ruso/audio/*.mp3
+          git add audio/*.mp3
           git diff --cached --quiet || (git commit -m "Audios nuevos" && git pull --rebase && git push)
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: curso-ruso/sitio
+          path: sitio
       - id: sitio
         uses: actions/deploy-pages@v4

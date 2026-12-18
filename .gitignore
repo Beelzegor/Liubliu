@@ -1,17 +1,5 @@
-# Datos personales: no se suben
-tracker.db
-ruso_tracker.db
-*.db-wal
-*.db-shm
-config.json
-respaldos/
+sitio/
 __pycache__/
-
-# Tu plan y tu contenido (quita estas líneas si quieres compartirlos)
-/plan.json
-/ejercicios/
-/materiales/
-
-# Archivos internos del iniciador
-.deps_actualizadas
-.sin_anki
+audio/videos_canales.json
+*.db
+config.json
