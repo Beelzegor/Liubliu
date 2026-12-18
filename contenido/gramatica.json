@@ -48,7 +48,319 @@
    "Si algo ya está puesto, es где: кни́га лежи́т на столе́. Si lo estás poniendo, es куда́: положи́ кни́гу на стол."
   ],
   "tema": "lugar",
-  "piso": "u01"
+  "piso": "u01",
+  "partes": [
+   {
+    "t": "Una pregunta antes que nada",
+    "idea": "Mira el verbo y pregúntate: ¿está, va o viene? De eso depende todo. El ruso tiene tres palabras donde nosotros usamos «dónde»: где, куда́, отку́да.",
+    "ej": [
+     {
+      "ru": "Где ты?",
+      "es": "¿Dónde estás?",
+      "v": "f"
+     },
+     {
+      "ru": "Куда́ ты идёшь?",
+      "es": "¿A dónde vas?",
+      "v": "m"
+     },
+     {
+      "ru": "Отку́да ты?",
+      "es": "¿De dónde eres?",
+      "v": "f"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "… ты живёшь?",
+      "ops": [
+       "Где",
+       "Куда́",
+       "Отку́да"
+      ],
+      "exp": "",
+      "pat": "lugar",
+      "hab": "gramatica",
+      "id": "gr-lugar-1-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "… вы е́дете за́втра?",
+      "ops": [
+       "Куда́",
+       "Где",
+       "Отку́да"
+      ],
+      "exp": "",
+      "pat": "lugar",
+      "hab": "gramatica",
+      "id": "gr-lugar-1-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "… ты верну́лся?",
+      "ops": [
+       "Отку́да",
+       "Где",
+       "Куда́"
+      ],
+      "exp": "",
+      "pat": "lugar",
+      "hab": "gramatica",
+      "id": "gr-lugar-1-3"
+     }
+    ]
+   },
+   {
+    "t": "Está: где",
+    "idea": "Para decir dónde está algo: в (dentro) o на (encima, en eventos), y la palabra suele acabar en -е.",
+    "ej": [
+     {
+      "ru": "Я в шко́ле.",
+      "es": "Estoy en la escuela.",
+      "v": "m"
+     },
+     {
+      "ru": "Ключ на столе́.",
+      "es": "La llave está en la mesa.",
+      "v": "f"
+     },
+     {
+      "ru": "Она́ живёт в Росси́и.",
+      "es": "Ella vive en Rusia.",
+      "v": "m"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Мы сейча́с … .",
+      "ops": [
+       "в па́рке",
+       "в парк",
+       "из па́рка"
+      ],
+      "exp": "",
+      "pat": "lugar",
+      "hab": "gramatica",
+      "id": "gr-lugar-2-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Кот сиди́т … .",
+      "ops": [
+       "на окне́",
+       "на окно́",
+       "с окна́"
+      ],
+      "exp": "",
+      "pat": "lugar",
+      "hab": "gramatica",
+      "id": "gr-lugar-2-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Мой брат живёт … .",
+      "ops": [
+       "в Испа́нии",
+       "в Испа́нию",
+       "из Испа́нии"
+      ],
+      "exp": "",
+      "pat": "lugar",
+      "hab": "gramatica",
+      "id": "gr-lugar-2-3"
+     }
+    ]
+   },
+   {
+    "t": "Va: куда́",
+    "idea": "Las mismas palabritas, в y на, pero cambia el final: -а pasa a -у. Las masculinas de cosa se quedan igual.",
+    "ej": [
+     {
+      "ru": "Я иду́ в шко́лу.",
+      "es": "Voy a la escuela.",
+      "v": "f"
+     },
+     {
+      "ru": "Он е́дет в го́род.",
+      "es": "Va a la ciudad.",
+      "v": "m"
+     },
+     {
+      "ru": "Положи́ ключ на стол.",
+      "es": "Pon la llave en la mesa.",
+      "v": "f"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "За́втра я пойду́ … .",
+      "ops": [
+       "в апте́ку",
+       "в апте́ке",
+       "из апте́ки"
+      ],
+      "exp": "",
+      "pat": "lugar",
+      "hab": "gramatica",
+      "id": "gr-lugar-3-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Мы е́дем … .",
+      "ops": [
+       "на вокза́л",
+       "на вокза́ле",
+       "с вокза́ла"
+      ],
+      "exp": "",
+      "pat": "lugar",
+      "hab": "gramatica",
+      "id": "gr-lugar-3-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Поста́вь ча́шку … .",
+      "ops": [
+       "на по́лку",
+       "на по́лке",
+       "с по́лки"
+      ],
+      "exp": "",
+      "pat": "lugar",
+      "hab": "gramatica",
+      "id": "gr-lugar-3-3"
+     }
+    ]
+   },
+   {
+    "t": "Viene: отку́да",
+    "idea": "Las parejas son fijas. Si fuiste в, vuelves из. Si fuiste на, vuelves с.",
+    "ej": [
+     {
+      "ru": "Я из Ме́ксики.",
+      "es": "Soy de México.",
+      "v": "m"
+     },
+     {
+      "ru": "Он идёт из магази́на.",
+      "es": "Viene de la tienda.",
+      "v": "f"
+     },
+     {
+      "ru": "Она́ пришла́ с рабо́ты.",
+      "es": "Llegó del trabajo.",
+      "v": "m"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Я иду́ на уро́к. Пото́м верну́сь … .",
+      "ops": [
+       "с уро́ка",
+       "из уро́ка",
+       "от уро́ка"
+      ],
+      "exp": "",
+      "pat": "lugar",
+      "hab": "gramatica",
+      "id": "gr-lugar-4-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Мы прие́хали … .",
+      "ops": [
+       "из Москвы́",
+       "с Москвы́",
+       "в Москве́"
+      ],
+      "exp": "",
+      "pat": "lugar",
+      "hab": "gramatica",
+      "id": "gr-lugar-4-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Возьми́ ча́шку … .",
+      "ops": [
+       "со стола́",
+       "из стола́",
+       "на столе́"
+      ],
+      "exp": "",
+      "pat": "lugar",
+      "hab": "gramatica",
+      "id": "gr-lugar-4-3"
+     }
+    ]
+   },
+   {
+    "t": "Con personas: у, к, от",
+    "idea": "A casa de alguien no se va con в. Estás у, vas к, vienes от. La palabra «casa» ni aparece.",
+    "ej": [
+     {
+      "ru": "Я был у дру́га.",
+      "es": "Estuve en casa de un amigo.",
+      "v": "f"
+     },
+     {
+      "ru": "Я иду́ к врачу́.",
+      "es": "Voy al médico.",
+      "v": "m"
+     },
+     {
+      "ru": "Письмо́ от ба́бушки.",
+      "es": "Una carta de la abuela.",
+      "v": "f"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Вчера́ мы бы́ли … .",
+      "ops": [
+       "у ба́бушки",
+       "к ба́бушке",
+       "в ба́бушке"
+      ],
+      "exp": "",
+      "pat": "lugar",
+      "hab": "gramatica",
+      "id": "gr-lugar-5-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Мне на́до пойти́ … .",
+      "ops": [
+       "к врачу́",
+       "в врача́",
+       "у врача́"
+      ],
+      "exp": "",
+      "pat": "lugar",
+      "hab": "gramatica",
+      "id": "gr-lugar-5-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Э́то пода́рок … .",
+      "ops": [
+       "от сестры́",
+       "из сестры́",
+       "к сестре́"
+      ],
+      "exp": "",
+      "pat": "lugar",
+      "hab": "gramatica",
+      "id": "gr-lugar-5-3"
+     }
+    ]
+   }
+  ]
  },
  {
   "id": "gustar",
@@ -114,7 +426,301 @@
    "люби́ть es más fuerte y se arma distinto: Я люблю́ му́зыку. Ahí la música sí cambia."
   ],
   "tema": "gustar",
-  "piso": "u02"
+  "piso": "u02",
+  "partes": [
+   {
+    "t": "A mí me gusta",
+    "idea": "Es como en español: «a mí me gusta». «A mí» es мне. Lo que gusta no cambia de forma.",
+    "ej": [
+     {
+      "ru": "Мне нра́вится э́тот фильм.",
+      "es": "Me gusta esta película.",
+      "v": "f"
+     },
+     {
+      "ru": "Мне нра́вится э́та пе́сня.",
+      "es": "Me gusta esta canción.",
+      "v": "m"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "… нра́вится чай.",
+      "ops": [
+       "Мне",
+       "Я",
+       "Меня́"
+      ],
+      "exp": "",
+      "pat": "gustar",
+      "hab": "gramatica",
+      "id": "gr-gustar-1-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Мне нра́вится … .",
+      "ops": [
+       "твоя́ ку́ртка",
+       "твою́ ку́ртку",
+       "твое́й ку́ртки"
+      ],
+      "exp": "",
+      "pat": "gustar",
+      "hab": "gramatica",
+      "id": "gr-gustar-1-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Мне нра́вится … .",
+      "ops": [
+       "ру́сская му́зыка",
+       "ру́сскую му́зыку",
+       "ру́сской му́зыки"
+      ],
+      "exp": "",
+      "pat": "gustar",
+      "hab": "gramatica",
+      "id": "gr-gustar-1-3"
+     }
+    ]
+   },
+   {
+    "t": "Uno o varios",
+    "idea": "Si lo que gusta es uno, нра́вится. Si son varios, нра́вятся. Con un verbo, siempre нра́вится.",
+    "ej": [
+     {
+      "ru": "Мне нра́вятся ко́шки.",
+      "es": "Me gustan los gatos.",
+      "v": "m"
+     },
+     {
+      "ru": "Мне нра́вится гуля́ть.",
+      "es": "Me gusta pasear.",
+      "v": "f"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Мне … э́ти кни́ги.",
+      "ops": [
+       "нра́вятся",
+       "нра́вится"
+      ],
+      "exp": "",
+      "pat": "gustar",
+      "hab": "gramatica",
+      "id": "gr-gustar-2-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Мне … спать.",
+      "ops": [
+       "нра́вится",
+       "нра́вятся"
+      ],
+      "exp": "",
+      "pat": "gustar",
+      "hab": "gramatica",
+      "id": "gr-gustar-2-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Мне … твой го́лос.",
+      "ops": [
+       "нра́вится",
+       "нра́вятся"
+      ],
+      "exp": "",
+      "pat": "gustar",
+      "hab": "gramatica",
+      "id": "gr-gustar-2-3"
+     }
+    ]
+   },
+   {
+    "t": "¿A quién?",
+    "idea": "Cambia «a mí» por la persona: тебе́, ему́, ей, нам, вам, им.",
+    "ej": [
+     {
+      "ru": "Тебе́ нра́вится?",
+      "es": "¿Te gusta?",
+      "v": "f"
+     },
+     {
+      "ru": "Ей не нра́вится.",
+      "es": "A ella no le gusta.",
+      "v": "m"
+     },
+     {
+      "ru": "Им нра́вится Москва́.",
+      "es": "A ellos les gusta Moscú.",
+      "v": "f"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Он лю́бит спорт. … нра́вится футбо́л.",
+      "ops": [
+       "Ему́",
+       "Он",
+       "Его́"
+      ],
+      "exp": "",
+      "pat": "gustar",
+      "hab": "gramatica",
+      "id": "gr-gustar-3-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "А́нна до́ма. … нра́вится чита́ть.",
+      "ops": [
+       "Ей",
+       "Она́",
+       "Её"
+      ],
+      "exp": "",
+      "pat": "gustar",
+      "hab": "gramatica",
+      "id": "gr-gustar-3-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Мы в кафе́. … нра́вится здесь.",
+      "ops": [
+       "Нам",
+       "Мы",
+       "Нас"
+      ],
+      "exp": "",
+      "pat": "gustar",
+      "hab": "gramatica",
+      "id": "gr-gustar-3-3"
+     }
+    ]
+   },
+   {
+    "t": "Me gustó",
+    "idea": "En pasado copia a la cosa: понра́вился (masculino), понра́вилась (femenino), понра́вилось (neutro), понра́вились (varios).",
+    "ej": [
+     {
+      "ru": "Фильм мне понра́вился.",
+      "es": "La película me gustó.",
+      "v": "m"
+     },
+     {
+      "ru": "Пе́сня мне понра́вилась.",
+      "es": "La canción me gustó.",
+      "v": "f"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Мне … ва́ша кварти́ра.",
+      "ops": [
+       "понра́вилась",
+       "понра́вился",
+       "понра́вилось"
+      ],
+      "exp": "",
+      "pat": "gustar",
+      "hab": "gramatica",
+      "id": "gr-gustar-4-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Мне … э́то ме́сто.",
+      "ops": [
+       "понра́вилось",
+       "понра́вился",
+       "понра́вились"
+      ],
+      "exp": "",
+      "pat": "gustar",
+      "hab": "gramatica",
+      "id": "gr-gustar-4-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Нам … ваш го́род.",
+      "ops": [
+       "понра́вился",
+       "понра́вилась",
+       "понра́вилось"
+      ],
+      "exp": "",
+      "pat": "gustar",
+      "hab": "gramatica",
+      "id": "gr-gustar-4-3"
+     }
+    ]
+   },
+   {
+    "t": "Necesito, tengo frío",
+    "idea": "La misma fórmula sirve para lo que necesitas y lo que sientes: мне на́до más infinitivo, y мне más la sensación.",
+    "ej": [
+     {
+      "ru": "Мне на́до рабо́тать.",
+      "es": "Tengo que trabajar.",
+      "v": "f"
+     },
+     {
+      "ru": "Мне хо́лодно.",
+      "es": "Tengo frío.",
+      "v": "m"
+     },
+     {
+      "ru": "Мне ску́чно.",
+      "es": "Me aburro.",
+      "v": "f"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Мне на́до … .",
+      "ops": [
+       "идти́",
+       "иду́",
+       "шёл"
+      ],
+      "exp": "",
+      "pat": "gustar",
+      "hab": "gramatica",
+      "id": "gr-gustar-5-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "… хо́лодно?",
+      "ops": [
+       "Тебе́",
+       "Ты",
+       "Тебя́"
+      ],
+      "exp": "",
+      "pat": "gustar",
+      "hab": "gramatica",
+      "id": "gr-gustar-5-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "… стра́шно.",
+      "ops": [
+       "Мне",
+       "Я",
+       "Меня́"
+      ],
+      "exp": "",
+      "pat": "gustar",
+      "hab": "gramatica",
+      "id": "gr-gustar-5-3"
+     }
+    ]
+   }
+  ]
  },
  {
   "id": "tiempo",
@@ -165,7 +771,236 @@
    "Muchos pares solo añaden un prefijo: писа́ть y написа́ть, де́лать y сде́лать, чита́ть y прочита́ть. Otros cambian: говори́ть y сказа́ть, покупа́ть y купи́ть."
   ],
   "tema": "tiempo",
-  "piso": "u03"
+  "piso": "u03",
+  "partes": [
+   {
+    "t": "Dos verbos para cada cosa",
+    "idea": "Uno mira la acción (hacía, estaba haciendo); el otro, el resultado (hice, ya está). Se aprenden en pareja: писа́ть y написа́ть.",
+    "ej": [
+     {
+      "ru": "Я писа́л письмо́.",
+      "es": "Estaba escribiendo una carta.",
+      "v": "f"
+     },
+     {
+      "ru": "Я написа́л письмо́.",
+      "es": "Escribí la carta (está lista).",
+      "v": "m"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Я … и наконе́ц зако́нчил. ¿Cuál mira el proceso?",
+      "ops": [
+       "писа́л",
+       "написа́л"
+      ],
+      "exp": "",
+      "pat": "tiempo",
+      "hab": "gramatica",
+      "id": "gr-tiempo-1-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Вот письмо́, я его́ … .",
+      "ops": [
+       "написа́л",
+       "писа́л"
+      ],
+      "exp": "",
+      "pat": "tiempo",
+      "hab": "gramatica",
+      "id": "gr-tiempo-1-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Он до́лго … кни́гу.",
+      "ops": [
+       "чита́л",
+       "прочита́л"
+      ],
+      "exp": "",
+      "pat": "tiempo",
+      "hab": "gramatica",
+      "id": "gr-tiempo-1-3"
+     }
+    ]
+   },
+   {
+    "t": "El pasado es fácil",
+    "idea": "Solo importa quién: él -л, ella -ла, ellos -ли. Da igual yo, tú o él.",
+    "ej": [
+     {
+      "ru": "Он рабо́тал.",
+      "es": "Él trabajaba.",
+      "v": "m"
+     },
+     {
+      "ru": "Она́ рабо́тала.",
+      "es": "Ella trabajaba.",
+      "v": "f"
+     },
+     {
+      "ru": "Мы рабо́тали.",
+      "es": "Trabajábamos.",
+      "v": "m"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Ма́ма … у́жин.",
+      "ops": [
+       "гото́вила",
+       "гото́вил",
+       "гото́вили"
+      ],
+      "exp": "",
+      "pat": "tiempo",
+      "hab": "gramatica",
+      "id": "gr-tiempo-2-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Мой друг … в Каза́ни.",
+      "ops": [
+       "жил",
+       "жила́",
+       "жи́ли"
+      ],
+      "exp": "",
+      "pat": "tiempo",
+      "hab": "gramatica",
+      "id": "gr-tiempo-2-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Мы … фильм.",
+      "ops": [
+       "смотре́ли",
+       "смотре́л",
+       "смотре́ла"
+      ],
+      "exp": "",
+      "pat": "tiempo",
+      "hab": "gramatica",
+      "id": "gr-tiempo-2-3"
+     }
+    ]
+   },
+   {
+    "t": "Palabras que avisan",
+    "idea": "Ка́ждый день, ча́сто, до́лго piden el verbo de acción. Уже́, вдруг, наконе́ц piden el de resultado.",
+    "ej": [
+     {
+      "ru": "Я ка́ждый день покупа́л хлеб.",
+      "es": "Compraba pan cada día.",
+      "v": "f"
+     },
+     {
+      "ru": "Я уже́ купи́л хлеб.",
+      "es": "Ya compré el pan.",
+      "v": "m"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Он ча́сто … мне.",
+      "ops": [
+       "звони́л",
+       "позвони́л"
+      ],
+      "exp": "",
+      "pat": "tiempo",
+      "hab": "gramatica",
+      "id": "gr-tiempo-3-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Вдруг он … дверь.",
+      "ops": [
+       "откры́л",
+       "открыва́л"
+      ],
+      "exp": "",
+      "pat": "tiempo",
+      "hab": "gramatica",
+      "id": "gr-tiempo-3-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Я уже́ … уро́ки.",
+      "ops": [
+       "сде́лал",
+       "де́лал"
+      ],
+      "exp": "",
+      "pat": "tiempo",
+      "hab": "gramatica",
+      "id": "gr-tiempo-3-3"
+     }
+    ]
+   },
+   {
+    "t": "Dos futuros",
+    "idea": "Con el verbo de acción: бу́ду más infinitivo. Con el de resultado basta conjugarlo: напишу́ ya es futuro.",
+    "ej": [
+     {
+      "ru": "За́втра я бу́ду рабо́тать.",
+      "es": "Mañana estaré trabajando.",
+      "v": "m"
+     },
+     {
+      "ru": "Я позвоню́ тебе́ ве́чером.",
+      "es": "Te llamaré por la noche.",
+      "v": "f"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "За́втра я бу́ду … .",
+      "ops": [
+       "отдыха́ть",
+       "отдохну́",
+       "отдыха́ю"
+      ],
+      "exp": "",
+      "pat": "tiempo",
+      "hab": "gramatica",
+      "id": "gr-tiempo-4-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Я … тебе́ за́втра.",
+      "ops": [
+       "напишу́",
+       "бу́ду напишу́",
+       "написа́л"
+      ],
+      "exp": "",
+      "pat": "tiempo",
+      "hab": "gramatica",
+      "id": "gr-tiempo-4-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Ве́чером мы … фильм.",
+      "ops": [
+       "посмо́трим",
+       "посмотре́ли",
+       "смотре́ли"
+      ],
+      "exp": "",
+      "pat": "tiempo",
+      "hab": "gramatica",
+      "id": "gr-tiempo-4-3"
+     }
+    ]
+   }
+  ]
  },
  {
   "id": "concordancia",
@@ -232,7 +1067,257 @@
    "па́па, де́душка y мужчи́на terminan en -а, pero son hombres: мой па́па."
   ],
   "tema": "concordancia",
-  "piso": "u04"
+  "piso": "u04",
+  "partes": [
+   {
+    "t": "Tres géneros",
+    "idea": "Mira el final: consonante, masculino; -а o -я, femenino; -о o -е, neutro.",
+    "ej": [
+     {
+      "ru": "дом, друг, чай",
+      "es": "masculinos",
+      "v": "f"
+     },
+     {
+      "ru": "ко́мната, пе́сня",
+      "es": "femeninos",
+      "v": "m"
+     },
+     {
+      "ru": "окно́, мо́ре",
+      "es": "neutros",
+      "v": "f"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "¿Qué género tiene ку́хня?",
+      "ops": [
+       "femenino",
+       "masculino",
+       "neutro"
+      ],
+      "exp": "",
+      "pat": "concordancia",
+      "hab": "gramatica",
+      "id": "gr-concordancia-1-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "¿Y письмо́?",
+      "ops": [
+       "neutro",
+       "masculino",
+       "femenino"
+      ],
+      "exp": "",
+      "pat": "concordancia",
+      "hab": "gramatica",
+      "id": "gr-concordancia-1-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "¿Y ры́нок?",
+      "ops": [
+       "masculino",
+       "femenino",
+       "neutro"
+      ],
+      "exp": "",
+      "pat": "concordancia",
+      "hab": "gramatica",
+      "id": "gr-concordancia-1-3"
+     }
+    ]
+   },
+   {
+    "t": "Los que engañan",
+    "idea": "Con -ь hay que saberlo: ночь y дверь son femeninos; день, masculino. Y па́па o де́душка acaban en -а, pero son hombres.",
+    "ej": [
+     {
+      "ru": "Тёмная ночь.",
+      "es": "Una noche oscura.",
+      "v": "m"
+     },
+     {
+      "ru": "Хоро́ший день.",
+      "es": "Un buen día.",
+      "v": "f"
+     },
+     {
+      "ru": "Мой де́душка.",
+      "es": "Mi abuelo.",
+      "v": "m"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "… дверь",
+      "ops": [
+       "ста́рая",
+       "ста́рый",
+       "ста́рое"
+      ],
+      "exp": "",
+      "pat": "concordancia",
+      "hab": "gramatica",
+      "id": "gr-concordancia-2-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "… па́па",
+      "ops": [
+       "мой",
+       "моя́",
+       "моё"
+      ],
+      "exp": "",
+      "pat": "concordancia",
+      "hab": "gramatica",
+      "id": "gr-concordancia-2-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "… день",
+      "ops": [
+       "дли́нный",
+       "дли́нная",
+       "дли́нное"
+      ],
+      "exp": "",
+      "pat": "concordancia",
+      "hab": "gramatica",
+      "id": "gr-concordancia-2-3"
+     }
+    ]
+   },
+   {
+    "t": "El adjetivo copia",
+    "idea": "но́вый, но́вая, но́вое, но́вые. Eliges el final según la palabra que acompaña.",
+    "ej": [
+     {
+      "ru": "но́вый телефо́н",
+      "es": "un teléfono nuevo",
+      "v": "f"
+     },
+     {
+      "ru": "но́вая ку́ртка",
+      "es": "una chaqueta nueva",
+      "v": "m"
+     },
+     {
+      "ru": "но́вое пальто́",
+      "es": "un abrigo nuevo",
+      "v": "f"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Како́й … вид!",
+      "ops": [
+       "краси́вый",
+       "краси́вая",
+       "краси́вое"
+      ],
+      "exp": "",
+      "pat": "concordancia",
+      "hab": "gramatica",
+      "id": "gr-concordancia-3-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Э́то … игра́.",
+      "ops": [
+       "интере́сная",
+       "интере́сный",
+       "интере́сное"
+      ],
+      "exp": "",
+      "pat": "concordancia",
+      "hab": "gramatica",
+      "id": "gr-concordancia-3-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "У меня́ … во́лосы.",
+      "ops": [
+       "тёмные",
+       "тёмный",
+       "тёмная"
+      ],
+      "exp": "",
+      "pat": "concordancia",
+      "hab": "gramatica",
+      "id": "gr-concordancia-3-3"
+     }
+    ]
+   },
+   {
+    "t": "¿De quién es?",
+    "idea": "чей, чья, чьё, чьи cambian según la cosa, no según el dueño. мой y твой hacen lo mismo. его́ y её no cambian nunca.",
+    "ej": [
+     {
+      "ru": "Чья э́то су́мка? Моя́.",
+      "es": "¿De quién es este bolso? Mío.",
+      "v": "m"
+     },
+     {
+      "ru": "Чьи э́то ключи́? Твои́.",
+      "es": "¿De quién son estas llaves? Tuyas.",
+      "v": "f"
+     },
+     {
+      "ru": "Э́то её дом.",
+      "es": "Es la casa de ella.",
+      "v": "m"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "… э́то телефо́н?",
+      "ops": [
+       "Чей",
+       "Чья",
+       "Чьё"
+      ],
+      "exp": "",
+      "pat": "concordancia",
+      "hab": "gramatica",
+      "id": "gr-concordancia-4-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Э́то … ма́ма.",
+      "ops": [
+       "моя́",
+       "мой",
+       "моё"
+      ],
+      "exp": "",
+      "pat": "concordancia",
+      "hab": "gramatica",
+      "id": "gr-concordancia-4-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Э́то … (de él) сестра́.",
+      "ops": [
+       "его́",
+       "ему́",
+       "он"
+      ],
+      "exp": "",
+      "pat": "concordancia",
+      "hab": "gramatica",
+      "id": "gr-concordancia-4-3"
+     }
+    ]
+   }
+  ]
  },
  {
   "id": "genitivo",
@@ -294,7 +1379,1469 @@
    "Para la edad: год, го́да, лет. Оди́н год, два го́да, пять лет."
   ],
   "tema": "genitivo",
-  "piso": "u05"
+  "piso": "u05",
+  "partes": [
+   {
+    "t": "Hay y no hay",
+    "idea": "есть deja la palabra igual. нет la cambia: las masculinas suman -а; las de -а pasan a -ы o -и.",
+    "ej": [
+     {
+      "ru": "У меня́ есть брат.",
+      "es": "Tengo un hermano.",
+      "v": "f"
+     },
+     {
+      "ru": "У меня́ нет бра́та.",
+      "es": "No tengo hermanos.",
+      "v": "m"
+     },
+     {
+      "ru": "Воды́ нет.",
+      "es": "No hay agua.",
+      "v": "f"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "У нас нет … .",
+      "ops": [
+       "соба́ки",
+       "соба́ка",
+       "соба́ку"
+      ],
+      "exp": "",
+      "pat": "genitivo",
+      "hab": "gramatica",
+      "id": "gr-genitivo-1-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Здесь есть … .",
+      "ops": [
+       "апте́ка",
+       "апте́ки",
+       "апте́ку"
+      ],
+      "exp": "",
+      "pat": "genitivo",
+      "hab": "gramatica",
+      "id": "gr-genitivo-1-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "У него́ нет … .",
+      "ops": [
+       "телефо́на",
+       "телефо́н",
+       "телефо́ну"
+      ],
+      "exp": "",
+      "pat": "genitivo",
+      "hab": "gramatica",
+      "id": "gr-genitivo-1-3"
+     }
+    ]
+   },
+   {
+    "t": "Dos, tres, cuatro",
+    "idea": "Con 2, 3 y 4 se usa la misma forma que con нет. Dos es два, pero две para femeninos.",
+    "ej": [
+     {
+      "ru": "два бра́та",
+      "es": "dos hermanos",
+      "v": "m"
+     },
+     {
+      "ru": "две сестры́",
+      "es": "dos hermanas",
+      "v": "f"
+     },
+     {
+      "ru": "три го́да",
+      "es": "tres años",
+      "v": "m"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "У неё две … .",
+      "ops": [
+       "ко́шки",
+       "ко́шек",
+       "ко́шка"
+      ],
+      "exp": "",
+      "pat": "genitivo",
+      "hab": "gramatica",
+      "id": "gr-genitivo-2-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Я жду три … .",
+      "ops": [
+       "часа́",
+       "часо́в",
+       "час"
+      ],
+      "exp": "",
+      "pat": "genitivo",
+      "hab": "gramatica",
+      "id": "gr-genitivo-2-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "… ко́мнаты",
+      "ops": [
+       "две",
+       "два"
+      ],
+      "exp": "",
+      "pat": "genitivo",
+      "hab": "gramatica",
+      "id": "gr-genitivo-2-3"
+     }
+    ]
+   },
+   {
+    "t": "De cinco en adelante",
+    "idea": "Desde 5 hay otra forma: las masculinas suelen acabar en -ов; las de -а pierden la vocal.",
+    "ej": [
+     {
+      "ru": "пять часо́в",
+      "es": "cinco horas",
+      "v": "f"
+     },
+     {
+      "ru": "де́сять книг",
+      "es": "diez libros",
+      "v": "m"
+     },
+     {
+      "ru": "шесть мину́т",
+      "es": "seis minutos",
+      "v": "f"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Здесь пять … .",
+      "ops": [
+       "студе́нтов",
+       "студе́нта",
+       "студе́нты"
+      ],
+      "exp": "",
+      "pat": "genitivo",
+      "hab": "gramatica",
+      "id": "gr-genitivo-3-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "У нас де́сять … .",
+      "ops": [
+       "мину́т",
+       "мину́ты",
+       "мину́та"
+      ],
+      "exp": "",
+      "pat": "genitivo",
+      "hab": "gramatica",
+      "id": "gr-genitivo-3-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Ему́ двена́дцать … .",
+      "ops": [
+       "лет",
+       "го́да",
+       "год"
+      ],
+      "exp": "",
+      "pat": "genitivo",
+      "hab": "gramatica",
+      "id": "gr-genitivo-3-3"
+     }
+    ]
+   },
+   {
+    "t": "Precios y cantidades",
+    "idea": "La cuenta mira la última cifra. мно́го, ма́ло y ско́лько van como 5.",
+    "ej": [
+     {
+      "ru": "два́дцать оди́н рубль",
+      "es": "21 rublos",
+      "v": "m"
+     },
+     {
+      "ru": "три́дцать два рубля́",
+      "es": "32 rublos",
+      "v": "f"
+     },
+     {
+      "ru": "сто рубле́й",
+      "es": "100 rublos",
+      "v": "m"
+     },
+     {
+      "ru": "мно́го рабо́ты",
+      "es": "mucho trabajo",
+      "v": "f"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Со́рок … .",
+      "ops": [
+       "рубле́й",
+       "рубля́",
+       "рубль"
+      ],
+      "exp": "",
+      "pat": "genitivo",
+      "hab": "gramatica",
+      "id": "gr-genitivo-4-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Два́дцать три … .",
+      "ops": [
+       "рубля́",
+       "рубле́й",
+       "рубль"
+      ],
+      "exp": "",
+      "pat": "genitivo",
+      "hab": "gramatica",
+      "id": "gr-genitivo-4-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Ско́лько … ?",
+      "ops": [
+       "биле́тов",
+       "биле́та",
+       "биле́ты"
+      ],
+      "exp": "",
+      "pat": "genitivo",
+      "hab": "gramatica",
+      "id": "gr-genitivo-4-3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "presente",
+  "t": "Verbos en presente",
+  "idea": "Hay dos familias. Casi todo depende de la vocal de en medio: е o и. La forma de «yo» y la de «ellos» son las que conviene fijar; las demás salen de ahí.",
+  "tabla": [
+   [
+    "",
+    "чита́ть (е)",
+    "говори́ть (и)"
+   ],
+   [
+    "я",
+    "чита́ю",
+    "говорю́"
+   ],
+   [
+    "ты",
+    "чита́ешь",
+    "говори́шь"
+   ],
+   [
+    "он, она́",
+    "чита́ет",
+    "говори́т"
+   ],
+   [
+    "мы",
+    "чита́ем",
+    "говори́м"
+   ],
+   [
+    "вы",
+    "чита́ете",
+    "говори́те"
+   ],
+   [
+    "они́",
+    "чита́ют",
+    "говоря́т"
+   ]
+  ],
+  "ejemplos": [
+   {
+    "ru": "Я мно́го чита́ю.",
+    "es": "Leo mucho.",
+    "v": "f"
+   },
+   {
+    "ru": "Ты хорошо́ говори́шь.",
+    "es": "Hablas bien.",
+    "v": "m"
+   },
+   {
+    "ru": "Они́ живу́т ря́дом.",
+    "es": "Viven al lado.",
+    "v": "f"
+   },
+   {
+    "ru": "Что ты хо́чешь?",
+    "es": "¿Qué quieres?",
+    "v": "m"
+   }
+  ],
+  "mas": [
+   "En muchos verbos en и, la forma «yo» cambia la consonante: ходи́ть, я хожу́; люби́ть, я люблю́; ви́деть, я ви́жу; плати́ть, я плачу́.",
+   "Irregulares que usarás a diario: хоте́ть: я хочу́, ты хо́чешь, он хо́чет, мы хоти́м, вы хоти́те, они́ хотя́т. Мочь: я могу́, ты мо́жешь, они́ мо́гут.",
+   "«Ser» no se dice en presente: Я студе́нт."
+  ],
+  "tema": null,
+  "piso": null,
+  "partes": [
+   {
+    "t": "La familia de la е",
+    "idea": "La mayoría de los verbos en -ать siguen a чита́ть: -ю, -ешь, -ет, -ем, -ете, -ют.",
+    "ej": [
+     {
+      "ru": "Я рабо́таю до́ма.",
+      "es": "Trabajo en casa.",
+      "v": "f"
+     },
+     {
+      "ru": "Ты понима́ешь?",
+      "es": "¿Entiendes?",
+      "v": "m"
+     },
+     {
+      "ru": "Они́ игра́ют.",
+      "es": "Juegan.",
+      "v": "f"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Мы … му́зыку.",
+      "ops": [
+       "слу́шаем",
+       "слу́шают",
+       "слу́шаете"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-presente-1-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Ты … но́вости?",
+      "ops": [
+       "чита́ешь",
+       "чита́ет",
+       "чита́ю"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-presente-1-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Они́ … ру́сский.",
+      "ops": [
+       "понима́ют",
+       "понима́ет",
+       "понима́ем"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-presente-1-3"
+     }
+    ]
+   },
+   {
+    "t": "La familia de la и",
+    "idea": "Muchos verbos en -ить siguen a говори́ть: -ю, -ишь, -ит, -им, -ите, -ят.",
+    "ej": [
+     {
+      "ru": "Я говорю́ по-ру́сски.",
+      "es": "Hablo ruso.",
+      "v": "m"
+     },
+     {
+      "ru": "Она́ смо́трит фильм.",
+      "es": "Ve una película.",
+      "v": "f"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Вы … по-испа́нски?",
+      "ops": [
+       "говори́те",
+       "говори́т",
+       "говоря́т"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-presente-2-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Он … телеви́зор.",
+      "ops": [
+       "смо́трит",
+       "смо́трят",
+       "смотрю́"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-presente-2-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Они́ … в Москву́.",
+      "ops": [
+       "летя́т",
+       "лети́т",
+       "лечу́"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-presente-2-3"
+     }
+    ]
+   },
+   {
+    "t": "El «yo» rebelde",
+    "idea": "En la familia de la и, la forma «yo» a veces cambia de consonante. Solo ella: el resto va normal.",
+    "ej": [
+     {
+      "ru": "Я люблю́ лес.",
+      "es": "Me encanta el bosque.",
+      "v": "f"
+     },
+     {
+      "ru": "Я хожу́ пешко́м.",
+      "es": "Voy a pie.",
+      "v": "m"
+     },
+     {
+      "ru": "Я тебя́ ви́жу.",
+      "es": "Te veo.",
+      "v": "f"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Я … чай. (люби́ть)",
+      "ops": [
+       "люблю́",
+       "любю́",
+       "лю́бит"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-presente-3-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Я не … тебя́. (ви́деть)",
+      "ops": [
+       "ви́жу",
+       "ви́дю",
+       "ви́дит"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-presente-3-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Я … в бассе́йн. (ходи́ть)",
+      "ops": [
+       "хожу́",
+       "ходю́",
+       "хо́дит"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-presente-3-3"
+     }
+    ]
+   },
+   {
+    "t": "Querer, poder, vivir",
+    "idea": "Tres que usarás a diario y conviene oír muchas veces: хочу́, могу́, живу́.",
+    "ej": [
+     {
+      "ru": "Я хочу́ есть.",
+      "es": "Quiero comer.",
+      "v": "m"
+     },
+     {
+      "ru": "Ты мо́жешь помо́чь?",
+      "es": "¿Puedes ayudar?",
+      "v": "f"
+     },
+     {
+      "ru": "Мы живём здесь.",
+      "es": "Vivimos aquí.",
+      "v": "m"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Что ты … ?",
+      "ops": [
+       "хо́чешь",
+       "хочу́",
+       "хоти́м"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-presente-4-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Я не … спать.",
+      "ops": [
+       "могу́",
+       "мо́жет",
+       "мо́гут"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-presente-4-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Где вы … ?",
+      "ops": [
+       "живёте",
+       "живу́",
+       "живу́т"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-presente-4-3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "acusativo",
+  "t": "A quién ves: personas y pronombres",
+  "idea": "Cuando la acción cae sobre alguien o algo, las palabras en -а y -я cambian. Las masculinas solo cambian si son seres vivos.",
+  "tabla": [
+   [
+    "",
+    "Nominativo",
+    "Acusativo"
+   ],
+   [
+    "cosa masculina",
+    "фильм",
+    "Я смотрю́ фильм."
+   ],
+   [
+    "persona masculina",
+    "брат",
+    "Я ви́жу бра́та."
+   ],
+   [
+    "femenina -а",
+    "сестра́",
+    "Я ви́жу сестру́."
+   ],
+   [
+    "femenina -я",
+    "Та́ня",
+    "Я зна́ю Та́ню."
+   ],
+   [
+    "neutra",
+    "письмо́",
+    "Я чита́ю письмо́."
+   ]
+  ],
+  "ejemplos": [
+   {
+    "ru": "Я тебя́ понима́ю.",
+    "es": "Te entiendo.",
+    "v": "f"
+   },
+   {
+    "ru": "Ты зна́ешь его́ сестру́?",
+    "es": "¿Conoces a su hermana?",
+    "v": "m"
+   },
+   {
+    "ru": "Меня́ зову́т Марк.",
+    "es": "Me llamo Mark.",
+    "v": "f"
+   },
+   {
+    "ru": "Мы ждём Ива́на.",
+    "es": "Esperamos a Iván.",
+    "v": "m"
+   }
+  ],
+  "mas": [
+   "Los pronombres: я, меня́; ты, тебя́; он, его́; она́, её; мы, нас; вы, вас; они́, их.",
+   "Verbos que piden «a mí» (мне) y no меня́: звони́ть, помога́ть, говори́ть. Я звоню́ тебе́.",
+   "Con в y на para decir a dónde vas también es acusativo: в шко́лу."
+  ],
+  "tema": null,
+  "piso": null,
+  "partes": [
+   {
+    "t": "La cosa que ves",
+    "idea": "Con cosas, solo cambian las de -а y -я: pasan a -у y -ю. Masculinas y neutras se quedan igual.",
+    "ej": [
+     {
+      "ru": "Я чита́ю кни́гу.",
+      "es": "Leo un libro.",
+      "v": "f"
+     },
+     {
+      "ru": "Я смотрю́ фильм.",
+      "es": "Veo una película.",
+      "v": "m"
+     },
+     {
+      "ru": "Я ем я́блоко.",
+      "es": "Como una manzana.",
+      "v": "f"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Я слу́шаю … .",
+      "ops": [
+       "му́зыку",
+       "му́зыка",
+       "му́зыки"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-acusativo-1-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Купи́ … .",
+      "ops": [
+       "хлеб",
+       "хле́ба",
+       "хле́бу"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-acusativo-1-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Он пи́шет … .",
+      "ops": [
+       "письмо́",
+       "письму́",
+       "письма́"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-acusativo-1-3"
+     }
+    ]
+   },
+   {
+    "t": "La persona que ves",
+    "idea": "Con seres vivos, las masculinas sí cambian: -а o -я.",
+    "ej": [
+     {
+      "ru": "Я ви́жу бра́та.",
+      "es": "Veo a mi hermano.",
+      "v": "m"
+     },
+     {
+      "ru": "Мы ждём Ива́на.",
+      "es": "Esperamos a Iván.",
+      "v": "f"
+     },
+     {
+      "ru": "Я люблю́ А́нну.",
+      "es": "Quiero a Anna.",
+      "v": "m"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Ты зна́ешь … ?",
+      "ops": [
+       "Ива́на",
+       "Ива́н",
+       "Ива́ну"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-acusativo-2-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Я жду … .",
+      "ops": [
+       "сестру́",
+       "сестра́",
+       "сестре́"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-acusativo-2-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Он ви́дит … .",
+      "ops": [
+       "кота́",
+       "кот",
+       "коту́"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-acusativo-2-3"
+     }
+    ]
+   },
+   {
+    "t": "Me, te, lo",
+    "idea": "меня́, тебя́, его́, её, нас, вас, их. Suelen ir antes del verbo.",
+    "ej": [
+     {
+      "ru": "Я тебя́ люблю́.",
+      "es": "Te quiero.",
+      "v": "f"
+     },
+     {
+      "ru": "Ты меня́ слы́шишь?",
+      "es": "¿Me oyes?",
+      "v": "m"
+     },
+     {
+      "ru": "Я его́ не зна́ю.",
+      "es": "No lo conozco.",
+      "v": "f"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Где А́нна? Я … не ви́жу.",
+      "ops": [
+       "её",
+       "ей",
+       "она́"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-acusativo-3-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Ты … понима́ешь?",
+      "ops": [
+       "меня́",
+       "мне",
+       "я"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-acusativo-3-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Мы … ждём!",
+      "ops": [
+       "вас",
+       "вам",
+       "вы"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-acusativo-3-3"
+     }
+    ]
+   },
+   {
+    "t": "¿Меня́ o мне?",
+    "idea": "Ver, esperar, conocer, querer: меня́. Llamar, ayudar, decir, gustar: мне.",
+    "ej": [
+     {
+      "ru": "Подожди́ меня́.",
+      "es": "Espérame.",
+      "v": "m"
+     },
+     {
+      "ru": "Помоги́ мне.",
+      "es": "Ayúdame.",
+      "v": "f"
+     },
+     {
+      "ru": "Позвони́ мне.",
+      "es": "Llámame.",
+      "v": "m"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Скажи́ … .",
+      "ops": [
+       "мне",
+       "меня́"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-acusativo-4-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Он … не зна́ет.",
+      "ops": [
+       "меня́",
+       "мне"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-acusativo-4-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Я помогу́ … .",
+      "ops": [
+       "тебе́",
+       "тебя́"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-acusativo-4-3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "movimiento",
+  "t": "Ir: идти́, ходи́ть, е́хать, е́здить",
+  "idea": "Hazte dos preguntas. ¿A pie o en transporte? ¿Un viaje concreto, ahora, en una dirección, o algo que se repite o va y vuelve?",
+  "tabla": [
+   [
+    "",
+    "Un viaje, una dirección",
+    "Costumbre, ida y vuelta"
+   ],
+   [
+    "a pie",
+    "идти́: я иду́, ты идёшь",
+    "ходи́ть: я хожу́, ты хо́дишь"
+   ],
+   [
+    "en transporte",
+    "е́хать: я е́ду, ты е́дешь",
+    "е́здить: я е́зжу, ты е́здишь"
+   ]
+  ],
+  "ejemplos": [
+   {
+    "ru": "Сейча́с я иду́ в магази́н.",
+    "es": "Ahora voy a la tienda.",
+    "v": "f"
+   },
+   {
+    "ru": "Ка́ждый день я хожу́ в парк.",
+    "es": "Cada día voy al parque.",
+    "v": "m"
+   },
+   {
+    "ru": "За́втра мы е́дем в Каза́нь.",
+    "es": "Mañana vamos a Kazán.",
+    "v": "f"
+   },
+   {
+    "ru": "Ле́том мы е́здим на мо́ре.",
+    "es": "En verano vamos al mar.",
+    "v": "m"
+   },
+   {
+    "ru": "Вчера́ я ходи́л в кино́.",
+    "es": "Ayer fui al cine (y volví).",
+    "v": "f"
+   }
+  ],
+  "mas": [
+   "Con prefijo cambia el sentido: при- es llegar (он пришёл), у- es irse (он ушёл), вы- es salir (он вы́шел).",
+   "пойти́ y пое́хать marcan que te pones en camino, y sirven para el futuro: За́втра я пойду́ в музе́й.",
+   "Pasado de идти́: он шёл, она́ шла, они́ шли."
+  ],
+  "tema": null,
+  "piso": null,
+  "partes": [
+   {
+    "t": "¿A pie o en transporte?",
+    "idea": "El ruso no tiene un «ir» para todo. идти́ es a pie; е́хать, en algo con ruedas.",
+    "ej": [
+     {
+      "ru": "Я иду́ в парк.",
+      "es": "Voy al parque (a pie).",
+      "v": "f"
+     },
+     {
+      "ru": "Я е́ду в Каза́нь.",
+      "es": "Voy a Kazán (en transporte).",
+      "v": "m"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Мы … на по́езде.",
+      "ops": [
+       "е́дем",
+       "идём"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-movimiento-1-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Я … пешко́м.",
+      "ops": [
+       "иду́",
+       "е́ду"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-movimiento-1-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Он … на маши́не.",
+      "ops": [
+       "е́дет",
+       "идёт"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-movimiento-1-3"
+     }
+    ]
+   },
+   {
+    "t": "Ahora o siempre",
+    "idea": "Un viaje concreto: иду́, е́ду. Una costumbre: хожу́, е́зжу.",
+    "ej": [
+     {
+      "ru": "Сейча́с я иду́ домо́й.",
+      "es": "Ahora voy a casa.",
+      "v": "m"
+     },
+     {
+      "ru": "Я ча́сто хожу́ в кино́.",
+      "es": "Voy mucho al cine.",
+      "v": "f"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Ка́ждый день я … в шко́лу.",
+      "ops": [
+       "хожу́",
+       "иду́"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-movimiento-2-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Смотри́, вот … авто́бус!",
+      "ops": [
+       "е́дет",
+       "е́здит"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-movimiento-2-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Ле́том мы всегда́ … на мо́ре.",
+      "ops": [
+       "е́здим",
+       "е́дем"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-movimiento-2-3"
+     }
+    ]
+   },
+   {
+    "t": "Fui y volví",
+    "idea": "En pasado, ходи́л y е́здил cuentan un viaje de ida y vuelta: «estuve allí».",
+    "ej": [
+     {
+      "ru": "Вчера́ я ходи́л в теа́тр.",
+      "es": "Ayer fui al teatro.",
+      "v": "f"
+     },
+     {
+      "ru": "Мы е́здили в Москву́.",
+      "es": "Fuimos a Moscú.",
+      "v": "m"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Вчера́ мы … в музе́й.",
+      "ops": [
+       "ходи́ли",
+       "шли"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-movimiento-3-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Когда́ я … домо́й, пошёл дождь.",
+      "ops": [
+       "шёл",
+       "ходи́л"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-movimiento-3-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "В про́шлом году́ они́ … в Испа́нию.",
+      "ops": [
+       "е́здили",
+       "е́хали"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-movimiento-3-3"
+     }
+    ]
+   },
+   {
+    "t": "Llegar e irse",
+    "idea": "Un trocito delante lo cambia todo: при- llega, у- se va.",
+    "ej": [
+     {
+      "ru": "Он пришёл.",
+      "es": "Llegó.",
+      "v": "m"
+     },
+     {
+      "ru": "Он ушёл.",
+      "es": "Se fue.",
+      "v": "f"
+     },
+     {
+      "ru": "Она́ прие́хала из Росси́и.",
+      "es": "Llegó de Rusia.",
+      "v": "m"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Его́ нет, он уже́ … .",
+      "ops": [
+       "ушёл",
+       "пришёл"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-movimiento-4-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Ура́, ты … !",
+      "ops": [
+       "пришла́",
+       "ушла́"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-movimiento-4-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "По́езд … в Москву́ в семь.",
+      "ops": [
+       "прие́хал",
+       "уе́хал"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-movimiento-4-3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "imperativo",
+  "t": "Pedir y mandar",
+  "idea": "Parte de la forma «ellos», quita el final y añade й después de vocal o и después de consonante. Para «usted» o para varios, suma -те.",
+  "tabla": [
+   [
+    "Verbo",
+    "ellos",
+    "tú",
+    "usted, ustedes"
+   ],
+   [
+    "чита́ть",
+    "чита́ют",
+    "чита́й",
+    "чита́йте"
+   ],
+   [
+    "говори́ть",
+    "говоря́т",
+    "говори́",
+    "говори́те"
+   ],
+   [
+    "смотре́ть",
+    "смо́трят",
+    "смотри́",
+    "смотри́те"
+   ],
+   [
+    "дать",
+    "даду́т",
+    "дай",
+    "да́йте"
+   ]
+  ],
+  "ejemplos": [
+   {
+    "ru": "Скажи́те, пожа́луйста, где метро́?",
+    "es": "Dígame, por favor, ¿dónde está el metro?",
+    "v": "f"
+   },
+   {
+    "ru": "Подожди́ мину́ту.",
+    "es": "Espera un minuto.",
+    "v": "m"
+   },
+   {
+    "ru": "Не бо́йся!",
+    "es": "¡No tengas miedo!",
+    "v": "f"
+   },
+   {
+    "ru": "Дава́й посмо́трим фильм.",
+    "es": "Veamos una película.",
+    "v": "m"
+   }
+  ],
+  "mas": [
+   "Para pedir algo una vez se usa el verbo de resultado: Закро́й дверь. Para prohibir, casi siempre el de acción: Не закрыва́й дверь.",
+   "пожа́луйста suaviza cualquier orden.",
+   "Дава́й y la forma «nosotros» es «vamos a…»: Дава́й пойдём!"
+  ],
+  "tema": null,
+  "piso": null,
+  "partes": [
+   {
+    "t": "Haz esto",
+    "idea": "A una persona de confianza: -й tras vocal, -и tras consonante.",
+    "ej": [
+     {
+      "ru": "Чита́й!",
+      "es": "¡Lee!",
+      "v": "f"
+     },
+     {
+      "ru": "Смотри́!",
+      "es": "¡Mira!",
+      "v": "m"
+     },
+     {
+      "ru": "Подожди́!",
+      "es": "¡Espera!",
+      "v": "f"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "… , кто э́то!",
+      "ops": [
+       "Смотри́",
+       "Смо́тришь",
+       "Смотре́ть"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-imperativo-1-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "… ме́дленно!",
+      "ops": [
+       "Говори́",
+       "Говори́шь",
+       "Говори́ть"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-imperativo-1-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "… меня́!",
+      "ops": [
+       "Слу́шай",
+       "Слу́шаешь",
+       "Слу́шать"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-imperativo-1-3"
+     }
+    ]
+   },
+   {
+    "t": "Con respeto",
+    "idea": "Para «usted» o para varios, suma -те. Con пожа́луйста suena amable.",
+    "ej": [
+     {
+      "ru": "Скажи́те, пожа́луйста…",
+      "es": "Dígame, por favor…",
+      "v": "m"
+     },
+     {
+      "ru": "Да́йте, пожа́луйста, чай.",
+      "es": "Deme un té, por favor.",
+      "v": "f"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Al camarero: … , пожа́луйста, во́ду.",
+      "ops": [
+       "Да́йте",
+       "Дай"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-imperativo-2-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "A tu amigo: … мне.",
+      "ops": [
+       "Помоги́",
+       "Помоги́те"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-imperativo-2-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "A una desconocida: … , где метро́?",
+      "ops": [
+       "Скажи́те",
+       "Скажи́"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-imperativo-2-3"
+     }
+    ]
+   },
+   {
+    "t": "No lo hagas",
+    "idea": "Para prohibir se usa casi siempre el verbo de acción.",
+    "ej": [
+     {
+      "ru": "Не открыва́й дверь!",
+      "es": "¡No abras la puerta!",
+      "v": "f"
+     },
+     {
+      "ru": "Не бо́йся!",
+      "es": "¡No tengas miedo!",
+      "v": "m"
+     },
+     {
+      "ru": "Не говори́ ему́.",
+      "es": "No se lo digas.",
+      "v": "f"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Не … окно́, хо́лодно!",
+      "ops": [
+       "открыва́й",
+       "откро́й"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-imperativo-3-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "… окно́, жа́рко!",
+      "ops": [
+       "Откро́й",
+       "Открыва́ть"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-imperativo-3-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Не … !",
+      "ops": [
+       "бо́йся",
+       "боя́ться",
+       "бои́шься"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-imperativo-3-3"
+     }
+    ]
+   },
+   {
+    "t": "Hagámoslo",
+    "idea": "Дава́й propone algo juntos. Con varios o de usted: дава́йте.",
+    "ej": [
+     {
+      "ru": "Дава́й посмо́трим фильм!",
+      "es": "¡Veamos una película!",
+      "v": "m"
+     },
+     {
+      "ru": "Дава́йте начнём.",
+      "es": "Empecemos.",
+      "v": "f"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Дава́й … в парк!",
+      "ops": [
+       "пойдём",
+       "пойти́",
+       "пошёл"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-imperativo-4-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "… встре́тимся за́втра.",
+      "ops": [
+       "Дава́й",
+       "Дай"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-imperativo-4-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Дава́й не … об э́том.",
+      "ops": [
+       "бу́дем говори́ть",
+       "говори́м",
+       "говори́ли"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-imperativo-4-3"
+     }
+    ]
+   }
+  ]
  },
  {
   "id": "casos",
@@ -375,265 +2922,238 @@
    "Algunas palabras extranjeras no cambian nunca: метро́, кафе́, пальто́, ра́дио."
   ],
   "tema": null,
-  "piso": null
- },
- {
-  "id": "presente",
-  "t": "Verbos en presente",
-  "idea": "Hay dos familias. Casi todo depende de la vocal de en medio: е o и. La forma de «yo» y la de «ellos» son las que conviene fijar; las demás salen de ahí.",
-  "tabla": [
-   [
-    "",
-    "чита́ть (е)",
-    "говори́ть (и)"
-   ],
-   [
-    "я",
-    "чита́ю",
-    "говорю́"
-   ],
-   [
-    "ты",
-    "чита́ешь",
-    "говори́шь"
-   ],
-   [
-    "он, она́",
-    "чита́ет",
-    "говори́т"
-   ],
-   [
-    "мы",
-    "чита́ем",
-    "говори́м"
-   ],
-   [
-    "вы",
-    "чита́ете",
-    "говори́те"
-   ],
-   [
-    "они́",
-    "чита́ют",
-    "говоря́т"
-   ]
-  ],
-  "ejemplos": [
+  "piso": null,
+  "partes": [
    {
-    "ru": "Я мно́го чита́ю.",
-    "es": "Leo mucho.",
-    "v": "f"
+    "t": "Por qué cambian las palabras",
+    "idea": "En español el orden dice quién hace qué. En ruso lo dice el final, por eso puedes mover las palabras sin cambiar el sentido.",
+    "ej": [
+     {
+      "ru": "Ма́ма лю́бит А́нну.",
+      "es": "Mamá quiere a Anna.",
+      "v": "f"
+     },
+     {
+      "ru": "А́нну лю́бит ма́ма.",
+      "es": "A Anna la quiere mamá.",
+      "v": "m"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Бра́та ви́дит А́нна. ¿Quién ve?",
+      "ops": [
+       "Anna",
+       "El hermano"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-casos-1-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Сестру́ ждёт Ива́н. ¿Quién espera?",
+      "ops": [
+       "Iván",
+       "La hermana"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-casos-1-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "А́нна зна́ет Ива́на. ¿Quién conoce a quién?",
+      "ops": [
+       "Anna a Iván",
+       "Iván a Anna"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-casos-1-3"
+     }
+    ]
    },
    {
-    "ru": "Ты хорошо́ говори́шь.",
-    "es": "Hablas bien.",
-    "v": "m"
+    "t": "A quién veo, a quién llamo",
+    "idea": "Ver, esperar y conocer piden acusativo: сестру́. Llamar, ayudar y decir piden dativo: сестре́.",
+    "ej": [
+     {
+      "ru": "Я жду сестру́.",
+      "es": "Espero a mi hermana.",
+      "v": "m"
+     },
+     {
+      "ru": "Я звоню́ сестре́.",
+      "es": "Llamo a mi hermana.",
+      "v": "f"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Я помога́ю … .",
+      "ops": [
+       "ма́ме",
+       "ма́му",
+       "ма́мы"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-casos-2-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Я ви́жу … .",
+      "ops": [
+       "А́нну",
+       "А́нне",
+       "А́нны"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-casos-2-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Позвони́ … .",
+      "ops": [
+       "бра́ту",
+       "бра́та",
+       "брат"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-casos-2-3"
+     }
+    ]
    },
    {
-    "ru": "Они́ живу́т ря́дом.",
-    "es": "Viven al lado.",
-    "v": "f"
+    "t": "Con quién y con qué",
+    "idea": "Para «con»: с y el final -ом para masculinas, -ой para las de -а. Igual para decir qué quieres ser.",
+    "ej": [
+     {
+      "ru": "Чай с лимо́ном.",
+      "es": "Té con limón.",
+      "v": "f"
+     },
+     {
+      "ru": "Я живу́ с сестро́й.",
+      "es": "Vivo con mi hermana.",
+      "v": "m"
+     },
+     {
+      "ru": "Он хо́чет стать врачо́м.",
+      "es": "Quiere ser médico.",
+      "v": "f"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Ко́фе с … .",
+      "ops": [
+       "молоко́м",
+       "молока́",
+       "молоко́"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-casos-3-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Я иду́ в кино́ с … .",
+      "ops": [
+       "подру́гой",
+       "подру́гу",
+       "подру́ги"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-casos-3-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Она́ хо́чет стать … .",
+      "ops": [
+       "актри́сой",
+       "актри́са",
+       "актри́су"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-casos-3-3"
+     }
+    ]
    },
    {
-    "ru": "Что ты хо́чешь?",
-    "es": "¿Qué quieres?",
-    "v": "m"
+    "t": "Sobre qué",
+    "idea": "о significa «sobre» y usa la misma forma que где: -е.",
+    "ej": [
+     {
+      "ru": "Я ду́маю о рабо́те.",
+      "es": "Pienso en el trabajo.",
+      "v": "m"
+     },
+     {
+      "ru": "Фильм о войне́.",
+      "es": "Una película sobre la guerra.",
+      "v": "f"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Кни́га о … .",
+      "ops": [
+       "Москве́",
+       "Москву́",
+       "Москвы́"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-casos-4-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Расскажи́ о … .",
+      "ops": [
+       "бра́те",
+       "бра́та",
+       "брат"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-casos-4-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "О … ты ду́маешь?",
+      "ops": [
+       "чём",
+       "что",
+       "чего́"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-casos-4-3"
+     }
+    ]
    }
-  ],
-  "mas": [
-   "En muchos verbos en и, la forma «yo» cambia la consonante: ходи́ть, я хожу́; люби́ть, я люблю́; ви́деть, я ви́жу; плати́ть, я плачу́.",
-   "Irregulares que usarás a diario: хоте́ть: я хочу́, ты хо́чешь, он хо́чет, мы хоти́м, вы хоти́те, они́ хотя́т. Мочь: я могу́, ты мо́жешь, они́ мо́гут.",
-   "«Ser» no se dice en presente: Я студе́нт."
-  ],
-  "tema": null,
-  "piso": null
- },
- {
-  "id": "movimiento",
-  "t": "Ir: идти́, ходи́ть, е́хать, е́здить",
-  "idea": "Hazte dos preguntas. ¿A pie o en transporte? ¿Un viaje concreto, ahora, en una dirección, o algo que se repite o va y vuelve?",
-  "tabla": [
-   [
-    "",
-    "Un viaje, una dirección",
-    "Costumbre, ida y vuelta"
-   ],
-   [
-    "a pie",
-    "идти́: я иду́, ты идёшь",
-    "ходи́ть: я хожу́, ты хо́дишь"
-   ],
-   [
-    "en transporte",
-    "е́хать: я е́ду, ты е́дешь",
-    "е́здить: я е́зжу, ты е́здишь"
-   ]
-  ],
-  "ejemplos": [
-   {
-    "ru": "Сейча́с я иду́ в магази́н.",
-    "es": "Ahora voy a la tienda.",
-    "v": "f"
-   },
-   {
-    "ru": "Ка́ждый день я хожу́ в парк.",
-    "es": "Cada día voy al parque.",
-    "v": "m"
-   },
-   {
-    "ru": "За́втра мы е́дем в Каза́нь.",
-    "es": "Mañana vamos a Kazán.",
-    "v": "f"
-   },
-   {
-    "ru": "Ле́том мы е́здим на мо́ре.",
-    "es": "En verano vamos al mar.",
-    "v": "m"
-   },
-   {
-    "ru": "Вчера́ я ходи́л в кино́.",
-    "es": "Ayer fui al cine (y volví).",
-    "v": "f"
-   }
-  ],
-  "mas": [
-   "Con prefijo cambia el sentido: при- es llegar (он пришёл), у- es irse (он ушёл), вы- es salir (он вы́шел).",
-   "пойти́ y пое́хать marcan que te pones en camino, y sirven para el futuro: За́втра я пойду́ в музе́й.",
-   "Pasado de идти́: он шёл, она́ шла, они́ шли."
-  ],
-  "tema": null,
-  "piso": null
- },
- {
-  "id": "imperativo",
-  "t": "Pedir y mandar",
-  "idea": "Parte de la forma «ellos», quita el final y añade й después de vocal o и después de consonante. Para «usted» o para varios, suma -те.",
-  "tabla": [
-   [
-    "Verbo",
-    "ellos",
-    "tú",
-    "usted, ustedes"
-   ],
-   [
-    "чита́ть",
-    "чита́ют",
-    "чита́й",
-    "чита́йте"
-   ],
-   [
-    "говори́ть",
-    "говоря́т",
-    "говори́",
-    "говори́те"
-   ],
-   [
-    "смотре́ть",
-    "смо́трят",
-    "смотри́",
-    "смотри́те"
-   ],
-   [
-    "дать",
-    "даду́т",
-    "дай",
-    "да́йте"
-   ]
-  ],
-  "ejemplos": [
-   {
-    "ru": "Скажи́те, пожа́луйста, где метро́?",
-    "es": "Dígame, por favor, ¿dónde está el metro?",
-    "v": "f"
-   },
-   {
-    "ru": "Подожди́ мину́ту.",
-    "es": "Espera un minuto.",
-    "v": "m"
-   },
-   {
-    "ru": "Не бо́йся!",
-    "es": "¡No tengas miedo!",
-    "v": "f"
-   },
-   {
-    "ru": "Дава́й посмо́трим фильм.",
-    "es": "Veamos una película.",
-    "v": "m"
-   }
-  ],
-  "mas": [
-   "Para pedir algo una vez se usa el verbo de resultado: Закро́й дверь. Para prohibir, casi siempre el de acción: Не закрыва́й дверь.",
-   "пожа́луйста suaviza cualquier orden.",
-   "Дава́й y la forma «nosotros» es «vamos a…»: Дава́й пойдём!"
-  ],
-  "tema": null,
-  "piso": null
- },
- {
-  "id": "acusativo",
-  "t": "A quién ves: personas y pronombres",
-  "idea": "Cuando la acción cae sobre alguien o algo, las palabras en -а y -я cambian. Las masculinas solo cambian si son seres vivos.",
-  "tabla": [
-   [
-    "",
-    "Nominativo",
-    "Acusativo"
-   ],
-   [
-    "cosa masculina",
-    "фильм",
-    "Я смотрю́ фильм."
-   ],
-   [
-    "persona masculina",
-    "брат",
-    "Я ви́жу бра́та."
-   ],
-   [
-    "femenina -а",
-    "сестра́",
-    "Я ви́жу сестру́."
-   ],
-   [
-    "femenina -я",
-    "Та́ня",
-    "Я зна́ю Та́ню."
-   ],
-   [
-    "neutra",
-    "письмо́",
-    "Я чита́ю письмо́."
-   ]
-  ],
-  "ejemplos": [
-   {
-    "ru": "Я тебя́ понима́ю.",
-    "es": "Te entiendo.",
-    "v": "f"
-   },
-   {
-    "ru": "Ты зна́ешь его́ сестру́?",
-    "es": "¿Conoces a su hermana?",
-    "v": "m"
-   },
-   {
-    "ru": "Меня́ зову́т Марк.",
-    "es": "Me llamo Mark.",
-    "v": "f"
-   },
-   {
-    "ru": "Мы ждём Ива́на.",
-    "es": "Esperamos a Iván.",
-    "v": "m"
-   }
-  ],
-  "mas": [
-   "Los pronombres: я, меня́; ты, тебя́; он, его́; она́, её; мы, нас; вы, вас; они́, их.",
-   "Verbos que piden «a mí» (мне) y no меня́: звони́ть, помога́ть, говори́ть. Я звоню́ тебе́.",
-   "Con в y на para decir a dónde vas también es acusativo: в шко́лу."
-  ],
-  "tema": null,
-  "piso": null
+  ]
  }
 ]

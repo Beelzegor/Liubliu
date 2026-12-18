@@ -23,6 +23,7 @@ def main():
     os.makedirs(taller.AUDIO, exist_ok=True)
     shutil.copytree(os.path.join(BASE, "web"), SITIO)
     shutil.copytree(taller.CONTENIDO, os.path.join(SITIO, "contenido"))
+    shutil.copytree(os.path.join(BASE, "pdf"), os.path.join(SITIO, "pdf"))
     if "--sin-red" not in sys.argv:
         taller.preparar_audios()
         taller.actualizar_videos()
@@ -77,7 +78,7 @@ def main():
     for t, v in taller.frases_del_curso(("unidades.json", "historias.json", "tarjetas.json", "dialogos.json")):
         base.add("audio/" + os.path.basename(taller.ruta_audio(t, v)))
     previo = [r for r in fijo if not r.endswith(".mp3") or r in base]
-    app = [r for r in rutas if r not in fijo and r not in (".nojekyll", "sw.js", "archivos.json", "version.json")]
+    app = [r for r in rutas if r not in fijo and not r.endswith(".pdf") and r not in (".nojekyll", "sw.js", "archivos.json", "version.json")]
     huella = hashlib.sha256()
     for r in rutas:
         if r in ("contenido/videos.json", "audios.json") or r.endswith(".mp3"):

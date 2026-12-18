@@ -29,3 +29,9 @@ hoja("acusativo","A quién ves: personas y pronombres","Cuando la acción cae so
 [("Я тебя' понима'ю.","Te entiendo."),("Ты зна'ешь его' сестру'?","¿Conoces a su hermana?"),("Меня' зову'т Марк.","Me llamo Mark."),("Мы ждём Ива'на.","Esperamos a Iván.")],
 ["Los pronombres: я, меня'; ты, тебя'; он, его'; она', её; мы, нас; вы, вас; они', их.","Verbos que piden «a mí» (мне) y no меня': звони'ть, помога'ть, говори'ть. Я звоню' тебе'.","Con в y на para decir a dónde vas también es acusativo: в шко'лу."]),
 ]
+from partes import P
+ORDEN=["lugar","gustar","tiempo","concordancia","genitivo","presente","acusativo","movimiento","imperativo","casos"]
+HOJAS.sort(key=lambda x:ORDEN.index(x['id']))
+for x in HOJAS:
+    x['partes']=[dict(t=p['t'],idea=p['idea'],ej=[dict(ru=a,es=b,v="fm"[(i+n)%2]) for n,(a,b) in enumerate(p['ej'])],
+        items=[dict(tipo='opcion',q=c[0],ops=c[1:],exp='',pat=x['tema'],hab='gramatica',id=f"gr-{x['id']}-{i+1}-{n+1}") for n,c in enumerate(p['chk'])]) for i,p in enumerate(P[x['id']])]
