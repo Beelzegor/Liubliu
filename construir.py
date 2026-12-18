@@ -80,8 +80,8 @@ def main():
     app = [r for r in rutas if r not in fijo and r not in (".nojekyll", "sw.js", "archivos.json", "version.json")]
     huella = hashlib.sha256()
     for r in rutas:
-        if r == "contenido/videos.json":
-            continue  # los videos nuevos de cada día no cuentan como versión nueva
+        if r in ("contenido/videos.json", "audios.json") or r.endswith(".mp3"):
+            continue  # los videos y audios que se van sumando no cuentan como versión nueva
         with open(os.path.join(SITIO, r), "rb") as f:
             huella.update(r.encode() + f.read())
     v = huella.hexdigest()[:12]
