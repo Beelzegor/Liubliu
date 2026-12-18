@@ -2,7 +2,7 @@
 /* Versión web: guarda el progreso en este dispositivo y, si quieres, lo sincroniza con un gist secreto de tu GitHub. */
 const LOCAL=(()=>{
 const K="ruso-progreso",A="liubliu-progreso.json",HAB=["escucha","lectura","gramatica"],PAT=["lugar","gustar","concordancia","tiempo"];
-const vacio=()=>({formato:1,evidencia:[],guardados:{},escenas:{},vistos:{},escritos:{},pushkin:[],videos:{}});
+const vacio=()=>({formato:1,evidencia:[],guardados:{},escenas:{},vistos:{},escritos:{},pushkin:[],videos:{},llamadas:[]});
 const lee=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}};
 let P={...vacio(),...lee(K,{})},meta,audios={},ver=null;
 const hoy=()=>{const d=new Date(Date.now()-4*36e5);return new Date(d-d.getTimezoneOffset()*6e4).toISOString().slice(0,10)};
@@ -16,6 +16,7 @@ function unir(a,b){
   for(const o of [a.vistos||{},b.vistos||{}])for(const k in o){const v=r.vistos[k]||[0,0];r.vistos[k]=[Math.max(v[0],o[k][0]),Math.max(v[1],o[k][1])]}
   /* videos: los segundos se cuentan por dispositivo, así al unir no se pierden ni se duplican */
   for(const o of [a.videos||{},b.videos||{}])for(const k in o){const v=r.videos[k],n=o[k];if(!v){r.videos[k]={...n,seg:{...n.seg}};continue}const seg={...v.seg};for(const d in n.seg)seg[d]=Math.max(seg[d]||0,n.seg[d]);r.videos[k]={...(n.t>v.t?n:v),seg}}
+  const ll=new Map();for(const x of [...(a.llamadas||[]),...(b.llamadas||[])])ll.set(x.t,x);r.llamadas=[...ll.values()].sort((x,y)=>y.t-x.t).slice(0,20);
   const pu=new Map();for(const x of [...(a.pushkin||[]),...(b.pushkin||[])])pu.set([x.day,x.puntaje,x.nivel].join("|"),x);r.pushkin=[...pu.values()].sort((x,y)=>x.t-y.t);return r}
 const primeras=()=>{const v=new Set();return P.evidencia.filter(e=>!v.has(e.item)&&v.add(e.item))};
 function senal(){
@@ -27,7 +28,7 @@ function senal(){
 function estado(){
   const ult={};P.evidencia.forEach(e=>ult[e.item]=e.ok);
   return {escenas:Object.keys(P.escenas),guardados:Object.entries(P.guardados).filter(([,g])=>g.on).sort((a,b)=>b[1].t-a[1].t).map(([k,g])=>{const i=k.indexOf("/");return {tipo:k.slice(0,i),id:k.slice(i+1),datos:g.datos}}),
-    vistos:JSON.parse(JSON.stringify(P.vistos)),escritos:Object.fromEntries(Object.entries(P.escritos).map(([k,v])=>[k,v.texto])),practicados:Object.keys(ult),fallos:Object.keys(ult).filter(k=>!ult[k]),videos:Object.fromEntries(Object.entries(P.videos).map(([k,v])=>[k,{...v,seg:Object.values(v.seg).reduce((a,b)=>a+b,0)}])),voz:true,senal:senal().estado}}
+    vistos:JSON.parse(JSON.stringify(P.vistos)),escritos:Object.fromEntries(Object.entries(P.escritos).map(([k,v])=>[k,v.texto])),practicados:Object.keys(ult),fallos:Object.keys(ult).filter(k=>!ult[k]),videos:Object.fromEntries(Object.entries(P.videos).map(([k,v])=>[k,{...v,seg:Object.values(v.seg).reduce((a,b)=>a+b,0)}])),llamadas:[...P.llamadas],voz:true,senal:senal().estado}}
 const json=async u=>{const r=await fetch(u);if(!r.ok)throw new Error("No pude cargar "+u);return r.json()};
 async function api(u,b){
   const t=Date.now();
@@ -44,6 +45,7 @@ async function api(u,b){
     else if(u==="/api/visto")P.vistos[b.id]=[(P.vistos[b.id]?.[0]||0)+1,t/1e3];
     else if(u==="/api/escrito")P.escritos[b.id]={texto:String(b.texto).slice(0,5000),t};
     else if(u==="/api/pushkin")P.pushkin.push({t,day:hoy(),puntaje:b.puntaje,nivel:b.nivel,nota:""});
+    else if(u==="/api/llamada")P.llamadas=[b,...P.llamadas].slice(0,20);
     else if(u==="/api/video"){const v=P.videos[b.id]||{seg:{}};v.seg[YO]=Math.round(((v.seg[YO]||0)+b.seg)*10)/10;v.t=t;v.titulo=b.titulo;v.c=b.c;v.corto=b.corto;if(b.pos!==null){v.pos=Math.round(b.pos);v.dura=Math.round(b.dura);v.visto=b.visto}P.videos[b.id]=v;guarda(45000);return {ok:true}}
     else throw new Error("No existe");
     guarda();return {ok:true}}

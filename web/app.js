@@ -45,9 +45,10 @@ document.addEventListener("click",e=>{
   const b=e.target.closest("[data-di]");if(b){e.stopPropagation();decir(b.dataset.di,b.dataset.v,!!b.dataset.l,b);return}
   const w=e.target.closest(".w");
   if(w&&!w.closest("button")&&!w.closest(".tapa")){const k=sinAc(w.dataset.w).toLowerCase(),es=D.glosario[k];
-    g.innerHTML=`<div class="fila" style="flex-wrap:nowrap">${son(w.dataset.w)}<b lang="ru">${ver(w.dataset.w)}</b></div><p style="margin:8px 0">${es?h(es):"Aún no tengo esta palabra en el glosario."}</p>`+(es?`<button class="btn sec" id="gp">${tiene("palabra",k)?"Quitar de mis palabras":"Guardar palabra"}</button>`:"");
+    g.innerHTML=`<div class="fila" style="flex-wrap:nowrap">${son(w.dataset.w)}<b lang="ru">${ver(w.dataset.w)}</b></div><p style="margin:8px 0">${es?h(es):"Buscando…"}</p>`+(es?`<button class="btn sec" id="gp">${tiene("palabra",k)?"Quitar de mis palabras":"Guardar palabra"}</button>`:"");
     g.hidden=false;const r=w.getBoundingClientRect();g.style.left=Math.max(8,Math.min(r.left,innerWidth-300))+"px";g.style.top=(r.bottom+scrollY+8)+"px";
     const gp=$("#gp");if(gp)gp.onclick=ev=>{ev.stopPropagation();const on=!tiene("palabra",k);poner("palabra",k,on,{ru:w.dataset.w,es});gp.textContent=on?"Quitar de mis palabras":"Guardar palabra"};
+    if(!es){const pe=$("p",g);VOZIA.significado(k,sinAc(w.closest(".ru")?.textContent||"")).then(x=>{if(g.hidden||!pe.isConnected)return;if(!x){pe.textContent="Aún no tengo esta palabra en el glosario.";return}D.glosario[k]=x;pe.textContent=x;const b=document.createElement("button");b.className="btn sec";b.textContent=tiene("palabra",k)?"Quitar de mis palabras":"Guardar palabra";b.onclick=ev=>{ev.stopPropagation();const on=!tiene("palabra",k);poner("palabra",k,on,{ru:w.dataset.w,es:x});b.textContent=on?"Quitar de mis palabras":"Guardar palabra"};g.append(b)})}
     return}
   if(!e.target.closest("#globo"))g.hidden=true;
 });
@@ -338,7 +339,7 @@ function hablar(id){
   if(d){M.innerHTML=`<div class="barra"><button class="btn sec" data-ir="#hablar">Volver</button></div><div class="hoja" id="hj"></div>`;M.onclick=irA;charla($("#hj"),d,()=>location.hash="#hablar");return}
   const ws=D.unidades.flatMap(u=>u.escenas.filter(e=>e.escribe).map(e=>e.escribe)).concat([{id:"libre",t:"Escribe lo que quieras",pide:"Tu día, un video que viste, una historia de miedo. Dos frases ya sirven.",modelo:"Вчера' ве'чером я смотре'л стра'шное видео. Мне о'чень понра'вилось!".replace(/'/g,"\u0301").replace("видео","ви\u0301део"),mes:"Anoche vi un video de miedo. ¡Me gustó mucho!"}]);
   const hs=D.unidades.flatMap(u=>u.escenas.filter(e=>e.habla).flatMap(e=>e.habla));
-  M.innerHTML=`<div class="cab"><div><h1>Hablar y escribir</h1><p>Sin nota. La app no puede juzgar bien tu pronunciación, pero sí darte con quién comparar.</p></div></div><section><h2 style="margin-bottom:14px">Conversaciones</h2><div class="lista">${D.dialogos.map(x=>libro("#hablar/"+x.id,x,x.es)).join("")}</div></section><section class="bloq"><h2>Contesta en voz alta</h2><div class="hoja" style="max-width:none">${hs.map(hablaUno).join("")}</div></section><section class="bloq"><h2>Escribe</h2><div class="cols">${ws.map(w=>`<div class="hoja" style="margin:0">${redactar(w)}</div>`).join("")}</div></section>`;M.onclick=irA;enlaza(M,ws)}
+  M.innerHTML=`<div class="cab"><div><h1>Hablar y escribir</h1><p>Sin nota. Llama a alguien, elige qué contestar, grábate o escribe.</p></div></div>${VOZIA.tarjetas()}<section class="bloq"><h2 style="margin-bottom:14px">Conversaciones para elegir</h2><div class="lista">${D.dialogos.map(x=>libro("#hablar/"+x.id,x,x.es)).join("")}</div></section><section class="bloq"><h2>Contesta en voz alta</h2><div class="hoja" style="max-width:none">${hs.map(hablaUno).join("")}</div></section><section class="bloq"><h2>Escribe</h2><div class="cols">${ws.map(w=>`<div class="hoja" style="margin:0">${redactar(w)}</div>`).join("")}</div></section>`;M.onclick=irA;enlaza(M,ws)}
 
 /* ================= MI RUSO ================= */
 const NOM={escucha:"Entender lo que oyes",lectura:"Entender lo que lees",gramatica:"Armar frases",lugar:"Dónde, a dónde, de dónde",gustar:"Decir qué te gusta",concordancia:"Que las palabras concuerden",tiempo:"Pasado, presente y futuro"};
@@ -378,12 +379,12 @@ function archivo(A){return `<p style="margin:10px 0 18px">Tus hojas en PDF y tu 
 /* ================= RUTAS ================= */
 function ir(){
   limpiar.forEach(f=>f());limpiar=[];parar();soltarMicro();usaCampo(null);$("#globo").hidden=$("#aviso").hidden=true;M.onclick=null;
-  const [r,a,b]=(location.hash.slice(1)||"descubrir").split("/");const sec=r==="escena"?"camino":r;
+  const [r,a,b]=(location.hash.slice(1)||"descubrir").split("/");const sec=r==="escena"?"camino":r==="llamar"?"hablar":r;
   document.querySelectorAll("#nav a").forEach(x=>x.hash==="#"+sec?x.setAttribute("aria-current","page"):x.removeAttribute("aria-current"));
-  scrollTo(0,0);({descubrir,camino,videos:videosL,historias,hablar,mio,escena}[r]||descubrir)(a,b);M.focus({preventScroll:true})}
+  scrollTo(0,0);({descubrir,camino,videos:videosL,historias,hablar,mio,escena,llamar:k=>VOZIA.pantalla(k)}[r]||descubrir)(a,b);M.focus({preventScroll:true})}
 (async()=>{try{
   const n=["unidades","historias","tarjetas","dialogos","glosario"];
-  const r=await Promise.all([...n.map(x=>api(`/contenido/${x}.json`)),api("/api/videos"),api("/api/estado")]);n.forEach((x,i)=>D[x]=r[i]);D.videos=r[5];S=r[6];S.videos||={};
+  const r=await Promise.all([...n.map(x=>api(`/contenido/${x}.json`)),api("/api/videos"),api("/api/estado")]);n.forEach((x,i)=>D[x]=r[i]);D.videos=r[5];S=r[6];S.videos||={};S.llamadas||=[];
   addEventListener("hashchange",ir);ir();
   if(window.LOCAL)LOCAL.iniciar(()=>{S=LOCAL.estado();if(/^#?(camino|mio)?$/.test(location.hash.slice(1))&&!campo&&location.hash)ir()});
   setTimeout(()=>api("/api/videos").then(v=>D.videos=v).catch(()=>{}),25000);
