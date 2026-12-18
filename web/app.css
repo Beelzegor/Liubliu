@@ -249,3 +249,6 @@ body.tel #main{padding:0;max-width:none}
 .examen .exp{display:none}.examen .op.si,.examen .op.no{border-color:var(--linea);box-shadow:none}.examen .op.elegida{border-color:var(--pintura);box-shadow:inset 5px 0 var(--pintura)}
 .s-t .senal .acc .btn{margin-top:0}
 @media(max-width:820px){.sigue{position:static}.grp{font-size:46px}.piso.min{padding:13px 16px}.piso .tit b{font-size:27px}}
+
+.emp{position:absolute;inset:0 0 var(--nav) 0;z-index:12;border:0;background:#182a40;color:#eef4f7;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;font-size:18px}
+.emp b{font:800 56px/1 Sofia,sans-serif;margin-top:34px}

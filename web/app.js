@@ -133,25 +133,26 @@ const solo=()=>mem.get("solo",true);
 function pantallaVideo(v){
   const a=document.createElement("article");a.className="s s-v";a.v=v;
   a.innerHTML=`<div class="vert"><img alt="" src="https://i.ytimg.com/vi/${v.id}/oardefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${v.id}/hqdefault.jpg'"><div class="rep"></div><button class="gesto" aria-label="Reproducir o pausar: ${h(v.t)}"><span class="play">${ICO.play}</span></button><button class="sonido" hidden>Toca para oírlo</button></div><div class="bajo"><div><b>${h(v.t)}</b><span>${h(canal(v))}</span></div><button data-gv>${tiene("video",v.id)?"Guardado":"Guardar"}</button><button data-no>No me interesa</button></div>`;
-  /* Arranca siempre solo. Sin un toque previo el navegador solo permite video en silencio: empieza así y suena al primer toque. */
-  let r=null,t1,quiere=false,mudo=false,n=0;const g=$(".gesto",a),pl=$(".play",a),so=$(".sonido",a);
+  /* Arranca en silencio, que siempre está permitido, y en cuanto corre se activa el sonido. Si el teléfono lo frena, vuelve a silencio y espera un toque. */
+  let r=null,t1,t2,quiere=false,mudo=true,listo=false,n=0;const g=$(".gesto",a),pl=$(".play",a),so=$(".sonido",a);
   const corre=()=>r&&(r.estado===1||r.estado===3);
-  const pinta=e=>{pl.hidden=quiere||e===1||e===3;a.classList.toggle("va",e===1);so.hidden=!(mudo&&e===1)};
-  const calla=x=>{mudo=x;if(r){r.cmd(x?"mute":"unMute");if(!x)r.cmd("setVolume",[100])}};
-  const insiste=()=>{clearTimeout(t1);if(!quiere||!r||r.estado===1)return;n++;if(n===3&&!mudo){vetado=true;calla(true)};if(n>14){quiere=false;a.classList.add("libre");pl.hidden=true;return}if(r.estado!==3)r.cmd("playVideo");t1=setTimeout(insiste,500)};
-  const crea=auto=>{if(r||navigator.onLine===false)return;mudo=calladito();r=reproductor($(".rep",a),v,{bucle:true,auto,mudo,listo:()=>{if(quiere)insiste()},cambio:pinta,error:()=>{quiere=false;clearTimeout(t1);pl.hidden=true;$(".bajo span",a).innerHTML=`Este video no se puede ver aquí. <a href="https://www.youtube.com/shorts/${v.id}" target="_blank" rel="noopener">Abrir en YouTube</a>`}})};
+  const voz=x=>{mudo=!x;if(!r)return;r.cmd(x?"unMute":"mute");if(x)r.cmd("setVolume",[100])};
+  const suena=toque=>{if(!r||!mudo)return;clearTimeout(t2);voz(true);so.hidden=true;t2=setTimeout(()=>{if(!r||!quiere)return;if(corre()){if(toque)vetado=false;return}
+    vetado=true;voz(false);r.cmd("playVideo");if(toque)a.classList.add("libre");else so.hidden=false},900)};
+  const pinta=e=>{pl.hidden=quiere||e===1||e===3;a.classList.toggle("va",e===1);if(e!==1||!quiere||!mudo)return;if(activo()&&!vetado)suena(false);else so.hidden=false};
+  const insiste=()=>{clearTimeout(t1);if(!quiere||!r||r.estado===1)return;if(listo&&++n>24){quiere=false;a.classList.add("libre");pl.hidden=true;return}if(listo&&r.estado!==3)r.cmd("playVideo");t1=setTimeout(insiste,500)};
+  const crea=auto=>{if(r||navigator.onLine===false)return;mudo=true;listo=false;r=reproductor($(".rep",a),v,{bucle:true,auto,mudo:true,listo:()=>{listo=true;if(quiere)insiste()},cambio:pinta,error:()=>{quiere=false;clearTimeout(t1);pl.hidden=true;$(".bajo span",a).innerHTML=`Este video no se puede ver aquí. <a href="https://www.youtube.com/shorts/${v.id}" target="_blank" rel="noopener">Abrir en YouTube</a>`}})};
   a.preparar=()=>crea(false);
-  const toca=()=>{quiere=true;n=0;pl.hidden=true;if(!r)crea(true);if(!r){quiere=false;pl.hidden=false;return}if(mudo!==calladito())calla(calladito());insiste()};
+  const toca=()=>{quiere=true;n=0;pl.hidden=true;if(!r)crea(true);if(!r){quiere=false;pl.hidden=false;return}if(r.estado===1)pinta(1);else insiste()};
   a.entra=()=>{if(solo())toca();else crea(false)};
-  a.sale=()=>{quiere=false;clearTimeout(t1);if(r)r.cmd("pauseVideo")};
+  a.sale=()=>{quiere=false;clearTimeout(t1);clearTimeout(t2);if(r)r.cmd("pauseVideo")};
   a.suelta=()=>{a.sale();if(r){r.quitar();r=null}pl.hidden=false;so.hidden=true;a.classList.remove("va","libre")};
-  const suena=()=>{calla(false);so.hidden=true;setTimeout(()=>{if(corre())vetado=false;else if(r){vetado=true;calla(true);a.classList.add("libre");r.cmd("playVideo")}},1200)};
-  g.onclick=()=>{if(r&&r.estado===1){if(mudo)suena();else{quiere=false;r.cmd("pauseVideo")}}else toca()};
-  so.onclick=suena;a.despierta=()=>{if(mudo&&r)suena()};
+  g.onclick=()=>{if(r&&r.estado===1){if(mudo)suena(true);else{quiere=false;r.cmd("pauseVideo")}}else toca()};
+  so.onclick=()=>suena(true);
   $("[data-gv]",a).onclick=e=>{const on=!tiene("video",v.id);poner("video",v.id,on,{t:v.t,c:v.c});e.target.textContent=on?"Guardado":"Guardar"};
   $("[data-no]",a).onclick=()=>{poner("ocultar",v.id,true,null);aviso("Listo, ese video no vuelve a salir.");mueve(1)};
   return a}
-const activo=()=>navigator.userActivation?navigator.userActivation.hasBeenActive:tocado;let vetado=false;const calladito=()=>vetado||!activo();let tocado=false;addEventListener("click",()=>tocado=true,{once:true,capture:true});
+const activo=()=>navigator.userActivation?navigator.userActivation.hasBeenActive:tocado;let vetado=false;let tocado=false;addEventListener("click",()=>tocado=true,{once:true,capture:true});
 function pantallaTarjeta(c,otra){
   const a=document.createElement("article");a.className="s s-t";a.append(tarjeta(c,otra));
   const suena=["frase","palabra","jerga","trampa","oido"].includes(c.tipo);
@@ -168,6 +169,8 @@ function descubrir(){
     [...W.children].forEach((x,k)=>{if(x.v&&(k<i-1||k>i+2))x.suelta()});a.entra();const sg=W.children[i+1],s2=W.children[i+2];setTimeout(()=>{if(act===a){const p=[sg,s2].find(x=>x&&x.v);if(p)p.preparar()}},900)};
   const ob=new IntersectionObserver(es=>{const e=es.filter(x=>x.isIntersecting).sort((a,b)=>b.intersectionRatio-a.intersectionRatio)[0];if(e){clearTimeout(tm);tm=setTimeout(()=>entra(e.target),140)}},{root:W,threshold:[.55,.8]});
   if(W.firstChild)ob.observe(W.firstChild);for(let i=0;i<4;i++)pon();
+  /* Un toque al abrir la app basta para que el resto suene solo: el navegador no cuenta deslizar como toque. */
+  if(solo()&&!activo()&&!avisoA2()){const e=document.createElement("button");e.className="emp";e.innerHTML=`<span class="vtn" style="--luz:.5" aria-hidden="true"><i></i></span><b lang="ru">Люблю</b><span>Toca para empezar con sonido</span>`;e.onclick=()=>{e.remove();W.focus({preventScroll:true});if(act)act.entra()};M.append(e)}
   mueve=d=>{const l=[...W.children],i=Math.max(0,l.indexOf(act)),x=l[i+d];if(x)x.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"start"})};
   const tec=e=>{if(/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))return;if(["ArrowDown","PageDown","j"].includes(e.key)){e.preventDefault();mueve(1)}else if(["ArrowUp","PageUp","k"].includes(e.key)){e.preventDefault();mueve(-1)}else if(e.key===" "&&act&&act.v&&e.target.tagName!=="BUTTON"){e.preventDefault();$(".gesto",act).click()}};
   /* rueda del ratón: un gesto, una pantalla */
