@@ -68,7 +68,7 @@ E.caja=(G,C,t,v)=>{
     if(j<=0){cajaAtras(G,cx,cy,1.12);cajaDelante(G,cx,cy,1.12);const mi=t<1.4?0:sua(lim((t-1.4)/.4));sentado(G,128,806,t,{s:1.12,ap:1-agacha*.26,mira:mi*.9,oreja:Math.sin(t*9)*(t%2.6<.4?1:0),lad:mi*.1})}
     else if(j<1){cajaAtras(G,cx,cy,1.12);const x=mez(128,cx,j),y=mez(800,cy-96,j)-Math.sin(j*Math.PI)*205;G.c.save();if(j>.78){G.c.beginPath();G.c.rect(v.x,v.y,v.w,cy-100-v.y);G.c.clip()}andando(G,x,y+50*j,t,{s:1.02,est:1+Math.sin(j*Math.PI)*.16,r:mez(-.75,1.15,j),ojo:1});G.c.restore();cajaDelante(G,cx,cy,1.12);
       c.setLineDash([2,15]);const r=new Path2D();for(let i=0;i<=20;i++){const q=i/20*j;r[i?"lineTo":"moveTo"](mez(128,cx,q),mez(760,cy-110,q)-Math.sin(q*Math.PI)*205)}G.traza(r,K.va,6);c.setLineDash([])}
-    else{const q=lim((t-j1)/.5),as=desde("a4")?reb(p("a4",-.1,.45)):.32;enCaja(G,cx,cy,t,{s:1.12,sube:as,tiem:1-sale(q),mira:Math.sin(t*1.3)*.8});if(q<1)for(let i=0;i<7;i++){const a=i/6*Math.PI;G.elip(cx-Math.cos(a)*(70+q*80),cy-Math.sin(a)*(18+q*46),9*(1-q),9*(1-q),"#f3e2c4")}}
+    else{const q=lim((t-j1)/.5),as=desde("a4")?reb(p("a4",-.1,.45)):0;enCaja(G,cx,cy,t,{s:1.12,sube:as,tiem:1-sale(q),mira:Math.sin(t*1.3)*.8});if(q<1)for(let i=0;i<7;i++){const a=i/6*Math.PI;G.elip(cx-Math.cos(a)*(70+q*80),cy-Math.sin(a)*(18+q*46),9*(1-q),9*(1-q),"#f3e2c4")}}
     if(t<L.a2.a-.1){const a=sale(lim(t/.5))*(1-lim((t-L.a2.a+.45)/.35));G.con(270,170,()=>{G.renglon([["Una sola letra",B]],0,0,76,{w:800});G.renglon([["у",K.va,{dy:-Math.abs(Math.sin(t*3))*9}],["  o  ","#cfe3e0"],["е",K.esta,{dy:-Math.abs(Math.sin(t*3+1.4))*9}]],0,104,92,{w:700})},{a,s:mez(.9,1,a)})}
     if(t>=L.a2.a-.1&&!desde("a4")){const a=sale(p("a2",-.1,.3));cinta([["Кот пры́гнул в коро́бк",B],["у",K.va,{s:1+.35*Math.sin(p("a2",d-.75,.5)*Math.PI)}]],190,46,a)}
     if(desde("a4")){const e=L.a4.b-L.a4.a;cinta([["Кот в коро́бк",B],["е",K.esta,{s:1+.35*Math.sin(p("a4",e-.6,.5)*Math.PI)}]],190,56,sale(p("a4",-.1,.3)))}
@@ -107,8 +107,9 @@ E.caja=(G,C,t,v)=>{
 };
 
 /* ---------- reproductor ---------- */
-function prepara(C){if(!C.L){C.L=Object.fromEntries(C.lineas.map(l=>[l.k,l]))}return C}
-function pinta(cv,C,t,sub=true){prepara(C);const c=cv.getContext("2d"),w=cv.width,hh=cv.height,e=Math.min(w/AN,hh/AL),ox=(w-AN*e)/2,oy=(hh-AL*e)/2;c.setTransform(e,0,0,e,ox,oy);c.globalAlpha=1;const v={x:-ox/e-2,y:-oy/e-2,w:w/e+4,h:hh/e+4},G=pincel(c);E[C.id](G,C,t,v);if(sub)subtitulo(G,C,t)}
+const EC=ESTUDIOC({K,lim,mez,sua,sale,reb,TAU,parpadeo,cuarto,ventana,calle,parque,cajaAtras,cajaDelante});
+function prepara(C){if(!C.L){C.L=Object.fromEntries(C.lineas.map(l=>[l.k,l]));if(C.esc)EC.prepara(C)}return C}
+function pinta(cv,C,t,sub=true){prepara(C);const c=cv.getContext("2d"),w=cv.width,hh=cv.height,e=Math.min(w/AN,hh/AL),ox=(w-AN*e)/2,oy=(hh-AL*e)/2;c.setTransform(e,0,0,e,ox,oy);c.globalAlpha=1;const v={x:-ox/e-2,y:-oy/e-2,w:w/e+4,h:hh/e+4},G=pincel(c);C.esc?EC.escena(G,C,t,v):E[C.id](G,C,t,v);if(sub)subtitulo(G,C,t)}
 function tarjeta(C){
   const a=document.createElement("article");a.className="s s-v s-p";a.dataset.id="c-"+C.id;
   a.innerHTML=`<div class="vert"><canvas></canvas><button class="gesto" aria-label="Reproducir o pausar: ${h(C.t)}"><span class="play">${ICO.play}</span></button><input class="avance" type="range" min="0" max="${C.dura}" step="0.1" value="0" aria-label="Avance"></div><div class="bajo"><div><b>${h(C.t)}</b><span lang="ru">${h(C.d)}</span></div><button data-otra>Otra vez</button><button data-pr>Practicar</button></div>`;
@@ -121,7 +122,7 @@ function tarjeta(C){
   const ro=new ResizeObserver(mide);ro.observe(cv.parentNode);document.fonts.ready.then(una);
   const corre=async()=>{try{if(!url)await carga();if(dentro)await au.play()}catch(e){pl.hidden=false;if(!url)aviso("No pude cargar este corto. Revisa la conexión.")}};au.onplay=()=>{pl.hidden=true;gira()};au.onpause=()=>{pl.hidden=false;una()};
   $(".gesto",a).onclick=()=>{if(au.ended)au.currentTime=0;au.paused?corre():au.pause()};av.oninput=()=>{au.currentTime=+av.value;una()};
-  $("[data-otra]",a).onclick=()=>{au.currentTime=0;corre()};$("[data-pr]",a).onclick=()=>location.hash="#tema/"+C.tema;
+  $("[data-otra]",a).onclick=()=>{au.currentTime=0;corre()};$("[data-pr]",a).onclick=()=>location.hash=C.ir||"#tema/"+C.tema;
   a.entra=()=>{dentro=true;pl.hidden=false;if(solo()&&activo())corre()};a.inicio=()=>{au.currentTime=0};a.sale=()=>{dentro=false;au.pause()};a.suelta=()=>{au.pause();cancelAnimationFrame(id);ro.disconnect();fuera=true;if(url)URL.revokeObjectURL(url)};return a}
 /* dirección directa: #corto/caja */
 function pantalla(id){const C=D.cortos.find(c=>c.id===id)||D.cortos[0];document.body.classList.add("inm");M.innerHTML=`<h1 class="oculto">${h(C.t)}</h1><div id="muro"></div>`;const a=tarjeta(C);$("#muro").append(a);a.entra();limpiar.push(()=>{a.sale();a.suelta();document.body.classList.remove("inm")})}

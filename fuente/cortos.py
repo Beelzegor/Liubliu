@@ -1,6 +1,6 @@
 """Cortos propios. Cada línea: (clave, voz, texto, pausa en segundos después). Voces: e = narrador en español, f y m = ruso.
 La animación de cada corto vive en web/cortos.js y se engancha a las claves. El sonido se mezcla con mezclar.py."""
-import json, os
+import json, os, re
 CORTOS=[{"id":"caja","t":"Una letra y el gato se mueve","d":"в коробку / в коробке","tema":"lugar","nivel":"A1","lineas":[
 ("a1","e","Este gato va a hacer dos cosas. Y en ruso, la diferencia está en una sola letra.",.35),
 ("a2","f","Кот пры'гнул в коро'бку.",.25),
@@ -31,7 +31,16 @@ CORTOS=[{"id":"caja","t":"Una letra y el gato se mueve","d":"в коробку /
 ("e6","e","Va hacia allá. Termina en u.",.7),
 ("f1","e","Si se mueve, u. Si ya está, e.",.5),
 ("f2","e","Y con eso ya sabes más ruso que este gato.",1.6)]}]
+from cortos2 import CORTOS2
+CORTOS+=CORTOS2
+def acentos(o):  # apóstrofo tras vocal rusa -> acento
+    if isinstance(o,str): return re.sub("(?<=[аеёиоуыэюяАЕИОУЫЭЮЯ])'","\u0301",o)
+    if isinstance(o,list) or isinstance(o,tuple): return [acentos(x) for x in o]
+    if isinstance(o,dict): return {k:acentos(v) for k,v in o.items()}
+    return o
 def guardar(dest):
+    for c in CORTOS:
+        if "esc" in c: c["esc"]=acentos(c["esc"])
     for c in CORTOS: c["lineas"]=[{"k":k,"v":v,"dice":t.replace("'","\u0301"),"p":p} if not isinstance(l,dict) else l for l in c["lineas"] for k,v,t,p in [l if not isinstance(l,dict) else (0,0,'',0)]]
-    json.dump(CORTOS,open(os.path.join(dest,"cortos.json"),"w",encoding="utf-8"),ensure_ascii=False,indent=1)
+    json.dump(CORTOS,open(os.path.join(dest,"guiones.json"),"w",encoding="utf-8"),ensure_ascii=False,indent=1)
 if __name__=="__main__": guardar(os.path.join(os.path.dirname(os.path.abspath(__file__)),"..","contenido"))
