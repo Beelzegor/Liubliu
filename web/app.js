@@ -75,6 +75,8 @@ function mazo(){
 const flojos=()=>new Set(D.unidades.flatMap(u=>u.escenas).flatMap(e=>e.items||[]).filter(x=>S.fallos.includes(x.id)).map(x=>x.pat));
 function siguiente(){
   turno++;const {tj,vd}=mazo();let x=null;
+  /* los cortos propios van primero; los ya vistos vuelven de vez en cuando */
+  const pr=D.cortos.find(c=>!S.vistos["c-"+c.id]&&!recientes.includes("c-"+c.id))||turno%23===0&&[...D.cortos].sort((a,b)=>(S.vistos["c-"+a.id]?.[1]||0)-(S.vistos["c-"+b.id]?.[1]||0)).find(c=>!recientes.includes("c-"+c.id));if(pr){recientes.push("c-"+pr.id);return {propio:pr}}
   /* de cada cinco pantallas, dos son videos; de cada cinco tarjetas, una es vocabulario y otra un juego */
   if((turno%5===2||turno%5===0)&&navigator.onLine!==false&&vd.length){
     const ult=recientes.filter(i=>i[0]==="v").slice(-2).map(i=>D.videos.videos.find(v=>"v"+v.id===i)?.c);
@@ -193,7 +195,7 @@ function descubrir(){
   const W=$("#muro");let act=null,tm,tp;const hojas=()=>[...W.children].filter(x=>x.classList.contains("s"));
   piscina=crearPiscina(W);const ro=new ResizeObserver(()=>piscina&&piscina.coloca());ro.observe(W);
   if(avisoA2()){const a=document.createElement("article");a.className="s s-t";a.innerHTML=avisoA2();a.entra=a.sale=a.suelta=()=>{};a.dataset.id="";W.append(a)}
-  const pon=()=>{const n=siguiente();if(!n)return;const a=n.voc?ESTUDIO.enFeed()||ESTUDIO.juego():n.juego?ESTUDIO.juego():n.video?pantallaVideo(n.video):pantallaTarjeta(n.tarjeta,n.otra);if(!a)return pon();a.dataset.id=n.voc||n.juego?"":n.video?"v"+n.video.id:n.tarjeta.id;W.append(a);ob.observe(a);ro.observe(a)};
+  const pon=()=>{const n=siguiente();if(!n)return;const a=n.voc?ESTUDIO.enFeed()||ESTUDIO.juego():n.juego?ESTUDIO.juego():n.propio?CORTOS.tarjeta(n.propio):n.video?pantallaVideo(n.video):pantallaTarjeta(n.tarjeta,n.otra);if(!a)return pon();a.dataset.id=n.voc||n.juego?"":n.propio?"c-"+n.propio.id:n.video?"v"+n.video.id:n.tarjeta.id;W.append(a);ob.observe(a);ro.observe(a)};
   const entra=a=>{if(a===act)return;if(act)act.sale();parar();act=W.act=a;const id=a.dataset.id;if(id&&!a.dataset.v){a.dataset.v=1;S.vistos[id]=[(S.vistos[id]?.[0]||0)+1,Date.now()/1e3];manda("/api/visto",{id})}
     const l=hojas(),i=l.indexOf(a);for(let k=l.length-i-1;k<4;k++)pon();
     a.entra();clearTimeout(tp);if(a.v&&!a.lista){a.alListo=()=>{if(act===a)adelanta()};tp=setTimeout(()=>{if(act===a)adelanta()},2500)}else tp=setTimeout(()=>{if(act===a)adelanta()},150)};
@@ -391,11 +393,11 @@ function archivo(A){return `<p style="margin:10px 0 18px">Tus hojas en PDF y tu 
 /* ================= RUTAS ================= */
 function ir(){
   limpiar.forEach(f=>f());limpiar=[];parar();soltarMicro();usaCampo(null);$("#globo").hidden=$("#aviso").hidden=true;M.onclick=null;
-  const [r,a,b]=(location.hash.slice(1)||"descubrir").split("/");const sec={escena:"camino",palabras:"camino",pronunciar:"camino",gramatica:"camino",tema:"camino",numeros:"camino",llamar:"hablar",simulacro:"mio"}[r]||r;
+  const [r,a,b]=(location.hash.slice(1)||"descubrir").split("/");const sec={escena:"camino",palabras:"camino",pronunciar:"camino",gramatica:"camino",tema:"camino",numeros:"camino",corto:"descubrir",llamar:"hablar",simulacro:"mio"}[r]||r;
   document.querySelectorAll("#nav a").forEach(x=>x.hash==="#"+sec?x.setAttribute("aria-current","page"):x.removeAttribute("aria-current"));
-  scrollTo(0,0);({descubrir,camino,jugar:JUEGOS.pantalla,numeros:NUMEROS.pantalla,videos:()=>location.replace("#jugar"),historias,hablar,mio,escena,llamar:k=>VOZIA.pantalla(k),palabras:ESTUDIO.palabras,pronunciar:ESTUDIO.pronuncia,gramatica:ESTUDIO.gramatica,tema:ESTUDIO.tema,simulacro:ESTUDIO.simulacro}[r]||descubrir)(a,b);M.focus({preventScroll:true})}
+  scrollTo(0,0);({descubrir,camino,jugar:JUEGOS.pantalla,numeros:NUMEROS.pantalla,corto:CORTOS.pantalla,videos:()=>location.replace("#jugar"),historias,hablar,mio,escena,llamar:k=>VOZIA.pantalla(k),palabras:ESTUDIO.palabras,pronunciar:ESTUDIO.pronuncia,gramatica:ESTUDIO.gramatica,tema:ESTUDIO.tema,simulacro:ESTUDIO.simulacro}[r]||descubrir)(a,b);M.focus({preventScroll:true})}
 (async()=>{try{
-  const n=["unidades","historias","tarjetas","dialogos","glosario","palabras","banco","pronunciacion","gramatica","juegos","numeros"];
+  const n=["unidades","historias","tarjetas","dialogos","glosario","palabras","banco","pronunciacion","gramatica","juegos","numeros","cortos"];
   const r=await Promise.all([...n.map(x=>api(`/contenido/${x}.json`)),api("/api/videos"),api("/api/estado")]);n.forEach((x,i)=>D[x]=r[i]);D.videos=r[n.length];S=r[n.length+1];S.repaso||={};S.simulacros||=[];S.videos||={};S.llamadas||=[];
   addEventListener("hashchange",ir);ir();
   if(window.LOCAL)LOCAL.iniciar(()=>{S=LOCAL.estado();if(/^#?(camino|mio)?$/.test(location.hash.slice(1))&&!campo&&location.hash)ir()});

@@ -19,6 +19,7 @@ Por ahora cubre de A1 hasta el comienzo de B1: ocho unidades con una historia de
 - `fuente/`: donde se escribe el contenido; `python fuente/generar.py` crea los `.json`
 - `contenido/`: unidades, historias, palabras, ejercicios, glosario y videos
 - `web/`: la app
+- `fuente/cortos.py`, `fuente/mezclar.py` y `web/cortos.js`: cortos propios (guion, sonido y animación)
 - `audio/`: audios generados automáticamente
 - `construir.py`: genera los audios que falten y arma el sitio
 

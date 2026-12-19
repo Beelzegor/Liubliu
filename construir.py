@@ -24,6 +24,7 @@ def main():
     shutil.copytree(os.path.join(BASE, "web"), SITIO)
     shutil.copytree(taller.CONTENIDO, os.path.join(SITIO, "contenido"))
     shutil.copytree(os.path.join(BASE, "pdf"), os.path.join(SITIO, "pdf"))
+    shutil.copytree(os.path.join(BASE, "cortos"), os.path.join(SITIO, "cortos"))
     if "--sin-red" not in sys.argv:
         taller.preparar_audios()
         taller.actualizar_videos()
