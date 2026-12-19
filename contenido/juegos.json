@@ -1,0 +1,2088 @@
+{
+ "ascensor": [
+  {
+   "n": 1,
+   "pide": {
+    "ru": "На пе́рвый, пожа́луйста.",
+    "es": "Al primero, por favor.",
+    "v": "f"
+   },
+   "vive": {
+    "ru": "Я живу́ на пе́рвом этаже́.",
+    "es": "Vivo en el primer piso.",
+    "v": "m"
+   },
+   "antes": {
+    "ru": "Снача́ла на пе́рвый.",
+    "es": "Primero, al primero.",
+    "v": "f"
+   },
+   "luego": {
+    "ru": "Пото́м на пе́рвый.",
+    "es": "Luego, al primero.",
+    "v": "f"
+   }
+  },
+  {
+   "n": 2,
+   "pide": {
+    "ru": "На второ́й, пожа́луйста.",
+    "es": "Al segundo, por favor.",
+    "v": "m"
+   },
+   "vive": {
+    "ru": "Я живу́ на второ́м этаже́.",
+    "es": "Vivo en el segundo piso.",
+    "v": "f"
+   },
+   "antes": {
+    "ru": "Снача́ла на второ́й.",
+    "es": "Primero, al segundo.",
+    "v": "f"
+   },
+   "luego": {
+    "ru": "Пото́м на второ́й.",
+    "es": "Luego, al segundo.",
+    "v": "f"
+   }
+  },
+  {
+   "n": 3,
+   "pide": {
+    "ru": "На тре́тий, пожа́луйста.",
+    "es": "Al tercero, por favor.",
+    "v": "f"
+   },
+   "vive": {
+    "ru": "Я живу́ на тре́тьем этаже́.",
+    "es": "Vivo en el tercer piso.",
+    "v": "m"
+   },
+   "antes": {
+    "ru": "Снача́ла на тре́тий.",
+    "es": "Primero, al tercero.",
+    "v": "f"
+   },
+   "luego": {
+    "ru": "Пото́м на тре́тий.",
+    "es": "Luego, al tercero.",
+    "v": "f"
+   }
+  },
+  {
+   "n": 4,
+   "pide": {
+    "ru": "На четвёртый, пожа́луйста.",
+    "es": "Al cuarto, por favor.",
+    "v": "m"
+   },
+   "vive": {
+    "ru": "Я живу́ на четвёртом этаже́.",
+    "es": "Vivo en el cuarto piso.",
+    "v": "f"
+   },
+   "antes": {
+    "ru": "Снача́ла на четвёртый.",
+    "es": "Primero, al cuarto.",
+    "v": "f"
+   },
+   "luego": {
+    "ru": "Пото́м на четвёртый.",
+    "es": "Luego, al cuarto.",
+    "v": "f"
+   }
+  },
+  {
+   "n": 5,
+   "pide": {
+    "ru": "На пя́тый, пожа́луйста.",
+    "es": "Al quinto, por favor.",
+    "v": "f"
+   },
+   "vive": {
+    "ru": "Я живу́ на пя́том этаже́.",
+    "es": "Vivo en el quinto piso.",
+    "v": "m"
+   },
+   "antes": {
+    "ru": "Снача́ла на пя́тый.",
+    "es": "Primero, al quinto.",
+    "v": "f"
+   },
+   "luego": {
+    "ru": "Пото́м на пя́тый.",
+    "es": "Luego, al quinto.",
+    "v": "f"
+   }
+  },
+  {
+   "n": 6,
+   "pide": {
+    "ru": "На шесто́й, пожа́луйста.",
+    "es": "Al sexto, por favor.",
+    "v": "m"
+   },
+   "vive": {
+    "ru": "Я живу́ на шесто́м этаже́.",
+    "es": "Vivo en el sexto piso.",
+    "v": "f"
+   },
+   "antes": {
+    "ru": "Снача́ла на шесто́й.",
+    "es": "Primero, al sexto.",
+    "v": "f"
+   },
+   "luego": {
+    "ru": "Пото́м на шесто́й.",
+    "es": "Luego, al sexto.",
+    "v": "f"
+   }
+  },
+  {
+   "n": 7,
+   "pide": {
+    "ru": "На седьмо́й, пожа́луйста.",
+    "es": "Al séptimo, por favor.",
+    "v": "f"
+   },
+   "vive": {
+    "ru": "Я живу́ на седьмо́м этаже́.",
+    "es": "Vivo en el séptimo piso.",
+    "v": "m"
+   },
+   "antes": {
+    "ru": "Снача́ла на седьмо́й.",
+    "es": "Primero, al séptimo.",
+    "v": "f"
+   },
+   "luego": {
+    "ru": "Пото́м на седьмо́й.",
+    "es": "Luego, al séptimo.",
+    "v": "f"
+   }
+  },
+  {
+   "n": 8,
+   "pide": {
+    "ru": "На восьмо́й, пожа́луйста.",
+    "es": "Al octavo, por favor.",
+    "v": "m"
+   },
+   "vive": {
+    "ru": "Я живу́ на восьмо́м этаже́.",
+    "es": "Vivo en el octavo piso.",
+    "v": "f"
+   },
+   "antes": {
+    "ru": "Снача́ла на восьмо́й.",
+    "es": "Primero, al octavo.",
+    "v": "f"
+   },
+   "luego": {
+    "ru": "Пото́м на восьмо́й.",
+    "es": "Luego, al octavo.",
+    "v": "f"
+   }
+  },
+  {
+   "n": 9,
+   "pide": {
+    "ru": "На девя́тый, пожа́луйста.",
+    "es": "Al noveno, por favor.",
+    "v": "f"
+   },
+   "vive": {
+    "ru": "Я живу́ на девя́том этаже́.",
+    "es": "Vivo en el noveno piso.",
+    "v": "m"
+   },
+   "antes": {
+    "ru": "Снача́ла на девя́тый.",
+    "es": "Primero, al noveno.",
+    "v": "f"
+   },
+   "luego": {
+    "ru": "Пото́м на девя́тый.",
+    "es": "Luego, al noveno.",
+    "v": "f"
+   }
+  },
+  {
+   "n": 10,
+   "pide": {
+    "ru": "На деся́тый, пожа́луйста.",
+    "es": "Al décimo, por favor.",
+    "v": "m"
+   },
+   "vive": {
+    "ru": "Я живу́ на деся́том этаже́.",
+    "es": "Vivo en el décimo piso.",
+    "v": "f"
+   },
+   "antes": {
+    "ru": "Снача́ла на деся́тый.",
+    "es": "Primero, al décimo.",
+    "v": "f"
+   },
+   "luego": {
+    "ru": "Пото́м на деся́тый.",
+    "es": "Luego, al décimo.",
+    "v": "f"
+   }
+  },
+  {
+   "n": 11,
+   "pide": {
+    "ru": "На оди́ннадцатый, пожа́луйста.",
+    "es": "Al undécimo, por favor.",
+    "v": "f"
+   },
+   "vive": {
+    "ru": "Я живу́ на оди́ннадцатом этаже́.",
+    "es": "Vivo en el undécimo piso.",
+    "v": "m"
+   },
+   "antes": {
+    "ru": "Снача́ла на оди́ннадцатый.",
+    "es": "Primero, al undécimo.",
+    "v": "f"
+   },
+   "luego": {
+    "ru": "Пото́м на оди́ннадцатый.",
+    "es": "Luego, al undécimo.",
+    "v": "f"
+   }
+  },
+  {
+   "n": 12,
+   "pide": {
+    "ru": "На двена́дцатый, пожа́луйста.",
+    "es": "Al duodécimo, por favor.",
+    "v": "m"
+   },
+   "vive": {
+    "ru": "Я живу́ на двена́дцатом этаже́.",
+    "es": "Vivo en el duodécimo piso.",
+    "v": "f"
+   },
+   "antes": {
+    "ru": "Снача́ла на двена́дцатый.",
+    "es": "Primero, al duodécimo.",
+    "v": "f"
+   },
+   "luego": {
+    "ru": "Пото́м на двена́дцатый.",
+    "es": "Luego, al duodécimo.",
+    "v": "f"
+   }
+  }
+ ],
+ "cuarto": [
+  {
+   "k": "mesa",
+   "es": "sobre la mesa",
+   "lugar": "на столе́",
+   "esta": {
+    "ru": "Кот на столе́.",
+    "es": "El gato está sobre la mesa.",
+    "v": "f"
+   },
+   "va": {
+    "ru": "Кот пры́гнул на стол.",
+    "es": "El gato se metió o saltó: sobre la mesa.",
+    "v": "m"
+   },
+   "no": {
+    "ru": "Кот не под столо́м, а на столе́.",
+    "es": "El gato no está debajo de la mesa, sino sobre la mesa.",
+    "v": "f"
+   },
+   "busca": {
+    "ru": "Ищи́ на столе́.",
+    "es": "Busca sobre la mesa.",
+    "v": "m"
+   },
+   "mira": {
+    "ru": "Посмотри́ на стол.",
+    "es": "Mira sobre la mesa.",
+    "v": "m"
+   }
+  },
+  {
+   "k": "bajomesa",
+   "es": "debajo de la mesa",
+   "lugar": "под столо́м",
+   "esta": {
+    "ru": "Кот под столо́м.",
+    "es": "El gato está debajo de la mesa.",
+    "v": "m"
+   },
+   "va": {
+    "ru": "Кот зале́з под стол.",
+    "es": "El gato se metió o saltó: debajo de la mesa.",
+    "v": "f"
+   },
+   "no": {
+    "ru": "Кот не на столе́, а под столо́м.",
+    "es": "El gato no está sobre la mesa, sino debajo de la mesa.",
+    "v": "m"
+   },
+   "busca": {
+    "ru": "Ищи́ под столо́м.",
+    "es": "Busca debajo de la mesa.",
+    "v": "m"
+   },
+   "mira": {
+    "ru": "Посмотри́ под стол.",
+    "es": "Mira debajo de la mesa.",
+    "v": "m"
+   }
+  },
+  {
+   "k": "cama",
+   "es": "en la cama",
+   "lugar": "на крова́ти",
+   "esta": {
+    "ru": "Кот на крова́ти.",
+    "es": "El gato está en la cama.",
+    "v": "f"
+   },
+   "va": {
+    "ru": "Кот пры́гнул на крова́ть.",
+    "es": "El gato se metió o saltó: en la cama.",
+    "v": "m"
+   },
+   "no": {
+    "ru": "Кот не под крова́тью, а на крова́ти.",
+    "es": "El gato no está debajo de la cama, sino en la cama.",
+    "v": "f"
+   },
+   "busca": {
+    "ru": "Ищи́ на крова́ти.",
+    "es": "Busca en la cama.",
+    "v": "m"
+   },
+   "mira": {
+    "ru": "Посмотри́ на крова́ть.",
+    "es": "Mira en la cama.",
+    "v": "m"
+   }
+  },
+  {
+   "k": "bajocama",
+   "es": "debajo de la cama",
+   "lugar": "под крова́тью",
+   "esta": {
+    "ru": "Кот под крова́тью.",
+    "es": "El gato está debajo de la cama.",
+    "v": "m"
+   },
+   "va": {
+    "ru": "Кот зале́з под крова́ть.",
+    "es": "El gato se metió o saltó: debajo de la cama.",
+    "v": "f"
+   },
+   "no": {
+    "ru": "Кот не на крова́ти, а под крова́тью.",
+    "es": "El gato no está en la cama, sino debajo de la cama.",
+    "v": "m"
+   },
+   "busca": {
+    "ru": "Ищи́ под крова́тью.",
+    "es": "Busca debajo de la cama.",
+    "v": "m"
+   },
+   "mira": {
+    "ru": "Посмотри́ под крова́ть.",
+    "es": "Mira debajo de la cama.",
+    "v": "m"
+   }
+  },
+  {
+   "k": "sobrearmario",
+   "es": "encima del armario",
+   "lugar": "на шкафу́",
+   "esta": {
+    "ru": "Кот на шкафу́.",
+    "es": "El gato está encima del armario.",
+    "v": "f"
+   },
+   "va": {
+    "ru": "Кот зале́з на шкаф.",
+    "es": "El gato se metió o saltó: encima del armario.",
+    "v": "m"
+   },
+   "no": {
+    "ru": "Кот не в шкафу́, а на шкафу́.",
+    "es": "El gato no está dentro del armario, sino encima del armario.",
+    "v": "f"
+   },
+   "busca": {
+    "ru": "Ищи́ на шкафу́.",
+    "es": "Busca encima del armario.",
+    "v": "m"
+   },
+   "mira": {
+    "ru": "Посмотри́ на шкаф.",
+    "es": "Mira encima del armario.",
+    "v": "m"
+   }
+  },
+  {
+   "k": "armario",
+   "es": "dentro del armario",
+   "lugar": "в шкафу́",
+   "esta": {
+    "ru": "Кот в шкафу́.",
+    "es": "El gato está dentro del armario.",
+    "v": "m"
+   },
+   "va": {
+    "ru": "Кот зале́з в шкаф.",
+    "es": "El gato se metió o saltó: dentro del armario.",
+    "v": "f"
+   },
+   "no": {
+    "ru": "Кот не за шка́фом, а в шкафу́.",
+    "es": "El gato no está detrás del armario, sino dentro del armario.",
+    "v": "m"
+   },
+   "busca": {
+    "ru": "Ищи́ в шкафу́.",
+    "es": "Busca dentro del armario.",
+    "v": "m"
+   },
+   "mira": {
+    "ru": "Посмотри́ в шкаф.",
+    "es": "Mira dentro del armario.",
+    "v": "m"
+   }
+  },
+  {
+   "k": "trasarmario",
+   "es": "detrás del armario",
+   "lugar": "за шка́фом",
+   "esta": {
+    "ru": "Кот за шка́фом.",
+    "es": "El gato está detrás del armario.",
+    "v": "f"
+   },
+   "va": {
+    "ru": "Кот пошёл за шкаф.",
+    "es": "El gato fue detrás del armario.",
+    "v": "m"
+   },
+   "no": {
+    "ru": "Кот не на шкафу́, а за шка́фом.",
+    "es": "El gato no está encima del armario, sino detrás del armario.",
+    "v": "f"
+   },
+   "busca": {
+    "ru": "Ищи́ за шка́фом.",
+    "es": "Busca detrás del armario.",
+    "v": "m"
+   },
+   "mira": {
+    "ru": "Посмотри́ за шкаф.",
+    "es": "Mira detrás del armario.",
+    "v": "m"
+   }
+  },
+  {
+   "k": "caja",
+   "es": "en la caja",
+   "lugar": "в коро́бке",
+   "esta": {
+    "ru": "Кот в коро́бке.",
+    "es": "El gato está en la caja.",
+    "v": "m"
+   },
+   "va": {
+    "ru": "Кот пры́гнул в коро́бку.",
+    "es": "El gato se metió o saltó: en la caja.",
+    "v": "f"
+   },
+   "no": {
+    "ru": "Кот не в кре́сле, а в коро́бке.",
+    "es": "El gato no está en el sillón, sino en la caja.",
+    "v": "m"
+   },
+   "busca": {
+    "ru": "Ищи́ в коро́бке.",
+    "es": "Busca en la caja.",
+    "v": "m"
+   },
+   "mira": {
+    "ru": "Посмотри́ в коро́бку.",
+    "es": "Mira en la caja.",
+    "v": "m"
+   }
+  },
+  {
+   "k": "ventana",
+   "es": "en la ventana",
+   "lugar": "на окне́",
+   "esta": {
+    "ru": "Кот на окне́.",
+    "es": "El gato está en la ventana.",
+    "v": "f"
+   },
+   "va": {
+    "ru": "Кот пры́гнул на окно́.",
+    "es": "El gato se metió o saltó: en la ventana.",
+    "v": "m"
+   },
+   "no": {
+    "ru": "Кот не у две́ри, а на окне́.",
+    "es": "El gato no está junto a la puerta, sino en la ventana.",
+    "v": "f"
+   },
+   "busca": {
+    "ru": "Ищи́ на окне́.",
+    "es": "Busca en la ventana.",
+    "v": "m"
+   },
+   "mira": {
+    "ru": "Посмотри́ на окно́.",
+    "es": "Mira en la ventana.",
+    "v": "m"
+   }
+  },
+  {
+   "k": "sillon",
+   "es": "en el sillón",
+   "lugar": "в кре́сле",
+   "esta": {
+    "ru": "Кот в кре́сле.",
+    "es": "El gato está en el sillón.",
+    "v": "m"
+   },
+   "va": {
+    "ru": "Кот пры́гнул в кре́сло.",
+    "es": "El gato se metió o saltó: en el sillón.",
+    "v": "f"
+   },
+   "no": {
+    "ru": "Кот не за кре́слом, а в кре́сле.",
+    "es": "El gato no está detrás del sillón, sino en el sillón.",
+    "v": "m"
+   },
+   "busca": {
+    "ru": "Ищи́ в кре́сле.",
+    "es": "Busca en el sillón.",
+    "v": "m"
+   },
+   "mira": {
+    "ru": "Посмотри́ в кре́сло.",
+    "es": "Mira en el sillón.",
+    "v": "m"
+   }
+  },
+  {
+   "k": "trassillon",
+   "es": "detrás del sillón",
+   "lugar": "за кре́слом",
+   "esta": {
+    "ru": "Кот за кре́слом.",
+    "es": "El gato está detrás del sillón.",
+    "v": "f"
+   },
+   "va": {
+    "ru": "Кот пошёл за кре́сло.",
+    "es": "El gato fue detrás del sillón.",
+    "v": "m"
+   },
+   "no": {
+    "ru": "Кот не в кре́сле, а за кре́слом.",
+    "es": "El gato no está en el sillón, sino detrás del sillón.",
+    "v": "f"
+   },
+   "busca": {
+    "ru": "Ищи́ за кре́слом.",
+    "es": "Busca detrás del sillón.",
+    "v": "m"
+   },
+   "mira": {
+    "ru": "Посмотри́ за кре́сло.",
+    "es": "Mira detrás del sillón.",
+    "v": "m"
+   }
+  },
+  {
+   "k": "puerta",
+   "es": "junto a la puerta",
+   "lugar": "у две́ри",
+   "esta": {
+    "ru": "Кот у две́ри.",
+    "es": "El gato está junto a la puerta.",
+    "v": "m"
+   },
+   "va": {
+    "ru": "Кот пошёл к две́ри.",
+    "es": "El gato fue hacia la puerta.",
+    "v": "f"
+   },
+   "no": {
+    "ru": "Кот не на окне́, а у две́ри.",
+    "es": "El gato no está en la ventana, sino junto a la puerta.",
+    "v": "m"
+   }
+  }
+ ],
+ "clave": {
+  "orden": [
+   {
+    "ru": "Пе́рвая ци́фра.",
+    "es": "La primera cifra.",
+    "v": "m"
+   },
+   {
+    "ru": "Втора́я ци́фра.",
+    "es": "La segunda cifra.",
+    "v": "m"
+   },
+   {
+    "ru": "Тре́тья ци́фра.",
+    "es": "La tercera cifra.",
+    "v": "m"
+   }
+  ],
+  "num": [
+   {
+    "ru": "ноль.",
+    "es": "cero",
+    "v": "m"
+   },
+   {
+    "ru": "оди́н.",
+    "es": "uno",
+    "v": "m"
+   },
+   {
+    "ru": "два.",
+    "es": "dos",
+    "v": "m"
+   },
+   {
+    "ru": "три.",
+    "es": "tres",
+    "v": "m"
+   },
+   {
+    "ru": "четы́ре.",
+    "es": "cuatro",
+    "v": "m"
+   },
+   {
+    "ru": "пять.",
+    "es": "cinco",
+    "v": "m"
+   },
+   {
+    "ru": "шесть.",
+    "es": "seis",
+    "v": "m"
+   },
+   {
+    "ru": "семь.",
+    "es": "siete",
+    "v": "m"
+   },
+   {
+    "ru": "во́семь.",
+    "es": "ocho",
+    "v": "m"
+   },
+   {
+    "ru": "де́вять.",
+    "es": "nueve",
+    "v": "m"
+   }
+  ],
+  "puerta": {
+   "ru": "Тепе́рь откро́й дверь.",
+   "es": "Ahora abre la puerta.",
+   "v": "m"
+  },
+  "abierta": {
+   "ru": "Дверь откры́та. Ты свобо́ден!",
+   "es": "La puerta está abierta. ¡Eres libre!",
+   "v": "m"
+  },
+  "vacio": {
+   "ru": "Здесь ничего́ нет.",
+   "es": "Aquí no hay nada.",
+   "v": "m"
+  }
+ },
+ "taxi": {
+  "corto": {
+   "i": {
+    "ru": "Нале́во!",
+    "es": "¡A la izquierda!",
+    "v": "f"
+   },
+   "r": {
+    "ru": "Пря́мо!",
+    "es": "¡Recto!",
+    "v": "f"
+   },
+   "d": {
+    "ru": "Напра́во!",
+    "es": "¡A la derecha!",
+    "v": "f"
+   }
+  },
+  "largo": {
+   "i": {
+    "ru": "Поверни́те нале́во.",
+    "es": "Gire a la izquierda.",
+    "v": "m"
+   },
+   "r": {
+    "ru": "Поезжа́йте пря́мо.",
+    "es": "Siga recto.",
+    "v": "m"
+   },
+   "d": {
+    "ru": "Поверни́те напра́во.",
+    "es": "Gire a la derecha.",
+    "v": "m"
+   },
+   "u": {
+    "ru": "Разверни́тесь.",
+    "es": "Dé la vuelta.",
+    "v": "m"
+   }
+  },
+  "dos": {
+   "ii": {
+    "ru": "Два ра́за нале́во.",
+    "es": "Dos veces a la izquierda.",
+    "v": "f"
+   },
+   "ir": {
+    "ru": "Снача́ла нале́во, пото́м пря́мо.",
+    "es": "Primero a la izquierda, luego recto.",
+    "v": "f"
+   },
+   "id": {
+    "ru": "Снача́ла нале́во, пото́м напра́во.",
+    "es": "Primero a la izquierda, luego a la derecha.",
+    "v": "f"
+   },
+   "ri": {
+    "ru": "Снача́ла пря́мо, пото́м нале́во.",
+    "es": "Primero recto, luego a la izquierda.",
+    "v": "f"
+   },
+   "rr": {
+    "ru": "Пря́мо, и ещё раз пря́мо.",
+    "es": "Dos veces recto.",
+    "v": "f"
+   },
+   "rd": {
+    "ru": "Снача́ла пря́мо, пото́м напра́во.",
+    "es": "Primero recto, luego a la derecha.",
+    "v": "f"
+   },
+   "di": {
+    "ru": "Снача́ла напра́во, пото́м нале́во.",
+    "es": "Primero a la derecha, luego a la izquierda.",
+    "v": "f"
+   },
+   "dr": {
+    "ru": "Снача́ла напра́во, пото́м пря́мо.",
+    "es": "Primero a la derecha, luego recto.",
+    "v": "f"
+   },
+   "dd": {
+    "ru": "Два ра́за напра́во.",
+    "es": "Dos veces a la derecha.",
+    "v": "f"
+   }
+  },
+  "no": {
+   "ru": "Нет, не туда́!",
+   "es": "¡No, por ahí no!",
+   "v": "f"
+  },
+  "fin": {
+   "ru": "Мы прие́хали. Спаси́бо!",
+   "es": "Llegamos. ¡Gracias!",
+   "v": "f"
+  },
+  "sitios": [
+   {
+    "letrero": "АПТЕКА",
+    "em": "💊",
+    "va": {
+     "ru": "Здра́вствуйте! Мне в апте́ку.",
+     "es": "¡Hola! Voy a la farmacia.",
+     "v": "f"
+    }
+   },
+   {
+    "letrero": "БАНК",
+    "em": "🏦",
+    "va": {
+     "ru": "Здра́вствуйте! Мне в банк.",
+     "es": "¡Hola! Voy al banco.",
+     "v": "f"
+    }
+   },
+   {
+    "letrero": "ВОКЗАЛ",
+    "em": "🚉",
+    "va": {
+     "ru": "Здра́вствуйте! Мне на вокза́л.",
+     "es": "¡Hola! Voy a la estación.",
+     "v": "f"
+    }
+   },
+   {
+    "letrero": "МУЗЕЙ",
+    "em": "🏛️",
+    "va": {
+     "ru": "Здра́вствуйте! Мне в музе́й.",
+     "es": "¡Hola! Voy al museo.",
+     "v": "f"
+    }
+   },
+   {
+    "letrero": "КАФЕ",
+    "em": "☕",
+    "va": {
+     "ru": "Здра́вствуйте! Мне в кафе́.",
+     "es": "¡Hola! Voy al café.",
+     "v": "f"
+    }
+   },
+   {
+    "letrero": "ШКОЛА",
+    "em": "🏫",
+    "va": {
+     "ru": "Здра́вствуйте! Мне в шко́лу.",
+     "es": "¡Hola! Voy a la escuela.",
+     "v": "f"
+    }
+   },
+   {
+    "letrero": "БОЛЬНИЦА",
+    "em": "🏥",
+    "va": {
+     "ru": "Здра́вствуйте! Мне в больни́цу.",
+     "es": "¡Hola! Voy al hospital.",
+     "v": "f"
+    }
+   },
+   {
+    "letrero": "ГОСТИНИЦА",
+    "em": "🏨",
+    "va": {
+     "ru": "Здра́вствуйте! Мне в гости́ницу.",
+     "es": "¡Hola! Voy al hotel.",
+     "v": "f"
+    }
+   }
+  ]
+ },
+ "mudanza": {
+  "cajas": [
+   {
+    "g": "m",
+    "mio": "мой",
+    "rojo": "кра́сный"
+   },
+   {
+    "g": "f",
+    "mio": "моя́",
+    "rojo": "кра́сная"
+   },
+   {
+    "g": "n",
+    "mio": "моё",
+    "rojo": "кра́сное"
+   },
+   {
+    "g": "p",
+    "mio": "мои́",
+    "rojo": "кра́сные"
+   }
+  ],
+  "faciles": [
+   {
+    "g": "m",
+    "t": "стол",
+    "es": "mesa",
+    "nota": "Acaba en consonante: masculino.",
+    "mio": {
+     "ru": "Мой стол.",
+     "es": "mesa",
+     "v": "f"
+    },
+    "rojo": {
+     "ru": "Кра́сный стол.",
+     "es": "mesa",
+     "v": "m"
+    }
+   },
+   {
+    "g": "m",
+    "t": "стул",
+    "es": "silla",
+    "nota": "Acaba en consonante: masculino.",
+    "mio": {
+     "ru": "Мой стул.",
+     "es": "silla",
+     "v": "m"
+    },
+    "rojo": {
+     "ru": "Кра́сный стул.",
+     "es": "silla",
+     "v": "f"
+    }
+   },
+   {
+    "g": "m",
+    "t": "дива́н",
+    "es": "sofá",
+    "nota": "Acaba en consonante: masculino.",
+    "mio": {
+     "ru": "Мой дива́н.",
+     "es": "sofá",
+     "v": "f"
+    },
+    "rojo": {
+     "ru": "Кра́сный дива́н.",
+     "es": "sofá",
+     "v": "m"
+    }
+   },
+   {
+    "g": "m",
+    "t": "телефо́н",
+    "es": "teléfono",
+    "nota": "Acaba en consonante: masculino.",
+    "mio": {
+     "ru": "Мой телефо́н.",
+     "es": "teléfono",
+     "v": "m"
+    },
+    "rojo": {
+     "ru": "Кра́сный телефо́н.",
+     "es": "teléfono",
+     "v": "f"
+    }
+   },
+   {
+    "g": "m",
+    "t": "зонт",
+    "es": "paraguas",
+    "nota": "Acaba en consonante: masculino.",
+    "mio": {
+     "ru": "Мой зонт.",
+     "es": "paraguas",
+     "v": "f"
+    },
+    "rojo": {
+     "ru": "Кра́сный зонт.",
+     "es": "paraguas",
+     "v": "m"
+    }
+   },
+   {
+    "g": "m",
+    "t": "чемода́н",
+    "es": "maleta",
+    "nota": "Acaba en consonante: masculino.",
+    "mio": {
+     "ru": "Мой чемода́н.",
+     "es": "maleta",
+     "v": "m"
+    },
+    "rojo": {
+     "ru": "Кра́сный чемода́н.",
+     "es": "maleta",
+     "v": "f"
+    }
+   },
+   {
+    "g": "m",
+    "t": "шкаф",
+    "es": "armario",
+    "nota": "Acaba en consonante: masculino.",
+    "mio": {
+     "ru": "Мой шкаф.",
+     "es": "armario",
+     "v": "f"
+    },
+    "rojo": {
+     "ru": "Кра́сный шкаф.",
+     "es": "armario",
+     "v": "m"
+    }
+   },
+   {
+    "g": "f",
+    "t": "ла́мпа",
+    "es": "lámpara",
+    "nota": "Acaba en -а: femenino.",
+    "mio": {
+     "ru": "Моя́ ла́мпа.",
+     "es": "lámpara",
+     "v": "m"
+    },
+    "rojo": {
+     "ru": "Кра́сная ла́мпа.",
+     "es": "lámpara",
+     "v": "f"
+    }
+   },
+   {
+    "g": "f",
+    "t": "кни́га",
+    "es": "libro",
+    "nota": "Acaba en -а: femenino.",
+    "mio": {
+     "ru": "Моя́ кни́га.",
+     "es": "libro",
+     "v": "f"
+    },
+    "rojo": {
+     "ru": "Кра́сная кни́га.",
+     "es": "libro",
+     "v": "m"
+    }
+   },
+   {
+    "g": "f",
+    "t": "су́мка",
+    "es": "bolso",
+    "nota": "Acaba en -а: femenino.",
+    "mio": {
+     "ru": "Моя́ су́мка.",
+     "es": "bolso",
+     "v": "m"
+    },
+    "rojo": {
+     "ru": "Кра́сная су́мка.",
+     "es": "bolso",
+     "v": "f"
+    }
+   },
+   {
+    "g": "f",
+    "t": "ку́ртка",
+    "es": "chaqueta",
+    "nota": "Acaba en -а: femenino.",
+    "mio": {
+     "ru": "Моя́ ку́ртка.",
+     "es": "chaqueta",
+     "v": "f"
+    },
+    "rojo": {
+     "ru": "Кра́сная ку́ртка.",
+     "es": "chaqueta",
+     "v": "m"
+    }
+   },
+   {
+    "g": "f",
+    "t": "ша́пка",
+    "es": "gorro",
+    "nota": "Acaba en -а: femenino.",
+    "mio": {
+     "ru": "Моя́ ша́пка.",
+     "es": "gorro",
+     "v": "m"
+    },
+    "rojo": {
+     "ru": "Кра́сная ша́пка.",
+     "es": "gorro",
+     "v": "f"
+    }
+   },
+   {
+    "g": "f",
+    "t": "карти́на",
+    "es": "cuadro",
+    "nota": "Acaba en -а: femenino.",
+    "mio": {
+     "ru": "Моя́ карти́на.",
+     "es": "cuadro",
+     "v": "f"
+    },
+    "rojo": {
+     "ru": "Кра́сная карти́на.",
+     "es": "cuadro",
+     "v": "m"
+    }
+   },
+   {
+    "g": "f",
+    "t": "ча́шка",
+    "es": "taza",
+    "nota": "Acaba en -а: femenino.",
+    "mio": {
+     "ru": "Моя́ ча́шка.",
+     "es": "taza",
+     "v": "m"
+    },
+    "rojo": {
+     "ru": "Кра́сная ча́шка.",
+     "es": "taza",
+     "v": "f"
+    }
+   },
+   {
+    "g": "n",
+    "t": "окно́",
+    "es": "ventana",
+    "nota": "Acaba en -о: neutro.",
+    "mio": {
+     "ru": "Моё окно́.",
+     "es": "ventana",
+     "v": "f"
+    },
+    "rojo": {
+     "ru": "Кра́сное окно́.",
+     "es": "ventana",
+     "v": "m"
+    }
+   },
+   {
+    "g": "n",
+    "t": "пальто́",
+    "es": "abrigo",
+    "nota": "Acaba en -о: neutro.",
+    "mio": {
+     "ru": "Моё пальто́.",
+     "es": "abrigo",
+     "v": "m"
+    },
+    "rojo": {
+     "ru": "Кра́сное пальто́.",
+     "es": "abrigo",
+     "v": "f"
+    }
+   },
+   {
+    "g": "n",
+    "t": "кре́сло",
+    "es": "sillón",
+    "nota": "Acaba en -о: neutro.",
+    "mio": {
+     "ru": "Моё кре́сло.",
+     "es": "sillón",
+     "v": "f"
+    },
+    "rojo": {
+     "ru": "Кра́сное кре́сло.",
+     "es": "sillón",
+     "v": "m"
+    }
+   },
+   {
+    "g": "n",
+    "t": "зе́ркало",
+    "es": "espejo",
+    "nota": "Acaba en -о: neutro.",
+    "mio": {
+     "ru": "Моё зе́ркало.",
+     "es": "espejo",
+     "v": "m"
+    },
+    "rojo": {
+     "ru": "Кра́сное зе́ркало.",
+     "es": "espejo",
+     "v": "f"
+    }
+   },
+   {
+    "g": "n",
+    "t": "одея́ло",
+    "es": "manta",
+    "nota": "Acaba en -о: neutro.",
+    "mio": {
+     "ru": "Моё одея́ло.",
+     "es": "manta",
+     "v": "f"
+    },
+    "rojo": {
+     "ru": "Кра́сное одея́ло.",
+     "es": "manta",
+     "v": "m"
+    }
+   },
+   {
+    "g": "n",
+    "t": "письмо́",
+    "es": "carta",
+    "nota": "Acaba en -о: neutro.",
+    "mio": {
+     "ru": "Моё письмо́.",
+     "es": "carta",
+     "v": "m"
+    },
+    "rojo": {
+     "ru": "Кра́сное письмо́.",
+     "es": "carta",
+     "v": "f"
+    }
+   },
+   {
+    "g": "p",
+    "t": "часы́",
+    "es": "reloj",
+    "nota": "Son varios, o siempre va en plural.",
+    "mio": {
+     "ru": "Мои́ часы́.",
+     "es": "reloj",
+     "v": "f"
+    },
+    "rojo": {
+     "ru": "Кра́сные часы́.",
+     "es": "reloj",
+     "v": "m"
+    }
+   },
+   {
+    "g": "p",
+    "t": "очки́",
+    "es": "lentes",
+    "nota": "Son varios, o siempre va en plural.",
+    "mio": {
+     "ru": "Мои́ очки́.",
+     "es": "lentes",
+     "v": "m"
+    },
+    "rojo": {
+     "ru": "Кра́сные очки́.",
+     "es": "lentes",
+     "v": "f"
+    }
+   },
+   {
+    "g": "p",
+    "t": "ключи́",
+    "es": "llaves",
+    "nota": "Son varios, o siempre va en plural.",
+    "mio": {
+     "ru": "Мои́ ключи́.",
+     "es": "llaves",
+     "v": "f"
+    },
+    "rojo": {
+     "ru": "Кра́сные ключи́.",
+     "es": "llaves",
+     "v": "m"
+    }
+   },
+   {
+    "g": "p",
+    "t": "ту́фли",
+    "es": "zapatos",
+    "nota": "Son varios, o siempre va en plural.",
+    "mio": {
+     "ru": "Мои́ ту́фли.",
+     "es": "zapatos",
+     "v": "m"
+    },
+    "rojo": {
+     "ru": "Кра́сные ту́фли.",
+     "es": "zapatos",
+     "v": "f"
+    }
+   },
+   {
+    "g": "p",
+    "t": "кни́ги",
+    "es": "libros",
+    "nota": "Son varios, o siempre va en plural.",
+    "mio": {
+     "ru": "Мои́ кни́ги.",
+     "es": "libros",
+     "v": "f"
+    },
+    "rojo": {
+     "ru": "Кра́сные кни́ги.",
+     "es": "libros",
+     "v": "m"
+    }
+   }
+  ],
+  "dificiles": [
+   {
+    "g": "m",
+    "t": "слова́рь",
+    "es": "diccionario",
+    "nota": "Acaba en -ь y es masculino. Con -ь hay que aprenderlo.",
+    "mio": {
+     "ru": "Мой слова́рь.",
+     "es": "diccionario",
+     "v": "f"
+    }
+   },
+   {
+    "g": "m",
+    "t": "день",
+    "es": "día",
+    "nota": "Acaba en -ь y es masculino: до́брый день.",
+    "mio": {
+     "ru": "Мой день.",
+     "es": "día",
+     "v": "m"
+    }
+   },
+   {
+    "g": "m",
+    "t": "па́па",
+    "es": "papá",
+    "nota": "Acaba en -а, pero es un hombre.",
+    "mio": {
+     "ru": "Мой па́па.",
+     "es": "papá",
+     "v": "f"
+    }
+   },
+   {
+    "g": "m",
+    "t": "де́душка",
+    "es": "abuelo",
+    "nota": "Acaba en -а, pero es un hombre.",
+    "mio": {
+     "ru": "Мой де́душка.",
+     "es": "abuelo",
+     "v": "m"
+    }
+   },
+   {
+    "g": "m",
+    "t": "ко́фе",
+    "es": "café",
+    "nota": "Acaba en -е y aun así es masculino.",
+    "mio": {
+     "ru": "Мой ко́фе.",
+     "es": "café",
+     "v": "f"
+    }
+   },
+   {
+    "g": "m",
+    "t": "музе́й",
+    "es": "museo",
+    "nota": "-й es siempre masculino.",
+    "mio": {
+     "ru": "Мой музе́й.",
+     "es": "museo",
+     "v": "m"
+    }
+   },
+   {
+    "g": "m",
+    "t": "чай",
+    "es": "té",
+    "nota": "-й es siempre masculino.",
+    "mio": {
+     "ru": "Мой чай.",
+     "es": "té",
+     "v": "f"
+    }
+   },
+   {
+    "g": "m",
+    "t": "дождь",
+    "es": "lluvia",
+    "nota": "Acaba en -ь y es masculino.",
+    "mio": {
+     "ru": "Мой дождь.",
+     "es": "lluvia",
+     "v": "m"
+    }
+   },
+   {
+    "g": "f",
+    "t": "тетра́дь",
+    "es": "cuaderno",
+    "nota": "Acaba en -ь y es femenino.",
+    "mio": {
+     "ru": "Моя́ тетра́дь.",
+     "es": "cuaderno",
+     "v": "f"
+    }
+   },
+   {
+    "g": "f",
+    "t": "дверь",
+    "es": "puerta",
+    "nota": "Acaba en -ь y es femenino.",
+    "mio": {
+     "ru": "Моя́ дверь.",
+     "es": "puerta",
+     "v": "m"
+    }
+   },
+   {
+    "g": "f",
+    "t": "крова́ть",
+    "es": "cama",
+    "nota": "Acaba en -ь y es femenino.",
+    "mio": {
+     "ru": "Моя́ крова́ть.",
+     "es": "cama",
+     "v": "f"
+    }
+   },
+   {
+    "g": "f",
+    "t": "ночь",
+    "es": "noche",
+    "nota": "Acaba en -ь y es femenino: споко́йной но́чи.",
+    "mio": {
+     "ru": "Моя́ ночь.",
+     "es": "noche",
+     "v": "m"
+    }
+   },
+   {
+    "g": "f",
+    "t": "жизнь",
+    "es": "vida",
+    "nota": "Acaba en -ь y es femenino.",
+    "mio": {
+     "ru": "Моя́ жизнь.",
+     "es": "vida",
+     "v": "f"
+    }
+   },
+   {
+    "g": "f",
+    "t": "пе́сня",
+    "es": "canción",
+    "nota": "-я suele ser femenino.",
+    "mio": {
+     "ru": "Моя́ пе́сня.",
+     "es": "canción",
+     "v": "m"
+    }
+   },
+   {
+    "g": "n",
+    "t": "и́мя",
+    "es": "nombre",
+    "nota": "Acaba en -мя: son pocas, y todas neutras.",
+    "mio": {
+     "ru": "Моё и́мя.",
+     "es": "nombre",
+     "v": "f"
+    }
+   },
+   {
+    "g": "n",
+    "t": "вре́мя",
+    "es": "tiempo",
+    "nota": "Acaba en -мя: son pocas, y todas neutras.",
+    "mio": {
+     "ru": "Моё вре́мя.",
+     "es": "tiempo",
+     "v": "m"
+    }
+   },
+   {
+    "g": "n",
+    "t": "мо́ре",
+    "es": "mar",
+    "nota": "-е suele ser neutro.",
+    "mio": {
+     "ru": "Моё мо́ре.",
+     "es": "mar",
+     "v": "f"
+    }
+   },
+   {
+    "g": "n",
+    "t": "кафе́",
+    "es": "café, el local",
+    "nota": "No cambia nunca y es neutro.",
+    "mio": {
+     "ru": "Моё кафе́.",
+     "es": "café, el local",
+     "v": "m"
+    }
+   },
+   {
+    "g": "n",
+    "t": "метро́",
+    "es": "metro",
+    "nota": "No cambia nunca y es neutro.",
+    "mio": {
+     "ru": "Моё метро́.",
+     "es": "metro",
+     "v": "f"
+    }
+   },
+   {
+    "g": "p",
+    "t": "де́ньги",
+    "es": "dinero",
+    "nota": "En ruso, el dinero va siempre en plural.",
+    "mio": {
+     "ru": "Мои́ де́ньги.",
+     "es": "dinero",
+     "v": "m"
+    }
+   },
+   {
+    "g": "p",
+    "t": "джи́нсы",
+    "es": "jeans",
+    "nota": "Siempre en plural.",
+    "mio": {
+     "ru": "Мои́ джи́нсы.",
+     "es": "jeans",
+     "v": "f"
+    }
+   },
+   {
+    "g": "p",
+    "t": "но́жницы",
+    "es": "tijeras",
+    "nota": "Siempre en plural, como en español.",
+    "mio": {
+     "ru": "Мои́ но́жницы.",
+     "es": "tijeras",
+     "v": "m"
+    }
+   },
+   {
+    "g": "p",
+    "t": "роди́тели",
+    "es": "padres",
+    "nota": "Plural: -и.",
+    "mio": {
+     "ru": "Мои́ роди́тели.",
+     "es": "padres",
+     "v": "f"
+    }
+   }
+  ]
+ },
+ "tienda": {
+  "cant": [
+   1,
+   2,
+   3,
+   5,
+   7
+  ],
+  "hola": {
+   "ru": "Здра́вствуйте! Да́йте, пожа́луйста…",
+   "es": "¡Hola! Deme, por favor…",
+   "v": "f"
+  },
+  "gracias": {
+   "ru": "Всё пра́вильно. Спаси́бо!",
+   "es": "Todo correcto. ¡Gracias!",
+   "v": "f"
+  },
+  "prod": [
+   {
+    "em": "🍎",
+    "es": "manzana",
+    "forma": [
+     {
+      "ru": "одно́ я́блоко",
+      "es": "1 manzana",
+      "v": "f"
+     },
+     {
+      "ru": "два я́блока",
+      "es": "2 manzanas",
+      "v": "f"
+     },
+     {
+      "ru": "три я́блока",
+      "es": "3 manzanas",
+      "v": "f"
+     },
+     {
+      "ru": "пять я́блок",
+      "es": "5 manzanas",
+      "v": "f"
+     },
+     {
+      "ru": "семь я́блок",
+      "es": "7 manzanas",
+      "v": "f"
+     }
+    ]
+   },
+   {
+    "em": "🍌",
+    "es": "plátano",
+    "forma": [
+     {
+      "ru": "оди́н бана́н",
+      "es": "1 plátano",
+      "v": "f"
+     },
+     {
+      "ru": "два бана́на",
+      "es": "2 plátanos",
+      "v": "f"
+     },
+     {
+      "ru": "три бана́на",
+      "es": "3 plátanos",
+      "v": "f"
+     },
+     {
+      "ru": "пять бана́нов",
+      "es": "5 plátanos",
+      "v": "f"
+     },
+     {
+      "ru": "семь бана́нов",
+      "es": "7 plátanos",
+      "v": "f"
+     }
+    ]
+   },
+   {
+    "em": "🍋",
+    "es": "limón",
+    "forma": [
+     {
+      "ru": "оди́н лимо́н",
+      "es": "1 limón",
+      "v": "f"
+     },
+     {
+      "ru": "два лимо́на",
+      "es": "2 limones",
+      "v": "f"
+     },
+     {
+      "ru": "три лимо́на",
+      "es": "3 limones",
+      "v": "f"
+     },
+     {
+      "ru": "пять лимо́нов",
+      "es": "5 limones",
+      "v": "f"
+     },
+     {
+      "ru": "семь лимо́нов",
+      "es": "7 limones",
+      "v": "f"
+     }
+    ]
+   },
+   {
+    "em": "🍅",
+    "es": "tomate",
+    "forma": [
+     {
+      "ru": "оди́н помидо́р",
+      "es": "1 tomate",
+      "v": "f"
+     },
+     {
+      "ru": "два помидо́ра",
+      "es": "2 tomates",
+      "v": "f"
+     },
+     {
+      "ru": "три помидо́ра",
+      "es": "3 tomates",
+      "v": "f"
+     },
+     {
+      "ru": "пять помидо́ров",
+      "es": "5 tomates",
+      "v": "f"
+     },
+     {
+      "ru": "семь помидо́ров",
+      "es": "7 tomates",
+      "v": "f"
+     }
+    ]
+   },
+   {
+    "em": "🥒",
+    "es": "pepino",
+    "forma": [
+     {
+      "ru": "оди́н огуре́ц",
+      "es": "1 pepino",
+      "v": "f"
+     },
+     {
+      "ru": "два огурца́",
+      "es": "2 pepinos",
+      "v": "f"
+     },
+     {
+      "ru": "три огурца́",
+      "es": "3 pepinos",
+      "v": "f"
+     },
+     {
+      "ru": "пять огурцо́в",
+      "es": "5 pepinos",
+      "v": "f"
+     },
+     {
+      "ru": "семь огурцо́в",
+      "es": "7 pepinos",
+      "v": "f"
+     }
+    ]
+   },
+   {
+    "em": "🥚",
+    "es": "huevo",
+    "forma": [
+     {
+      "ru": "одно́ яйцо́",
+      "es": "1 huevo",
+      "v": "f"
+     },
+     {
+      "ru": "два яйца́",
+      "es": "2 huevos",
+      "v": "f"
+     },
+     {
+      "ru": "три яйца́",
+      "es": "3 huevos",
+      "v": "f"
+     },
+     {
+      "ru": "пять яи́ц",
+      "es": "5 huevos",
+      "v": "f"
+     },
+     {
+      "ru": "семь яи́ц",
+      "es": "7 huevos",
+      "v": "f"
+     }
+    ]
+   },
+   {
+    "em": "🥐",
+    "es": "bollo",
+    "forma": [
+     {
+      "ru": "одну́ бу́лочку",
+      "es": "1 bollo",
+      "v": "f"
+     },
+     {
+      "ru": "две бу́лочки",
+      "es": "2 bollos",
+      "v": "f"
+     },
+     {
+      "ru": "три бу́лочки",
+      "es": "3 bollos",
+      "v": "f"
+     },
+     {
+      "ru": "пять бу́лочек",
+      "es": "5 bollos",
+      "v": "f"
+     },
+     {
+      "ru": "семь бу́лочек",
+      "es": "7 bollos",
+      "v": "f"
+     }
+    ]
+   },
+   {
+    "em": "🐟",
+    "es": "pescado",
+    "forma": [
+     {
+      "ru": "одну́ ры́бу",
+      "es": "1 pescado",
+      "v": "f"
+     },
+     {
+      "ru": "две ры́бы",
+      "es": "2 pescados",
+      "v": "f"
+     },
+     {
+      "ru": "три ры́бы",
+      "es": "3 pescados",
+      "v": "f"
+     },
+     {
+      "ru": "пять рыб",
+      "es": "5 pescados",
+      "v": "f"
+     },
+     {
+      "ru": "семь рыб",
+      "es": "7 pescados",
+      "v": "f"
+     }
+    ]
+   },
+   {
+    "em": "🍬",
+    "es": "caramelo",
+    "forma": [
+     {
+      "ru": "одну́ конфе́ту",
+      "es": "1 caramelo",
+      "v": "f"
+     },
+     {
+      "ru": "две конфе́ты",
+      "es": "2 caramelos",
+      "v": "f"
+     },
+     {
+      "ru": "три конфе́ты",
+      "es": "3 caramelos",
+      "v": "f"
+     },
+     {
+      "ru": "пять конфе́т",
+      "es": "5 caramelos",
+      "v": "f"
+     },
+     {
+      "ru": "семь конфе́т",
+      "es": "7 caramelos",
+      "v": "f"
+     }
+    ]
+   },
+   {
+    "em": "🍐",
+    "es": "pera",
+    "forma": [
+     {
+      "ru": "одну́ гру́шу",
+      "es": "1 pera",
+      "v": "f"
+     },
+     {
+      "ru": "две гру́ши",
+      "es": "2 peras",
+      "v": "f"
+     },
+     {
+      "ru": "три гру́ши",
+      "es": "3 peras",
+      "v": "f"
+     },
+     {
+      "ru": "пять груш",
+      "es": "5 peras",
+      "v": "f"
+     },
+     {
+      "ru": "семь груш",
+      "es": "7 peras",
+      "v": "f"
+     }
+    ]
+   },
+   {
+    "em": "🍊",
+    "es": "naranja",
+    "forma": [
+     {
+      "ru": "оди́н апельси́н",
+      "es": "1 naranja",
+      "v": "f"
+     },
+     {
+      "ru": "два апельси́на",
+      "es": "2 naranjas",
+      "v": "f"
+     },
+     {
+      "ru": "три апельси́на",
+      "es": "3 naranjas",
+      "v": "f"
+     },
+     {
+      "ru": "пять апельси́нов",
+      "es": "5 naranjas",
+      "v": "f"
+     },
+     {
+      "ru": "семь апельси́нов",
+      "es": "7 naranjas",
+      "v": "f"
+     }
+    ]
+   },
+   {
+    "em": "🎂",
+    "es": "tarta",
+    "forma": [
+     {
+      "ru": "оди́н торт",
+      "es": "1 tarta",
+      "v": "f"
+     },
+     {
+      "ru": "два то́рта",
+      "es": "2 tartas",
+      "v": "f"
+     },
+     {
+      "ru": "три то́рта",
+      "es": "3 tartas",
+      "v": "f"
+     },
+     {
+      "ru": "пять то́ртов",
+      "es": "5 tartas",
+      "v": "f"
+     },
+     {
+      "ru": "семь то́ртов",
+      "es": "7 tartas",
+      "v": "f"
+     }
+    ]
+   }
+  ]
+ },
+ "testigo": {
+  "sexo": {
+   "m": {
+    "ru": "Э́то был мужчи́на.",
+    "es": "Era un hombre.",
+    "v": "f"
+   },
+   "f": {
+    "ru": "Э́то была́ же́нщина.",
+    "es": "Era una mujer.",
+    "v": "f"
+   }
+  },
+  "gorro": {
+   "rojo": {
+    "ru": "На голове́ была́ кра́сная ша́пка.",
+    "es": "Llevaba un gorro rojo.",
+    "v": "f"
+   },
+   "azul": {
+    "ru": "На голове́ была́ си́няя ша́пка.",
+    "es": "Llevaba un gorro azul.",
+    "v": "f"
+   },
+   "verde": {
+    "ru": "На голове́ была́ зелёная ша́пка.",
+    "es": "Llevaba un gorro verde.",
+    "v": "f"
+   },
+   "no": {
+    "ru": "Ша́пки не́ было.",
+    "es": "No llevaba gorro.",
+    "v": "f"
+   }
+  },
+  "gafas": {
+   "si": {
+    "ru": "Челове́к был в очка́х.",
+    "es": "La persona llevaba lentes.",
+    "v": "f"
+   },
+   "no": {
+    "ru": "Очко́в не́ было.",
+    "es": "No llevaba lentes.",
+    "v": "f"
+   }
+  },
+  "abrigo": {
+   "negro": {
+    "ru": "Пальто́ бы́ло чёрное.",
+    "es": "El abrigo era negro.",
+    "v": "f"
+   },
+   "rojo": {
+    "ru": "Пальто́ бы́ло кра́сное.",
+    "es": "El abrigo era rojo.",
+    "v": "f"
+   },
+   "azul": {
+    "ru": "Пальто́ бы́ло си́нее.",
+    "es": "El abrigo era azul.",
+    "v": "f"
+   },
+   "amarillo": {
+    "ru": "Пальто́ бы́ло жёлтое.",
+    "es": "El abrigo era amarillo.",
+    "v": "f"
+   }
+  },
+  "pelo": {
+   "oscuro": {
+    "ru": "Во́лосы бы́ли тёмные.",
+    "es": "El pelo era oscuro.",
+    "v": "f"
+   },
+   "rubio": {
+    "ru": "Во́лосы бы́ли све́тлые.",
+    "es": "El pelo era claro.",
+    "v": "f"
+   },
+   "rojizo": {
+    "ru": "Во́лосы бы́ли ры́жие.",
+    "es": "Era pelirrojo o pelirroja.",
+    "v": "f"
+   }
+  },
+  "mano": {
+   "zonta": {
+    "ru": "В руке́ был зонт.",
+    "es": "Llevaba un paraguas en la mano.",
+    "v": "f"
+   },
+   "maleta": {
+    "ru": "В руке́ был чемода́н.",
+    "es": "Llevaba una maleta en la mano.",
+    "v": "f"
+   },
+   "flor": {
+    "ru": "В руке́ был цвето́к.",
+    "es": "Llevaba una flor en la mano.",
+    "v": "f"
+   },
+   "libro": {
+    "ru": "В руке́ была́ кни́га.",
+    "es": "Llevaba un libro en la mano.",
+    "v": "f"
+   }
+  },
+  "el": {
+   "ru": "Да, э́то он!",
+   "es": "¡Sí, es él!",
+   "v": "f"
+  },
+  "ella": {
+   "ru": "Да, э́то она́!",
+   "es": "¡Sí, es ella!",
+   "v": "f"
+  },
+  "no": {
+   "ru": "Нет, э́то не тот челове́к.",
+   "es": "No, no es esa persona.",
+   "v": "f"
+  }
+ }
+}

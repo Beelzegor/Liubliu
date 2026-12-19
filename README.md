@@ -6,7 +6,7 @@
 
 Se aprende con historias, audio, conversaciones y videos. Sin rachas, sin puntos y sin avisos que te persigan.
 
-Por ahora cubre de A1 hasta el comienzo de B1: ocho unidades con una historia de misterio, 407 palabras con repaso espaciado, pronunciación, casi 400 ejercicios sueltos, llamadas por voz con IA (con tu propia clave gratuita de Gemini), videos cortos y largos, y un simulacro A2. Las unidades 9 a 12, camino a B1, están pendientes.
+Por ahora cubre de A1 hasta el comienzo de B1: ocho unidades con una historia de misterio, 407 palabras con repaso espaciado, pronunciación, casi 400 ejercicios sueltos, llamadas por voz con IA (con tu propia clave gratuita de Gemini), videos cortos, ocho minijuegos, y un simulacro A2. Las unidades 9 a 12, camino a B1, están pendientes.
 
 ## Instalarla
 

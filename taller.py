@@ -14,7 +14,7 @@ CONTENIDO = os.path.join(BASE, "contenido")
 AUDIO = os.path.join(BASE, "audio")
 VIDEOS_CACHE = os.path.join(AUDIO, "videos_canales.json")
 LOCK = threading.RLock()
-ARCHIVOS = ("unidades.json", "historias.json", "tarjetas.json", "dialogos.json", "gramatica.json", "pronunciacion.json", "banco.json", "palabras.json")
+ARCHIVOS = ("unidades.json", "historias.json", "tarjetas.json", "dialogos.json", "gramatica.json", "pronunciacion.json", "banco.json", "palabras.json", "juegos.json")
 VOCES = {"f": "ru-RU-SvetlanaNeural", "n": "ru-RU-SvetlanaNeural", "m": "ru-RU-DmitryNeural"}
 
 
@@ -204,7 +204,7 @@ def actualizar_videos():
         canales = [c for c in json.load(f)["canales"] if c["actualizar"]]
     nuevos = []
     for c in canales:
-        for pestana in ("shorts", "videos"):
+        for pestana in ("shorts",):
             try:
                 for i, t, s, corto in leer_canal(c["yt"], pestana):
                     if PROMO.search(t) or (not corto and not 60 <= s <= 3600):
@@ -232,4 +232,5 @@ def videos():
             base["videos"] += [v for v in json.load(f) if v["id"] not in ids]
     except (OSError, ValueError):
         pass
+    base["videos"] = [v for v in base["videos"] if v["corto"]]  # la app solo usa cortos
     return base
