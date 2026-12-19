@@ -64,7 +64,7 @@ const btnTecl=`<button class="btn sec" data-tecl>Teclado ruso</button>`;
 document.addEventListener("click",e=>{if(e.target.closest("[data-tecl]")){mem.set("teclado",!mem.get("teclado",false));teclado();if(campo)campo.focus()}});
 
 /* ================= DESCUBRIR ================= */
-let recientes=[],turno=0;
+let recientes=[],turno=0,cartas=0;
 function mazo(){
   const fuera=i=>recientes.includes(i);
   const peso=i=>S.vistos[i]?S.vistos[i][1]/1e5+Math.random()*2:Math.random();
@@ -75,11 +75,12 @@ function mazo(){
 const flojos=()=>new Set(D.unidades.flatMap(u=>u.escenas).flatMap(e=>e.items||[]).filter(x=>S.fallos.includes(x.id)).map(x=>x.pat));
 function siguiente(){
   turno++;const {tj,vd}=mazo();let x=null;
-  if(turno%2===0&&navigator.onLine!==false&&vd.length){
+  /* de cada cinco pantallas, dos son videos; de cada cinco tarjetas, una es vocabulario y otra un juego */
+  if((turno%5===2||turno%5===0)&&navigator.onLine!==false&&vd.length){
     const ult=recientes.filter(i=>i[0]==="v").slice(-2).map(i=>D.videos.videos.find(v=>"v"+v.id===i)?.c);
     x=vd.find(v=>!ult.includes(v.c))||vd[0];recientes.push("v"+x.id);if(recientes.length>60)recientes.shift();return {video:x}}
-  if(turno%5===0&&D.palabras.length)return {voc:1};
-  const vuelve=turno%7===0&&D.tarjetas.find(c=>!recientes.includes(c.id)&&(S.fallos.includes(c.id)||tiene("tarjeta",c.id)||(c.pat&&flojos().has(c.pat)))&&(S.vistos[c.id]||c.pat));
+  cartas++;if(cartas%5===3&&D.palabras.length)return {voc:1};if(cartas%5===0&&D.palabras.length>20)return {juego:1};
+  const vuelve=cartas%7===0&&D.tarjetas.find(c=>!recientes.includes(c.id)&&(S.fallos.includes(c.id)||tiene("tarjeta",c.id)||(c.pat&&flojos().has(c.pat)))&&(S.vistos[c.id]||c.pat));
   const ultT=D.tarjetas.find(c=>c.id===recientes.filter(i=>i[0]!=="v"||i.includes("-")).at(-1))?.tipo;
   x=vuelve||tj.find(c=>c.tipo!==ultT&&!!S.vistos[c.id]===!!S.vistos[tj[0].id])||tj[0];
   if(!x)return null;recientes.push(x.id);if(recientes.length>60)recientes.shift();return {tarjeta:x,otra:!!S.vistos[x.id]};
@@ -192,7 +193,7 @@ function descubrir(){
   const W=$("#muro");let act=null,tm,tp;const hojas=()=>[...W.children].filter(x=>x.classList.contains("s"));
   piscina=crearPiscina(W);const ro=new ResizeObserver(()=>piscina&&piscina.coloca());ro.observe(W);
   if(avisoA2()){const a=document.createElement("article");a.className="s s-t";a.innerHTML=avisoA2();a.entra=a.sale=a.suelta=()=>{};a.dataset.id="";W.append(a)}
-  const pon=()=>{const n=siguiente();if(!n)return;const a=n.voc?ESTUDIO.enFeed():n.video?pantallaVideo(n.video):pantallaTarjeta(n.tarjeta,n.otra);if(!a)return pon();a.dataset.id=n.voc?"":n.video?"v"+n.video.id:n.tarjeta.id;W.append(a);ob.observe(a);ro.observe(a)};
+  const pon=()=>{const n=siguiente();if(!n)return;const a=n.voc?ESTUDIO.enFeed()||ESTUDIO.juego():n.juego?ESTUDIO.juego():n.video?pantallaVideo(n.video):pantallaTarjeta(n.tarjeta,n.otra);if(!a)return pon();a.dataset.id=n.voc||n.juego?"":n.video?"v"+n.video.id:n.tarjeta.id;W.append(a);ob.observe(a);ro.observe(a)};
   const entra=a=>{if(a===act)return;if(act)act.sale();parar();act=W.act=a;const id=a.dataset.id;if(id&&!a.dataset.v){a.dataset.v=1;S.vistos[id]=[(S.vistos[id]?.[0]||0)+1,Date.now()/1e3];manda("/api/visto",{id})}
     const l=hojas(),i=l.indexOf(a);for(let k=l.length-i-1;k<4;k++)pon();
     a.entra();clearTimeout(tp);if(a.v&&!a.lista){a.alListo=()=>{if(act===a)adelanta()};tp=setTimeout(()=>{if(act===a)adelanta()},2500)}else tp=setTimeout(()=>{if(act===a)adelanta()},150)};
@@ -391,7 +392,7 @@ async function mio(){
   M.innerHTML=`<div class="cab"><div><h1>Mi ruso</h1></div><button class="btn" id="cv">¿Cómo voy?</button></div>${avisoA2()}<div id="cvr"></div>
   <section><h2 style="margin-bottom:12px">Ya puedes</h2>${pu.length?pu.map(p=>`<div class="punto"><span>${h(p)}</span></div>`).join(""):`<p>Cuando pruebes una unidad con frases nuevas, aquí aparecerá lo que ya sabes hacer. <a href="#camino">Ir a Camino</a></p>`}</section>
   <section class="bloq"><h2>Ruso que has escuchado</h2>${esc_>=60?`<p><b style="font:800 44px/1.1 Sofia">${dur(esc_)}</b></p><p class="es">${dur(min(x=>!x.corto))||"Nada todavía"} en videos largos y ${dur(min(x=>x.corto))||"nada todavía"} en cortos. Cuento solo lo que de verdad se reprodujo. ${vz.filter(x=>x.visto).length?`Videos largos terminados: ${vz.filter(x=>x.visto).length}.`:""}</p>`:"<p>Cuando veas videos en la app, aquí se irá sumando el tiempo.</p>"}</section>
-  <section class="bloq"><h2>Palabras que ya recuerdas</h2>${ESTUDIO.sabidas()?`<p><b style="font:800 44px/1.1 Sofia">${ESTUDIO.sabidas()}</b></p><p class="es">Las acertaste varias veces, con días de por medio.</p>`:"<p>Cuando aciertes una palabra varias veces, con días de por medio, contará aquí.</p>"}<div class="acc" style="margin-top:12px"><button class="btn sec" data-ir="#palabras">Repasar palabras</button></div></section>${window.LOCAL?ANKI.panel():""}<section class="bloq"><h2>Palabras que guardaste</h2>${ps.length?ps.map(g=>`<div class="pal">${son(g.datos.ru)}<div><b lang="ru">${ver(g.datos.ru)}</b> <span class="es">${h(g.datos.es)}</span></div><button class="btn sec" data-q="palabra" data-id="${h(g.id)}">Quitar</button></div>`).join(""):"<p>Toca cualquier palabra rusa y guárdala. No es una lista de tareas: es para cuando quieras volver a verla.</p>"}</section>
+  <section class="bloq"><h2>Palabras que ya recuerdas</h2>${ESTUDIO.sabidas()?`<p><b style="font:800 44px/1.1 Sofia">${ESTUDIO.sabidas()}</b></p><p class="es">Las acertaste varias veces, con días de por medio.</p>`:"<p>Cuando aciertes una palabra varias veces, con días de por medio, contará aquí.</p>"}<div class="acc" style="margin-top:12px"><button class="btn sec" data-ir="#palabras">Repasar palabras</button></div></section><section class="bloq"><h2>Palabras que guardaste</h2>${ps.length?ps.map(g=>`<div class="pal">${son(g.datos.ru)}<div><b lang="ru">${ver(g.datos.ru)}</b> <span class="es">${h(g.datos.es)}</span></div><button class="btn sec" data-q="palabra" data-id="${h(g.id)}">Quitar</button></div>`).join(""):"<p>Toca cualquier palabra rusa y guárdala. No es una lista de tareas: es para cuando quieras volver a verla.</p>"}</section>
   ${ts.length?`<section class="bloq"><h2>Tarjetas guardadas</h2>${ts.map(g=>`<div class="pal">${son(g.datos.ru)}<div>${ru(g.datos.ru)} <span class="es">${h(g.datos.es)}</span></div><button class="btn sec" data-q="tarjeta" data-id="${g.id}">Quitar</button></div>`).join("")}</section>`:""}
   ${vs.length?`<section class="bloq"><h2>Videos guardados</h2>${vs.map(g=>`<div class="pal"><span></span><a ${buscaV(g.id)&&!buscaV(g.id).corto?`href="#videos/${h(g.id)}"`:`href="https://www.youtube.com/watch?v=${h(g.id)}" target="_blank" rel="noopener"`}>${h(g.datos.t)}</a><button class="btn sec" data-q="video" data-id="${h(g.id)}">Quitar</button></div>`).join("")}</section>`:""}
   <section class="bloq"><h2>Test Pushkin</h2>${A?A.pushkin.map(p=>`<div class="punto"><span>${h(p.puntaje)} puntos${p.nivel?", nivel "+h(p.nivel):""}${p.day?", "+h(p.day):""}${p.nota?". "+h(p.nota):""}</span></div>`).join(""):""}<p style="margin:8px 0">Sin fecha. Cuando vea que te salen frases nuevas de los cinco primeros pisos, en días distintos, te propondré un simulacro. Si te va bien, te diré que vayas a hacer el Pushkin. Toca «¿Cómo voy?» para ver en qué punto estás.</p>${S.simulacros.length?S.simulacros.slice(0,3).map(x=>`<div class="punto"><span>Simulacro del ${new Date(x.t).toLocaleDateString("es",{day:"numeric",month:"long"})}: ${x.total} %</span></div>`).join(""):""}${S.senal==="simulacro"||S.simulacros.length?`<div class="acc" style="margin:8px 0 14px"><button class="btn sec" data-ir="#simulacro">${S.simulacros.length?"Repetir el simulacro":"Hacer el simulacro"}</button></div>`:""}<details><summary>Anotar un resultado</summary><div class="fila"><input class="cor" id="pp" placeholder="Puntaje" aria-label="Puntaje"><select id="pn" aria-label="Nivel"><option value="">Nivel</option><option>A1</option><option>A2</option><option>B1</option><option>B2</option></select><button class="btn" id="pg">Guardar resultado</button></div></details></section>
@@ -420,9 +421,9 @@ function archivo(A){return `<p style="margin:10px 0 18px">Tus hojas en PDF y tu 
 /* ================= RUTAS ================= */
 function ir(){
   limpiar.forEach(f=>f());limpiar=[];parar();soltarMicro();usaCampo(null);$("#globo").hidden=$("#aviso").hidden=true;M.onclick=null;
-  const [r,a,b]=(location.hash.slice(1)||"descubrir").split("/");const sec={escena:"camino",palabras:"camino",pronunciar:"camino",gramatica:"camino",tema:"camino",llamar:"hablar",simulacro:"mio",anki:"mio"}[r]||r;
+  const [r,a,b]=(location.hash.slice(1)||"descubrir").split("/");const sec={escena:"camino",palabras:"camino",pronunciar:"camino",gramatica:"camino",tema:"camino",llamar:"hablar",simulacro:"mio"}[r]||r;
   document.querySelectorAll("#nav a").forEach(x=>x.hash==="#"+sec?x.setAttribute("aria-current","page"):x.removeAttribute("aria-current"));
-  scrollTo(0,0);({descubrir,camino,videos:videosL,historias,hablar,mio,escena,llamar:k=>VOZIA.pantalla(k),palabras:ESTUDIO.palabras,pronunciar:ESTUDIO.pronuncia,gramatica:ESTUDIO.gramatica,tema:ESTUDIO.tema,simulacro:ESTUDIO.simulacro,anki:ANKI.pantalla}[r]||descubrir)(a,b);M.focus({preventScroll:true})}
+  scrollTo(0,0);({descubrir,camino,videos:videosL,historias,hablar,mio,escena,llamar:k=>VOZIA.pantalla(k),palabras:ESTUDIO.palabras,pronunciar:ESTUDIO.pronuncia,gramatica:ESTUDIO.gramatica,tema:ESTUDIO.tema,simulacro:ESTUDIO.simulacro}[r]||descubrir)(a,b);M.focus({preventScroll:true})}
 (async()=>{try{
   const n=["unidades","historias","tarjetas","dialogos","glosario","palabras","banco","pronunciacion","gramatica"];
   const r=await Promise.all([...n.map(x=>api(`/contenido/${x}.json`)),api("/api/videos"),api("/api/estado")]);n.forEach((x,i)=>D[x]=r[i]);D.videos=r[n.length];S=r[n.length+1];S.repaso||={};S.simulacros||=[];S.videos||={};S.llamadas||=[];

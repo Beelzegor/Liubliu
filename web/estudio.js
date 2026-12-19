@@ -11,7 +11,7 @@ function anotaP(p,ok){const a=est(p),t=Date.now();let e;if(!a)e=0;else if(ok)e=M
 let paso=0;
 function eligeP(fuera=[],soloVistas=false){
   const l=mazoP().filter(p=>!fuera.includes(p.id)),ya=Date.now();
-  const toca=l.filter(p=>est(p)&&est(p).t<=ya).sort((a,b)=>est(a).t-est(b).t),nuevas=soloVistas?[]:l.filter(p=>!est(p)&&!ANKI.sabe(p.ru));paso++;
+  const toca=l.filter(p=>est(p)&&est(p).t<=ya).sort((a,b)=>est(a).t-est(b).t),nuevas=soloVistas?[]:l.filter(p=>!est(p));paso++;
   if(toca.length&&(toca.length>40||!nuevas.length||paso%3))return toca[Math.random()*Math.min(5,toca.length)|0];
   return nuevas[0]||toca[0]||null}
 const nuevasHoy=()=>{const d=new Date().toDateString();return Object.values(S.repaso).filter(r=>new Date(r.n).toDateString()===d).length};
@@ -43,6 +43,24 @@ function palabras(){
 function enFeed(){const p=eligeP([],true)||(nuevasHoy()<20?eligeP():null);if(!p)return null;
   const a=document.createElement("article");a.className="s s-t";a.innerHTML=`<div class="t t-voc"><div class="cu"></div></div>`;const c=$(".cu",a);unaP(c,p,()=>{if(!$(".exp",c))c.insertAdjacentHTML("beforeend",`<p class="es" style="margin-top:16px">Volverá más adelante.</p>`)});
   a.dataset.id="";a.entra=()=>{if(solo()&&activo()&&(c.suena||/Palabra nueva/.test(c.textContent)))c.suena?c.suena():decir(p.ru,p.v)};a.sale=()=>parar();a.suelta=()=>{};return a}
+/* juegos del scroll: salen de las palabras del curso, sin nota y sin tocar el repaso */
+let ronda=Math.random()*3|0,usadas=[];
+function toma(n,f=()=>true){const v=new Set(),r=[];for(const p of azar(D.palabras.filter(p=>!usadas.includes(p.id)&&f(p)))){if(v.has(p.es)||r.some(q=>sinAc(q.ru)===sinAc(p.ru)))continue;v.add(p.es);r.push(p);if(r.length===n)break}
+  usadas.push(...r.map(p=>p.id));if(usadas.length>120)usadas=usadas.slice(-120);return r}
+function juego(){
+  const a=document.createElement("article");a.className="s s-t";a.dataset.id="";a.innerHTML=`<div class="t t-juego"><div class="cu"></div></div>`;const c=$(".cu",a);let suena=null;const k=ronda++%3;
+  if(k===0){const ps=toma(4);c.innerHTML=`<h3 style="margin-bottom:14px">Une las parejas</h3><div class="par"><div>${azar(ps).map(p=>`<button class="op" lang="ru" data-l="r" data-k="${p.id}">${ver(p.ru)}</button>`).join("")}</div><div>${azar(ps).map(p=>`<button class="op" data-l="e" data-k="${p.id}">${h(p.es)}</button>`).join("")}</div></div><p class="nota" aria-live="polite"></p>`;
+    let sel=null,n=0;$(".par",c).onclick=e=>{const b=e.target.closest(".op");if(!b||b.disabled)return;const p=ps.find(x=>x.id===b.dataset.k);if(b.dataset.l==="r")decir(p.ru,p.v);
+      if(!sel||sel.dataset.l===b.dataset.l){if(sel)sel.classList.remove("elegida");sel=sel===b?null:b;if(sel)sel.classList.add("elegida");return}
+      const o=sel;sel=null;o.classList.remove("elegida");if(o.dataset.k===b.dataset.k){[o,b].forEach(x=>{x.classList.add("si");x.disabled=true});if(++n===4)$(".nota",c).textContent="Las cuatro. Desliza cuando quieras."}
+      else{[o,b].forEach(x=>x.classList.add("no"));setTimeout(()=>[o,b].forEach(x=>x.classList.remove("no")),600)}}}
+  else if(k===1){const [p]=toma(1,p=>p.frase&&p.hueco&&p.frase.includes(p.hueco)),i=p.frase.indexOf(p.hueco);
+    c.innerHTML=`<p class="es" style="margin-bottom:8px">${h(p.fes)}</p><p class="preg" lang="ru">${ver(p.frase.slice(0,i))}<span class="raya">&nbsp;</span>${ver(p.frase.slice(i+p.hueco.length))}</p><div class="ej"></div>`;
+    opciones($(".ej",c),[p.hueco,...otras(p,"hueco")],`${p.ru}: ${p.es}.`,()=>{},p.frase)}
+  else{const [p,q]=toma(2,p=>p.frase&&p.fes),si=Math.random()<.5;suena=()=>decir(p.frase,p.v);
+    c.innerHTML=`<p class="es" style="margin-bottom:12px">¿Dice esto?</p><div class="aud">${son(p.frase,p.v,0)}</div><p class="preg">${h((si?p:q).fes)}</p><div class="ej"></div>`;
+    opciones($(".ej",c),si?["Sí","No"]:["No","Sí"],p.fes,()=>{},p.frase)}
+  a.entra=()=>{if(suena&&solo()&&activo())suena()};a.sale=()=>parar();a.suelta=()=>{};return a}
 const sabidas=()=>Object.values(S.repaso).filter(r=>r.e>=3).length;
 
 /* ---------- pronunciación ---------- */
@@ -110,4 +128,4 @@ async function senalAhora(){try{S.senal=(await api("/api/senal")).estado}catch(e
 
 /* ---------- enlaces en Camino ---------- */
 const extras=()=>`<div class="ext"><h3>También</h3><button data-ir="#palabras"><b>Palabras</b><span>Unos minutos. Vuelven justo antes de que las olvides.</span></button><button data-ir="#gramatica"><b>Gramática</b><span>En porciones de uno o dos minutos. También en PDF.</span></button><button data-ir="#pronunciar"><b>Pronunciación</b><span>Los sonidos que más cuestan desde el español.</span></button><details><summary>Practicar un tema suelto</summary>${Object.entries(TEMAS).map(([k,t])=>`<button data-ir="#tema/${k}"><b>${t}</b></button>`).join("")}</details></div>`;
-return {palabras,enFeed,sabidas,pronuncia,gramatica,tema,simulacro,extras,senalAhora}})();
+return {palabras,enFeed,juego,sabidas,pronuncia,gramatica,tema,simulacro,extras,senalAhora}})();

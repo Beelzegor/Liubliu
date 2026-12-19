@@ -8,8 +8,9 @@ G2="""автобус=autobús|ана=Ana|анна=Anna|анне=Anna (a ella)|а
 такой=tal, así|такси=taxi|твой=tu|твоя=tu (femenino)|твоём=tu (en tu)|театра=teatro (junto al)|телевизор=televisor|темноте=oscuridad (en la)|темноты=oscuridad (a la)|тепло=hace calorcito|термос=termo|тест=prueba|тетрадь=cuaderno|тихий=callado, tranquilo|тихим=baja (voz)|тогда=entonces|тот=aquel, el que|три=tres|триста=trescientos|трое=tres (personas)|трудно=difícil|туда=hacia allí|тыква=calabaza|тёмные=oscuros|тёмный=oscuro|увидел=vi, vio|углу=rincón (en el)|ужастики=películas de terror|узнаем=sabremos|узнал=me enteré, supo|улыбается=sonríe|улыбаюсь=sonrío|умер=murió|университете=universidad (en la)|упражнении=ejercicio (en el)|урока=clases (dos, tres)|уроки=clases; deberes|уроков=clases (cantidad)|услышал=oí, oyó|фильмы=películas|фонаря=linterna (no hay)|фотографии=foto (en la); fotos|фотография=foto|футбол=fútbol|хлеба=pan (no hay)|ходил=caminaba, iba|холод=frío|холодный=frío|хорошее=bueno (neutro)|хотела=quería (ella)|хотели=queríamos, querían|хочу=quiero|цвет=color|цветы=flores|часа=horas (2, 3, 4)|чашек=tazas (cantidad)|чашка=taza|чашку=taza (una)|чего=qué (no hay)|чей=de quién|через=dentro de; a través de|четыре=cuatro|четыреста=cuatrocientos|читаю=leo|что-то=algo|чьи=de quién (plural)|чья=de quién (femenino)|чьё=de quién (neutro)|чём=qué (sobre qué)|чёрная=negra|шахматы=ajedrez|шести=seis (hasta las)|шоке=shock (en)|шёл=iba (él, a pie)|этажей=pisos (cantidad)|эти=estos|этой=esta (en, de)|яблока=manzana (dos, no hay)|яблоки=manzanas|яиц=huevos (cantidad)
 голод=hambre|после=después de|живёте=vive (usted)|центре=centro (en el)|лёд=hielo"""
 from glosas3 import G3
+from glosas4 import G4
 def completar(viejo):
     g=dict(viejo)
-    for p in (G2+'|'+G3).replace('\n','|').split('|'):
+    for p in (G2+'|'+G3+'|'+G4).replace('\n','|').split('|'):
         k,v=p.split('=',1); g[k]=v
     return g

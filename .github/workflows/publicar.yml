@@ -2,7 +2,7 @@ name: Publicar
 on:
   push:
     branches: [main]
-    paths: ["web/**", "contenido/**", "pdf/**", "anki/**", "*.py", ".github/workflows/publicar.yml"]
+    paths: ["web/**", "contenido/**", "pdf/**", "*.py", ".github/workflows/publicar.yml"]
   schedule:
     - cron: "17 9 * * *"
   workflow_dispatch:

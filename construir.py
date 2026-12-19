@@ -4,7 +4,6 @@ import json
 import os
 import shutil
 import sys
-import zipfile
 
 import taller
 
@@ -25,11 +24,6 @@ def main():
     shutil.copytree(os.path.join(BASE, "web"), SITIO)
     shutil.copytree(taller.CONTENIDO, os.path.join(SITIO, "contenido"))
     shutil.copytree(os.path.join(BASE, "pdf"), os.path.join(SITIO, "pdf"))
-    # complemento de Anki: un zip con los archivos en la raíz
-    os.makedirs(os.path.join(SITIO, "anki"))
-    with zipfile.ZipFile(os.path.join(SITIO, "anki", "liubliu.ankiaddon"), "w", zipfile.ZIP_DEFLATED) as z:
-        for f in ("__init__.py", "datos.py", "config.json", "manifest.json"):
-            z.writestr(zipfile.ZipInfo(f), open(os.path.join(BASE, "anki", "liubliu", f), encoding="utf-8").read())
     if "--sin-red" not in sys.argv:
         taller.preparar_audios()
         taller.actualizar_videos()
@@ -84,7 +78,7 @@ def main():
     for t, v in taller.frases_del_curso(("unidades.json", "historias.json", "tarjetas.json", "dialogos.json")):
         base.add("audio/" + os.path.basename(taller.ruta_audio(t, v)))
     previo = [r for r in fijo if not r.endswith(".mp3") or r in base]
-    app = [r for r in rutas if r not in fijo and not r.endswith((".pdf", ".ankiaddon")) and r not in (".nojekyll", "sw.js", "archivos.json", "version.json")]
+    app = [r for r in rutas if r not in fijo and not r.endswith(".pdf") and r not in (".nojekyll", "sw.js", "archivos.json", "version.json")]
     huella = hashlib.sha256()
     for r in rutas:
         if r in ("contenido/videos.json", "audios.json") or r.endswith(".mp3"):
