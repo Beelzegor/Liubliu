@@ -2479,5 +2479,1499 @@
     ]
    }
   ]
+ },
+ {
+  "id": "u06",
+  "n": 6,
+  "ru": "Кто со мной?",
+  "es": "Decir con quién, con qué y a qué te dedicas",
+  "puedes": [
+   "Decir con quién y con qué haces las cosas",
+   "Contar en qué trabajas o qué quieres ser",
+   "Situar algo: debajo, encima, detrás, al lado"
+  ],
+  "escenas": [
+   {
+    "id": "historia",
+    "t": "Escucha la historia",
+    "tipo": "historia",
+    "historia": "cap6"
+   },
+   {
+    "id": "patron",
+    "t": "Nota el patrón",
+    "tipo": "patron",
+    "intro": "Tres frases del apartamento 47. Fíjate en cómo acaban las palabras marcadas.",
+    "ejemplos": [
+     {
+      "ru": "Я рабо́тал вме́сте с де́душкой.",
+      "es": "Trabajé junto con el abuelo.",
+      "marca": "с де́душкой",
+      "grupo": 0
+     },
+     {
+      "ru": "Он был инжене́ром.",
+      "es": "Él era ingeniero.",
+      "marca": "инжене́ром",
+      "grupo": 1
+     },
+     {
+      "ru": "Ве́ра открыва́ет коро́бку ма́леньким ключо́м.",
+      "es": "Vera abre la caja con una llave pequeña.",
+      "marca": "ключо́м",
+      "grupo": 2
+     }
+    ],
+    "pregunta": {
+     "q": "Я пишу́ … .",
+     "ops": [
+      "карандашо́м",
+      "каранда́ш",
+      "карандаша́"
+     ],
+     "exp": "El lápiz es la herramienta: карандашо́м."
+    },
+    "idea": "Esta forma contesta a «¿con quién?», «¿con qué?» y «¿como qué?». Con personas y compañía lleva с. Con herramientas va sola, sin с. Y también aparece con «ser» en pasado y futuro, y con «trabajar como».",
+    "tabla": [
+     [
+      "",
+      "Con… (forma base)",
+      "Ejemplo"
+     ],
+     [
+      "masculino",
+      "брат, бра́том",
+      "Я живу́ с бра́том."
+     ],
+     [
+      "femenino",
+      "сестра́, сестро́й",
+      "Я говорю́ с сестро́й."
+     ],
+     [
+      "plural",
+      "друзья́, друзья́ми",
+      "Я гуля́ю с друзья́ми."
+     ],
+     [
+      "yo, tú",
+      "мной, тобо́й",
+      "Пойдём со мной!"
+     ],
+     [
+      "él, ella",
+      "ним, ней",
+      "Я рабо́таю с ней."
+     ],
+     [
+      "nosotros, ustedes, ellos",
+      "на́ми, ва́ми, ни́ми",
+      "Мо́жно с ва́ми?"
+     ]
+    ],
+    "mas": [
+     "Con с es compañía; sin с es herramienta: Я ем суп с хле́бом, pero Я ем суп ло́жкой.",
+     "Lugar: под столо́м (debajo), над столо́м (encima, sin tocar), за до́мом (detrás), пе́ред до́мом (delante), ря́дом с до́мом (al lado), ме́жду дома́ми (entre).",
+     "Verbos que la piden: занима́ться спо́ртом, интересова́ться исто́рией, по́льзоваться телефо́ном, стать врачо́м.",
+     "Tras ж, ш, ч, щ, ц sin acento se escribe -ем: с му́жем, с учи́тельницей."
+    ]
+   },
+   {
+    "id": "practica",
+    "t": "Practica",
+    "tipo": "practica",
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Я живу́ с … .",
+      "ops": [
+       "бра́том",
+       "брат",
+       "бра́та"
+      ],
+      "exp": "Compañía: с бра́том.",
+      "pat": "instrumental",
+      "id": "u06-practica-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Она́ пьёт чай с … .",
+      "ops": [
+       "молоко́м",
+       "молоко́",
+       "молока́"
+      ],
+      "exp": "чай с молоко́м.",
+      "pat": "instrumental",
+      "id": "u06-practica-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Мой оте́ц рабо́тает … .",
+      "ops": [
+       "врачо́м",
+       "врач",
+       "врачу́"
+      ],
+      "exp": "Trabajar «como»: врачо́м.",
+      "pat": "instrumental",
+      "id": "u06-practica-3"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Он ест суп … .",
+      "ops": [
+       "ло́жкой",
+       "с ло́жкой",
+       "ло́жка"
+      ],
+      "exp": "Herramienta: sin с.",
+      "pat": "instrumental",
+      "id": "u06-practica-4"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Пойдём со … !",
+      "ops": [
+       "мной",
+       "мне",
+       "меня́"
+      ],
+      "exp": "со мной: conmigo.",
+      "pat": "instrumental",
+      "id": "u06-practica-5"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Кот спит под … .",
+      "ops": [
+       "столо́м",
+       "стол",
+       "стола́"
+      ],
+      "exp": "¿Где? под столо́м.",
+      "pat": "instrumental",
+      "id": "u06-practica-6"
+     },
+     {
+      "tipo": "ordenar",
+      "ru": "Я гуля́ю в па́рке с друзья́ми.",
+      "es": "Paseo en el parque con amigos.",
+      "alt": [
+       "Я гуля́ю с друзья́ми в па́рке.",
+       "С друзья́ми я гуля́ю в па́рке."
+      ],
+      "pat": "instrumental",
+      "id": "u06-practica-7"
+     },
+     {
+      "tipo": "escucha",
+      "ru": "Апте́ка ря́дом с ба́нком.",
+      "v": "f",
+      "q": "¿Dónde está la farmacia?",
+      "ops": [
+       "Al lado del banco",
+       "Detrás del banco",
+       "Dentro del banco"
+      ],
+      "exp": "ря́дом с: al lado de.",
+      "pat": "instrumental",
+      "id": "u06-practica-8"
+     },
+     {
+      "tipo": "responder",
+      "ru": "С кем ты был в кино́?",
+      "v": "f",
+      "ops": [
+       "С сестро́й.",
+       "Сестра́.",
+       "К сестре́."
+      ],
+      "exp": "с кем: ¿con quién? С сестро́й.",
+      "pat": "instrumental",
+      "id": "u06-practica-9"
+     },
+     {
+      "tipo": "responder",
+      "ru": "Кем ты хо́чешь стать?",
+      "v": "f",
+      "ops": [
+       "Я хочу́ стать инжене́ром.",
+       "Я хочу́ инжене́р.",
+       "Я с инжене́ром."
+      ],
+      "exp": "стать + инжене́ром.",
+      "pat": "instrumental",
+      "id": "u06-practica-10"
+     },
+     {
+      "tipo": "dictado",
+      "ru": "Я говорю́ с ма́мой.",
+      "es": "Hablo con mi mamá.",
+      "v": "m",
+      "pat": "instrumental",
+      "id": "u06-practica-11"
+     },
+     {
+      "tipo": "texto",
+      "q": "Я пишу́ … . (ру́чка)",
+      "ok": [
+       "ручкой"
+      ],
+      "exp": "Herramienta: ру́чкой.",
+      "pat": "instrumental",
+      "id": "u06-practica-12"
+     }
+    ]
+   },
+   {
+    "id": "dialogo",
+    "t": "Conoce a alguien en una fiesta",
+    "tipo": "dialogo",
+    "dialogo": "znakomstvo"
+   },
+   {
+    "id": "usalo",
+    "t": "Cuéntalo tú",
+    "tipo": "usalo",
+    "habla": [
+     {
+      "ru": "С кем ты живёшь?",
+      "v": "f",
+      "es": "¿Con quién vives?",
+      "modelo": "Я живу́ с роди́телями и с бра́том.",
+      "mes": "Vivo con mis padres y con mi hermano."
+     },
+     {
+      "ru": "Кем ты хоте́л стать в де́тстве?",
+      "v": "f",
+      "es": "¿Qué querías ser de niño?",
+      "modelo": "В де́тстве я хоте́л стать космона́втом.",
+      "mes": "De niño quería ser cosmonauta."
+     },
+     {
+      "ru": "Чем ты занима́ешься в свобо́дное вре́мя?",
+      "v": "f",
+      "es": "¿A qué te dedicas en tu tiempo libre?",
+      "modelo": "Я занима́юсь спо́ртом и игра́ю с друзья́ми.",
+      "mes": "Hago deporte y juego con mis amigos."
+     }
+    ],
+    "escribe": {
+     "id": "u06-e",
+     "t": "Presenta a alguien de tu familia o a un amigo",
+     "pide": "Cuatro o cinco frases: quién es, en qué trabaja, con quién vive y qué hacen juntos.",
+     "modelo": "Мой друг Лу́ис рабо́тает по́варом. Он живёт с жено́й и с соба́кой. Ра́ньше он был учи́телем. Мы ча́сто гото́вим вме́сте: я помога́ю ему́ с сала́том.",
+     "mes": "Mi amigo Luis trabaja de cocinero. Vive con su esposa y con un perro. Antes era maestro. Cocinamos juntos a menudo: yo le ayudo con la ensalada."
+    }
+   },
+   {
+    "id": "reto",
+    "t": "Pruébalo con frases nuevas",
+    "tipo": "reto",
+    "n": 9,
+    "items": [
+     {
+      "tipo": "escucha",
+      "ru": "Я е́ду в о́тпуск с подру́гой.",
+      "v": "f",
+      "q": "¿Con quién va de vacaciones?",
+      "ops": [
+       "Con una amiga",
+       "Con su hermana",
+       "Sola"
+      ],
+      "exp": "с подру́гой.",
+      "pat": "instrumental",
+      "hab": "escucha",
+      "id": "u06-reto-1"
+     },
+     {
+      "tipo": "escucha",
+      "ru": "Ра́ньше он был учи́телем, а тепе́рь рабо́тает води́телем.",
+      "v": "m",
+      "q": "¿En qué trabaja ahora?",
+      "ops": [
+       "Es conductor",
+       "Es maestro",
+       "No trabaja"
+      ],
+      "exp": "тепе́рь рабо́тает води́телем.",
+      "pat": "instrumental",
+      "hab": "escucha",
+      "id": "u06-reto-2"
+     },
+     {
+      "tipo": "escucha",
+      "ru": "Ключи́ лежа́т под газе́той.",
+      "v": "f",
+      "q": "¿Dónde están las llaves?",
+      "ops": [
+       "Debajo del periódico",
+       "Al lado del periódico",
+       "Encima del periódico"
+      ],
+      "exp": "под газе́той.",
+      "pat": "instrumental",
+      "hab": "escucha",
+      "id": "u06-reto-3"
+     },
+     {
+      "tipo": "escucha",
+      "ru": "Мне ко́фе с молоко́м, но без са́хара.",
+      "v": "m",
+      "q": "¿Cómo quiere el café?",
+      "ops": [
+       "Con leche, sin azúcar",
+       "Con azúcar, sin leche",
+       "Solo"
+      ],
+      "exp": "с молоко́м, без са́хара.",
+      "pat": "instrumental",
+      "hab": "escucha",
+      "id": "u06-reto-4"
+     },
+     {
+      "tipo": "dictado",
+      "ru": "Встре́тимся пе́ред теа́тром.",
+      "es": "Nos vemos delante del teatro.",
+      "v": "m",
+      "pat": "instrumental",
+      "hab": "escucha",
+      "id": "u06-reto-5"
+     },
+     {
+      "tipo": "opcion",
+      "q": "¿Dónde está el café?",
+      "ops": [
+       "Detrás del museo",
+       "Delante del museo",
+       "Dentro del museo"
+      ],
+      "exp": "за музе́ем: detrás.",
+      "pat": "instrumental",
+      "hab": "lectura",
+      "texto": "Приве́т! Я жду тебя́ в кафе́. Оно́ нахо́дится за музе́ем, ря́дом с па́рком. Я сижу́ у окна́.",
+      "id": "u06-reto-6"
+     },
+     {
+      "tipo": "opcion",
+      "q": "¿A qué se dedica Olga?",
+      "ops": [
+       "Es periodista",
+       "Es fotógrafa",
+       "Es profesora"
+      ],
+      "exp": "рабо́тает журнали́стом.",
+      "pat": "instrumental",
+      "hab": "lectura",
+      "texto": "О́льга рабо́тает журнали́стом. Её муж — фото́граф. Они́ ча́сто е́здят в командиро́вки вме́сте: она́ пи́шет, а он фотографи́рует.",
+      "id": "u06-reto-7"
+     },
+     {
+      "tipo": "opcion",
+      "q": "¿Qué ofrecen a los niños?",
+      "ops": [
+       "Dibujar con pinturas",
+       "Nadar",
+       "Cocinar"
+      ],
+      "exp": "рису́ют кра́сками.",
+      "pat": "instrumental",
+      "hab": "lectura",
+      "texto": "Кружо́к для дете́й. По суббо́там де́ти рису́ют кра́сками и занима́ются му́зыкой. Нача́ло в оди́ннадцать часо́в. Приходи́те с роди́телями!",
+      "id": "u06-reto-8"
+     },
+     {
+      "tipo": "opcion",
+      "q": "¿Por qué no vino Antón?",
+      "ops": [
+       "Está con su hijo en el médico",
+       "Está enfermo",
+       "Está trabajando"
+      ],
+      "exp": "он с сы́ном у врача́.",
+      "pat": "instrumental",
+      "hab": "lectura",
+      "texto": "Анто́н сего́дня не придёт. Он с сы́ном у врача́. Ничего́ стра́шного, про́сто ка́шель. За́втра он бу́дет на рабо́те.",
+      "id": "u06-reto-9"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Я интересу́юсь … .",
+      "ops": [
+       "исто́рией",
+       "исто́рию",
+       "исто́рия"
+      ],
+      "exp": "интересова́ться pide исто́рией.",
+      "pat": "instrumental",
+      "hab": "gramatica",
+      "id": "u06-reto-10"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Он разгова́ривает с … .",
+      "ops": [
+       "сосе́дом",
+       "сосе́да",
+       "сосе́ду"
+      ],
+      "exp": "с сосе́дом.",
+      "pat": "instrumental",
+      "hab": "gramatica",
+      "id": "u06-reto-11"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Ле́том я бу́ду рабо́тать … .",
+      "ops": [
+       "официа́нтом",
+       "официа́нт",
+       "официа́нта"
+      ],
+      "exp": "рабо́тать + официа́нтом.",
+      "pat": "instrumental",
+      "hab": "gramatica",
+      "id": "u06-reto-12"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Я ре́жу хлеб … .",
+      "ops": [
+       "ножо́м",
+       "с ножо́м",
+       "нож"
+      ],
+      "exp": "Herramienta, sin с: ножо́м.",
+      "pat": "instrumental",
+      "hab": "gramatica",
+      "id": "u06-reto-13"
+     },
+     {
+      "tipo": "texto",
+      "q": "Я живу́ с … . (роди́тели)",
+      "ok": [
+       "родителями"
+      ],
+      "exp": "с роди́телями.",
+      "pat": "instrumental",
+      "hab": "gramatica",
+      "id": "u06-reto-14"
+     },
+     {
+      "tipo": "texto",
+      "q": "Мо́жно с … ? (вы)",
+      "ok": [
+       "вами"
+      ],
+      "exp": "с ва́ми.",
+      "pat": "instrumental",
+      "hab": "gramatica",
+      "id": "u06-reto-15"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "u07",
+  "n": 7,
+  "ru": "Вошёл и вы́шел",
+  "es": "Contar por dónde vas: entrar, salir, llegar, cruzar",
+  "puedes": [
+   "Contar un recorrido paso a paso",
+   "Entender y dar indicaciones en la calle",
+   "Decir si alguien llegó, se fue o solo pasó un momento"
+  ],
+  "escenas": [
+   {
+    "id": "historia",
+    "t": "Escucha la historia",
+    "tipo": "historia",
+    "historia": "cap7"
+   },
+   {
+    "id": "patron",
+    "t": "Nota el patrón",
+    "tipo": "patron",
+    "intro": "Tres momentos del viaje. El verbo es el mismo, идти́, con una piececita delante.",
+    "ejemplos": [
+     {
+      "ru": "Они́ вошли́ в ваго́н.",
+      "es": "Entraron en el vagón.",
+      "marca": "вошли́",
+      "grupo": 0
+     },
+     {
+      "ru": "Они́ вы́шли из до́ма.",
+      "es": "Salieron de casa.",
+      "marca": "вы́шли",
+      "grupo": 1
+     },
+     {
+      "ru": "Мужчи́на подошёл к две́ри.",
+      "es": "El hombre se acercó a la puerta.",
+      "marca": "подошёл",
+      "grupo": 2
+     }
+    ],
+    "pregunta": {
+     "q": "Он … в ко́мнату и сел.",
+     "ops": [
+      "вошёл",
+      "вы́шел",
+      "ушёл"
+     ],
+     "exp": "в- es hacia adentro: вошёл."
+    },
+    "idea": "La piececita de delante dibuja el movimiento: в- entra, вы- sale, при- llega, у- se va. El resto del verbo solo dice si vas a pie (-йти) o en transporte (-ехать). Si conoces la pieza, entiendes verbos que nunca has visto.",
+    "tabla": [
+     [
+      "Pieza",
+      "A pie",
+      "En transporte"
+     ],
+     [
+      "при-: llegar",
+      "прийти́, пришёл",
+      "прие́хать, прие́хал"
+     ],
+     [
+      "у-: irse",
+      "уйти́, ушёл",
+      "уе́хать, уе́хал"
+     ],
+     [
+      "в-: entrar",
+      "войти́, вошёл",
+      "въе́хать, въе́хал"
+     ],
+     [
+      "вы-: salir",
+      "вы́йти, вы́шел",
+      "вы́ехать, вы́ехал"
+     ],
+     [
+      "под-: acercarse",
+      "подойти́, подошёл",
+      "подъе́хать, подъе́хал"
+     ],
+     [
+      "до-: llegar hasta",
+      "дойти́, дошёл",
+      "дое́хать, дое́хал"
+     ],
+     [
+      "пере-: cruzar",
+      "перейти́, перешёл",
+      "перее́хать, перее́хал"
+     ],
+     [
+      "за-: pasar un momento",
+      "зайти́, зашёл",
+      "зае́хать, зае́хал"
+     ]
+    ],
+    "mas": [
+     "Cada pieza trae su preposición: войти́ в, вы́йти из, подойти́ к, дойти́ до, зайти́ в или к.",
+     "Para costumbres se usa la pareja con -ходить y -езжать: Он всегда́ прихо́дит по́здно. По́езд ухо́дит в семь.",
+     "En femenino y plural cae la ё: он вошёл, она́ вошла́, они́ вошли́.",
+     "перее́хать también es mudarse: Мы перее́хали в но́вую кварти́ру.",
+     "вы- siempre lleva el acento en el verbo terminado: вы́йти, вы́шел, вы́ехать."
+    ]
+   },
+   {
+    "id": "practica",
+    "t": "Practica",
+    "tipo": "practica",
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "А́нна … из до́ма в во́семь утра́.",
+      "ops": [
+       "вы́шла",
+       "вошла́",
+       "подошла́"
+      ],
+      "exp": "из: de adentro hacia afuera, вы́шла.",
+      "pat": "prefijos",
+      "id": "u07-practica-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Как хорошо́, что ты наконе́ц … к нам!",
+      "ops": [
+       "прие́хал",
+       "уе́хал",
+       "вы́ехал"
+      ],
+      "exp": "Llegó a nuestra casa: прие́хал.",
+      "pat": "prefijos",
+      "id": "u07-practica-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Он … к окну́ и откры́л его́.",
+      "ops": [
+       "подошёл",
+       "вошёл",
+       "вы́шел"
+      ],
+      "exp": "к: acercarse, подошёл.",
+      "pat": "prefijos",
+      "id": "u07-practica-3"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Как … до це́нтра?",
+      "ops": [
+       "дойти́",
+       "вы́йти",
+       "войти́"
+      ],
+      "exp": "до: llegar hasta, дойти́.",
+      "pat": "prefijos",
+      "id": "u07-practica-4"
+     },
+     {
+      "tipo": "opcion",
+      "q": "По́сле рабо́ты я … в магази́н за хле́бом.",
+      "ops": [
+       "зашёл",
+       "перешёл",
+       "подошёл"
+      ],
+      "exp": "Una parada breve: зашёл.",
+      "pat": "prefijos",
+      "id": "u07-practica-5"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Здесь нельзя́ … у́лицу.",
+      "ops": [
+       "переходи́ть",
+       "приходи́ть",
+       "выходи́ть"
+      ],
+      "exp": "Cruzar: переходи́ть.",
+      "pat": "prefijos",
+      "id": "u07-practica-6"
+     },
+     {
+      "tipo": "escucha",
+      "ru": "Извини́те, А́нна Петро́вна уже́ ушла́.",
+      "v": "f",
+      "q": "¿Qué pasa con Anna Petrovna?",
+      "ops": [
+       "Ya se fue",
+       "Acaba de llegar",
+       "Está entrando"
+      ],
+      "exp": "ушла́: se fue.",
+      "pat": "prefijos",
+      "id": "u07-practica-7"
+     },
+     {
+      "tipo": "escucha",
+      "ru": "Вы выхо́дите на сле́дующей?",
+      "v": "m",
+      "q": "¿Dónde oirías esto?",
+      "ops": [
+       "En el autobús",
+       "En una cocina",
+       "En el cine"
+      ],
+      "exp": "Es lo que se pregunta para pasar hacia la puerta del autobús o del metro.",
+      "pat": "prefijos",
+      "id": "u07-practica-8"
+     },
+     {
+      "tipo": "responder",
+      "ru": "Где Ма́ша?",
+      "v": "f",
+      "ops": [
+       "Она́ вы́шла на пять мину́т.",
+       "Она́ вы́шла из пять мину́т.",
+       "Она́ дошла́."
+      ],
+      "exp": "вы́йти на пять мину́т: salir un momento.",
+      "pat": "prefijos",
+      "id": "u07-practica-9"
+     },
+     {
+      "tipo": "ordenar",
+      "ru": "Мы дошли́ до вокза́ла за де́сять мину́т.",
+      "es": "Llegamos a la estación en diez minutos.",
+      "alt": [
+       "За де́сять мину́т мы дошли́ до вокза́ла.",
+       "Мы за де́сять мину́т дошли́ до вокза́ла."
+      ],
+      "pat": "prefijos",
+      "id": "u07-practica-10"
+     },
+     {
+      "tipo": "dictado",
+      "ru": "Он пришёл домо́й по́здно.",
+      "es": "Llegó tarde a casa.",
+      "v": "m",
+      "pat": "prefijos",
+      "id": "u07-practica-11"
+     },
+     {
+      "tipo": "texto",
+      "q": "Она́ … в ко́мнату. (entró)",
+      "ok": [
+       "вошла",
+       "зашла"
+      ],
+      "exp": "она́ вошла́.",
+      "pat": "prefijos",
+      "id": "u07-practica-12"
+     }
+    ]
+   },
+   {
+    "id": "dialogo",
+    "t": "Pregunta cómo llegar",
+    "tipo": "dialogo",
+    "dialogo": "doroga"
+   },
+   {
+    "id": "usalo",
+    "t": "Cuéntalo tú",
+    "tipo": "usalo",
+    "habla": [
+     {
+      "ru": "Когда́ ты обы́чно выхо́дишь из до́ма?",
+      "v": "f",
+      "es": "¿Cuándo sueles salir de casa?",
+      "modelo": "Обы́чно я выхожу́ из до́ма в во́семь утра́.",
+      "mes": "Normalmente salgo de casa a las ocho de la mañana."
+     },
+     {
+      "ru": "Как дойти́ от твоего́ до́ма до магази́на?",
+      "v": "f",
+      "es": "¿Cómo se llega de tu casa a la tienda?",
+      "modelo": "На́до вы́йти из до́ма, перейти́ у́лицу и пройти́ пря́мо две мину́ты.",
+      "mes": "Hay que salir de casa, cruzar la calle y seguir recto dos minutos."
+     },
+     {
+      "ru": "Куда́ ты захо́дишь по доро́ге домо́й?",
+      "v": "f",
+      "es": "¿A dónde pasas de camino a casa?",
+      "modelo": "Иногда́ я захожу́ в кафе́ и́ли к дру́гу.",
+      "mes": "A veces paso por un café o por casa de un amigo."
+     }
+    ],
+    "escribe": {
+     "id": "u07-e",
+     "t": "Cuenta un viaje",
+     "pide": "Cinco o seis frases: cuándo saliste, cómo fuiste, cuándo llegaste y qué hiciste al llegar.",
+     "modelo": "Я вы́ехал из до́ма ра́но у́тром. Снача́ла я дое́хал на авто́бусе до вокза́ла. По́езд пришёл во́время. Я прие́хал на мо́ре в два часа́ дня. Я сра́зу подошёл к воде́, но она́ была́ холо́дная!",
+     "mes": "Salí de casa temprano por la mañana. Primero fui en autobús hasta la estación. El tren llegó a tiempo. Llegué al mar a las dos de la tarde. Me acerqué enseguida al agua, ¡pero estaba fría!"
+    }
+   },
+   {
+    "id": "reto",
+    "t": "Pruébalo con frases nuevas",
+    "tipo": "reto",
+    "n": 9,
+    "items": [
+     {
+      "tipo": "escucha",
+      "ru": "Перейди́те че́рез доро́гу и иди́те нале́во.",
+      "v": "f",
+      "q": "¿Qué hay que hacer primero?",
+      "ops": [
+       "Cruzar la calle",
+       "Girar a la izquierda",
+       "Subir al autobús"
+      ],
+      "exp": "перейди́те че́рез доро́гу.",
+      "pat": "prefijos",
+      "hab": "escucha",
+      "id": "u07-reto-1"
+     },
+     {
+      "tipo": "escucha",
+      "ru": "Мы перее́хали в но́вую кварти́ру в ма́рте.",
+      "v": "m",
+      "q": "¿Qué hicieron en marzo?",
+      "ops": [
+       "Se mudaron",
+       "Viajaron",
+       "Vendieron el apartamento"
+      ],
+      "exp": "перее́хать: mudarse.",
+      "pat": "prefijos",
+      "hab": "escucha",
+      "id": "u07-reto-2"
+     },
+     {
+      "tipo": "escucha",
+      "ru": "Я зайду́ к тебе́ по́сле рабо́ты.",
+      "v": "f",
+      "q": "¿Qué va a hacer?",
+      "ops": [
+       "Pasar por tu casa después del trabajo",
+       "Irse del trabajo para siempre",
+       "Llamarte por la noche"
+      ],
+      "exp": "зайти́ к: pasar a ver a alguien.",
+      "pat": "prefijos",
+      "hab": "escucha",
+      "id": "u07-reto-3"
+     },
+     {
+      "tipo": "escucha",
+      "ru": "Когда́ я вошёл, все уже́ ушли́.",
+      "v": "m",
+      "q": "¿A quién encontró al entrar?",
+      "ops": [
+       "A nadie",
+       "A todos",
+       "A un amigo"
+      ],
+      "exp": "все уже́ ушли́: ya se habían ido todos.",
+      "pat": "prefijos",
+      "hab": "escucha",
+      "id": "u07-reto-4"
+     },
+     {
+      "tipo": "dictado",
+      "ru": "Авто́бус ещё не подошёл.",
+      "es": "El autobús todavía no ha llegado.",
+      "v": "m",
+      "pat": "prefijos",
+      "hab": "escucha",
+      "id": "u07-reto-5"
+     },
+     {
+      "tipo": "opcion",
+      "q": "¿Dónde hay que bajarse?",
+      "ops": [
+       "En la tercera parada",
+       "En la primera parada",
+       "En la última parada"
+      ],
+      "exp": "вы́йдите на тре́тьей остано́вке.",
+      "pat": "prefijos",
+      "hab": "lectura",
+      "texto": "Как к нам дое́хать: от вокза́ла на авто́бусе но́мер пять. Вы́йдите на тре́тьей остано́вке, перейди́те у́лицу. Наш дом — жёлтый.",
+      "id": "u07-reto-6"
+     },
+     {
+      "tipo": "opcion",
+      "q": "¿Cuándo vuelve la doctora?",
+      "ops": [
+       "En una hora",
+       "Mañana",
+       "No vuelve"
+      ],
+      "exp": "верну́сь че́рез час.",
+      "pat": "prefijos",
+      "hab": "lectura",
+      "texto": "Объявле́ние на две́ри: «Вы́шла на обе́д. Верну́сь че́рез час. Е́сли э́то сро́чно, подойди́те в кабине́т но́мер семь».",
+      "id": "u07-reto-7"
+     },
+     {
+      "tipo": "opcion",
+      "q": "¿Por qué llegó tarde Iván?",
+      "ops": [
+       "El tren salió con retraso",
+       "Se perdió",
+       "Se durmió"
+      ],
+      "exp": "по́езд вы́шел на час по́зже.",
+      "pat": "prefijos",
+      "hab": "lectura",
+      "texto": "Ива́н прие́хал то́лько ве́чером. Его́ по́езд вы́шел на час по́зже, а пото́м до́лго стоя́л в ма́леньком го́роде.",
+      "id": "u07-reto-8"
+     },
+     {
+      "tipo": "opcion",
+      "q": "¿Qué hizo Katia antes de ir a casa?",
+      "ops": [
+       "Pasó por la farmacia",
+       "Pasó por la escuela",
+       "Cruzó el parque"
+      ],
+      "exp": "зашла́ в апте́ку.",
+      "pat": "prefijos",
+      "hab": "lectura",
+      "texto": "Ка́тя вы́шла с рабо́ты в шесть, зашла́ в апте́ку, а пото́м пошла́ домо́й. До до́ма она́ дошла́ бы́стро.",
+      "id": "u07-reto-9"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Самолёт уже́ здесь. Он … но́чью.",
+      "ops": [
+       "прилете́л",
+       "улете́л",
+       "вы́летел"
+      ],
+      "exp": "Ya está aquí: llegó, прилете́л.",
+      "pat": "prefijos",
+      "hab": "gramatica",
+      "id": "u07-reto-10"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Мы … из Москвы́ в пять утра́.",
+      "ops": [
+       "вы́ехали",
+       "въе́хали",
+       "подъе́хали"
+      ],
+      "exp": "из: salimos, вы́ехали.",
+      "pat": "prefijos",
+      "hab": "gramatica",
+      "id": "u07-reto-11"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Он … ко мне и спроси́л, кото́рый час.",
+      "ops": [
+       "подошёл",
+       "дошёл",
+       "вы́шел"
+      ],
+      "exp": "ко мне: se acercó, подошёл.",
+      "pat": "prefijos",
+      "hab": "gramatica",
+      "id": "u07-reto-12"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Ка́ждый день она́ … домо́й в семь.",
+      "ops": [
+       "прихо́дит",
+       "придёт",
+       "пришла́"
+      ],
+      "exp": "Costumbre: прихо́дит.",
+      "pat": "prefijos",
+      "hab": "gramatica",
+      "id": "u07-reto-13"
+     },
+     {
+      "tipo": "texto",
+      "q": "Мы … до па́рка. (llegamos hasta, a pie)",
+      "ok": [
+       "дошли"
+      ],
+      "exp": "до: дошли́.",
+      "pat": "prefijos",
+      "hab": "gramatica",
+      "id": "u07-reto-14"
+     },
+     {
+      "tipo": "texto",
+      "q": "Он … из ко́мнаты. (salió)",
+      "ok": [
+       "вышел"
+      ],
+      "exp": "из: вы́шел.",
+      "pat": "prefijos",
+      "hab": "gramatica",
+      "id": "u07-reto-15"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "u08",
+  "n": 8,
+  "ru": "Дом, кото́рый говори́т",
+  "es": "Unir dos ideas en una sola frase",
+  "puedes": [
+   "Explicar de qué persona o cosa hablas",
+   "Unir frases cortas en una larga",
+   "Comparar dos cosas"
+  ],
+  "escenas": [
+   {
+    "id": "historia",
+    "t": "Escucha la historia",
+    "tipo": "historia",
+    "historia": "cap8"
+   },
+   {
+    "id": "patron",
+    "t": "Nota el patrón",
+    "tipo": "patron",
+    "intro": "Tres frases del faro. En español bastaría con «que».",
+    "ejemplos": [
+     {
+      "ru": "Мужчи́на, кото́рого они́ ви́дели в по́езде.",
+      "es": "El hombre al que vieron en el tren.",
+      "marca": "кото́рого",
+      "grupo": 0
+     },
+     {
+      "ru": "Ра́дио, кото́рое рабо́тает без электри́чества.",
+      "es": "La radio que funciona sin electricidad.",
+      "marca": "кото́рое",
+      "grupo": 1
+     },
+     {
+      "ru": "Плёнка, на кото́рой был го́лос де́душки.",
+      "es": "La cinta en la que estaba la voz del abuelo.",
+      "marca": "кото́рой",
+      "grupo": 2
+     }
+    ],
+    "pregunta": {
+     "q": "Вот кни́га, … я чита́ю.",
+     "ops": [
+      "кото́рую",
+      "кото́рая",
+      "кото́рый"
+     ],
+     "exp": "La leo a ella: кото́рую, como кни́гу."
+    },
+    "idea": "кото́рый es nuestro «que» para cosas y personas, pero se comporta como un adjetivo. Toma el género de la palabra de la que hablas, y el final según su papel en la segunda mitad. Truco: cámbialo por esa palabra y mira cómo quedaría.",
+    "tabla": [
+     [
+      "Papel en la 2.ª parte",
+      "masculino",
+      "femenino"
+     ],
+     [
+      "hace algo",
+      "друг, кото́рый зна́ет",
+      "подру́га, кото́рая зна́ет"
+     ],
+     [
+      "lo ves, lo lees",
+      "фильм, кото́рый я смотрю́",
+      "кни́га, кото́рую я чита́ю"
+     ],
+     [
+      "a quien ves (persona)",
+      "друг, кото́рого я жду",
+      "подру́га, кото́рую я жду"
+     ],
+     [
+      "le das, le escribes",
+      "друг, кото́рому я пишу́",
+      "подру́га, кото́рой я пишу́"
+     ],
+     [
+      "con quien",
+      "друг, с кото́рым я живу́",
+      "подру́га, с кото́рой я живу́"
+     ],
+     [
+      "en el que",
+      "дом, в кото́ром я живу́",
+      "кварти́ра, в кото́рой я живу́"
+     ]
+    ],
+    "mas": [
+     "Plural para todos: друзья́, кото́рые…; кни́ги, кото́рые…",
+     "Neutro: письмо́, кото́рое пришло́.",
+     "Siempre lleva coma delante, y la preposición va pegada a él: дом, в кото́ром…",
+     "No se puede quitar, aunque en español a veces lo acortes.",
+     "что une de otra manera: Я зна́ю, что он до́ма. Ahí no hay una cosa descrita, sino un hecho."
+    ]
+   },
+   {
+    "id": "practica",
+    "t": "Practica",
+    "tipo": "practica",
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Я зна́ю челове́ка, … живёт на маяке́.",
+      "ops": [
+       "кото́рый",
+       "кото́рого",
+       "кото́рая"
+      ],
+      "exp": "Él vive: кото́рый.",
+      "pat": "cual",
+      "id": "u08-practica-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Вот маши́на, … я купи́л.",
+      "ops": [
+       "кото́рую",
+       "кото́рая",
+       "кото́рый"
+      ],
+      "exp": "La compré: кото́рую.",
+      "pat": "cual",
+      "id": "u08-practica-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Э́то дом, в … я роди́лся.",
+      "ops": [
+       "кото́ром",
+       "кото́рый",
+       "кото́рого"
+      ],
+      "exp": "в до́ме, в кото́ром.",
+      "pat": "cual",
+      "id": "u08-practica-3"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Где письмо́, … пришло́ вчера́?",
+      "ops": [
+       "кото́рое",
+       "кото́рая",
+       "кото́рый"
+      ],
+      "exp": "письмо́ es neutro: кото́рое.",
+      "pat": "cual",
+      "id": "u08-practica-4"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Э́то друзья́, с … я игра́ю.",
+      "ops": [
+       "кото́рыми",
+       "кото́рые",
+       "кото́рых"
+      ],
+      "exp": "с друзья́ми, с кото́рыми.",
+      "pat": "cual",
+      "id": "u08-practica-5"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Мужчи́на, … я жду, опа́здывает.",
+      "ops": [
+       "кото́рого",
+       "кото́рый",
+       "кото́рому"
+      ],
+      "exp": "Lo espero a él: кото́рого.",
+      "pat": "cual",
+      "id": "u08-practica-6"
+     },
+     {
+      "tipo": "escucha",
+      "ru": "Фильм, кото́рый мы смотре́ли, был ску́чный.",
+      "v": "f",
+      "q": "¿Qué fue aburrido?",
+      "ops": [
+       "La película que vieron",
+       "El libro que leyeron",
+       "La persona con la que hablaron"
+      ],
+      "exp": "фильм, кото́рый мы смотре́ли.",
+      "pat": "cual",
+      "id": "u08-practica-7"
+     },
+     {
+      "tipo": "escucha",
+      "ru": "Моя́ сестра́ ста́рше, чем я.",
+      "v": "m",
+      "q": "¿Quién es mayor?",
+      "ops": [
+       "Su hermana",
+       "Él",
+       "Tienen la misma edad"
+      ],
+      "exp": "ста́рше, чем я: mayor que yo.",
+      "pat": "cual",
+      "id": "u08-practica-8"
+     },
+     {
+      "tipo": "responder",
+      "ru": "Кака́я кни́га тебе́ нра́вится?",
+      "v": "f",
+      "ops": [
+       "Та, кото́рую ты мне дала́.",
+       "Та, кото́рый ты мне дала́.",
+       "Та, что́бы ты мне дала́."
+      ],
+      "exp": "Me la diste: кото́рую.",
+      "pat": "cual",
+      "id": "u08-practica-9"
+     },
+     {
+      "tipo": "ordenar",
+      "ru": "Вот кафе́, в кото́ром мы встре́тились.",
+      "es": "Este es el café en el que nos conocimos.",
+      "alt": [],
+      "pat": "cual",
+      "id": "u08-practica-10"
+     },
+     {
+      "tipo": "dictado",
+      "ru": "Э́то пе́сня, кото́рую я люблю́.",
+      "es": "Es la canción que me gusta.",
+      "v": "m",
+      "pat": "cual",
+      "id": "u08-practica-11"
+     },
+     {
+      "tipo": "texto",
+      "q": "Де́вушка, … сиди́т у окна́, моя́ сестра́.",
+      "ok": [
+       "которая"
+      ],
+      "exp": "Ella está sentada: кото́рая.",
+      "pat": "cual",
+      "id": "u08-practica-12"
+     }
+    ]
+   },
+   {
+    "id": "dialogo",
+    "t": "Describe lo que perdiste",
+    "tipo": "dialogo",
+    "dialogo": "veshchi"
+   },
+   {
+    "id": "usalo",
+    "t": "Cuéntalo tú",
+    "tipo": "usalo",
+    "habla": [
+     {
+      "ru": "Расскажи́ о челове́ке, кото́рого ты лю́бишь.",
+      "v": "f",
+      "es": "Háblame de una persona a la que quieres.",
+      "modelo": "Э́то моя́ ба́бушка, кото́рая живёт в дере́вне. Она́ са́мая до́брая.",
+      "mes": "Es mi abuela, que vive en el pueblo. Es la más buena."
+     },
+     {
+      "ru": "Како́й фильм ты по́мнишь лу́чше всего́?",
+      "v": "f",
+      "es": "¿Qué película recuerdas mejor?",
+      "modelo": "Лу́чше всего́ я по́мню фильм, кото́рый смотре́л в де́тстве. Он о ко́смосе.",
+      "mes": "La que mejor recuerdo es una película que vi de niño. Es sobre el espacio."
+     },
+     {
+      "ru": "Где лу́чше жить: в го́роде и́ли в дере́вне?",
+      "v": "f",
+      "es": "¿Dónde es mejor vivir: en la ciudad o en el campo?",
+      "modelo": "В го́роде интере́снее, но в дере́вне споко́йнее.",
+      "mes": "En la ciudad es más interesante, pero en el campo es más tranquilo."
+     }
+    ],
+    "escribe": {
+     "id": "u08-e",
+     "t": "Describe tu lugar favorito",
+     "pide": "Cinco o seis frases. Usa кото́рый al menos dos veces y compara con otro lugar.",
+     "modelo": "Моё люби́мое ме́сто — пляж, кото́рый нахо́дится ря́дом с мои́м до́мом. Там есть кафе́, в кото́ром гото́вят вку́сную ры́бу. У́тром там споко́йнее, чем ве́чером. Туда́ прихо́дят лю́ди, кото́рых я зна́ю с де́тства.",
+     "mes": "Mi lugar favorito es la playa que está cerca de mi casa. Allí hay un café en el que preparan un pescado rico. Por la mañana es más tranquila que por la tarde. Allí va gente que conozco desde la infancia."
+    }
+   },
+   {
+    "id": "reto",
+    "t": "Pruébalo con frases nuevas",
+    "tipo": "reto",
+    "n": 9,
+    "items": [
+     {
+      "tipo": "escucha",
+      "ru": "Па́рень, с кото́рым я учу́сь, говори́т по-испа́нски.",
+      "v": "f",
+      "q": "¿Quién habla español?",
+      "ops": [
+       "Un compañero de estudios",
+       "Un profesor",
+       "Un vecino"
+      ],
+      "exp": "па́рень, с кото́рым я учу́сь.",
+      "pat": "cual",
+      "hab": "escucha",
+      "id": "u08-reto-1"
+     },
+     {
+      "tipo": "escucha",
+      "ru": "Дай мне ча́шку, кото́рая стои́т на столе́.",
+      "v": "m",
+      "q": "¿Qué taza quiere?",
+      "ops": [
+       "La que está en la mesa",
+       "La que está en el armario",
+       "Una nueva"
+      ],
+      "exp": "кото́рая стои́т на столе́.",
+      "pat": "cual",
+      "hab": "escucha",
+      "id": "u08-reto-2"
+     },
+     {
+      "tipo": "escucha",
+      "ru": "По́езд быстре́е, но авто́бус деше́вле.",
+      "v": "f",
+      "q": "¿Qué ventaja tiene el autobús?",
+      "ops": [
+       "Es más barato",
+       "Es más rápido",
+       "Es más cómodo"
+      ],
+      "exp": "деше́вле: más barato.",
+      "pat": "cual",
+      "hab": "escucha",
+      "id": "u08-reto-3"
+     },
+     {
+      "tipo": "escucha",
+      "ru": "Я забы́л и́мя челове́ка, кото́рому я звони́л.",
+      "v": "m",
+      "q": "¿Qué olvidó?",
+      "ops": [
+       "El nombre de la persona a la que llamó",
+       "El número de teléfono",
+       "Llamar a una persona"
+      ],
+      "exp": "и́мя челове́ка, кото́рому я звони́л.",
+      "pat": "cual",
+      "hab": "escucha",
+      "id": "u08-reto-4"
+     },
+     {
+      "tipo": "dictado",
+      "ru": "Сего́дня тепле́е, чем вчера́.",
+      "es": "Hoy hace más calor que ayer.",
+      "v": "m",
+      "pat": "cual",
+      "hab": "escucha",
+      "id": "u08-reto-5"
+     },
+     {
+      "tipo": "opcion",
+      "q": "¿Qué busca esta persona?",
+      "ops": [
+       "Un apartamento cerca del metro",
+       "Un compañero de piso",
+       "Un trabajo"
+      ],
+      "exp": "ищу́ кварти́ру, кото́рая нахо́дится ря́дом с метро́.",
+      "pat": "cual",
+      "hab": "lectura",
+      "texto": "Ищу́ кварти́ру, кото́рая нахо́дится ря́дом с метро́. У меня́ есть кот, кото́рый не шуми́т и не лома́ет ме́бель. Почти́.",
+      "id": "u08-reto-6"
+     },
+     {
+      "tipo": "opcion",
+      "q": "¿Qué café recomienda el autor?",
+      "ops": [
+       "El que está en la calle Lenin",
+       "El más barato",
+       "El más grande"
+      ],
+      "exp": "мне бо́льше нра́вится то, кото́рое на у́лице Ле́нина.",
+      "pat": "cual",
+      "hab": "lectura",
+      "texto": "В на́шем райо́не два кафе́. Одно́ бо́льше и деше́вле, но мне бо́льше нра́вится то, кото́рое на у́лице Ле́нина. Ко́фе там вкусне́е.",
+      "id": "u08-reto-7"
+     },
+     {
+      "tipo": "opcion",
+      "q": "¿Quién llamó?",
+      "ops": [
+       "Una mujer con la que trabajó la mamá",
+       "La mamá",
+       "Una vecina"
+      ],
+      "exp": "же́нщина, с кото́рой ты рабо́тала.",
+      "pat": "cual",
+      "hab": "lectura",
+      "texto": "Ма́ма, тебе́ звони́ла же́нщина, с кото́рой ты рабо́тала в шко́ле. Она́ позвони́т ещё раз ве́чером. Её но́мер на столе́.",
+      "id": "u08-reto-8"
+     },
+     {
+      "tipo": "opcion",
+      "q": "¿Por qué eligió el tren?",
+      "ops": [
+       "Es más tranquilo",
+       "Es más barato",
+       "Es más rápido"
+      ],
+      "exp": "в по́езде споко́йнее.",
+      "pat": "cual",
+      "hab": "lectura",
+      "texto": "Самолёт быстре́е, а авто́бус деше́вле. Но я е́ду на по́езде: в по́езде споко́йнее, и мо́жно чита́ть.",
+      "id": "u08-reto-9"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Студе́нты, … живу́т здесь, из Кита́я.",
+      "ops": [
+       "кото́рые",
+       "кото́рый",
+       "кото́рых"
+      ],
+      "exp": "Plural, ellos viven: кото́рые.",
+      "pat": "cual",
+      "hab": "gramatica",
+      "id": "u08-reto-10"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Го́род, в … я живу́, о́чень ста́рый.",
+      "ops": [
+       "кото́ром",
+       "кото́рый",
+       "кото́рой"
+      ],
+      "exp": "в го́роде, в кото́ром.",
+      "pat": "cual",
+      "hab": "gramatica",
+      "id": "u08-reto-11"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Подру́га, … я пишу́, живёт в Каза́ни.",
+      "ops": [
+       "кото́рой",
+       "кото́рую",
+       "кото́рая"
+      ],
+      "exp": "Le escribo a ella: кото́рой.",
+      "pat": "cual",
+      "hab": "gramatica",
+      "id": "u08-reto-12"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Москва́ … , чем Каза́нь.",
+      "ops": [
+       "бо́льше",
+       "большо́й",
+       "бо́льшая"
+      ],
+      "exp": "Más grande: бо́льше.",
+      "pat": "cual",
+      "hab": "gramatica",
+      "id": "u08-reto-13"
+     },
+     {
+      "tipo": "texto",
+      "q": "Вот ключ, … я иска́л.",
+      "ok": [
+       "который"
+      ],
+      "exp": "Lo buscaba, y es una cosa: кото́рый.",
+      "pat": "cual",
+      "hab": "gramatica",
+      "id": "u08-reto-14"
+     },
+     {
+      "tipo": "texto",
+      "q": "Э́то кни́га, … мне нра́вится.",
+      "ok": [
+       "которая"
+      ],
+      "exp": "Lo que gusta no cambia: кото́рая.",
+      "pat": "cual",
+      "hab": "gramatica",
+      "id": "u08-reto-15"
+     }
+    ]
+   }
+  ]
  }
 ]

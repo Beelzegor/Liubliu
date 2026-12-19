@@ -316,5 +316,93 @@
     "v": "f"
    }
   ]
+ },
+ {
+  "id": "r",
+  "t": "La р y la рь",
+  "idea": "La р rusa es nuestra «r» de «perro», algo más corta, también al principio y al final. La рь es otra cosa: una «r» suave de «pero» con la lengua subida, casi «ry».",
+  "truco": "Para рь di «ri» y quita la «i» justo antes de que suene.",
+  "pares": [
+   {
+    "a": {
+     "ru": "рад",
+     "es": "contento",
+     "v": "f"
+    },
+    "b": {
+     "ru": "ряд",
+     "es": "fila",
+     "v": "f"
+    }
+   },
+   {
+    "a": {
+     "ru": "рис",
+     "es": "arroz",
+     "v": "f"
+    },
+    "b": {
+     "ru": "рысь",
+     "es": "lince",
+     "v": "f"
+    }
+   }
+  ],
+  "frases": [
+   {
+    "ru": "Я рад!",
+    "es": "¡Me alegro!",
+    "v": "m"
+   },
+   {
+    "ru": "Дверь откры́та.",
+    "es": "La puerta está abierta.",
+    "v": "f"
+   },
+   {
+    "ru": "Тепе́рь говори́ ти́ше.",
+    "es": "Ahora habla más bajo.",
+    "v": "f"
+   },
+   {
+    "ru": "Три́дцать три рубля́.",
+    "es": "Treinta y tres rublos.",
+    "v": "m"
+   }
+  ]
+ },
+ {
+  "id": "grupos",
+  "t": "Muchas consonantes juntas",
+  "idea": "El ruso junta consonantes sin poner una vocal en medio. Nuestro instinto es meter una «e»: «eskola». En varias palabras, además, una consonante no se dice: здра́вствуйте suena «zdrástvuite».",
+  "truco": "Alarga la primera consonante y salta a la siguiente: сссто, шшшко́ла.",
+  "pares": [],
+  "frases": [
+   {
+    "ru": "Здра́вствуйте!",
+    "es": "¡Hola! (formal)",
+    "v": "f"
+   },
+   {
+    "ru": "Что случи́лось?",
+    "es": "¿Qué pasó?",
+    "v": "f"
+   },
+   {
+    "ru": "Я встре́тил дру́га.",
+    "es": "Me encontré con un amigo.",
+    "v": "m"
+   },
+   {
+    "ru": "По́здно, со́лнца уже́ нет.",
+    "es": "Es tarde, ya no hay sol.",
+    "v": "f"
+   },
+   {
+    "ru": "Взро́слый биле́т, пожа́луйста.",
+    "es": "Un boleto de adulto, por favor.",
+    "v": "f"
+   }
+  ]
  }
 ]

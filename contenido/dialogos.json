@@ -533,5 +533,272 @@
     "ops": []
    }
   ]
+ },
+ {
+  "id": "znakomstvo",
+  "t": "Conoce a alguien en una fiesta",
+  "es": "Estás en casa de una amiga y alguien te habla.",
+  "escena": "te",
+  "turnos": [
+   {
+    "v": "f",
+    "ru": "Приве́т! Мы не знако́мы. Я Ли́за. С кем ты пришёл?",
+    "es": "¡Hola! No nos conocemos. Soy Liza. ¿Con quién viniste?",
+    "ops": [
+     {
+      "ru": "Приве́т! Я пришёл с дру́гом.",
+      "es": "¡Hola! Vine con un amigo.",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "Я пришёл оди́н.",
+      "es": "Vine solo.",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "Я пришёл с друг.",
+      "es": "",
+      "ok": false,
+      "nota": "Con с cambia: с дру́гом."
+     }
+    ]
+   },
+   {
+    "v": "f",
+    "ru": "Поня́тно. А чем ты занима́ешься?",
+    "es": "Ya veo. ¿Y a qué te dedicas?",
+    "ops": [
+     {
+      "ru": "Я рабо́таю программи́стом.",
+      "es": "Trabajo de programador.",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "Я учу́сь и занима́юсь му́зыкой.",
+      "es": "Estudio y hago música.",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "Я рабо́таю программи́ст.",
+      "es": "",
+      "ok": false,
+      "nota": "рабо́тать pide «como»: программи́стом."
+     }
+    ]
+   },
+   {
+    "v": "f",
+    "ru": "Здо́рово! А я хочу́ стать врачо́м. Бу́дешь чай?",
+    "es": "¡Genial! Yo quiero ser médica. ¿Quieres té?",
+    "ops": [
+     {
+      "ru": "Да, с лимо́ном, пожа́луйста.",
+      "es": "Sí, con limón, por favor.",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "Нет, спаси́бо. Лу́чше вода́.",
+      "es": "No, gracias. Mejor agua.",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "Да, с лимо́н, пожа́луйста.",
+      "es": "",
+      "ok": false,
+      "nota": "с лимо́ном."
+     }
+    ]
+   },
+   {
+    "v": "f",
+    "ru": "Сейча́с принесу́. Сади́сь ря́дом с на́ми!",
+    "es": "Ahora lo traigo. ¡Siéntate con nosotros!",
+    "ops": []
+   }
+  ]
+ },
+ {
+  "id": "doroga",
+  "t": "Pregunta cómo llegar",
+  "es": "Buscas el museo y paras a una señora en la calle.",
+  "escena": "patio",
+  "turnos": [
+   {
+    "v": "f",
+    "ru": "Да, я вас слу́шаю.",
+    "es": "Sí, dígame.",
+    "ops": [
+     {
+      "ru": "Извини́те, как дойти́ до музе́я?",
+      "es": "Disculpe, ¿cómo se llega al museo?",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "Подскажи́те, пожа́луйста, где музе́й?",
+      "es": "¿Me dice, por favor, dónde está el museo?",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "Извини́те, как дойти́ к музе́ем?",
+      "es": "",
+      "ok": false,
+      "nota": "дойти́ va con до: до музе́я."
+     }
+    ]
+   },
+   {
+    "v": "f",
+    "ru": "Э́то недалеко́. Иди́те пря́мо, пото́м перейди́те у́лицу.",
+    "es": "No está lejos. Siga recto y luego cruce la calle.",
+    "ops": [
+     {
+      "ru": "Я могу́ дойти́ пешко́м?",
+      "es": "¿Puedo ir a pie?",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "Перейти́ у́лицу у ба́нка?",
+      "es": "¿Cruzar la calle junto al banco?",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "Я могу́ вы́йти пешко́м?",
+      "es": "",
+      "ok": false,
+      "nota": "вы́йти es salir. Para llegar: дойти́."
+     }
+    ]
+   },
+   {
+    "v": "f",
+    "ru": "Да, де́сять мину́т. Там большо́й бе́лый дом, зайди́те во двор.",
+    "es": "Sí, diez minutos. Hay un edificio blanco grande, entre en el patio.",
+    "ops": [
+     {
+      "ru": "Поня́тно, зайти́ во двор. Спаси́бо!",
+      "es": "Entendido, entrar en el patio. ¡Gracias!",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "Повтори́те, пожа́луйста, поме́дленнее.",
+      "es": "Repita más despacio, por favor.",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "Поня́тно, зайти́ из двора́.",
+      "es": "",
+      "ok": false,
+      "nota": "зайти́ va hacia adentro: во двор."
+     }
+    ]
+   },
+   {
+    "v": "f",
+    "ru": "Не́ за что. Хоро́шего дня!",
+    "es": "De nada. ¡Que tenga un buen día!",
+    "ops": []
+   }
+  ]
+ },
+ {
+  "id": "veshchi",
+  "t": "Describe lo que perdiste",
+  "es": "En la oficina de objetos perdidos hay muchas cosas parecidas.",
+  "escena": "metro",
+  "turnos": [
+   {
+    "v": "m",
+    "ru": "Здра́вствуйте. Что вы потеря́ли?",
+    "es": "Buenas. ¿Qué perdió?",
+    "ops": [
+     {
+      "ru": "Ку́ртку, кото́рую я купи́л вчера́.",
+      "es": "Una chaqueta que compré ayer.",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "Су́мку, в кото́рой лежи́т мой па́спорт.",
+      "es": "Un bolso en el que está mi pasaporte.",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "Ку́ртку, кото́рый я купи́л вчера́.",
+      "es": "",
+      "ok": false,
+      "nota": "ку́ртка es femenina, y la compré: кото́рую."
+     }
+    ]
+   },
+   {
+    "v": "m",
+    "ru": "У нас мно́го веще́й. Кака́я она́?",
+    "es": "Tenemos muchas cosas. ¿Cómo es?",
+    "ops": [
+     {
+      "ru": "Чёрная, бо́льше, чем э́та.",
+      "es": "Negra, más grande que esta.",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "Си́няя, с кра́сным карма́ном.",
+      "es": "Azul, con un bolsillo rojo.",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "Чёрная, большо́й, чем э́та.",
+      "es": "",
+      "ok": false,
+      "nota": "Para comparar: бо́льше, чем."
+     }
+    ]
+   },
+   {
+    "v": "m",
+    "ru": "Вот та, кото́рую нашли́ сего́дня у́тром. Э́то ва́ша?",
+    "es": "Aquí está la que encontraron esta mañana. ¿Es suya?",
+    "ops": [
+     {
+      "ru": "Да, э́то она́! Спаси́бо большо́е!",
+      "es": "¡Sí, es esa! ¡Muchas gracias!",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "Нет, моя́ нове́е.",
+      "es": "No, la mía es más nueva.",
+      "ok": true,
+      "nota": ""
+     },
+     {
+      "ru": "Да, э́то он!",
+      "es": "",
+      "ok": false,
+      "nota": "Es femenina: э́то она́."
+     }
+    ]
+   },
+   {
+    "v": "m",
+    "ru": "Хорошо́. Распиши́тесь здесь, пожа́луйста.",
+    "es": "Bien. Firme aquí, por favor.",
+    "ops": []
+   }
+  ]
  }
 ]

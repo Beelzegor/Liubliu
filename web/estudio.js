@@ -11,7 +11,7 @@ function anotaP(p,ok){const a=est(p),t=Date.now();let e;if(!a)e=0;else if(ok)e=M
 let paso=0;
 function eligeP(fuera=[],soloVistas=false){
   const l=mazoP().filter(p=>!fuera.includes(p.id)),ya=Date.now();
-  const toca=l.filter(p=>est(p)&&est(p).t<=ya).sort((a,b)=>est(a).t-est(b).t),nuevas=soloVistas?[]:l.filter(p=>!est(p));paso++;
+  const toca=l.filter(p=>est(p)&&est(p).t<=ya).sort((a,b)=>est(a).t-est(b).t),nuevas=soloVistas?[]:l.filter(p=>!est(p)&&!ANKI.sabe(p.ru));paso++;
   if(toca.length&&(toca.length>40||!nuevas.length||paso%3))return toca[Math.random()*Math.min(5,toca.length)|0];
   return nuevas[0]||toca[0]||null}
 const nuevasHoy=()=>{const d=new Date().toDateString();return Object.values(S.repaso).filter(r=>new Date(r.n).toDateString()===d).length};
@@ -56,7 +56,7 @@ async function oirme(b,sal,frase){
 function pronuncia(id){
   limpiar.push(()=>{if(gr){try{gr.stop()}catch(e){}}});
   const x=D.pronunciacion.find(p=>p.id===id);
-  if(!x){M.innerHTML=`<div class="barra" style="max-width:none"><button class="btn sec" data-ir="#camino">Volver</button></div><div class="cab"><div><h1>Pronunciación</h1><p>Seis cosas que más cambian cómo suenas. Empieza por la que quieras.</p></div></div><div class="lista">${D.pronunciacion.map(p=>`<button class="lib" data-ir="#pronunciar/${p.id}"><div class="cu"><h3 lang="ru">${ver(p.t)}</h3><p class="es" style="margin-top:6px" lang="ru">${ver(p.frases[0].ru)}${p.pares[0]?", "+ver(p.pares[0].a.ru)+" y "+ver(p.pares[0].b.ru):""}</p></div></button>`).join("")}</div>`;M.onclick=irA;return}
+  if(!x){M.innerHTML=`<div class="barra" style="max-width:none"><button class="btn sec" data-ir="#camino">Volver</button></div><div class="cab"><div><h1>Pronunciación</h1><p>Ocho cosas que más cambian cómo suenas. Empieza por la que quieras.</p></div></div><div class="lista">${D.pronunciacion.map(p=>`<button class="lib" data-ir="#pronunciar/${p.id}"><div class="cu"><h3 lang="ru">${ver(p.t)}</h3><p class="es" style="margin-top:6px" lang="ru">${ver(p.frases[0].ru)}${p.pares[0]?", "+ver(p.pares[0].a.ru)+" y "+ver(p.pares[0].b.ru):""}</p></div></button>`).join("")}</div>`;M.onclick=irA;return}
   M.innerHTML=`<div class="barra"><button class="btn sec" data-ir="#pronunciar">Volver</button></div><div class="hoja"><h1 lang="ru">${ver(x.t)}</h1><p style="margin-top:12px;font-size:19px">${ver(x.idea)}</p><p class="exp">${ver(x.truco)}</p>${x.pares.length?`<h2 style="margin:30px 0 8px">¿Cuál oyes?</h2><div id="pa"></div>`:""}<h2 style="margin:30px 0 4px">Repite</h2><p class="es">Escucha, grábate y compara. No se guarda nada.</p>${x.frases.map((f,i)=>`<div style="padding:15px 0;border-bottom:1px solid var(--linea)"><div class="lin" style="grid-template-columns:auto auto 1fr">${son(f.ru,f.v)}${lento(f.ru,f.v,1)}<div>${ru(f.ru)}<div class="es">${h(f.es)}</div></div></div><div class="fila"><button class="btn sec" data-g="${i}">Grabarme</button><span class="fila gr"></span></div></div>`).join("")}</div>`;
   M.onclick=e=>{const g=e.target.closest("[data-g]");if(g){oirme(g,$(".gr",g.parentNode),x.frases[g.dataset.g].ru);return}irA(e)};
   if(x.pares.length){const P=$("#pa");let ult=null;const va=s=>{let p;do p=x.pares[Math.random()*x.pares.length|0];while(p===ult&&x.pares.length>1);ult=p;const k=Math.random()<.5?"a":"b",c=p[k],o=p[k==="a"?"b":"a"];
@@ -80,7 +80,7 @@ function gramatica(id,n){
     $("#hj").innerHTML=`<h2>${f.length?"La idea ya la tienes":"Entendido a la primera"}</h2>${f.length?`<p style="margin-top:10px">${ver(p.idea)}</p>`:""}<div class="acc">${sig?`<button class="btn" data-ir="#gramatica/${x.id}/${n+1}">Siguiente: ${ver(sig.t)}</button>`:x.tema?`<button class="btn" data-ir="#tema/${x.tema}">Practicar todo el tema</button>`:otro?`<button class="btn" data-ir="#gramatica/${otro.id}/1">Otro tema: ${ver(otro.t)}</button>`:""}<button class="btn sec" data-ir="#gramatica">Dejarlo aquí</button></div>`;scrollTo(0,0)})}}
 
 /* ---------- temas sueltos ---------- */
-const TEMAS={lugar:"Dónde, a dónde, de dónde",gustar:"Lo que te gusta",tiempo:"Pasado, presente y futuro",concordancia:"Género y de quién es",genitivo:"Lo que falta y lo que se cuenta"};
+const TEMAS={lugar:"Dónde, a dónde, de dónde",gustar:"Lo que te gusta",tiempo:"Pasado, presente y futuro",concordancia:"Género y de quién es",genitivo:"Lo que falta y lo que se cuenta",instrumental:"Con quién y con qué",prefijos:"Entrar, salir, llegar",cual:"Describir y comparar"};
 function tanda(pat,n){const l=D.banco.temas.filter(x=>x.pat===pat);const p=x=>S.practicados.includes(x.id)?(S.fallos.includes(x.id)?1:2):0;const o=azar(l).sort((a,b)=>p(a)-p(b));const es=o.filter(x=>x.hab==="escucha").slice(0,2);return azar([...es,...o.filter(x=>x.hab!=="escucha")].slice(0,n))}
 function tema(pat){
   if(!TEMAS[pat])return location.hash="#camino";

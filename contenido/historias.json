@@ -595,6 +595,350 @@
   ]
  },
  {
+  "id": "cap6",
+  "ru": "Го́лос из ра́дио",
+  "es": "La voz de la radio, capítulo 6",
+  "escena": "te",
+  "nivel": "A2 a B1",
+  "nota": "Alguien habla desde muy lejos.",
+  "lineas": [
+   {
+    "v": "n",
+    "ru": "Все смо́трят на ра́дио. Марк берёт его́ двумя́ рука́ми.",
+    "es": "Todos miran la radio. Mark la toma con las dos manos."
+   },
+   {
+    "v": "m",
+    "ru": "Да, я вас слы́шу. Кто э́то?",
+    "es": "Sí, lo oigo. ¿Quién es?"
+   },
+   {
+    "v": "m",
+    "ru": "Меня́ зову́т Семён. Я рабо́тал вме́сте с де́душкой Ве́ры.",
+    "es": "Me llamo Semión. Trabajé junto con el abuelo de Vera."
+   },
+   {
+    "v": "m",
+    "ru": "Он был инжене́ром, а я был ради́стом на се́вере.",
+    "es": "Él era ingeniero y yo era radista en el norte."
+   },
+   {
+    "v": "f",
+    "ru": "Отку́да вы зна́ете Ма́рка?",
+    "es": "¿De dónde conoce a Mark?"
+   },
+   {
+    "v": "m",
+    "ru": "Ни́на ка́ждую ночь говори́ла со мной. Она́ расска́зывала о сосе́дях.",
+    "es": "Nina hablaba conmigo cada noche. Me contaba de los vecinos."
+   },
+   {
+    "v": "n",
+    "ru": "Ба́бушка Ни́на молчи́т и смо́трит на свечу́.",
+    "es": "La abuela Nina calla y mira la vela."
+   },
+   {
+    "v": "f",
+    "ru": "Семён, почему́ на столе́ шесть ча́шек?",
+    "es": "Semión, ¿por qué hay seis tazas en la mesa?"
+   },
+   {
+    "v": "m",
+    "ru": "Нас бы́ло ше́стеро. Раз в год мы пи́ли чай с лимо́ном и говори́ли по ра́дио.",
+    "es": "Éramos seis. Una vez al año tomábamos té con limón y hablábamos por la radio."
+   },
+   {
+    "v": "m",
+    "ru": "Ве́ра, де́душка оста́вил тебе́ коро́бку. Она́ стои́т под столо́м, за ста́рым чемода́ном.",
+    "es": "Vera, tu abuelo te dejó una caja. Está debajo de la mesa, detrás de una maleta vieja."
+   },
+   {
+    "v": "n",
+    "ru": "Ве́ра открыва́ет коро́бку ма́леньким ключо́м.",
+    "es": "Vera abre la caja con una llave pequeña."
+   },
+   {
+    "v": "n",
+    "ru": "В коро́бке лежи́т ка́рта. На ка́рте кра́сным карандашо́м напи́сано: «Му́рманск».",
+    "es": "En la caja hay un mapa. En el mapa, con lápiz rojo, está escrito: «Múrmansk»."
+   },
+   {
+    "v": "m",
+    "ru": "Приезжа́йте ко мне. То́лько не говори́те об э́том с челове́ком в чёрном пальто́.",
+    "es": "Vengan a verme. Pero no hablen de esto con el hombre del abrigo negro."
+   },
+   {
+    "v": "n",
+    "ru": "И ра́дио замолча́ло.",
+    "es": "Y la radio se quedó callada."
+   }
+  ],
+  "preguntas": [
+   {
+    "tipo": "opcion",
+    "q": "¿Quién es Semión?",
+    "ops": [
+     "Un compañero de trabajo del abuelo",
+     "El hermano de Nina",
+     "Un vecino nuevo"
+    ],
+    "exp": "Я рабо́тал вме́сте с де́душкой Ве́ры.",
+    "pat": "historia",
+    "hab": "lectura"
+   },
+   {
+    "tipo": "opcion",
+    "q": "¿Dónde estaba la caja?",
+    "ops": [
+     "Debajo de la mesa",
+     "Encima del armario",
+     "En el sótano"
+    ],
+    "exp": "Она́ стои́т под столо́м.",
+    "pat": "historia",
+    "hab": "lectura"
+   },
+   {
+    "tipo": "opcion",
+    "q": "¿De quién deben cuidarse?",
+    "ops": [
+     "De un hombre de abrigo negro",
+     "De la abuela Nina",
+     "De un policía"
+    ],
+    "exp": "не говори́те об э́том с челове́ком в чёрном пальто́.",
+    "pat": "historia",
+    "hab": "lectura"
+   }
+  ]
+ },
+ {
+  "id": "cap7",
+  "ru": "По́езд на се́вер",
+  "es": "El tren al norte, capítulo 7",
+  "escena": "tren",
+  "nivel": "A2 a B1",
+  "nota": "Mark y Vera salen de viaje. Alguien los sigue.",
+  "lineas": [
+   {
+    "v": "n",
+    "ru": "В пя́тницу Марк и Ве́ра вы́шли из до́ма в шесть утра́.",
+    "es": "El viernes Mark y Vera salieron de casa a las seis de la mañana."
+   },
+   {
+    "v": "n",
+    "ru": "Они́ перешли́ у́лицу и дошли́ до метро́.",
+    "es": "Cruzaron la calle y llegaron hasta el metro."
+   },
+   {
+    "v": "n",
+    "ru": "Когда́ они́ прие́хали на вокза́л, по́езд уже́ стоя́л там.",
+    "es": "Cuando llegaron a la estación, el tren ya estaba allí."
+   },
+   {
+    "v": "f",
+    "ru": "Бы́стро! Он ухо́дит че́рез пять мину́т!",
+    "es": "¡Rápido! ¡Sale en cinco minutos!"
+   },
+   {
+    "v": "n",
+    "ru": "Они́ вошли́ в ваго́н. За ни́ми вошёл мужчи́на в чёрном пальто́.",
+    "es": "Entraron en el vagón. Detrás de ellos entró un hombre con abrigo negro."
+   },
+   {
+    "v": "m",
+    "ru": "Ве́ра, не смотри́ наза́д. Э́то он.",
+    "es": "Vera, no mires atrás. Es él."
+   },
+   {
+    "v": "n",
+    "ru": "Но́чью мужчи́на подошёл к их две́ри и ушёл.",
+    "es": "Por la noche el hombre se acercó a su puerta y se fue."
+   },
+   {
+    "v": "n",
+    "ru": "На полу́ лежа́л биле́т. Ста́рый биле́т в Му́рманск.",
+    "es": "En el suelo había un boleto. Un boleto viejo a Múrmansk."
+   },
+   {
+    "v": "f",
+    "ru": "Смотри́, како́й год! Э́то биле́т де́душки.",
+    "es": "¡Mira qué año! Es el boleto del abuelo."
+   },
+   {
+    "v": "n",
+    "ru": "Че́рез два дня они́ прие́хали в Му́рманск. Бы́ло темно́ и о́чень хо́лодно.",
+    "es": "Dos días después llegaron a Múrmansk. Estaba oscuro y hacía mucho frío."
+   },
+   {
+    "v": "n",
+    "ru": "Они́ нашли́ дом Семёна, но Семён уже́ уе́хал.",
+    "es": "Encontraron la casa de Semión, pero Semión ya se había ido."
+   },
+   {
+    "v": "n",
+    "ru": "«Он вы́шел полчаса́ наза́д, — сказа́ла сосе́дка. — Он пошёл на мая́к».",
+    "es": "«Salió hace media hora», dijo la vecina. «Se fue al faro»."
+   },
+   {
+    "v": "n",
+    "ru": "Над мо́рем горе́л оди́н огонёк.",
+    "es": "Sobre el mar brillaba una lucecita."
+   }
+  ],
+  "preguntas": [
+   {
+    "tipo": "opcion",
+    "q": "¿Quién entra detrás de ellos en el vagón?",
+    "ops": [
+     "El hombre del abrigo negro",
+     "Semión",
+     "La abuela Nina"
+    ],
+    "exp": "За ни́ми вошёл мужчи́на в чёрном пальто́.",
+    "pat": "historia",
+    "hab": "lectura"
+   },
+   {
+    "tipo": "opcion",
+    "q": "¿Qué encuentran en el suelo?",
+    "ops": [
+     "Un boleto viejo",
+     "Una carta",
+     "Una llave"
+    ],
+    "exp": "На полу́ лежа́л биле́т.",
+    "pat": "historia",
+    "hab": "lectura"
+   },
+   {
+    "tipo": "opcion",
+    "q": "¿A dónde fue Semión?",
+    "ops": [
+     "Al faro",
+     "A Moscú",
+     "A la estación"
+    ],
+    "exp": "Он пошёл на мая́к.",
+    "pat": "historia",
+    "hab": "lectura"
+   }
+  ]
+ },
+ {
+  "id": "cap8",
+  "ru": "Мая́к",
+  "es": "El faro, capítulo 8",
+  "escena": "noche",
+  "nivel": "A2 a B1",
+  "nota": "El hombre del abrigo negro habla por fin.",
+  "lineas": [
+   {
+    "v": "n",
+    "ru": "Мая́к, кото́рый стоя́л на берегу́, был ста́рше, чем го́род.",
+    "es": "El faro que estaba en la orilla era más viejo que la ciudad."
+   },
+   {
+    "v": "n",
+    "ru": "Дверь была́ откры́та. Внутри́ их жда́ли два челове́ка.",
+    "es": "La puerta estaba abierta. Adentro los esperaban dos personas."
+   },
+   {
+    "v": "n",
+    "ru": "Оди́н был Семён. А ря́дом стоя́л мужчи́на, кото́рого они́ ви́дели в по́езде.",
+    "es": "Uno era Semión. Y al lado estaba el hombre al que habían visto en el tren."
+   },
+   {
+    "v": "m",
+    "ru": "Не бо́йтесь. Э́то Пётр, мой сын. Я непра́вильно его́ по́нял.",
+    "es": "No tengan miedo. Es Piotr, mi hijo. Yo lo entendí mal."
+   },
+   {
+    "v": "m",
+    "ru": "Я хоте́л отда́ть вам биле́т, кото́рый нашёл у отца́, но не знал, как нача́ть разгово́р.",
+    "es": "Quería darles el boleto que encontré en casa de mi padre, pero no sabía cómo empezar la conversación."
+   },
+   {
+    "v": "f",
+    "ru": "А что здесь де́лал мой де́душка?",
+    "es": "¿Y qué hacía aquí mi abuelo?"
+   },
+   {
+    "v": "m",
+    "ru": "Он постро́ил ра́дио, кото́рое рабо́тает без электри́чества. Для люде́й, кото́рые живу́т далеко́ от всех.",
+    "es": "Construyó una radio que funciona sin electricidad. Para la gente que vive lejos de todos."
+   },
+   {
+    "v": "n",
+    "ru": "Семён дал Ве́ре плёнку, на кото́рой был го́лос де́душки.",
+    "es": "Semión le dio a Vera una cinta en la que estaba la voz de su abuelo."
+   },
+   {
+    "v": "m",
+    "ru": "Ве́ра, е́сли ты э́то слы́шишь, зна́чит, ты нашла́ друзе́й. Э́то важне́е, чем моё ра́дио.",
+    "es": "Vera, si oyes esto, es que encontraste amigos. Eso es más importante que mi radio."
+   },
+   {
+    "v": "n",
+    "ru": "Ве́ра пла́чет и смеётся.",
+    "es": "Vera llora y ríe."
+   },
+   {
+    "v": "m",
+    "ru": "Семён, а кому́ тепе́рь говори́т ра́дио?",
+    "es": "Semión, ¿y a quién le habla ahora la radio?"
+   },
+   {
+    "v": "n",
+    "ru": "Семён показа́л на ка́рту. На ней бы́ло семь огонько́в, а не шесть.",
+    "es": "Semión señaló el mapa. En él había siete lucecitas, no seis."
+   },
+   {
+    "v": "m",
+    "ru": "Седьмо́й огонёк появи́лся вчера́. И он в ва́шем до́ме.",
+    "es": "La séptima lucecita apareció ayer. Y está en su edificio."
+   }
+  ],
+  "preguntas": [
+   {
+    "tipo": "opcion",
+    "q": "¿Quién es Piotr?",
+    "ops": [
+     "El hijo de Semión",
+     "El abuelo de Vera",
+     "Un policía"
+    ],
+    "exp": "Э́то Пётр, мой сын.",
+    "pat": "historia",
+    "hab": "lectura"
+   },
+   {
+    "tipo": "opcion",
+    "q": "¿Qué tiene de especial la radio?",
+    "ops": [
+     "Funciona sin electricidad",
+     "Es la más pequeña del mundo",
+     "Solo suena de noche"
+    ],
+    "exp": "ра́дио, кото́рое рабо́тает без электри́чества.",
+    "pat": "historia",
+    "hab": "lectura"
+   },
+   {
+    "tipo": "opcion",
+    "q": "¿Qué queda sin resolver?",
+    "ops": [
+     "Quién es la séptima luz",
+     "Quién construyó el faro",
+     "Dónde está Nina"
+    ],
+    "exp": "Седьмо́й огонёк появи́лся вчера́.",
+    "pat": "historia",
+    "hab": "lectura"
+   }
+  ]
+ },
+ {
   "id": "chainik",
   "ru": "Кот по и́мени Ча́йник",
   "es": "Un gato llamado Tetera",
@@ -687,6 +1031,212 @@
      "Masha adopta otro gato"
     ],
     "exp": "живёт в двух кварти́рах и у́жинает два ра́за.",
+    "pat": "historia",
+    "hab": "lectura"
+   }
+  ]
+ },
+ {
+  "id": "lift",
+  "ru": "Лифт не рабо́тает",
+  "es": "El ascensor no funciona",
+  "escena": "ascensor",
+  "nivel": "A2",
+  "nota": "Dos vecinos que nunca se hablan. Corta y completa.",
+  "lineas": [
+   {
+    "v": "n",
+    "ru": "О́льга живёт на девя́том этаже́, а И́горь — на восьмо́м.",
+    "es": "Olga vive en el noveno piso e Ígor en el octavo."
+   },
+   {
+    "v": "n",
+    "ru": "Они́ живу́т в одно́м до́ме пять лет, но никогда́ не разгова́ривают.",
+    "es": "Viven en el mismo edificio desde hace cinco años, pero nunca se hablan."
+   },
+   {
+    "v": "n",
+    "ru": "Одна́жды они́ вошли́ в лифт, и лифт останови́лся.",
+    "es": "Un día entraron en el ascensor y el ascensor se detuvo."
+   },
+   {
+    "v": "m",
+    "ru": "Не волну́йтесь. Сейча́с я позвоню́ ма́стеру.",
+    "es": "No se preocupe. Ahora llamo al técnico."
+   },
+   {
+    "v": "f",
+    "ru": "Я не волну́юсь. У меня́ с собо́й пиро́г.",
+    "es": "No me preocupo. Llevo una tarta conmigo."
+   },
+   {
+    "v": "m",
+    "ru": "С чем?",
+    "es": "¿De qué?"
+   },
+   {
+    "v": "f",
+    "ru": "С я́блоками. Хоти́те?",
+    "es": "De manzana. ¿Quiere?"
+   },
+   {
+    "v": "n",
+    "ru": "Ма́стер пришёл че́рез два часа́.",
+    "es": "El técnico llegó dos horas después."
+   },
+   {
+    "v": "m",
+    "ru": "Извини́те, что так до́лго!",
+    "es": "¡Perdonen la demora!"
+   },
+   {
+    "v": "m",
+    "ru": "Ничего́. А вы мо́жете прийти́ ещё че́рез час?",
+    "es": "No pasa nada. ¿Y puede venir dentro de una hora más?"
+   },
+   {
+    "v": "n",
+    "ru": "Тепе́рь лифт рабо́тает хорошо́. Но они́ всё равно́ хо́дят пешко́м. Вме́сте.",
+    "es": "Ahora el ascensor funciona bien. Pero ellos igual van a pie. Juntos."
+   }
+  ],
+  "preguntas": [
+   {
+    "tipo": "opcion",
+    "q": "¿Qué llevaba Olga?",
+    "ops": [
+     "Una tarta de manzana",
+     "Un teléfono",
+     "Un gato"
+    ],
+    "exp": "У меня́ с собо́й пиро́г.",
+    "pat": "historia",
+    "hab": "lectura"
+   },
+   {
+    "tipo": "opcion",
+    "q": "¿Qué le pide Ígor al técnico?",
+    "ops": [
+     "Que vuelva más tarde",
+     "Que se dé prisa",
+     "Que cambie el ascensor"
+    ],
+    "exp": "вы мо́жете прийти́ ещё че́рез час?",
+    "pat": "historia",
+    "hab": "lectura"
+   },
+   {
+    "tipo": "opcion",
+    "q": "¿Por qué ahora van a pie?",
+    "ops": [
+     "Para estar juntos",
+     "El ascensor sigue roto",
+     "Les da miedo"
+    ],
+    "exp": "они́ всё равно́ хо́дят пешко́м. Вме́сте.",
+    "pat": "historia",
+    "hab": "lectura"
+   }
+  ]
+ },
+ {
+  "id": "biblioteka",
+  "ru": "Кни́га, кото́рую никто́ не брал",
+  "es": "El libro que nadie pedía",
+  "escena": "reloj",
+  "nivel": "A2 a B1",
+  "nota": "Un relato breve con un giro. Mejor después del piso 8.",
+  "lineas": [
+   {
+    "v": "n",
+    "ru": "Ка́тя рабо́тала в ма́ленькой библиоте́ке, в кото́рую почти́ никто́ не приходи́л.",
+    "es": "Katia trabajaba en una biblioteca pequeña a la que casi nadie iba."
+   },
+   {
+    "v": "n",
+    "ru": "Там была́ кни́га, кото́рую никто́ никогда́ не брал.",
+    "es": "Allí había un libro que nadie había pedido nunca."
+   },
+   {
+    "v": "n",
+    "ru": "Одна́жды ве́чером Ка́тя откры́ла её.",
+    "es": "Una noche Katia lo abrió."
+   },
+   {
+    "v": "n",
+    "ru": "На пе́рвой страни́це бы́ло напи́сано: «Ка́тя откры́ла кни́гу».",
+    "es": "En la primera página decía: «Katia abrió el libro»."
+   },
+   {
+    "v": "f",
+    "ru": "Э́то шу́тка?",
+    "es": "¿Es una broma?"
+   },
+   {
+    "v": "n",
+    "ru": "На второ́й страни́це бы́ло: «Э́то шу́тка?» — спроси́ла Ка́тя.",
+    "es": "En la segunda página decía: «¿Es una broma?», preguntó Katia."
+   },
+   {
+    "v": "n",
+    "ru": "Она́ хоте́ла закры́ть кни́гу, но ей бы́ло интере́сно.",
+    "es": "Quiso cerrar el libro, pero tenía curiosidad."
+   },
+   {
+    "v": "n",
+    "ru": "Она́ бы́стро откры́ла после́днюю страни́цу. Там бы́ло то́лько одно́ предложе́ние.",
+    "es": "Abrió rápido la última página. Allí había solo una frase."
+   },
+   {
+    "v": "n",
+    "ru": "«В библиоте́ку вошёл челове́к, кото́рый то́же люби́л чита́ть с конца́».",
+    "es": "«En la biblioteca entró un hombre al que también le gustaba leer desde el final»."
+   },
+   {
+    "v": "n",
+    "ru": "И дверь откры́лась.",
+    "es": "Y la puerta se abrió."
+   },
+   {
+    "v": "m",
+    "ru": "До́брый ве́чер. Вы ещё рабо́таете? Я ищу́ одну́ стра́нную кни́гу.",
+    "es": "Buenas noches. ¿Todavía está abierto? Busco un libro extraño."
+   }
+  ],
+  "preguntas": [
+   {
+    "tipo": "opcion",
+    "q": "¿Qué tenía de raro el libro?",
+    "ops": [
+     "Contaba lo que Katia hacía en ese momento",
+     "Estaba en blanco",
+     "Estaba en otro idioma"
+    ],
+    "exp": "«Ка́тя откры́ла кни́гу».",
+    "pat": "historia",
+    "hab": "lectura"
+   },
+   {
+    "tipo": "opcion",
+    "q": "¿Qué hizo Katia?",
+    "ops": [
+     "Saltó a la última página",
+     "Lo tiró",
+     "Lo leyó entero"
+    ],
+    "exp": "Она́ бы́стро откры́ла после́днюю страни́цу.",
+    "pat": "historia",
+    "hab": "lectura"
+   },
+   {
+    "tipo": "opcion",
+    "q": "¿Quién entra al final?",
+    "ops": [
+     "El hombre del que hablaba el libro",
+     "Su jefa",
+     "Nadie"
+    ],
+    "exp": "В библиоте́ку вошёл челове́к.",
     "pat": "historia",
     "hab": "lectura"
    }

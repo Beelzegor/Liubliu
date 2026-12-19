@@ -3825,6 +3825,1282 @@
    "pat": "genitivo",
    "hab": "escucha",
    "id": "b-genitivo-48"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Вчера́ я гуля́л с … .",
+   "ops": [
+    "бра́том",
+    "брат",
+    "бра́та"
+   ],
+   "exp": "с + compañía: с бра́том.",
+   "pat": "instrumental",
+   "hab": "gramatica",
+   "id": "b-instrumental-1"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Я живу́ с бра́том.",
+   "v": "m",
+   "q": "¿Con quién?",
+   "ops": [
+    "Con mi hermano",
+    "Con mi amigo",
+    "Solo"
+   ],
+   "exp": "с бра́том.",
+   "pat": "instrumental",
+   "hab": "escucha",
+   "id": "b-instrumental-2"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Я хочу́ поговори́ть с … .",
+   "ops": [
+    "сестро́й",
+    "сестра́",
+    "сестру́"
+   ],
+   "exp": "с + compañía: с сестро́й.",
+   "pat": "instrumental",
+   "hab": "gramatica",
+   "id": "b-instrumental-3"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Я был в кино́ с сестро́й.",
+   "v": "m",
+   "q": "¿Con quién?",
+   "ops": [
+    "Con mi hermana",
+    "Con mi hermano",
+    "Solo"
+   ],
+   "exp": "с сестро́й.",
+   "pat": "instrumental",
+   "hab": "escucha",
+   "id": "b-instrumental-4"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Кто там разгова́ривает с … ?",
+   "ops": [
+    "дру́гом",
+    "друг",
+    "дру́га"
+   ],
+   "exp": "с + compañía: с дру́гом.",
+   "pat": "instrumental",
+   "hab": "gramatica",
+   "id": "b-instrumental-5"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Я иду́ в го́сти с дру́гом.",
+   "v": "m",
+   "q": "¿Con quién?",
+   "ops": [
+    "Con mi amigo",
+    "Con mi hermano",
+    "Solo"
+   ],
+   "exp": "с дру́гом.",
+   "pat": "instrumental",
+   "hab": "escucha",
+   "id": "b-instrumental-6"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Вчера́ я гуля́л с … .",
+   "ops": [
+    "подру́гой",
+    "подру́га",
+    "подру́гу"
+   ],
+   "exp": "с + compañía: с подру́гой.",
+   "pat": "instrumental",
+   "hab": "gramatica",
+   "id": "b-instrumental-7"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Я живу́ с подру́гой.",
+   "v": "m",
+   "q": "¿Con quién?",
+   "ops": [
+    "Con mi amiga",
+    "Con mi hermano",
+    "Solo"
+   ],
+   "exp": "с подру́гой.",
+   "pat": "instrumental",
+   "hab": "escucha",
+   "id": "b-instrumental-8"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Я хочу́ поговори́ть с … .",
+   "ops": [
+    "сосе́дом",
+    "сосе́д",
+    "сосе́да"
+   ],
+   "exp": "с + compañía: с сосе́дом.",
+   "pat": "instrumental",
+   "hab": "gramatica",
+   "id": "b-instrumental-9"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Я был в кино́ с сосе́дом.",
+   "v": "m",
+   "q": "¿Con quién?",
+   "ops": [
+    "Con el vecino",
+    "Con mi hermano",
+    "Solo"
+   ],
+   "exp": "с сосе́дом.",
+   "pat": "instrumental",
+   "hab": "escucha",
+   "id": "b-instrumental-10"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Кто там разгова́ривает с … ?",
+   "ops": [
+    "ма́мой",
+    "ма́ма",
+    "ма́му"
+   ],
+   "exp": "с + compañía: с ма́мой.",
+   "pat": "instrumental",
+   "hab": "gramatica",
+   "id": "b-instrumental-11"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Я иду́ в го́сти с ма́мой.",
+   "v": "m",
+   "q": "¿Con quién?",
+   "ops": [
+    "Con mi mamá",
+    "Con mi hermano",
+    "Solo"
+   ],
+   "exp": "с ма́мой.",
+   "pat": "instrumental",
+   "hab": "escucha",
+   "id": "b-instrumental-12"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Вчера́ я гуля́л с … .",
+   "ops": [
+    "врачо́м",
+    "врач",
+    "врача́"
+   ],
+   "exp": "с + compañía: с врачо́м.",
+   "pat": "instrumental",
+   "hab": "gramatica",
+   "id": "b-instrumental-13"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Я живу́ с врачо́м.",
+   "v": "m",
+   "q": "¿Con quién?",
+   "ops": [
+    "Con el médico",
+    "Con mi hermano",
+    "Solo"
+   ],
+   "exp": "с врачо́м.",
+   "pat": "instrumental",
+   "hab": "escucha",
+   "id": "b-instrumental-14"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Я хочу́ поговори́ть с … .",
+   "ops": [
+    "друзья́ми",
+    "друзья́",
+    "друзе́й"
+   ],
+   "exp": "с + compañía: с друзья́ми.",
+   "pat": "instrumental",
+   "hab": "gramatica",
+   "id": "b-instrumental-15"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Я был в кино́ с друзья́ми.",
+   "v": "m",
+   "q": "¿Con quién?",
+   "ops": [
+    "Con los amigos",
+    "Con mi hermano",
+    "Solo"
+   ],
+   "exp": "с друзья́ми.",
+   "pat": "instrumental",
+   "hab": "escucha",
+   "id": "b-instrumental-16"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Кто там разгова́ривает с … ?",
+   "ops": [
+    "роди́телями",
+    "роди́тели",
+    "роди́телей"
+   ],
+   "exp": "с + compañía: с роди́телями.",
+   "pat": "instrumental",
+   "hab": "gramatica",
+   "id": "b-instrumental-17"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Я иду́ в го́сти с роди́телями.",
+   "v": "m",
+   "q": "¿Con quién?",
+   "ops": [
+    "Con mis padres",
+    "Con mi hermano",
+    "Solo"
+   ],
+   "exp": "с роди́телями.",
+   "pat": "instrumental",
+   "hab": "escucha",
+   "id": "b-instrumental-18"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Вчера́ я гуля́л с … .",
+   "ops": [
+    "детьми́",
+    "де́ти",
+    "дете́й"
+   ],
+   "exp": "с + compañía: с детьми́.",
+   "pat": "instrumental",
+   "hab": "gramatica",
+   "id": "b-instrumental-19"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Я живу́ с детьми́.",
+   "v": "m",
+   "q": "¿Con quién?",
+   "ops": [
+    "Con los niños",
+    "Con mi hermano",
+    "Solo"
+   ],
+   "exp": "с детьми́.",
+   "pat": "instrumental",
+   "hab": "escucha",
+   "id": "b-instrumental-20"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Он пи́шет письмо́ … .",
+   "ops": [
+    "ру́чкой",
+    "с ру́чкой",
+    "ру́чка"
+   ],
+   "exp": "Herramienta: ру́чкой, sin с.",
+   "pat": "instrumental",
+   "hab": "gramatica",
+   "id": "b-instrumental-21"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Де́вочка рису́ет дом … .",
+   "ops": [
+    "карандашо́м",
+    "с карандашо́м",
+    "каранда́ш"
+   ],
+   "exp": "Herramienta: карандашо́м, sin с.",
+   "pat": "instrumental",
+   "hab": "gramatica",
+   "id": "b-instrumental-22"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Осторо́жно, он ре́жет мя́со … .",
+   "ops": [
+    "ножо́м",
+    "с ножо́м",
+    "нож"
+   ],
+   "exp": "Herramienta: ножо́м, sin с.",
+   "pat": "instrumental",
+   "hab": "gramatica",
+   "id": "b-instrumental-23"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Суп едя́т … .",
+   "ops": [
+    "ло́жкой",
+    "с ло́жкой",
+    "ло́жка"
+   ],
+   "exp": "Herramienta: ло́жкой, sin с.",
+   "pat": "instrumental",
+   "hab": "gramatica",
+   "id": "b-instrumental-24"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Сала́т едя́т … .",
+   "ops": [
+    "ви́лкой",
+    "с ви́лкой",
+    "ви́лка"
+   ],
+   "exp": "Herramienta: ви́лкой, sin с.",
+   "pat": "instrumental",
+   "hab": "gramatica",
+   "id": "b-instrumental-25"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Она́ открыва́ет дверь … .",
+   "ops": [
+    "ключо́м",
+    "с ключо́м",
+    "ключ"
+   ],
+   "exp": "Herramienta: ключо́м, sin с.",
+   "pat": "instrumental",
+   "hab": "gramatica",
+   "id": "b-instrumental-26"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Он рабо́тает … .",
+   "ops": [
+    "врачо́м",
+    "врач",
+    "врача́"
+   ],
+   "exp": "«De» o «como»: врачо́м.",
+   "pat": "instrumental",
+   "hab": "gramatica",
+   "id": "b-instrumental-27"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Мой сын хо́чет стать … .",
+   "ops": [
+    "учи́телем",
+    "учи́тель",
+    "учи́теля"
+   ],
+   "exp": "«De» o «como»: учи́телем.",
+   "pat": "instrumental",
+   "hab": "gramatica",
+   "id": "b-instrumental-28"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Ра́ньше мой дя́дя был … .",
+   "ops": [
+    "инжене́ром",
+    "инжене́р",
+    "инжене́ра"
+   ],
+   "exp": "«De» o «como»: инжене́ром.",
+   "pat": "instrumental",
+   "hab": "gramatica",
+   "id": "b-instrumental-29"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Он рабо́тает … .",
+   "ops": [
+    "по́варом",
+    "по́вар",
+    "по́вара"
+   ],
+   "exp": "«De» o «como»: по́варом.",
+   "pat": "instrumental",
+   "hab": "gramatica",
+   "id": "b-instrumental-30"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Мой сын хо́чет стать … .",
+   "ops": [
+    "журнали́стом",
+    "журнали́ст",
+    "журнали́ста"
+   ],
+   "exp": "«De» o «como»: журнали́стом.",
+   "pat": "instrumental",
+   "hab": "gramatica",
+   "id": "b-instrumental-31"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Ра́ньше мой дя́дя был … .",
+   "ops": [
+    "космона́втом",
+    "космона́вт",
+    "космона́вта"
+   ],
+   "exp": "«De» o «como»: космона́втом.",
+   "pat": "instrumental",
+   "hab": "gramatica",
+   "id": "b-instrumental-32"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Кот спит под … .",
+   "ops": [
+    "столо́м",
+    "стол",
+    "стола́"
+   ],
+   "exp": "под pide столо́м.",
+   "pat": "instrumental",
+   "hab": "gramatica",
+   "id": "b-instrumental-33"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Маши́на стои́т за … .",
+   "ops": [
+    "до́мом",
+    "дом",
+    "до́ма"
+   ],
+   "exp": "за pide до́мом.",
+   "pat": "instrumental",
+   "hab": "gramatica",
+   "id": "b-instrumental-34"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Самолёт лети́т над … .",
+   "ops": [
+    "мо́рем",
+    "мо́ре",
+    "мо́ря"
+   ],
+   "exp": "над pide мо́рем.",
+   "pat": "instrumental",
+   "hab": "gramatica",
+   "id": "b-instrumental-35"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Я жду тебя́ пе́ред … .",
+   "ops": [
+    "теа́тром",
+    "теа́тр",
+    "теа́тра"
+   ],
+   "exp": "пе́ред pide теа́тром.",
+   "pat": "instrumental",
+   "hab": "gramatica",
+   "id": "b-instrumental-36"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Мы живём ря́дом с … .",
+   "ops": [
+    "па́рком",
+    "парк",
+    "па́рка"
+   ],
+   "exp": "ря́дом с pide па́рком.",
+   "pat": "instrumental",
+   "hab": "gramatica",
+   "id": "b-instrumental-37"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Де́ти игра́ют ме́жду … .",
+   "ops": [
+    "дома́ми",
+    "дома́",
+    "домо́в"
+   ],
+   "exp": "ме́жду pide дома́ми.",
+   "pat": "instrumental",
+   "hab": "gramatica",
+   "id": "b-instrumental-38"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Ключ лежи́т под ча́шкой.",
+   "v": "f",
+   "q": "¿Dónde está la llave?",
+   "ops": [
+    "Debajo de la taza",
+    "Al lado de la taza",
+    "Dentro de la taza"
+   ],
+   "exp": "под: debajo.",
+   "pat": "instrumental",
+   "hab": "escucha",
+   "id": "b-instrumental-39"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Остано́вка за магази́ном.",
+   "v": "f",
+   "q": "¿Dónde está la parada?",
+   "ops": [
+    "Detrás de la tienda",
+    "Delante de la tienda",
+    "Dentro de la tienda"
+   ],
+   "exp": "за: detrás.",
+   "pat": "instrumental",
+   "hab": "escucha",
+   "id": "b-instrumental-40"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Мы сиде́ли ме́жду А́нной и Ива́ном.",
+   "v": "f",
+   "q": "¿Dónde estaban sentados?",
+   "ops": [
+    "Entre Anna e Iván",
+    "Detrás de Anna",
+    "Lejos de Iván"
+   ],
+   "exp": "ме́жду: entre.",
+   "pat": "instrumental",
+   "hab": "escucha",
+   "id": "b-instrumental-41"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Я … из до́ма и забы́л зонт.",
+   "ops": [
+    "вы́шел",
+    "вошёл",
+    "дошёл"
+   ],
+   "exp": "из: вы́шел.",
+   "pat": "prefijos",
+   "hab": "gramatica",
+   "id": "b-prefijos-1"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Ма́ма … в ко́мнату и включи́ла свет.",
+   "ops": [
+    "вошла́",
+    "вы́шла",
+    "отошла́"
+   ],
+   "exp": "Hacia adentro: вошла́.",
+   "pat": "prefijos",
+   "hab": "gramatica",
+   "id": "b-prefijos-2"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Его́ нет до́ма, он уже́ … .",
+   "ops": [
+    "ушёл",
+    "пришёл",
+    "вошёл"
+   ],
+   "exp": "Ya no está: ушёл.",
+   "pat": "prefijos",
+   "hab": "gramatica",
+   "id": "b-prefijos-3"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Мы наконе́ц … до мо́ря!",
+   "ops": [
+    "дое́хали",
+    "вы́ехали",
+    "уе́хали"
+   ],
+   "exp": "до: дое́хали.",
+   "pat": "prefijos",
+   "hab": "gramatica",
+   "id": "b-prefijos-4"
+  },
+  {
+   "tipo": "opcion",
+   "q": "… ко мне, я тебе́ что́-то покажу́.",
+   "ops": [
+    "Подойди́",
+    "Вы́йди",
+    "Уйди́"
+   ],
+   "exp": "ко мне: acércate, подойди́.",
+   "pat": "prefijos",
+   "hab": "gramatica",
+   "id": "b-prefijos-5"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Де́ти, нельзя́ … доро́гу здесь!",
+   "ops": [
+    "переходи́ть",
+    "выходи́ть",
+    "приходи́ть"
+   ],
+   "exp": "Cruzar: переходи́ть.",
+   "pat": "prefijos",
+   "hab": "gramatica",
+   "id": "b-prefijos-6"
+  },
+  {
+   "tipo": "opcion",
+   "q": "По доро́ге домо́й я … в апте́ку.",
+   "ops": [
+    "зашла́",
+    "дошла́",
+    "перешла́"
+   ],
+   "exp": "Parada breve: зашла́.",
+   "pat": "prefijos",
+   "hab": "gramatica",
+   "id": "b-prefijos-7"
+  },
+  {
+   "tipo": "opcion",
+   "q": "В про́шлом году́ они́ … в но́вый дом.",
+   "ops": [
+    "перее́хали",
+    "вы́ехали",
+    "дое́хали"
+   ],
+   "exp": "Mudarse: перее́хать.",
+   "pat": "prefijos",
+   "hab": "gramatica",
+   "id": "b-prefijos-8"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Авто́бус … к остано́вке.",
+   "ops": [
+    "подъе́хал",
+    "вы́ехал",
+    "въе́хал"
+   ],
+   "exp": "к: подъе́хал.",
+   "pat": "prefijos",
+   "hab": "gramatica",
+   "id": "b-prefijos-9"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Го́сти … по́здно, и мы сра́зу се́ли у́жинать.",
+   "ops": [
+    "пришли́",
+    "ушли́",
+    "вы́шли"
+   ],
+   "exp": "Llegaron: пришли́.",
+   "pat": "prefijos",
+   "hab": "gramatica",
+   "id": "b-prefijos-10"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Пти́ца … в окно́, и мы её до́лго лови́ли.",
+   "ops": [
+    "влете́ла",
+    "вы́летела",
+    "улете́ла"
+   ],
+   "exp": "в- hacia adentro: влете́ла.",
+   "pat": "prefijos",
+   "hab": "gramatica",
+   "id": "b-prefijos-11"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Обы́чно он … с рабо́ты в шесть.",
+   "ops": [
+    "прихо́дит",
+    "придёт",
+    "пришёл"
+   ],
+   "exp": "Costumbre: прихо́дит.",
+   "pat": "prefijos",
+   "hab": "gramatica",
+   "id": "b-prefijos-12"
+  },
+  {
+   "tipo": "opcion",
+   "q": "За́втра я … к тебе́ в пять.",
+   "ops": [
+    "приду́",
+    "прихожу́",
+    "пришёл"
+   ],
+   "exp": "Mañana, una vez: приду́.",
+   "pat": "prefijos",
+   "hab": "gramatica",
+   "id": "b-prefijos-13"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Ка́ждое ле́то к нам … ба́бушка.",
+   "ops": [
+    "приезжа́ет",
+    "прие́дет",
+    "прие́хала"
+   ],
+   "exp": "Cada verano: приезжа́ет.",
+   "pat": "prefijos",
+   "hab": "gramatica",
+   "id": "b-prefijos-14"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Она́ … из кабине́та и закры́ла дверь.",
+   "ops": [
+    "вы́шла",
+    "вошла́",
+    "подошла́"
+   ],
+   "exp": "из: вы́шла.",
+   "pat": "prefijos",
+   "hab": "gramatica",
+   "id": "b-prefijos-15"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Как … до аэропо́рта на метро́?",
+   "ops": [
+    "дое́хать",
+    "вы́ехать",
+    "въе́хать"
+   ],
+   "exp": "до, en transporte: дое́хать.",
+   "pat": "prefijos",
+   "hab": "gramatica",
+   "id": "b-prefijos-16"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Не … к соба́ке, она́ зла́я.",
+   "ops": [
+    "подходи́",
+    "приходи́",
+    "выходи́"
+   ],
+   "exp": "к: acercarse, подходи́.",
+   "pat": "prefijos",
+   "hab": "gramatica",
+   "id": "b-prefijos-17"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Мы вы́шли … .",
+   "ops": [
+    "из авто́буса",
+    "в авто́бус",
+    "к авто́бусу"
+   ],
+   "exp": "вы́йти из.",
+   "pat": "prefijos",
+   "hab": "gramatica",
+   "id": "b-prefijos-18"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Он вошёл … .",
+   "ops": [
+    "в класс",
+    "из кла́сса",
+    "до кла́сса"
+   ],
+   "exp": "войти́ в.",
+   "pat": "prefijos",
+   "hab": "gramatica",
+   "id": "b-prefijos-19"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Я подошёл … .",
+   "ops": [
+    "к две́ри",
+    "в дверь",
+    "из две́ри"
+   ],
+   "exp": "подойти́ к.",
+   "pat": "prefijos",
+   "hab": "gramatica",
+   "id": "b-prefijos-20"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Ко́ля вы́шел, но ско́ро вернётся.",
+   "v": "f",
+   "q": "¿Qué pasa con Kolia?",
+   "ops": [
+    "Salió un momento",
+    "Acaba de llegar",
+    "Se mudó"
+   ],
+   "exp": "вы́шел, но ско́ро вернётся.",
+   "pat": "prefijos",
+   "hab": "escucha",
+   "id": "b-prefijos-21"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Мы прие́хали ра́ньше всех.",
+   "v": "m",
+   "q": "¿Qué dice?",
+   "ops": [
+    "Fueron los primeros en llegar",
+    "Se fueron antes que nadie",
+    "Llegaron tarde"
+   ],
+   "exp": "прие́хали: llegamos.",
+   "pat": "prefijos",
+   "hab": "escucha",
+   "id": "b-prefijos-22"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Заходи́ к нам по́сле у́жина!",
+   "v": "f",
+   "q": "¿Qué propone?",
+   "ops": [
+    "Que pases por su casa",
+    "Que salgas a la calle",
+    "Que te vayas ya"
+   ],
+   "exp": "заходи́ к нам.",
+   "pat": "prefijos",
+   "hab": "escucha",
+   "id": "b-prefijos-23"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "По́езд отхо́дит че́рез две мину́ты.",
+   "v": "m",
+   "q": "¿Qué pasa en dos minutos?",
+   "ops": [
+    "Sale el tren",
+    "Llega el tren",
+    "Cierra la estación"
+   ],
+   "exp": "отхо́дит: sale, se aparta del andén.",
+   "pat": "prefijos",
+   "hab": "escucha",
+   "id": "b-prefijos-24"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Я не дошёл до конца́ кни́ги.",
+   "v": "m",
+   "q": "¿Qué pasó con el libro?",
+   "ops": [
+    "No lo terminó",
+    "Lo leyó dos veces",
+    "Lo perdió"
+   ],
+   "exp": "дойти́ до конца́: llegar al final.",
+   "pat": "prefijos",
+   "hab": "escucha",
+   "id": "b-prefijos-25"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Сосе́ди уе́хали на да́чу.",
+   "v": "f",
+   "q": "¿Dónde están los vecinos?",
+   "ops": [
+    "En la casa de campo",
+    "En su casa",
+    "En el trabajo"
+   ],
+   "exp": "уе́хали на да́чу.",
+   "pat": "prefijos",
+   "hab": "escucha",
+   "id": "b-prefijos-26"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Сейча́с перейдём у́лицу и бу́дем до́ма.",
+   "v": "f",
+   "q": "¿Qué falta para llegar?",
+   "ops": [
+    "Cruzar la calle",
+    "Tomar el autobús",
+    "Entrar en la tienda"
+   ],
+   "exp": "перейдём у́лицу.",
+   "pat": "prefijos",
+   "hab": "escucha",
+   "id": "b-prefijos-27"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Кто́-то подошёл к окну́.",
+   "v": "m",
+   "q": "¿Qué oíste?",
+   "ops": [
+    "Alguien se acercó a la ventana",
+    "Alguien abrió la ventana",
+    "Alguien saltó por la ventana"
+   ],
+   "exp": "подошёл к окну́.",
+   "pat": "prefijos",
+   "hab": "escucha",
+   "id": "b-prefijos-28"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Где кни́га, … лежа́ла здесь?",
+   "ops": [
+    "кото́рая",
+    "кото́рую",
+    "кото́рый"
+   ],
+   "exp": "Ella estaba: кото́рая.",
+   "pat": "cual",
+   "hab": "gramatica",
+   "id": "b-cual-1"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Вот фотогра́фия, … я нашёл.",
+   "ops": [
+    "кото́рую",
+    "кото́рая",
+    "кото́рой"
+   ],
+   "exp": "La encontré: кото́рую.",
+   "pat": "cual",
+   "hab": "gramatica",
+   "id": "b-cual-2"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Э́то мой сосе́д, … игра́ет на гита́ре.",
+   "ops": [
+    "кото́рый",
+    "кото́рого",
+    "кото́рому"
+   ],
+   "exp": "Él toca: кото́рый.",
+   "pat": "cual",
+   "hab": "gramatica",
+   "id": "b-cual-3"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Я ви́дел актёра, … ты лю́бишь.",
+   "ops": [
+    "кото́рого",
+    "кото́рый",
+    "кото́рому"
+   ],
+   "exp": "Lo quieres a él: кото́рого.",
+   "pat": "cual",
+   "hab": "gramatica",
+   "id": "b-cual-4"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Кафе́, … откры́лось вчера́, уже́ закры́то.",
+   "ops": [
+    "кото́рое",
+    "кото́рый",
+    "кото́рая"
+   ],
+   "exp": "кафе́ es neutro: кото́рое.",
+   "pat": "cual",
+   "hab": "gramatica",
+   "id": "b-cual-5"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Студе́нты, … у́чатся здесь, живу́т ря́дом.",
+   "ops": [
+    "кото́рые",
+    "кото́рых",
+    "кото́рый"
+   ],
+   "exp": "Varios: кото́рые.",
+   "pat": "cual",
+   "hab": "gramatica",
+   "id": "b-cual-6"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Дом, в … мы жи́ли, уже́ не стои́т.",
+   "ops": [
+    "кото́ром",
+    "кото́рый",
+    "кото́рого"
+   ],
+   "exp": "в до́ме, в кото́ром.",
+   "pat": "cual",
+   "hab": "gramatica",
+   "id": "b-cual-7"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Кварти́ра, в … они́ живу́т, о́чень до́рого сто́ит.",
+   "ops": [
+    "кото́рой",
+    "кото́рая",
+    "кото́рую"
+   ],
+   "exp": "в кварти́ре, в кото́рой.",
+   "pat": "cual",
+   "hab": "gramatica",
+   "id": "b-cual-8"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Подру́га, с … я рабо́таю, из Испа́нии.",
+   "ops": [
+    "кото́рой",
+    "кото́рая",
+    "кото́рую"
+   ],
+   "exp": "с подру́гой, с кото́рой.",
+   "pat": "cual",
+   "hab": "gramatica",
+   "id": "b-cual-9"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Друг, … я звони́л, не отве́тил.",
+   "ops": [
+    "кото́рому",
+    "кото́рого",
+    "кото́рый"
+   ],
+   "exp": "Llamar a alguien: кото́рому.",
+   "pat": "cual",
+   "hab": "gramatica",
+   "id": "b-cual-10"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Учи́тель, о … я расска́зывал, уе́хал.",
+   "ops": [
+    "кото́ром",
+    "кото́рому",
+    "кото́рый"
+   ],
+   "exp": "о учи́теле, о кото́ром.",
+   "pat": "cual",
+   "hab": "gramatica",
+   "id": "b-cual-11"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Я не зна́ю, … он сказа́л пра́вду.",
+   "ops": [
+    "что",
+    "кото́рый",
+    "кото́рое"
+   ],
+   "exp": "Es un hecho: что.",
+   "pat": "cual",
+   "hab": "gramatica",
+   "id": "b-cual-12"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Я хочу́, … все пришли́ во́время.",
+   "ops": [
+    "что́бы",
+    "что",
+    "кото́рые"
+   ],
+   "exp": "Querer que otro haga: что́бы.",
+   "pat": "cual",
+   "hab": "gramatica",
+   "id": "b-cual-13"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Сего́дня … , чем вчера́.",
+   "ops": [
+    "холодне́е",
+    "холо́дный",
+    "хо́лодно"
+   ],
+   "exp": "Comparar: холодне́е.",
+   "pat": "cual",
+   "hab": "gramatica",
+   "id": "b-cual-14"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Мой чемода́н … твоего́.",
+   "ops": [
+    "тяжеле́е",
+    "тяжёлый",
+    "тяжело́"
+   ],
+   "exp": "Comparar sin чем: тяжеле́е твоего́.",
+   "pat": "cual",
+   "hab": "gramatica",
+   "id": "b-cual-15"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Э́тот чай … , чем тот.",
+   "ops": [
+    "вкусне́е",
+    "вку́сный",
+    "вку́сно"
+   ],
+   "exp": "Comparar: вкусне́е.",
+   "pat": "cual",
+   "hab": "gramatica",
+   "id": "b-cual-16"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Ле́том дни … , чем зимо́й.",
+   "ops": [
+    "длинне́е",
+    "дли́нные",
+    "дли́нный"
+   ],
+   "exp": "Comparar: длинне́е.",
+   "pat": "cual",
+   "hab": "gramatica",
+   "id": "b-cual-17"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Говори́те, пожа́луйста, … .",
+   "ops": [
+    "гро́мче",
+    "гро́мкий",
+    "гро́мкая"
+   ],
+   "exp": "Más alto: гро́мче.",
+   "pat": "cual",
+   "hab": "gramatica",
+   "id": "b-cual-18"
+  },
+  {
+   "tipo": "opcion",
+   "q": "Э́то … краси́вый го́род в стране́.",
+   "ops": [
+    "са́мый",
+    "са́мая",
+    "са́мое"
+   ],
+   "exp": "го́род: са́мый.",
+   "pat": "cual",
+   "hab": "gramatica",
+   "id": "b-cual-19"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Э́то врач, кото́рый мне помо́г.",
+   "v": "m",
+   "q": "¿Quién es?",
+   "ops": [
+    "El médico que lo ayudó",
+    "El médico al que ayudó",
+    "Su hermano"
+   ],
+   "exp": "кото́рый мне помо́г: él me ayudó.",
+   "pat": "cual",
+   "hab": "escucha",
+   "id": "b-cual-20"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Я потеря́л кни́гу, кото́рую ты мне дал.",
+   "v": "m",
+   "q": "¿Qué perdió?",
+   "ops": [
+    "El libro que le dieron",
+    "El libro que regaló",
+    "Las llaves"
+   ],
+   "exp": "кни́гу, кото́рую ты мне дал.",
+   "pat": "cual",
+   "hab": "escucha",
+   "id": "b-cual-21"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Мой брат вы́ше, но я сильне́е.",
+   "v": "m",
+   "q": "¿Quién es más alto?",
+   "ops": [
+    "El hermano",
+    "Él",
+    "Son iguales"
+   ],
+   "exp": "вы́ше: más alto.",
+   "pat": "cual",
+   "hab": "escucha",
+   "id": "b-cual-22"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Кафе́, в кото́ром мы обе́дали, закры́ли.",
+   "v": "f",
+   "q": "¿Qué cerraron?",
+   "ops": [
+    "El café donde comieron",
+    "La tienda",
+    "El restaurante de enfrente"
+   ],
+   "exp": "кафе́, в кото́ром мы обе́дали.",
+   "pat": "cual",
+   "hab": "escucha",
+   "id": "b-cual-23"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Приезжа́й ра́ньше, чем в про́шлый раз.",
+   "v": "f",
+   "q": "¿Qué le pide?",
+   "ops": [
+    "Que llegue más temprano",
+    "Que llegue más tarde",
+    "Que no venga"
+   ],
+   "exp": "ра́ньше, чем: más temprano que.",
+   "pat": "cual",
+   "hab": "escucha",
+   "id": "b-cual-24"
+  },
+  {
+   "tipo": "escucha",
+   "ru": "Э́то са́мая коро́ткая доро́га.",
+   "v": "m",
+   "q": "¿Cómo es este camino?",
+   "ops": [
+    "El más corto",
+    "El más largo",
+    "El más bonito"
+   ],
+   "exp": "са́мая коро́ткая.",
+   "pat": "cual",
+   "hab": "escucha",
+   "id": "b-cual-25"
   }
  ],
  "simulacro": [

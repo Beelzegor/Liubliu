@@ -242,7 +242,8 @@ V='''день|día|Э'то был хоро'ший [день].|Fue un buen día.
 подва'л|sótano|Не ходи' в [подва'л].|No vayas al sótano.
 та'йна|secreto|Э'то больша'я [та'йна].|Es un gran secreto.'''
 PAL=[]
-for i,l in enumerate(V.split('\n')):
+from palabras2 import V2
+for i,l in enumerate((V+'\n'+V2).split('\n')):
     ru,es,ej,tr=l.split('|')
     if ru=='возраст': ru="во'зраст"
     if ru=='чтобы': ru="что'бы"

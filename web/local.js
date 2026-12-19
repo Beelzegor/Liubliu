@@ -1,7 +1,7 @@
 "use strict";
 /* Versión web: guarda el progreso en este dispositivo y, si quieres, lo sincroniza con un gist secreto de tu GitHub. */
 const LOCAL=(()=>{
-const K="ruso-progreso",A="liubliu-progreso.json",HAB=["escucha","lectura","gramatica"],PAT=["lugar","gustar","tiempo","concordancia","genitivo"],NP={lugar:"dónde, a dónde y de dónde",gustar:"lo que te gusta y necesitas",tiempo:"pasado, presente y futuro",concordancia:"género y de quién es algo",genitivo:"lo que falta y lo que se cuenta"},NH={escucha:"escucha",lectura:"lectura",gramatica:"gramática"};
+const K="ruso-progreso",A="liubliu-progreso.json",N="liubliu-anki.json",HAB=["escucha","lectura","gramatica"],PAT=["lugar","gustar","tiempo","concordancia","genitivo"],NP={lugar:"dónde, a dónde y de dónde",gustar:"lo que te gusta y necesitas",tiempo:"pasado, presente y futuro",concordancia:"género y de quién es algo",genitivo:"lo que falta y lo que se cuenta"},NH={escucha:"escucha",lectura:"lectura",gramatica:"gramática"};
 const vacio=()=>({formato:1,evidencia:[],guardados:{},escenas:{},vistos:{},escritos:{},pushkin:[],videos:{},llamadas:[],repaso:{},simulacros:[]});
 const lee=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}};
 let P={...vacio(),...lee(K,{})},meta,audios={},ver=null;
@@ -74,7 +74,7 @@ async function sincronizar(){
   if(ocupado||!ficha()||navigator.onLine===false)return;ocupado=true;
   try{
     let id=lee("ruso-gist",null);
-    if(!id){for(let p=1;p<6&&!id;p++){const l=await gh("/gists?per_page=100&page="+p);id=l.find(g=>g.files[A])?.id;if(l.length<100)break}}
+    if(!id){for(let p=1;p<6&&!id;p++){const l=await gh("/gists?per_page=100&page="+p);id=(l.find(g=>g.files[A])||l.find(g=>g.files[N]))?.id;if(l.length<100)break}}
     let g=null;if(id)try{g=await gh("/gists/"+id)}catch(e){if(e.c!==404)throw e;id=null;localStorage.removeItem("ruso-gist")}
     const antes=JSON.stringify(P);let remoto=null;
     if(g?.files[A]){let c=g.files[A].content;if(g.files[A].truncated)c=await(await fetch(g.files[A].raw_url)).text();remoto=JSON.parse(c)}
@@ -82,7 +82,10 @@ async function sincronizar(){
     if(!g)id=(await gh("/gists","POST",{description:"Progreso de Liubliu",public:false,files:{[A]:{content:txt}}})).id;
     else if(!remoto||JSON.stringify(unir(remoto,{}))!==txt)await gh("/gists/"+id,"PATCH",{files:{[A]:{content:txt}}});
     localStorage.setItem("ruso-gist",JSON.stringify(id));ultimo=new Date().toLocaleString("es",{dateStyle:"medium",timeStyle:"short"});localStorage.setItem("ruso-sync",JSON.stringify(ultimo));
-    if(antes!==txt)alCambiar()
+    /* los repasos de Anki van en su propio archivo, que también escribe el complemento */
+    let nuevoAnki=false,ra=null;if(g?.files[N])try{let c=g.files[N].content;if(g.files[N].truncated)c=await(await fetch(g.files[N].raw_url)).text();ra=JSON.parse(c);nuevoAnki=ANKI.pon(ra)}catch(e){}
+    const la=ANKI.datos();if(la&&(!ra||la.t>ra.t))await gh("/gists/"+id,"PATCH",{files:{[N]:{content:JSON.stringify(la)}}});
+    if(antes!==txt||nuevoAnki)alCambiar()
   }finally{ocupado=false}}
 function panel(){const c=!!ficha();return `<section class="bloq"><h2>Mismo progreso en el teléfono y la PC</h2>${c?`<p>Conectado. ${ultimo?"Última vez: "+ultimo+".":""}</p><div class="acc" style="margin-top:12px"><button class="btn" id="sy">Sincronizar ahora</button><button class="btn sec" id="sd">Desconectar este dispositivo</button></div>`
   :`<p>Tu progreso se guarda en este dispositivo. Para compartirlo entre los dos, conéctalo una vez en cada uno:</p><ol><li><a href="https://github.com/settings/tokens/new?scopes=gist&description=Liubliu" target="_blank" rel="noopener">Crea una clave en GitHub</a>. Ya viene marcado el único permiso necesario, «gist». En «Expiration» elige cuánto durará.</li><li>Copia la clave y pégala aquí. Usa la misma en el otro dispositivo.</li></ol><div class="fila"><input class="cor" id="sk" type="password" autocomplete="off" placeholder="Clave de GitHub" aria-label="Clave de GitHub"><button class="btn" id="sc">Conectar</button></div>`}
@@ -100,5 +103,6 @@ function iniciar(f){alCambiar=f;navigator.storage?.persist?.().catch(()=>{});sin
   document.addEventListener("visibilitychange",()=>{if(document.hidden){if(ficha()){clearTimeout(reloj);sincronizar().catch(()=>{})}}else{mirarVersion();sincronizar().catch(()=>{})}});
   addEventListener("online",()=>sincronizar().catch(()=>{}));
   if("serviceWorker" in navigator)navigator.serviceWorker.register("./sw.js").catch(()=>{})}
-return {api,audio,estado,panel,enlazar,iniciar,unir}})();
+const hayAudio=t=>!!(audios["f|"+t]||audios["m|"+t]);
+return {api,audio,hayAudio,pronto,estado,panel,enlazar,iniciar,unir}})();
 window.LOCAL=LOCAL;

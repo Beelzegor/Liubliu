@@ -264,3 +264,5 @@ body.tel #main{padding:0;max-width:none}
 .por.luz{background:var(--ventana2);border-color:var(--ventana)}
 .ext button.luz b::after{content:"";display:inline-block;width:11px;height:11px;background:var(--ventana);box-shadow:0 0 0 2px var(--pintura);margin-left:11px}
 @media(max-width:820px){.temas{grid-template-columns:1fr}}
+
+.pasos{padding-left:22px;margin:4px 0 14px}.pasos li{margin:10px 0}

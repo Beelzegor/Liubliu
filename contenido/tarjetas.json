@@ -1480,5 +1480,684 @@
     "es": "Miré. Allí está mi teléfono viejo."
    }
   ]
+ },
+ {
+  "id": "frase-27",
+  "tipo": "frase",
+  "escena": null,
+  "pat": "instrumental",
+  "ru": "Со мной всё в поря́дке.",
+  "es": "Estoy bien, no me pasa nada.",
+  "nota": "Literalmente, «conmigo todo en orden». Para preguntar: С тобо́й всё в поря́дке?",
+  "v": "m"
+ },
+ {
+  "id": "frase-28",
+  "tipo": "frase",
+  "escena": "te",
+  "pat": "instrumental",
+  "ru": "С удово́льствием!",
+  "es": "¡Con mucho gusto!",
+  "nota": "Para aceptar una invitación. Es con с, como casi todo lo que va «con».",
+  "v": "f"
+ },
+ {
+  "id": "frase-29",
+  "tipo": "frase",
+  "escena": null,
+  "pat": "instrumental",
+  "ru": "Я за рулём.",
+  "es": "Estoy conduciendo.",
+  "nota": "Literalmente, «detrás del volante». También explica por qué no bebes.",
+  "v": "m"
+ },
+ {
+  "id": "frase-30",
+  "tipo": "frase",
+  "escena": "patio",
+  "pat": "instrumental",
+  "ru": "Ты с на́ми?",
+  "es": "¿Vienes con nosotros?",
+  "nota": "Sin verbo: с на́ми ya lo dice todo.",
+  "v": "f"
+ },
+ {
+  "id": "frase-31",
+  "tipo": "frase",
+  "escena": "puerta",
+  "pat": "prefijos",
+  "ru": "Проходи́те, пожа́луйста.",
+  "es": "Pase, por favor.",
+  "nota": "Lo oirás en una puerta, en el autobús y en la consulta del médico.",
+  "v": "f"
+ },
+ {
+  "id": "frase-32",
+  "tipo": "frase",
+  "escena": "puerta",
+  "pat": "prefijos",
+  "ru": "Я уже́ выхожу́.",
+  "es": "Ya salgo.",
+  "nota": "Como en español, se dice a menudo antes de ponerse los zapatos.",
+  "v": "m"
+ },
+ {
+  "id": "frase-33",
+  "tipo": "frase",
+  "escena": "puerta",
+  "pat": "prefijos",
+  "ru": "Заходи́, не стесня́йся.",
+  "es": "Entra, no tengas vergüenza.",
+  "nota": "заходи́ es más casero que входи́.",
+  "v": "f"
+ },
+ {
+  "id": "frase-34",
+  "tipo": "frase",
+  "escena": "tren",
+  "pat": "prefijos",
+  "ru": "Мы прие́хали!",
+  "es": "¡Llegamos!",
+  "nota": "También se dice en broma cuando algo acaba mal: «pues hasta aquí llegamos».",
+  "v": "f"
+ },
+ {
+  "id": "frase-35",
+  "tipo": "frase",
+  "escena": "reloj",
+  "pat": "cual",
+  "ru": "Чем ра́ньше, тем лу́чше.",
+  "es": "Cuanto antes, mejor.",
+  "nota": "чем… тем… funciona con cualquier par: чем бо́льше, тем лу́чше.",
+  "v": "f"
+ },
+ {
+  "id": "frase-36",
+  "tipo": "frase",
+  "escena": "reloj",
+  "pat": "cual",
+  "ru": "Лу́чше по́здно, чем никогда́.",
+  "es": "Más vale tarde que nunca.",
+  "nota": "El mismo refrán y la misma estructura: лу́чше…, чем…",
+  "v": "m"
+ },
+ {
+  "id": "frase-37",
+  "tipo": "frase",
+  "escena": "telefono",
+  "pat": "condicion",
+  "ru": "Я хоте́л бы уточни́ть.",
+  "es": "Quisiera aclarar una cosa.",
+  "nota": "Muy útil en un hotel o una oficina. Una mujer dice: я хоте́ла бы.",
+  "v": "m"
+ },
+ {
+  "id": "frase-38",
+  "tipo": "frase",
+  "escena": "telefono",
+  "pat": "condicion",
+  "ru": "Е́сли что, звони́.",
+  "es": "Cualquier cosa, llama.",
+  "nota": "е́сли что es «si pasa algo», recortado.",
+  "v": "f"
+ },
+ {
+  "id": "frase-39",
+  "tipo": "frase",
+  "escena": "metro",
+  "pat": null,
+  "ru": "Мне ка́жется, я тебя́ зна́ю.",
+  "es": "Me parece que te conozco.",
+  "nota": "мне ка́жется suaviza cualquier opinión.",
+  "v": "f"
+ },
+ {
+  "id": "frase-40",
+  "tipo": "frase",
+  "escena": "telefono",
+  "pat": null,
+  "ru": "Наде́юсь, у тебя́ всё хорошо́.",
+  "es": "Espero que estés bien.",
+  "nota": "Sirve para empezar un mensaje a alguien que hace tiempo no ves.",
+  "v": "f"
+ },
+ {
+  "id": "frase-41",
+  "tipo": "frase",
+  "escena": null,
+  "pat": null,
+  "ru": "Не́ за что.",
+  "es": "De nada.",
+  "nota": "Más informal que пожа́луйста.",
+  "v": "m"
+ },
+ {
+  "id": "frase-42",
+  "tipo": "frase",
+  "escena": "metro",
+  "pat": "prefijos",
+  "ru": "Как пройти́ к вы́ходу?",
+  "es": "¿Por dónde se sale?",
+  "nota": "вы́ход es la palabra que más te conviene reconocer en el metro.",
+  "v": "m"
+ },
+ {
+  "id": "oido-19",
+  "tipo": "oido",
+  "escena": "patio",
+  "pat": "prefijos",
+  "ru": "Встре́тимся у вхо́да в парк.",
+  "ops": [
+   "Nos vemos en la entrada del parque",
+   "Nos vimos a la salida del parque",
+   "Entremos en el parque"
+  ],
+  "exp": "вход: entrada. встре́тимся: nos veremos.",
+  "v": "f"
+ },
+ {
+  "id": "oido-20",
+  "tipo": "oido",
+  "escena": "puerta",
+  "pat": "prefijos",
+  "ru": "Он ушёл, не попроща́вшись.",
+  "ops": [
+   "Se fue sin despedirse",
+   "Llegó sin avisar",
+   "Se fue a despedirse"
+  ],
+  "exp": "ушёл: se fue. Lo demás es «sin haberse despedido».",
+  "v": "f"
+ },
+ {
+  "id": "oido-21",
+  "tipo": "oido",
+  "escena": "patio",
+  "pat": "cual",
+  "ru": "Кто э́тот челове́к, с кото́рым ты говори́ла?",
+  "ops": [
+   "¿Quién es la persona con la que hablabas?",
+   "¿De qué hablabas con él?",
+   "¿Quién te habló de esa persona?"
+  ],
+  "exp": "с кото́рым: con el que.",
+  "v": "f"
+ },
+ {
+  "id": "oido-22",
+  "tipo": "oido",
+  "escena": "ventana",
+  "pat": "cual",
+  "ru": "Сего́дня намно́го тепле́е.",
+  "ops": [
+   "Hoy hace mucho más calor",
+   "Hoy hace un poco de frío",
+   "Hoy hace igual que ayer"
+  ],
+  "exp": "намно́го + comparación: mucho más.",
+  "v": "f"
+ },
+ {
+  "id": "oido-23",
+  "tipo": "oido",
+  "escena": "reloj",
+  "pat": "condicion",
+  "ru": "Я бы на твоём ме́сте подожда́л.",
+  "ops": [
+   "Yo en tu lugar esperaría",
+   "Te esperé en tu lugar",
+   "Espérame en tu sitio"
+  ],
+  "exp": "бы: es un consejo, no algo que pasó.",
+  "v": "f"
+ },
+ {
+  "id": "oido-24",
+  "tipo": "oido",
+  "escena": "te",
+  "pat": "instrumental",
+  "ru": "Сади́сь ме́жду на́ми.",
+  "ops": [
+   "Siéntate entre nosotros",
+   "Siéntate delante",
+   "Siéntate lejos"
+  ],
+  "exp": "ме́жду на́ми: entre nosotros.",
+  "v": "f"
+ },
+ {
+  "id": "oido-25",
+  "tipo": "oido",
+  "escena": "reloj",
+  "pat": null,
+  "ru": "Магази́н закрыва́ется че́рез де́сять мину́т.",
+  "ops": [
+   "La tienda cierra en diez minutos",
+   "La tienda abre en diez minutos",
+   "La tienda cerró hace diez minutos"
+  ],
+  "exp": "закрыва́ется: se cierra. че́рез: dentro de.",
+  "v": "f"
+ },
+ {
+  "id": "oido-26",
+  "tipo": "oido",
+  "escena": "noche",
+  "pat": "prefijos",
+  "ru": "Я почти́ дошёл.",
+  "ops": [
+   "Ya casi llego",
+   "Ya llegué",
+   "Me perdí"
+  ],
+  "exp": "почти́: casi. дошёл: llegué hasta.",
+  "v": "f"
+ },
+ {
+  "id": "trampa-16",
+  "tipo": "trampa",
+  "escena": null,
+  "pat": "instrumental",
+  "es": "Trabajo de médico.",
+  "mal": "Я рабо́таю врач.",
+  "ru": "Я рабо́таю врачо́м.",
+  "exp": "Trabajar «de» algo cambia el final: врачо́м.",
+  "v": "f"
+ },
+ {
+  "id": "trampa-17",
+  "tipo": "trampa",
+  "escena": null,
+  "pat": "instrumental",
+  "es": "Escribo con un lápiz.",
+  "mal": "Я пишу́ с карандашо́м.",
+  "ru": "Я пишу́ карандашо́м.",
+  "exp": "Con una herramienta no se pone с. Con с, el lápiz sería tu acompañante.",
+  "v": "f"
+ },
+ {
+  "id": "trampa-18",
+  "tipo": "trampa",
+  "escena": null,
+  "pat": "cual",
+  "es": "Soy mayor que mi hermano.",
+  "mal": "Я бо́льше ста́рый, чем брат.",
+  "ru": "Я ста́рше, чем брат.",
+  "exp": "«Más viejo» es una sola palabra: ста́рше.",
+  "v": "f"
+ },
+ {
+  "id": "trampa-19",
+  "tipo": "trampa",
+  "escena": null,
+  "pat": "cual",
+  "es": "La chica que vive aquí.",
+  "mal": "Де́вушка, что живёт здесь.",
+  "ru": "Де́вушка, кото́рая живёт здесь.",
+  "exp": "Se llega a oír con что en canciones y cuentos, pero lo normal es кото́рая.",
+  "v": "f"
+ },
+ {
+  "id": "trampa-20",
+  "tipo": "trampa",
+  "escena": null,
+  "pat": "condicion",
+  "es": "Si vienes, cocino.",
+  "mal": "Е́сли ты прихо́дишь, я гото́влю.",
+  "ru": "Е́сли ты придёшь, я пригото́влю.",
+  "exp": "Para algo futuro, el ruso pone futuro en las dos partes.",
+  "v": "f"
+ },
+ {
+  "id": "trampa-21",
+  "tipo": "trampa",
+  "escena": null,
+  "pat": "condicion",
+  "es": "Quiero que vengas.",
+  "mal": "Я хочу́, что ты придёшь.",
+  "ru": "Я хочу́, что́бы ты пришёл.",
+  "exp": "Querer que otro haga algo: что́бы y pasado. A una chica: что́бы ты пришла́.",
+  "v": "f"
+ },
+ {
+  "id": "dialogo-12",
+  "tipo": "dialogo",
+  "escena": "puerta",
+  "pat": "prefijos",
+  "t": "En la entrada",
+  "lineas": [
+   {
+    "v": "f",
+    "ru": "Мо́жно войти́?",
+    "es": "¿Se puede?"
+   },
+   {
+    "v": "m",
+    "ru": "Да, заходи́те!",
+    "es": "¡Sí, pase!"
+   },
+   {
+    "v": "f",
+    "ru": "Я на мину́ту.",
+    "es": "Es solo un minuto."
+   },
+   {
+    "v": "m",
+    "ru": "Чай вы́пить успе́ете.",
+    "es": "Le da tiempo a un té."
+   }
+  ],
+  "nota": "успе́ть es «llegar a tiempo de hacer algo»."
+ },
+ {
+  "id": "dialogo-13",
+  "tipo": "dialogo",
+  "escena": "gato",
+  "pat": "cual",
+  "t": "¿Cuál?",
+  "lineas": [
+   {
+    "v": "m",
+    "ru": "Дай мне кни́гу.",
+    "es": "Dame el libro."
+   },
+   {
+    "v": "f",
+    "ru": "Каку́ю?",
+    "es": "¿Cuál?"
+   },
+   {
+    "v": "m",
+    "ru": "Ту, кото́рая на окне́.",
+    "es": "El que está en la ventana."
+   },
+   {
+    "v": "f",
+    "ru": "На окне́ спит ко́шка.",
+    "es": "En la ventana duerme la gata."
+   },
+   {
+    "v": "m",
+    "ru": "Под ко́шкой.",
+    "es": "Debajo de la gata."
+   }
+  ],
+  "nota": "ту va como la cosa que pides; кото́рая, como la que está."
+ },
+ {
+  "id": "dialogo-14",
+  "tipo": "dialogo",
+  "escena": "reloj",
+  "pat": "condicion",
+  "t": "En el taxi",
+  "lineas": [
+   {
+    "v": "m",
+    "ru": "Куда́ е́дем?",
+    "es": "¿A dónde vamos?"
+   },
+   {
+    "v": "f",
+    "ru": "В аэропо́рт. Мы успе́ем к шести́?",
+    "es": "Al aeropuerto. ¿Llegamos para las seis?"
+   },
+   {
+    "v": "m",
+    "ru": "Е́сли не бу́дет про́бок.",
+    "es": "Si no hay tráfico."
+   },
+   {
+    "v": "f",
+    "ru": "А они́ бу́дут?",
+    "es": "¿Y lo habrá?"
+   },
+   {
+    "v": "m",
+    "ru": "Э́то Москва́.",
+    "es": "Esto es Moscú."
+   }
+  ],
+  "nota": "про́бки son «corchos» y también atascos."
+ },
+ {
+  "id": "dialogo-15",
+  "tipo": "dialogo",
+  "escena": "telefono",
+  "pat": "prefijos",
+  "t": "Cambio de planes",
+  "lineas": [
+   {
+    "v": "f",
+    "ru": "Ты где?",
+    "es": "¿Dónde estás?"
+   },
+   {
+    "v": "m",
+    "ru": "Я уже́ вы́шел.",
+    "es": "Ya salí."
+   },
+   {
+    "v": "f",
+    "ru": "Из до́ма?",
+    "es": "¿De casa?"
+   },
+   {
+    "v": "m",
+    "ru": "Из ду́ша.",
+    "es": "De la ducha."
+   }
+  ],
+  "nota": "вы́йти из vale para cualquier sitio del que sales."
+ },
+ {
+  "id": "cultura-12",
+  "tipo": "cultura",
+  "escena": "te",
+  "pat": null,
+  "t": "Мы с А́нной",
+  "es": "Al hablar de dos personas, el ruso dice «nosotros con Anna» aunque sean solo dos: мы с А́нной es «Anna y yo».",
+  "ru": "Мы с А́нной идём в кино́.",
+  "res": "Anna y yo vamos al cine.",
+  "v": "f"
+ },
+ {
+  "id": "cultura-13",
+  "tipo": "cultura",
+  "escena": "tren",
+  "pat": null,
+  "t": "El tren que dura días",
+  "es": "El Transiberiano cruza casi todo el país, de Moscú a Vladivostok, en cerca de una semana. En los vagones se comparte comida y conversación con quien toque al lado.",
+  "ru": "Мы е́дем уже́ три дня.",
+  "res": "Llevamos tres días de viaje.",
+  "v": "f"
+ },
+ {
+  "id": "cultura-14",
+  "tipo": "cultura",
+  "escena": "noche",
+  "pat": null,
+  "t": "La noche polar",
+  "es": "En Múrmansk, en pleno invierno, el sol no sale durante semanas. Y en verano hay noches en que no se pone.",
+  "ru": "Зимо́й здесь нет со́лнца.",
+  "res": "En invierno aquí no hay sol.",
+  "v": "f"
+ },
+ {
+  "id": "cultura-15",
+  "tipo": "cultura",
+  "escena": "patio",
+  "pat": null,
+  "t": "La marshrutka",
+  "es": "маршру́тка es una furgoneta que hace de autobús. En muchas ciudades se avisa en voz alta dónde quieres bajar.",
+  "ru": "Останови́те здесь, пожа́луйста!",
+  "res": "¡Pare aquí, por favor!",
+  "v": "f"
+ },
+ {
+  "id": "cultura-16",
+  "tipo": "cultura",
+  "escena": "te",
+  "pat": null,
+  "t": "Brindar",
+  "es": "На здоро́вье! no es el brindis ruso típico, aunque en las películas lo parezca: se contesta cuando te dan las gracias por la comida. Al brindar se suele decir за y por qué.",
+  "ru": "За встре́чу!",
+  "res": "¡Por el encuentro!",
+  "v": "f"
+ },
+ {
+  "id": "jerga-10",
+  "tipo": "jerga",
+  "escena": null,
+  "pat": null,
+  "ru": "Погна́ли!",
+  "es": "¡Vámonos!",
+  "nota": "Para arrancar con ganas. Más callejero que пойдём.",
+  "v": "m"
+ },
+ {
+  "id": "jerga-11",
+  "tipo": "jerga",
+  "escena": null,
+  "pat": null,
+  "ru": "Да ла́дно!",
+  "es": "¡No me digas!",
+  "nota": "Según el tono: sorpresa, incredulidad o «bah, no importa».",
+  "v": "m"
+ },
+ {
+  "id": "jerga-12",
+  "tipo": "jerga",
+  "escena": null,
+  "pat": null,
+  "ru": "Я на мели́.",
+  "es": "Estoy sin un peso.",
+  "nota": "мель es un banco de arena: te quedaste encallado.",
+  "v": "m"
+ },
+ {
+  "id": "jerga-13",
+  "tipo": "jerga",
+  "escena": null,
+  "pat": null,
+  "ru": "Э́то ба́за.",
+  "es": "Es una verdad básica.",
+  "nota": "Del habla de internet: algo en lo que hay que estar de acuerdo.",
+  "v": "m"
+ },
+ {
+  "id": "jerga-14",
+  "tipo": "jerga",
+  "escena": null,
+  "pat": null,
+  "ru": "Я тебя́ услы́шал.",
+  "es": "Entendido.",
+  "nota": "Literalmente «te oí». En una discusión puede sonar frío.",
+  "v": "m"
+ },
+ {
+  "id": "micro-10",
+  "tipo": "micro",
+  "escena": "puerta",
+  "pat": null,
+  "t": "Ключ",
+  "lineas": [
+   {
+    "v": "n",
+    "ru": "Я нашёл ключ, кото́рый не откры́л ни одну́ дверь.",
+    "es": "Encontré una llave que no abría ninguna puerta."
+   },
+   {
+    "v": "n",
+    "ru": "Я носи́л его́ с собо́й мно́го лет.",
+    "es": "La llevé conmigo muchos años."
+   },
+   {
+    "v": "n",
+    "ru": "Вчера́ я перее́хал в но́вый дом.",
+    "es": "Ayer me mudé a una casa nueva."
+   },
+   {
+    "v": "n",
+    "ru": "Ключ подошёл.",
+    "es": "La llave encajó."
+   }
+  ]
+ },
+ {
+  "id": "micro-11",
+  "tipo": "micro",
+  "escena": "noche",
+  "pat": null,
+  "t": "Сосе́д све́рху",
+  "lineas": [
+   {
+    "v": "n",
+    "ru": "Ка́ждую ночь сосе́д све́рху хо́дит по ко́мнате.",
+    "es": "Cada noche el vecino de arriba camina por la habitación."
+   },
+   {
+    "v": "n",
+    "ru": "Сего́дня я подня́лся к нему́.",
+    "es": "Hoy subí a verlo."
+   },
+   {
+    "v": "n",
+    "ru": "На две́ри бы́ло напи́сано: «Я живу́ внизу́».",
+    "es": "En la puerta decía: «Yo vivo abajo»."
+   }
+  ]
+ },
+ {
+  "id": "micro-12",
+  "tipo": "micro",
+  "escena": "tren",
+  "pat": null,
+  "t": "Друг",
+  "lineas": [
+   {
+    "v": "n",
+    "ru": "В по́езде я познако́мился с челове́ком, кото́рый знал моё и́мя.",
+    "es": "En el tren conocí a un hombre que sabía mi nombre."
+   },
+   {
+    "v": "n",
+    "ru": "Он вы́шел ра́ньше меня́.",
+    "es": "Se bajó antes que yo."
+   },
+   {
+    "v": "n",
+    "ru": "На его́ ме́сте лежа́ла моя́ фотогра́фия.",
+    "es": "En su asiento había una foto mía."
+   },
+   {
+    "v": "n",
+    "ru": "На ней я был ста́рше.",
+    "es": "En ella yo era mayor."
+   }
+  ]
+ },
+ {
+  "id": "micro-13",
+  "tipo": "micro",
+  "escena": "ventana",
+  "pat": null,
+  "t": "Де́рево",
+  "lineas": [
+   {
+    "v": "n",
+    "ru": "За на́шим окно́м стоя́ло де́рево.",
+    "es": "Detrás de nuestra ventana había un árbol."
+   },
+   {
+    "v": "n",
+    "ru": "Ка́ждый год оно́ бы́ло бли́же.",
+    "es": "Cada año estaba más cerca."
+   },
+   {
+    "v": "n",
+    "ru": "Сего́дня у́тром кто́-то постуча́л в окно́.",
+    "es": "Esta mañana alguien llamó a la ventana."
+   }
+  ]
  }
 ]

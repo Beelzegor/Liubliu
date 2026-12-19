@@ -1,7 +1,7 @@
 """Hojas de gramática para consultar. Las cinco primeras salen de los pisos; las demás cubren los temas de los PDF antiguos."""
 from base import *
-import unidades
-TIT={"u01":("lugar","Dónde, a dónde, de dónde"),"u02":("gustar","Gustar, necesitar, sentir"),"u03":("tiempo","Hacía y hice: los dos verbos"),"u04":("concordancia","Género, adjetivos y de quién es"),"u05":("genitivo","No hay, no tengo y los números")}
+import unidades, unidades2
+TIT={"u01":("lugar","Dónde, a dónde, de dónde"),"u02":("gustar","Gustar, necesitar, sentir"),"u03":("tiempo","Hacía y hice: los dos verbos"),"u04":("concordancia","Género, adjetivos y de quién es"),"u05":("genitivo","No hay, no tengo y los números"),"u06":("instrumental","Con quién, con qué, como qué"),"u07":("prefijos","Entrar, salir, llegar: las piezas"),"u08":("cual","«Que» dentro de la frase: кото'рый")}
 def hoja(id,t,idea,tabla,ej,mas,tema=None,piso=None): return dict(id=id,t=t,idea=idea,tabla=tabla,ejemplos=[dict(ru=a,es=b,v="fm"[i%2]) for i,(a,b) in enumerate(ej)],mas=mas,tema=tema,piso=piso)
 HOJAS=[]
 for u in unidades.UNIDADES:
@@ -28,9 +28,22 @@ hoja("acusativo","A quién ves: personas y pronombres","Cuando la acción cae so
 [["","Nominativo","Acusativo"],["cosa masculina","фильм","Я смотрю' фильм."],["persona masculina","брат","Я ви'жу бра'та."],["femenina -а","сестра'","Я ви'жу сестру'."],["femenina -я","Та'ня","Я зна'ю Та'ню."],["neutra","письмо'","Я чита'ю письмо'."]],
 [("Я тебя' понима'ю.","Te entiendo."),("Ты зна'ешь его' сестру'?","¿Conoces a su hermana?"),("Меня' зову'т Марк.","Me llamo Mark."),("Мы ждём Ива'на.","Esperamos a Iván.")],
 ["Los pronombres: я, меня'; ты, тебя'; он, его'; она', её; мы, нас; вы, вас; они', их.","Verbos que piden «a mí» (мне) y no меня': звони'ть, помога'ть, говори'ть. Я звоню' тебе'.","Con в y на para decir a dónde vas también es acusativo: в шко'лу."]),
+hoja("comparar","Comparar: más, menos, el mejor","Para decir «más grande» el ruso no añade una palabra: cambia el final. Casi siempre es -ее. «Que» es чем, con coma delante.",
+[["Palabra","Más…","Ejemplo"],["бы'стрый","быстре'е","По'езд быстре'е, чем авто'бус."],["интере'сный","интере'снее","Кни'га интере'снее, чем фильм."],["большо'й","бо'льше","Мой дом бо'льше."],["ма'ленький","ме'ньше","Э'та ко'мната ме'ньше."],["хоро'ший","лу'чше","Так лу'чше."],["плохо'й","ху'же","Сего'дня пого'да ху'же."]],
+[("Сего'дня тепле'е, чем вчера'.","Hoy hace más calor que ayer."),("Мой брат ста'рше меня'.","Mi hermano es mayor que yo."),("Э'то са'мый ста'рый дом в го'роде.","Es el edificio más viejo de la ciudad."),("Говори'те ме'дленнее, пожа'луйста.","Hable más despacio, por favor.")],
+["En vez de чем puedes poner lo comparado en genitivo: ста'рше, чем я = ста'рше меня'.","Cambian por dentro y conviene oírlos mucho: доро'же (дорого'й), деше'вле (дешёвый), бли'же (бли'зкий), да'льше (далеко'), гро'мче (гро'мкий), ти'ше (ти'хий), ра'ньше (ра'но), по'зже (по'здно).","«Mucho más»: гора'здо лу'чше, намно'го быстре'е.","«El más»: са'мый, que concuerda: са'мый большо'й, са'мая больша'я, са'мое большо'е."],"comparar"),
+hoja("condicion","Si pasa, si pasara: е'сли y бы","Hay dos «si». Uno habla de algo posible: е'сли con futuro en las dos partes. El otro imagina lo que no es: е'сли бы con pasado en las dos partes, aunque hables de hoy.",
+[["","Primera parte","Segunda parte"],["posible","Е'сли бу'дет дождь,","я оста'нусь до'ма."],["imaginado","Е'сли бы я знал,","я бы сказа'л."],["deseo","Я бы вы'пил ча'ю.",""],["consejo","На твоём ме'сте я бы подожда'л.",""]],
+[("Е'сли ты придёшь, я пригото'влю у'жин.","Si vienes, prepararé la cena."),("Е'сли бы у меня' бы'ло вре'мя, я бы пое'хал с тобо'й.","Si tuviera tiempo, iría contigo."),("Я хоте'л бы ко'фе.","Quisiera un café."),("Что бы ты сде'лал?","¿Qué harías tú?")],
+["En español dices «si vienes» en presente. En ruso es futuro: е'сли ты придёшь.","бы nunca cambia y le gusta ir en segundo lugar o detrás del verbo.","El mismo бы sirve para «haría» y «habría hecho»: lo aclara el contexto.","Я хоте'л бы… (ella: Я хоте'ла бы…) es la forma amable de pedir."],"condicion"),
+hoja("reflexivos","Verbos con -ся","El -ся del final se parece a nuestro «se», pero va siempre pegado. Tras vocal es -сь. A veces coincide con el español y a veces no.",
+[["","учи'ться","занима'ться"],["я","учу'сь","занима'юсь"],["ты","у'чишься","занима'ешься"],["он, она'","у'чится","занима'ется"],["мы","у'чимся","занима'емся"],["вы","у'читесь","занима'етесь"],["они'","у'чатся","занима'ются"]],
+[("Я учу'сь в университе'те.","Estudio en la universidad."),("Магази'н открыва'ется в де'вять.","La tienda abre a las nueve."),("Мы познако'мились в Москве'.","Nos conocimos en Moscú."),("Не волну'йся!","¡No te preocupes!")],
+["Coinciden con el español: одева'ться (vestirse), мы'ться (lavarse), встреча'ться (encontrarse).","No coinciden: боя'ться (temer), смея'ться (reír), нра'виться (gustar), наде'яться (esperar, tener esperanza), станови'ться (volverse).","Cosas que pasan solas: дверь откры'лась, фильм начался', уро'к ко'нчился.","-тся y -ться suenan igual, como una «tsa»."],"reflexivos"),
 ]
 from partes import P
-ORDEN=["lugar","gustar","tiempo","concordancia","genitivo","presente","acusativo","movimiento","imperativo","casos"]
+import partes2
+ORDEN=["lugar","gustar","tiempo","concordancia","genitivo","presente","acusativo","movimiento","instrumental","prefijos","reflexivos","comparar","cual","condicion","imperativo","casos"]
 HOJAS.sort(key=lambda x:ORDEN.index(x['id']))
 for x in HOJAS:
     x['partes']=[dict(t=p['t'],idea=p['idea'],ej=[dict(ru=a,es=b,v="fm"[(i+n)%2]) for n,(a,b) in enumerate(p['ej'])],

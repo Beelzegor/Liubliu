@@ -2167,5 +2167,1499 @@
   "hueco": "та́йна",
   "fes": "Es un gran secreto.",
   "v": "m"
+ },
+ {
+  "id": "p242",
+  "ru": "го́лос",
+  "es": "voz",
+  "frase": "Я узна́л твой го́лос.",
+  "hueco": "го́лос",
+  "fes": "Reconocí tu voz.",
+  "v": "f"
+ },
+ {
+  "id": "p243",
+  "ru": "сын",
+  "es": "hijo",
+  "frase": "Моему́ сы́ну пять лет.",
+  "hueco": "сы́ну",
+  "fes": "Mi hijo tiene cinco años.",
+  "v": "m"
+ },
+ {
+  "id": "p244",
+  "ru": "дочь",
+  "es": "hija",
+  "frase": "Их дочь у́чится в шко́ле.",
+  "hueco": "дочь",
+  "fes": "Su hija estudia en la escuela.",
+  "v": "f"
+ },
+ {
+  "id": "p245",
+  "ru": "ба́бушка",
+  "es": "abuela",
+  "frase": "Моя́ ба́бушка вку́сно гото́вит.",
+  "hueco": "ба́бушка",
+  "fes": "Mi abuela cocina rico.",
+  "v": "m"
+ },
+ {
+  "id": "p246",
+  "ru": "де́душка",
+  "es": "abuelo",
+  "frase": "Де́душка спит в кре́сле.",
+  "hueco": "Де́душка",
+  "fes": "El abuelo duerme en el sillón.",
+  "v": "f"
+ },
+ {
+  "id": "p247",
+  "ru": "мужчи́на",
+  "es": "hombre",
+  "frase": "У вхо́да стои́т мужчи́на.",
+  "hueco": "мужчи́на",
+  "fes": "En la entrada hay un hombre.",
+  "v": "m"
+ },
+ {
+  "id": "p248",
+  "ru": "же́нщина",
+  "es": "mujer",
+  "frase": "Э́та же́нщина — наш врач.",
+  "hueco": "же́нщина",
+  "fes": "Esa mujer es nuestra médica.",
+  "v": "f"
+ },
+ {
+  "id": "p249",
+  "ru": "ма́льчик",
+  "es": "niño",
+  "frase": "Ма́льчик игра́ет с мячо́м.",
+  "hueco": "Ма́льчик",
+  "fes": "El niño juega con una pelota.",
+  "v": "m"
+ },
+ {
+  "id": "p250",
+  "ru": "де́вочка",
+  "es": "niña",
+  "frase": "Де́вочка рису́ет дом.",
+  "hueco": "Де́вочка",
+  "fes": "La niña dibuja una casa.",
+  "v": "f"
+ },
+ {
+  "id": "p251",
+  "ru": "де́вушка",
+  "es": "chica",
+  "frase": "Кто э́та де́вушка?",
+  "hueco": "де́вушка",
+  "fes": "¿Quién es esa chica?",
+  "v": "m"
+ },
+ {
+  "id": "p252",
+  "ru": "па́рень",
+  "es": "chico",
+  "frase": "Он хоро́ший па́рень.",
+  "hueco": "па́рень",
+  "fes": "Es un buen chico.",
+  "v": "f"
+ },
+ {
+  "id": "p253",
+  "ru": "учи́тель",
+  "es": "maestro",
+  "frase": "Наш учи́тель заболе́л.",
+  "hueco": "учи́тель",
+  "fes": "Nuestro maestro se enfermó.",
+  "v": "m"
+ },
+ {
+  "id": "p254",
+  "ru": "води́тель",
+  "es": "conductor",
+  "frase": "Води́тель останови́л авто́бус.",
+  "hueco": "Води́тель",
+  "fes": "El conductor paró el autobús.",
+  "v": "f"
+ },
+ {
+  "id": "p255",
+  "ru": "студе́нт",
+  "es": "estudiante",
+  "frase": "Э́тот студе́нт из Ме́ксики.",
+  "hueco": "студе́нт",
+  "fes": "Este estudiante es de México.",
+  "v": "m"
+ },
+ {
+  "id": "p256",
+  "ru": "профе́ссия",
+  "es": "profesión",
+  "frase": "У неё интере́сная профе́ссия.",
+  "hueco": "профе́ссия",
+  "fes": "Tiene una profesión interesante.",
+  "v": "f"
+ },
+ {
+  "id": "p257",
+  "ru": "стать",
+  "es": "llegar a ser",
+  "frase": "Он хо́чет стать по́варом.",
+  "hueco": "стать",
+  "fes": "Quiere ser cocinero.",
+  "v": "m"
+ },
+ {
+  "id": "p258",
+  "ru": "занима́ться",
+  "es": "dedicarse a, practicar",
+  "frase": "Я занима́юсь спо́ртом.",
+  "hueco": "занима́юсь",
+  "fes": "Hago deporte.",
+  "v": "f"
+ },
+ {
+  "id": "p259",
+  "ru": "интересова́ться",
+  "es": "interesarse por",
+  "frase": "Она́ интересу́ется исто́рией.",
+  "hueco": "интересу́ется",
+  "fes": "Le interesa la historia.",
+  "v": "m"
+ },
+ {
+  "id": "p260",
+  "ru": "разгова́ривать",
+  "es": "conversar",
+  "frase": "Они́ разгова́ривают на ку́хне.",
+  "hueco": "разгова́ривают",
+  "fes": "Conversan en la cocina.",
+  "v": "f"
+ },
+ {
+  "id": "p261",
+  "ru": "расска́зывать",
+  "es": "contar, relatar",
+  "frase": "Ба́бушка расска́зывает ска́зку.",
+  "hueco": "расска́зывает",
+  "fes": "La abuela cuenta un cuento.",
+  "v": "m"
+ },
+ {
+  "id": "p262",
+  "ru": "познако́миться",
+  "es": "conocer a alguien",
+  "frase": "Прия́тно познако́миться!",
+  "hueco": "познако́миться",
+  "fes": "¡Mucho gusto!",
+  "v": "f"
+ },
+ {
+  "id": "p263",
+  "ru": "встре́титься",
+  "es": "encontrarse",
+  "frase": "Дава́й встре́тимся в пять.",
+  "hueco": "встре́тимся",
+  "fes": "Encontrémonos a las cinco.",
+  "v": "m"
+ },
+ {
+  "id": "p264",
+  "ru": "ру́чка",
+  "es": "bolígrafo",
+  "frase": "У тебя́ есть ру́чка?",
+  "hueco": "ру́чка",
+  "fes": "¿Tienes un bolígrafo?",
+  "v": "f"
+ },
+ {
+  "id": "p265",
+  "ru": "каранда́ш",
+  "es": "lápiz",
+  "frase": "Я пишу́ карандашо́м.",
+  "hueco": "карандашо́м",
+  "fes": "Escribo con lápiz.",
+  "v": "m"
+ },
+ {
+  "id": "p266",
+  "ru": "бума́га",
+  "es": "papel",
+  "frase": "Да́йте лист бума́ги.",
+  "hueco": "бума́ги",
+  "fes": "Deme una hoja de papel.",
+  "v": "f"
+ },
+ {
+  "id": "p267",
+  "ru": "нож",
+  "es": "cuchillo",
+  "frase": "Осторо́жно, нож о́стрый.",
+  "hueco": "нож",
+  "fes": "Cuidado, el cuchillo está afilado.",
+  "v": "m"
+ },
+ {
+  "id": "p268",
+  "ru": "ло́жка",
+  "es": "cuchara",
+  "frase": "Суп едя́т ло́жкой.",
+  "hueco": "ло́жкой",
+  "fes": "La sopa se come con cuchara.",
+  "v": "f"
+ },
+ {
+  "id": "p269",
+  "ru": "ви́лка",
+  "es": "tenedor",
+  "frase": "Мне нужна́ ви́лка.",
+  "hueco": "ви́лка",
+  "fes": "Necesito un tenedor.",
+  "v": "m"
+ },
+ {
+  "id": "p270",
+  "ru": "таре́лка",
+  "es": "plato",
+  "frase": "Таре́лка упа́ла на пол.",
+  "hueco": "Таре́лка",
+  "fes": "El plato cayó al suelo.",
+  "v": "f"
+ },
+ {
+  "id": "p271",
+  "ru": "ча́шка",
+  "es": "taza",
+  "frase": "Э́то моя́ люби́мая ча́шка.",
+  "hueco": "ча́шка",
+  "fes": "Es mi taza favorita.",
+  "v": "m"
+ },
+ {
+  "id": "p272",
+  "ru": "буты́лка",
+  "es": "botella",
+  "frase": "Купи́ буты́лку воды́.",
+  "hueco": "буты́лку",
+  "fes": "Compra una botella de agua.",
+  "v": "f"
+ },
+ {
+  "id": "p273",
+  "ru": "са́хар",
+  "es": "azúcar",
+  "frase": "Я пью ко́фе без са́хара.",
+  "hueco": "са́хара",
+  "fes": "Tomo café sin azúcar.",
+  "v": "m"
+ },
+ {
+  "id": "p274",
+  "ru": "соль",
+  "es": "sal",
+  "frase": "Переда́й соль, пожа́луйста.",
+  "hueco": "соль",
+  "fes": "Pásame la sal, por favor.",
+  "v": "f"
+ },
+ {
+  "id": "p275",
+  "ru": "ма́сло",
+  "es": "mantequilla, aceite",
+  "frase": "Хлеб с ма́слом — э́то вку́сно.",
+  "hueco": "ма́слом",
+  "fes": "Pan con mantequilla: qué rico.",
+  "v": "m"
+ },
+ {
+  "id": "p276",
+  "ru": "о́вощи",
+  "es": "verduras",
+  "frase": "На́до есть бо́льше овоще́й.",
+  "hueco": "овоще́й",
+  "fes": "Hay que comer más verduras.",
+  "v": "f"
+ },
+ {
+  "id": "p277",
+  "ru": "фру́кты",
+  "es": "frutas",
+  "frase": "Ле́том фру́кты деше́вле.",
+  "hueco": "фру́кты",
+  "fes": "En verano la fruta es más barata.",
+  "v": "m"
+ },
+ {
+  "id": "p278",
+  "ru": "рис",
+  "es": "arroz",
+  "frase": "На у́жин рис с ры́бой.",
+  "hueco": "рис",
+  "fes": "De cena, arroz con pescado.",
+  "v": "f"
+ },
+ {
+  "id": "p279",
+  "ru": "ку́рица",
+  "es": "pollo",
+  "frase": "Я пригото́вил ку́рицу.",
+  "hueco": "ку́рицу",
+  "fes": "Preparé pollo.",
+  "v": "m"
+ },
+ {
+  "id": "p280",
+  "ru": "чай",
+  "es": "té",
+  "frase": "Чай уже́ холо́дный.",
+  "hueco": "Чай",
+  "fes": "El té ya está frío.",
+  "v": "f"
+ },
+ {
+  "id": "p281",
+  "ru": "ко́фе",
+  "es": "café",
+  "frase": "У́тром я пью ко́фе.",
+  "hueco": "ко́фе",
+  "fes": "Por la mañana tomo café.",
+  "v": "m"
+ },
+ {
+  "id": "p282",
+  "ru": "под",
+  "es": "debajo de",
+  "frase": "Кот под столо́м.",
+  "hueco": "под",
+  "fes": "El gato está debajo de la mesa.",
+  "v": "f"
+ },
+ {
+  "id": "p283",
+  "ru": "над",
+  "es": "encima de (sin tocar)",
+  "frase": "Над столо́м виси́т ла́мпа.",
+  "hueco": "Над",
+  "fes": "Encima de la mesa cuelga una lámpara.",
+  "v": "m"
+ },
+ {
+  "id": "p284",
+  "ru": "за",
+  "es": "detrás de",
+  "frase": "Маши́на стои́т за до́мом.",
+  "hueco": "за",
+  "fes": "El carro está detrás del edificio.",
+  "v": "f"
+ },
+ {
+  "id": "p285",
+  "ru": "пе́ред",
+  "es": "delante de; antes de",
+  "frase": "Встре́тимся пе́ред теа́тром.",
+  "hueco": "пе́ред",
+  "fes": "Nos vemos delante del teatro.",
+  "v": "m"
+ },
+ {
+  "id": "p286",
+  "ru": "ме́жду",
+  "es": "entre",
+  "frase": "Банк ме́жду шко́лой и апте́кой.",
+  "hueco": "ме́жду",
+  "fes": "El banco está entre la escuela y la farmacia.",
+  "v": "f"
+ },
+ {
+  "id": "p287",
+  "ru": "о́коло",
+  "es": "cerca de",
+  "frase": "Я живу́ о́коло па́рка.",
+  "hueco": "о́коло",
+  "fes": "Vivo cerca del parque.",
+  "v": "m"
+ },
+ {
+  "id": "p288",
+  "ru": "войти́",
+  "es": "entrar",
+  "frase": "Мо́жно войти́?",
+  "hueco": "войти́",
+  "fes": "¿Se puede entrar?",
+  "v": "f"
+ },
+ {
+  "id": "p289",
+  "ru": "вы́йти",
+  "es": "salir",
+  "frase": "Мне на́до вы́йти на мину́ту.",
+  "hueco": "вы́йти",
+  "fes": "Tengo que salir un minuto.",
+  "v": "m"
+ },
+ {
+  "id": "p290",
+  "ru": "подойти́",
+  "es": "acercarse",
+  "frase": "Подойди́ к окну́.",
+  "hueco": "Подойди́",
+  "fes": "Acércate a la ventana.",
+  "v": "f"
+ },
+ {
+  "id": "p291",
+  "ru": "дойти́",
+  "es": "llegar hasta",
+  "frase": "Как дойти́ до метро́?",
+  "hueco": "дойти́",
+  "fes": "¿Cómo se llega al metro?",
+  "v": "m"
+ },
+ {
+  "id": "p292",
+  "ru": "зайти́",
+  "es": "pasar un momento",
+  "frase": "Я зайду́ в магази́н.",
+  "hueco": "зайду́",
+  "fes": "Voy a pasar por la tienda.",
+  "v": "f"
+ },
+ {
+  "id": "p293",
+  "ru": "перейти́",
+  "es": "cruzar",
+  "frase": "Здесь мо́жно перейти́ у́лицу.",
+  "hueco": "перейти́",
+  "fes": "Aquí se puede cruzar la calle.",
+  "v": "m"
+ },
+ {
+  "id": "p294",
+  "ru": "уе́хать",
+  "es": "irse (en transporte)",
+  "frase": "Он уе́хал вчера́.",
+  "hueco": "уе́хал",
+  "fes": "Se fue ayer.",
+  "v": "f"
+ },
+ {
+  "id": "p295",
+  "ru": "перее́хать",
+  "es": "mudarse",
+  "frase": "Мы перее́хали в другу́ю кварти́ру.",
+  "hueco": "перее́хали",
+  "fes": "Nos mudamos a otro apartamento.",
+  "v": "m"
+ },
+ {
+  "id": "p296",
+  "ru": "лете́ть",
+  "es": "volar",
+  "frase": "Самолёт лети́т три часа́.",
+  "hueco": "лети́т",
+  "fes": "El avión vuela tres horas.",
+  "v": "f"
+ },
+ {
+  "id": "p297",
+  "ru": "приезжа́ть",
+  "es": "venir (de visita, en transporte)",
+  "frase": "Приезжа́й к нам ле́том!",
+  "hueco": "Приезжа́й",
+  "fes": "¡Ven a visitarnos en verano!",
+  "v": "m"
+ },
+ {
+  "id": "p298",
+  "ru": "останови́ться",
+  "es": "detenerse",
+  "frase": "Авто́бус останови́лся.",
+  "hueco": "останови́лся",
+  "fes": "El autobús se detuvo.",
+  "v": "f"
+ },
+ {
+  "id": "p299",
+  "ru": "доро́га",
+  "es": "camino, carretera",
+  "frase": "Доро́га была́ дли́нная.",
+  "hueco": "Доро́га",
+  "fes": "El camino fue largo.",
+  "v": "m"
+ },
+ {
+  "id": "p300",
+  "ru": "авто́бус",
+  "es": "autobús",
+  "frase": "Наш авто́бус уже́ ушёл.",
+  "hueco": "авто́бус",
+  "fes": "Nuestro autobús ya se fue.",
+  "v": "f"
+ },
+ {
+  "id": "p301",
+  "ru": "метро́",
+  "es": "metro",
+  "frase": "Мы е́дем на метро́.",
+  "hueco": "метро́",
+  "fes": "Vamos en metro.",
+  "v": "m"
+ },
+ {
+  "id": "p302",
+  "ru": "такси́",
+  "es": "taxi",
+  "frase": "Дава́й возьмём такси́.",
+  "hueco": "такси́",
+  "fes": "Tomemos un taxi.",
+  "v": "f"
+ },
+ {
+  "id": "p303",
+  "ru": "аэропо́рт",
+  "es": "aeropuerto",
+  "frase": "Как дое́хать до аэропо́рта?",
+  "hueco": "аэропо́рта",
+  "fes": "¿Cómo se llega al aeropuerto?",
+  "v": "m"
+ },
+ {
+  "id": "p304",
+  "ru": "вход",
+  "es": "entrada",
+  "frase": "Где вход в музе́й?",
+  "hueco": "вход",
+  "fes": "¿Dónde está la entrada del museo?",
+  "v": "f"
+ },
+ {
+  "id": "p305",
+  "ru": "вы́ход",
+  "es": "salida",
+  "frase": "Вы́ход напра́во.",
+  "hueco": "Вы́ход",
+  "fes": "La salida es a la derecha.",
+  "v": "m"
+ },
+ {
+  "id": "p306",
+  "ru": "напра́во",
+  "es": "a la derecha",
+  "frase": "Поверни́те напра́во.",
+  "hueco": "напра́во",
+  "fes": "Gire a la derecha.",
+  "v": "f"
+ },
+ {
+  "id": "p307",
+  "ru": "нале́во",
+  "es": "a la izquierda",
+  "frase": "Пото́м иди́те нале́во.",
+  "hueco": "нале́во",
+  "fes": "Luego vaya a la izquierda.",
+  "v": "m"
+ },
+ {
+  "id": "p308",
+  "ru": "пешко́м",
+  "es": "a pie",
+  "frase": "Я хожу́ на рабо́ту пешко́м.",
+  "hueco": "пешко́м",
+  "fes": "Voy al trabajo a pie.",
+  "v": "f"
+ },
+ {
+  "id": "p309",
+  "ru": "ка́рта",
+  "es": "mapa; tarjeta",
+  "frase": "На ка́рте э́того го́рода нет.",
+  "hueco": "ка́рте",
+  "fes": "Esa ciudad no está en el mapa.",
+  "v": "m"
+ },
+ {
+  "id": "p310",
+  "ru": "страна́",
+  "es": "país",
+  "frase": "Росси́я — больша́я страна́.",
+  "hueco": "страна́",
+  "fes": "Rusia es un país grande.",
+  "v": "f"
+ },
+ {
+  "id": "p311",
+  "ru": "мир",
+  "es": "mundo; paz",
+  "frase": "Он объе́хал весь мир.",
+  "hueco": "мир",
+  "fes": "Recorrió todo el mundo.",
+  "v": "m"
+ },
+ {
+  "id": "p312",
+  "ru": "гости́ница",
+  "es": "hotel",
+  "frase": "Гости́ница ря́дом с вокза́лом.",
+  "hueco": "Гости́ница",
+  "fes": "El hotel está al lado de la estación.",
+  "v": "f"
+ },
+ {
+  "id": "p313",
+  "ru": "чемода́н",
+  "es": "maleta",
+  "frase": "Мой чемода́н сли́шком тяжёлый.",
+  "hueco": "чемода́н",
+  "fes": "Mi maleta pesa demasiado.",
+  "v": "m"
+ },
+ {
+  "id": "p314",
+  "ru": "па́спорт",
+  "es": "pasaporte",
+  "frase": "Покажи́те, пожа́луйста, па́спорт.",
+  "hueco": "па́спорт",
+  "fes": "Muéstreme el pasaporte, por favor.",
+  "v": "f"
+ },
+ {
+  "id": "p315",
+  "ru": "о́тпуск",
+  "es": "vacaciones del trabajo",
+  "frase": "В а́вгусте у меня́ о́тпуск.",
+  "hueco": "о́тпуск",
+  "fes": "En agosto tengo vacaciones.",
+  "v": "m"
+ },
+ {
+  "id": "p316",
+  "ru": "путеше́ствие",
+  "es": "viaje",
+  "frase": "Э́то бы́ло интере́сное путеше́ствие.",
+  "hueco": "путеше́ствие",
+  "fes": "Fue un viaje interesante.",
+  "v": "f"
+ },
+ {
+  "id": "p317",
+  "ru": "кото́рый",
+  "es": "que, el cual",
+  "frase": "Вот дом, кото́рый я люблю́.",
+  "hueco": "кото́рый",
+  "fes": "Esta es la casa que me gusta.",
+  "v": "m"
+ },
+ {
+  "id": "p318",
+  "ru": "лу́чше",
+  "es": "mejor",
+  "frase": "Сего́дня мне лу́чше.",
+  "hueco": "лу́чше",
+  "fes": "Hoy estoy mejor.",
+  "v": "f"
+ },
+ {
+  "id": "p319",
+  "ru": "ху́же",
+  "es": "peor",
+  "frase": "Пого́да ста́ла ху́же.",
+  "hueco": "ху́же",
+  "fes": "El tiempo empeoró.",
+  "v": "m"
+ },
+ {
+  "id": "p320",
+  "ru": "бо́льше",
+  "es": "más; más grande",
+  "frase": "Я бо́льше не хочу́.",
+  "hueco": "бо́льше",
+  "fes": "No quiero más.",
+  "v": "f"
+ },
+ {
+  "id": "p321",
+  "ru": "ме́ньше",
+  "es": "menos; más pequeño",
+  "frase": "На́до ме́ньше рабо́тать.",
+  "hueco": "ме́ньше",
+  "fes": "Hay que trabajar menos.",
+  "v": "m"
+ },
+ {
+  "id": "p322",
+  "ru": "ста́рше",
+  "es": "mayor",
+  "frase": "Брат ста́рше меня́.",
+  "hueco": "ста́рше",
+  "fes": "Mi hermano es mayor que yo.",
+  "v": "f"
+ },
+ {
+  "id": "p323",
+  "ru": "мла́дше",
+  "es": "menor",
+  "frase": "Сестра́ мла́дше на два го́да.",
+  "hueco": "мла́дше",
+  "fes": "Mi hermana es dos años menor.",
+  "v": "m"
+ },
+ {
+  "id": "p324",
+  "ru": "са́мый",
+  "es": "el más",
+  "frase": "Э́то са́мый вку́сный торт.",
+  "hueco": "са́мый",
+  "fes": "Es la tarta más rica.",
+  "v": "f"
+ },
+ {
+  "id": "p325",
+  "ru": "высо́кий",
+  "es": "alto",
+  "frase": "Наш дом высо́кий.",
+  "hueco": "высо́кий",
+  "fes": "Nuestro edificio es alto.",
+  "v": "m"
+ },
+ {
+  "id": "p326",
+  "ru": "дли́нный",
+  "es": "largo",
+  "frase": "Э́то о́чень дли́нный фильм.",
+  "hueco": "дли́нный",
+  "fes": "Es una película muy larga.",
+  "v": "f"
+ },
+ {
+  "id": "p327",
+  "ru": "коро́ткий",
+  "es": "corto",
+  "frase": "Зимо́й дни коро́ткие.",
+  "hueco": "коро́ткие",
+  "fes": "En invierno los días son cortos.",
+  "v": "m"
+ },
+ {
+  "id": "p328",
+  "ru": "си́льный",
+  "es": "fuerte",
+  "frase": "На у́лице си́льный ве́тер.",
+  "hueco": "си́льный",
+  "fes": "Afuera hay un viento fuerte.",
+  "v": "f"
+ },
+ {
+  "id": "p329",
+  "ru": "гря́зный",
+  "es": "sucio",
+  "frase": "Твои́ боти́нки гря́зные.",
+  "hueco": "гря́зные",
+  "fes": "Tus botas están sucias.",
+  "v": "m"
+ },
+ {
+  "id": "p330",
+  "ru": "чи́стый",
+  "es": "limpio",
+  "frase": "Возьми́ чи́стую таре́лку.",
+  "hueco": "чи́стую",
+  "fes": "Toma un plato limpio.",
+  "v": "f"
+ },
+ {
+  "id": "p331",
+  "ru": "бы́стрый",
+  "es": "rápido",
+  "frase": "Э́то бы́стрый по́езд.",
+  "hueco": "бы́стрый",
+  "fes": "Es un tren rápido.",
+  "v": "m"
+ },
+ {
+  "id": "p332",
+  "ru": "тёплый",
+  "es": "cálido, abrigado",
+  "frase": "Наде́нь тёплую ку́ртку.",
+  "hueco": "тёплую",
+  "fes": "Ponte una chaqueta abrigada.",
+  "v": "f"
+ },
+ {
+  "id": "p333",
+  "ru": "холо́дный",
+  "es": "frío",
+  "frase": "Вода́ холо́дная.",
+  "hueco": "холо́дная",
+  "fes": "El agua está fría.",
+  "v": "m"
+ },
+ {
+  "id": "p334",
+  "ru": "свобо́дный",
+  "es": "libre",
+  "frase": "Э́то ме́сто свобо́дно?",
+  "hueco": "свобо́дно",
+  "fes": "¿Está libre este sitio?",
+  "v": "f"
+ },
+ {
+  "id": "p335",
+  "ru": "стра́нный",
+  "es": "extraño",
+  "frase": "Како́й стра́нный звук!",
+  "hueco": "стра́нный",
+  "fes": "¡Qué sonido tan raro!",
+  "v": "m"
+ },
+ {
+  "id": "p336",
+  "ru": "ва́жный",
+  "es": "importante",
+  "frase": "Э́то о́чень ва́жный вопро́с.",
+  "hueco": "ва́жный",
+  "fes": "Es una pregunta muy importante.",
+  "v": "f"
+ },
+ {
+  "id": "p337",
+  "ru": "жёлтый",
+  "es": "amarillo",
+  "frase": "Осе́нью ли́стья жёлтые.",
+  "hueco": "жёлтые",
+  "fes": "En otoño las hojas son amarillas.",
+  "v": "m"
+ },
+ {
+  "id": "p338",
+  "ru": "се́рый",
+  "es": "gris",
+  "frase": "У неё се́рый кот.",
+  "hueco": "се́рый",
+  "fes": "Tiene un gato gris.",
+  "v": "f"
+ },
+ {
+  "id": "p339",
+  "ru": "е́сли бы",
+  "es": "si (imaginado)",
+  "frase": "Е́сли бы я знал, я бы пришёл.",
+  "hueco": "Е́сли бы",
+  "fes": "Si lo hubiera sabido, habría venido.",
+  "v": "m"
+ },
+ {
+  "id": "p340",
+  "ru": "хоте́ться",
+  "es": "tener ganas",
+  "frase": "Мне хо́чется спать.",
+  "hueco": "хо́чется",
+  "fes": "Tengo ganas de dormir.",
+  "v": "f"
+ },
+ {
+  "id": "p341",
+  "ru": "наде́яться",
+  "es": "esperar (con esperanza)",
+  "frase": "Я наде́юсь, что ты придёшь.",
+  "hueco": "наде́юсь",
+  "fes": "Espero que vengas.",
+  "v": "m"
+ },
+ {
+  "id": "p342",
+  "ru": "волнова́ться",
+  "es": "preocuparse",
+  "frase": "Не волну́йся, всё хорошо́.",
+  "hueco": "волну́йся",
+  "fes": "No te preocupes, todo está bien.",
+  "v": "f"
+ },
+ {
+  "id": "p343",
+  "ru": "улыба́ться",
+  "es": "sonreír",
+  "frase": "Почему́ ты улыба́ешься?",
+  "hueco": "улыба́ешься",
+  "fes": "¿Por qué sonríes?",
+  "v": "m"
+ },
+ {
+  "id": "p344",
+  "ru": "пла́кать",
+  "es": "llorar",
+  "frase": "Ребёнок пла́чет.",
+  "hueco": "пла́чет",
+  "fes": "El niño llora.",
+  "v": "f"
+ },
+ {
+  "id": "p345",
+  "ru": "крича́ть",
+  "es": "gritar",
+  "frase": "Не кричи́, я слы́шу.",
+  "hueco": "кричи́",
+  "fes": "No grites, te oigo.",
+  "v": "m"
+ },
+ {
+  "id": "p346",
+  "ru": "петь",
+  "es": "cantar",
+  "frase": "Она́ краси́во поёт.",
+  "hueco": "поёт",
+  "fes": "Canta bonito.",
+  "v": "f"
+ },
+ {
+  "id": "p347",
+  "ru": "танцева́ть",
+  "es": "bailar",
+  "frase": "Ты лю́бишь танцева́ть?",
+  "hueco": "танцева́ть",
+  "fes": "¿Te gusta bailar?",
+  "v": "m"
+ },
+ {
+  "id": "p348",
+  "ru": "рисова́ть",
+  "es": "dibujar",
+  "frase": "Он хорошо́ рису́ет.",
+  "hueco": "рису́ет",
+  "fes": "Dibuja bien.",
+  "v": "f"
+ },
+ {
+  "id": "p349",
+  "ru": "пла́вать",
+  "es": "nadar",
+  "frase": "Я не уме́ю пла́вать.",
+  "hueco": "пла́вать",
+  "fes": "No sé nadar.",
+  "v": "m"
+ },
+ {
+  "id": "p350",
+  "ru": "уме́ть",
+  "es": "saber hacer",
+  "frase": "Ты уме́ешь води́ть маши́ну?",
+  "hueco": "уме́ешь",
+  "fes": "¿Sabes conducir?",
+  "v": "f"
+ },
+ {
+  "id": "p351",
+  "ru": "стара́ться",
+  "es": "esforzarse",
+  "frase": "Я стара́юсь говори́ть по-ру́сски.",
+  "hueco": "стара́юсь",
+  "fes": "Intento hablar en ruso.",
+  "v": "m"
+ },
+ {
+  "id": "p352",
+  "ru": "про́бовать",
+  "es": "probar, intentar",
+  "frase": "Я хочу́ про́бовать но́вое.",
+  "hueco": "про́бовать",
+  "fes": "Quiero probar cosas nuevas.",
+  "v": "f"
+ },
+ {
+  "id": "p353",
+  "ru": "реши́ть",
+  "es": "decidir; resolver",
+  "frase": "Я реши́л оста́ться до́ма.",
+  "hueco": "реши́л",
+  "fes": "Decidí quedarme en casa.",
+  "v": "m"
+ },
+ {
+  "id": "p354",
+  "ru": "оста́ться",
+  "es": "quedarse",
+  "frase": "Оста́нься ещё немно́го.",
+  "hueco": "Оста́нься",
+  "fes": "Quédate un poco más.",
+  "v": "f"
+ },
+ {
+  "id": "p355",
+  "ru": "меня́ть",
+  "es": "cambiar",
+  "frase": "Я хочу́ меня́ть рабо́ту.",
+  "hueco": "меня́ть",
+  "fes": "Quiero cambiar de trabajo.",
+  "v": "m"
+ },
+ {
+  "id": "p356",
+  "ru": "постро́ить",
+  "es": "construir",
+  "frase": "Э́тот дом постро́или давно́.",
+  "hueco": "постро́или",
+  "fes": "Este edificio lo construyeron hace mucho.",
+  "v": "f"
+ },
+ {
+  "id": "p357",
+  "ru": "слома́ться",
+  "es": "romperse, averiarse",
+  "frase": "Мой телефо́н слома́лся.",
+  "hueco": "слома́лся",
+  "fes": "Se me rompió el teléfono.",
+  "v": "m"
+ },
+ {
+  "id": "p358",
+  "ru": "рабо́тает",
+  "es": "funciona",
+  "frase": "Лифт не рабо́тает.",
+  "hueco": "рабо́тает",
+  "fes": "El ascensor no funciona.",
+  "v": "f"
+ },
+ {
+  "id": "p359",
+  "ru": "объясни́ть",
+  "es": "explicar",
+  "frase": "Объясни́ ещё раз, пожа́луйста.",
+  "hueco": "Объясни́",
+  "fes": "Explícalo otra vez, por favor.",
+  "v": "m"
+ },
+ {
+  "id": "p360",
+  "ru": "повтори́ть",
+  "es": "repetir",
+  "frase": "Повтори́те, пожа́луйста.",
+  "hueco": "Повтори́те",
+  "fes": "Repita, por favor.",
+  "v": "f"
+ },
+ {
+  "id": "p361",
+  "ru": "зна́чить",
+  "es": "significar",
+  "frase": "Что зна́чит э́то сло́во?",
+  "hueco": "зна́чит",
+  "fes": "¿Qué significa esta palabra?",
+  "v": "m"
+ },
+ {
+  "id": "p362",
+  "ru": "предложе́ние",
+  "es": "frase; propuesta",
+  "frase": "Прочита́й э́то предложе́ние.",
+  "hueco": "предложе́ние",
+  "fes": "Lee esta frase.",
+  "v": "f"
+ },
+ {
+  "id": "p363",
+  "ru": "страни́ца",
+  "es": "página",
+  "frase": "Откро́йте страни́цу де́сять.",
+  "hueco": "страни́цу",
+  "fes": "Abran la página diez.",
+  "v": "m"
+ },
+ {
+  "id": "p364",
+  "ru": "исто́рия",
+  "es": "historia",
+  "frase": "Э́то дли́нная исто́рия.",
+  "hueco": "исто́рия",
+  "fes": "Es una larga historia.",
+  "v": "f"
+ },
+ {
+  "id": "p365",
+  "ru": "библиоте́ка",
+  "es": "biblioteca",
+  "frase": "Я занима́юсь в библиоте́ке.",
+  "hueco": "библиоте́ке",
+  "fes": "Estudio en la biblioteca.",
+  "v": "m"
+ },
+ {
+  "id": "p366",
+  "ru": "университе́т",
+  "es": "universidad",
+  "frase": "Она́ у́чится в университе́те.",
+  "hueco": "университе́те",
+  "fes": "Estudia en la universidad.",
+  "v": "f"
+ },
+ {
+  "id": "p367",
+  "ru": "о́фис",
+  "es": "oficina",
+  "frase": "Наш о́фис в це́нтре.",
+  "hueco": "о́фис",
+  "fes": "Nuestra oficina está en el centro.",
+  "v": "m"
+ },
+ {
+  "id": "p368",
+  "ru": "встре́ча",
+  "es": "encuentro, reunión",
+  "frase": "У меня́ встре́ча в три.",
+  "hueco": "встре́ча",
+  "fes": "Tengo una reunión a las tres.",
+  "v": "f"
+ },
+ {
+  "id": "p369",
+  "ru": "план",
+  "es": "plan",
+  "frase": "Каки́е у тебя́ пла́ны?",
+  "hueco": "пла́ны",
+  "fes": "¿Qué planes tienes?",
+  "v": "m"
+ },
+ {
+  "id": "p370",
+  "ru": "му́зыка",
+  "es": "música",
+  "frase": "Что за му́зыка игра́ет?",
+  "hueco": "му́зыка",
+  "fes": "¿Qué música suena?",
+  "v": "f"
+ },
+ {
+  "id": "p371",
+  "ru": "спорт",
+  "es": "deporte",
+  "frase": "Како́й спорт ты лю́бишь?",
+  "hueco": "спорт",
+  "fes": "¿Qué deporte te gusta?",
+  "v": "m"
+ },
+ {
+  "id": "p372",
+  "ru": "компью́тер",
+  "es": "computadora",
+  "frase": "Мой компью́тер ста́рый.",
+  "hueco": "компью́тер",
+  "fes": "Mi computadora es vieja.",
+  "v": "f"
+ },
+ {
+  "id": "p373",
+  "ru": "фотогра́фия",
+  "es": "foto",
+  "frase": "На фотогра́фии моя́ семья́.",
+  "hueco": "фотогра́фии",
+  "fes": "En la foto está mi familia.",
+  "v": "m"
+ },
+ {
+  "id": "p374",
+  "ru": "по́чта",
+  "es": "correo",
+  "frase": "Прове́рь по́чту.",
+  "hueco": "по́чту",
+  "fes": "Revisa el correo.",
+  "v": "f"
+ },
+ {
+  "id": "p375",
+  "ru": "а́дрес",
+  "es": "dirección",
+  "frase": "Напиши́ мне а́дрес.",
+  "hueco": "а́дрес",
+  "fes": "Escríbeme la dirección.",
+  "v": "m"
+ },
+ {
+  "id": "p376",
+  "ru": "но́мер",
+  "es": "número; habitación de hotel",
+  "frase": "Како́й у тебя́ но́мер?",
+  "hueco": "но́мер",
+  "fes": "¿Cuál es tu número?",
+  "v": "f"
+ },
+ {
+  "id": "p377",
+  "ru": "цена́",
+  "es": "precio",
+  "frase": "Кака́я цена́ у э́той су́мки?",
+  "hueco": "цена́",
+  "fes": "¿Qué precio tiene este bolso?",
+  "v": "m"
+ },
+ {
+  "id": "p378",
+  "ru": "боле́знь",
+  "es": "enfermedad",
+  "frase": "Э́то не опа́сная боле́знь.",
+  "hueco": "боле́знь",
+  "fes": "No es una enfermedad peligrosa.",
+  "v": "f"
+ },
+ {
+  "id": "p379",
+  "ru": "лека́рство",
+  "es": "medicina",
+  "frase": "Я купи́л лека́рство в апте́ке.",
+  "hueco": "лека́рство",
+  "fes": "Compré la medicina en la farmacia.",
+  "v": "m"
+ },
+ {
+  "id": "p380",
+  "ru": "живо́т",
+  "es": "barriga",
+  "frase": "У меня́ боли́т живо́т.",
+  "hueco": "живо́т",
+  "fes": "Me duele la barriga.",
+  "v": "f"
+ },
+ {
+  "id": "p381",
+  "ru": "спина́",
+  "es": "espalda",
+  "frase": "У него́ боли́т спина́.",
+  "hueco": "спина́",
+  "fes": "Le duele la espalda.",
+  "v": "m"
+ },
+ {
+  "id": "p382",
+  "ru": "лицо́",
+  "es": "cara",
+  "frase": "У неё знако́мое лицо́.",
+  "hueco": "лицо́",
+  "fes": "Su cara me suena.",
+  "v": "f"
+ },
+ {
+  "id": "p383",
+  "ru": "се́рдце",
+  "es": "corazón",
+  "frase": "Се́рдце бьётся бы́стро.",
+  "hueco": "Се́рдце",
+  "fes": "El corazón late rápido.",
+  "v": "m"
+ },
+ {
+  "id": "p384",
+  "ru": "соба́ка",
+  "es": "perro",
+  "frase": "На́ша соба́ка лю́бит снег.",
+  "hueco": "соба́ка",
+  "fes": "A nuestro perro le gusta la nieve.",
+  "v": "f"
+ },
+ {
+  "id": "p385",
+  "ru": "ко́шка",
+  "es": "gata, gato",
+  "frase": "Ко́шка спит на окне́.",
+  "hueco": "Ко́шка",
+  "fes": "La gata duerme en la ventana.",
+  "v": "m"
+ },
+ {
+  "id": "p386",
+  "ru": "пти́ца",
+  "es": "pájaro",
+  "frase": "За окно́м поёт пти́ца.",
+  "hueco": "пти́ца",
+  "fes": "Detrás de la ventana canta un pájaro.",
+  "v": "f"
+ },
+ {
+  "id": "p387",
+  "ru": "де́рево",
+  "es": "árbol",
+  "frase": "Под де́ревом стои́т скаме́йка.",
+  "hueco": "де́ревом",
+  "fes": "Debajo del árbol hay un banco.",
+  "v": "m"
+ },
+ {
+  "id": "p388",
+  "ru": "цвето́к",
+  "es": "flor",
+  "frase": "Я подари́л ей цветы́.",
+  "hueco": "цветы́",
+  "fes": "Le regalé flores.",
+  "v": "f"
+ },
+ {
+  "id": "p389",
+  "ru": "не́бо",
+  "es": "cielo",
+  "frase": "Не́бо сего́дня си́нее.",
+  "hueco": "Не́бо",
+  "fes": "El cielo hoy está azul.",
+  "v": "m"
+ },
+ {
+  "id": "p390",
+  "ru": "луна́",
+  "es": "luna",
+  "frase": "Над мо́рем луна́.",
+  "hueco": "луна́",
+  "fes": "Sobre el mar está la luna.",
+  "v": "f"
+ },
+ {
+  "id": "p391",
+  "ru": "звезда́",
+  "es": "estrella",
+  "frase": "Смотри́, кака́я звезда́!",
+  "hueco": "звезда́",
+  "fes": "¡Mira qué estrella!",
+  "v": "m"
+ },
+ {
+  "id": "p392",
+  "ru": "ого́нь",
+  "es": "fuego",
+  "frase": "Не игра́й с огнём.",
+  "hueco": "огнём",
+  "fes": "No juegues con fuego.",
+  "v": "f"
+ },
+ {
+  "id": "p393",
+  "ru": "се́вер",
+  "es": "norte",
+  "frase": "На се́вере о́чень хо́лодно.",
+  "hueco": "се́вере",
+  "fes": "En el norte hace mucho frío.",
+  "v": "m"
+ },
+ {
+  "id": "p394",
+  "ru": "мая́к",
+  "es": "faro",
+  "frase": "Мая́к стои́т на берегу́.",
+  "hueco": "Мая́к",
+  "fes": "El faro está en la orilla.",
+  "v": "f"
+ },
+ {
+  "id": "p395",
+  "ru": "бе́рег",
+  "es": "orilla",
+  "frase": "Мы гуля́ем по бе́регу.",
+  "hueco": "бе́регу",
+  "fes": "Paseamos por la orilla.",
+  "v": "m"
+ },
+ {
+  "id": "p396",
+  "ru": "наконе́ц",
+  "es": "por fin",
+  "frase": "Наконе́ц ты пришёл!",
+  "hueco": "Наконе́ц",
+  "fes": "¡Por fin llegaste!",
+  "v": "f"
+ },
+ {
+  "id": "p397",
+  "ru": "ско́ро",
+  "es": "pronto",
+  "frase": "Ско́ро бу́дет весна́.",
+  "hueco": "Ско́ро",
+  "fes": "Pronto será primavera.",
+  "v": "m"
+ },
+ {
+  "id": "p398",
+  "ru": "давно́",
+  "es": "hace mucho",
+  "frase": "Я давно́ тебя́ не ви́дел.",
+  "hueco": "давно́",
+  "fes": "Hace mucho que no te veo.",
+  "v": "f"
+ },
+ {
+  "id": "p399",
+  "ru": "почти́",
+  "es": "casi",
+  "frase": "Я почти́ гото́в.",
+  "hueco": "почти́",
+  "fes": "Estoy casi listo.",
+  "v": "m"
+ },
+ {
+  "id": "p400",
+  "ru": "хотя́",
+  "es": "aunque",
+  "frase": "Он вы́шел, хотя́ шёл дождь.",
+  "hueco": "хотя́",
+  "fes": "Salió aunque llovía.",
+  "v": "f"
+ },
+ {
+  "id": "p401",
+  "ru": "наприме́р",
+  "es": "por ejemplo",
+  "frase": "Я люблю́ фру́кты, наприме́р я́блоки.",
+  "hueco": "наприме́р",
+  "fes": "Me gustan las frutas, por ejemplo las manzanas.",
+  "v": "m"
+ },
+ {
+  "id": "p402",
+  "ru": "ка́жется",
+  "es": "parece",
+  "frase": "Мне ка́жется, он прав.",
+  "hueco": "ка́жется",
+  "fes": "Me parece que tiene razón.",
+  "v": "f"
+ },
+ {
+  "id": "p403",
+  "ru": "вме́сто",
+  "es": "en vez de",
+  "frase": "Я пью чай вме́сто ко́фе.",
+  "hueco": "вме́сто",
+  "fes": "Tomo té en vez de café.",
+  "v": "m"
+ },
+ {
+  "id": "p404",
+  "ru": "кро́ме",
+  "es": "excepto, además de",
+  "frase": "Пришли́ все, кро́ме Ива́на.",
+  "hueco": "кро́ме",
+  "fes": "Vinieron todos menos Iván.",
+  "v": "f"
+ },
+ {
+  "id": "p405",
+  "ru": "без",
+  "es": "sin",
+  "frase": "Чай без са́хара, пожа́луйста.",
+  "hueco": "без",
+  "fes": "Té sin azúcar, por favor.",
+  "v": "m"
+ },
+ {
+  "id": "p406",
+  "ru": "для",
+  "es": "para",
+  "frase": "Э́то для тебя́.",
+  "hueco": "для",
+  "fes": "Esto es para ti.",
+  "v": "f"
+ },
+ {
+  "id": "p407",
+  "ru": "про",
+  "es": "sobre, acerca de",
+  "frase": "Э́то фильм про ко́смос.",
+  "hueco": "про",
+  "fes": "Es una película sobre el espacio.",
+  "v": "m"
  }
 ]

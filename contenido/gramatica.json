@@ -2544,6 +2544,1977 @@
   ]
  },
  {
+  "id": "instrumental",
+  "t": "Con quién, con qué, como qué",
+  "idea": "Esta forma contesta a «¿con quién?», «¿con qué?» y «¿como qué?». Con personas y compañía lleva с. Con herramientas va sola, sin с. Y también aparece con «ser» en pasado y futuro, y con «trabajar como».",
+  "tabla": [
+   [
+    "",
+    "Con… (forma base)",
+    "Ejemplo"
+   ],
+   [
+    "masculino",
+    "брат, бра́том",
+    "Я живу́ с бра́том."
+   ],
+   [
+    "femenino",
+    "сестра́, сестро́й",
+    "Я говорю́ с сестро́й."
+   ],
+   [
+    "plural",
+    "друзья́, друзья́ми",
+    "Я гуля́ю с друзья́ми."
+   ],
+   [
+    "yo, tú",
+    "мной, тобо́й",
+    "Пойдём со мной!"
+   ],
+   [
+    "él, ella",
+    "ним, ней",
+    "Я рабо́таю с ней."
+   ],
+   [
+    "nosotros, ustedes, ellos",
+    "на́ми, ва́ми, ни́ми",
+    "Мо́жно с ва́ми?"
+   ]
+  ],
+  "ejemplos": [
+   {
+    "ru": "Я рабо́тал вме́сте с де́душкой.",
+    "es": "Trabajé junto con el abuelo.",
+    "v": "f"
+   },
+   {
+    "ru": "Он был инжене́ром.",
+    "es": "Él era ingeniero.",
+    "v": "m"
+   },
+   {
+    "ru": "Ве́ра открыва́ет коро́бку ма́леньким ключо́м.",
+    "es": "Vera abre la caja con una llave pequeña.",
+    "v": "f"
+   }
+  ],
+  "mas": [
+   "Con с es compañía; sin с es herramienta: Я ем суп с хле́бом, pero Я ем суп ло́жкой.",
+   "Lugar: под столо́м (debajo), над столо́м (encima, sin tocar), за до́мом (detrás), пе́ред до́мом (delante), ря́дом с до́мом (al lado), ме́жду дома́ми (entre).",
+   "Verbos que la piden: занима́ться спо́ртом, интересова́ться исто́рией, по́льзоваться телефо́ном, стать врачо́м.",
+   "Tras ж, ш, ч, щ, ц sin acento se escribe -ем: с му́жем, с учи́тельницей."
+  ],
+  "tema": "instrumental",
+  "piso": "u06",
+  "partes": [
+   {
+    "t": "Con quién",
+    "idea": "Con personas y compañía: с y un final nuevo. Masculino -ом, femenino -ой, plural -ами.",
+    "ej": [
+     {
+      "ru": "Я живу́ с бра́том.",
+      "es": "Vivo con mi hermano.",
+      "v": "f"
+     },
+     {
+      "ru": "Она́ говори́т с ма́мой.",
+      "es": "Habla con su mamá.",
+      "v": "m"
+     },
+     {
+      "ru": "Мы игра́ем с друзья́ми.",
+      "es": "Jugamos con los amigos.",
+      "v": "f"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Я был в кино́ с … .",
+      "ops": [
+       "сестро́й",
+       "сестру́",
+       "сестры́"
+      ],
+      "exp": "",
+      "pat": "instrumental",
+      "hab": "gramatica",
+      "id": "gr-instrumental-1-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Он рабо́тает с … .",
+      "ops": [
+       "отцо́м",
+       "отца́",
+       "отцу́"
+      ],
+      "exp": "",
+      "pat": "instrumental",
+      "hab": "gramatica",
+      "id": "gr-instrumental-1-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Де́ти игра́ют с … .",
+      "ops": [
+       "соба́ками",
+       "соба́ки",
+       "соба́к"
+      ],
+      "exp": "",
+      "pat": "instrumental",
+      "hab": "gramatica",
+      "id": "gr-instrumental-1-3"
+     }
+    ]
+   },
+   {
+    "t": "Conmigo, contigo",
+    "idea": "Los pronombres hay que oírlos: мной, тобо́й, ним, ней, на́ми, ва́ми, ни́ми. «Conmigo» es со мной.",
+    "ej": [
+     {
+      "ru": "Пойдём со мной!",
+      "es": "¡Ven conmigo!",
+      "v": "m"
+     },
+     {
+      "ru": "Я хочу́ поговори́ть с тобо́й.",
+      "es": "Quiero hablar contigo.",
+      "v": "f"
+     },
+     {
+      "ru": "Кто с ни́ми?",
+      "es": "¿Quién está con ellos?",
+      "v": "m"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Мо́жно я пойду́ с … ?",
+      "ops": [
+       "ва́ми",
+       "вас",
+       "вам"
+      ],
+      "exp": "",
+      "pat": "instrumental",
+      "hab": "gramatica",
+      "id": "gr-instrumental-2-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Я давно́ с … не говори́л. (она́)",
+      "ops": [
+       "ней",
+       "ним",
+       "её"
+      ],
+      "exp": "",
+      "pat": "instrumental",
+      "hab": "gramatica",
+      "id": "gr-instrumental-2-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Ты пойдёшь со … ?",
+      "ops": [
+       "мной",
+       "мне",
+       "меня́"
+      ],
+      "exp": "",
+      "pat": "instrumental",
+      "hab": "gramatica",
+      "id": "gr-instrumental-2-3"
+     }
+    ]
+   },
+   {
+    "t": "Con qué: sin с",
+    "idea": "Una herramienta no es compañía. Va sola, con el mismo final y sin с.",
+    "ej": [
+     {
+      "ru": "Я пишу́ ру́чкой.",
+      "es": "Escribo con un bolígrafo.",
+      "v": "f"
+     },
+     {
+      "ru": "Он ре́жет хлеб ножо́м.",
+      "es": "Corta el pan con un cuchillo.",
+      "v": "m"
+     },
+     {
+      "ru": "Мы е́дем по́ездом.",
+      "es": "Vamos en tren.",
+      "v": "f"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Она́ рису́ет … .",
+      "ops": [
+       "карандашо́м",
+       "с карандашо́м",
+       "каранда́ш"
+      ],
+      "exp": "",
+      "pat": "instrumental",
+      "hab": "gramatica",
+      "id": "gr-instrumental-3-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Я ем суп … .",
+      "ops": [
+       "ло́жкой",
+       "с ло́жкой",
+       "ло́жку"
+      ],
+      "exp": "",
+      "pat": "instrumental",
+      "hab": "gramatica",
+      "id": "gr-instrumental-3-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Он откры́л дверь … .",
+      "ops": [
+       "ключо́м",
+       "с ключо́м",
+       "ключа́"
+      ],
+      "exp": "",
+      "pat": "instrumental",
+      "hab": "gramatica",
+      "id": "gr-instrumental-3-3"
+     }
+    ]
+   },
+   {
+    "t": "Ser y trabajar de algo",
+    "idea": "«Trabajo de médico», «quiero ser médico», «fue médico»: рабо́тать, стать y быть en pasado o futuro piden esta forma.",
+    "ej": [
+     {
+      "ru": "Она́ рабо́тает врачо́м.",
+      "es": "Trabaja de médica.",
+      "v": "m"
+     },
+     {
+      "ru": "Я хочу́ стать по́варом.",
+      "es": "Quiero ser cocinero.",
+      "v": "f"
+     },
+     {
+      "ru": "Он был хоро́шим учи́телем.",
+      "es": "Era un buen maestro.",
+      "v": "m"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Мой дя́дя рабо́тает … .",
+      "ops": [
+       "води́телем",
+       "води́тель",
+       "води́теля"
+      ],
+      "exp": "",
+      "pat": "instrumental",
+      "hab": "gramatica",
+      "id": "gr-instrumental-4-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Она́ хо́чет стать … .",
+      "ops": [
+       "актри́сой",
+       "актри́са",
+       "актри́су"
+      ],
+      "exp": "",
+      "pat": "instrumental",
+      "hab": "gramatica",
+      "id": "gr-instrumental-4-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Ра́ньше он был … .",
+      "ops": [
+       "студе́нтом",
+       "студе́нта",
+       "студе́нту"
+      ],
+      "exp": "",
+      "pat": "instrumental",
+      "hab": "gramatica",
+      "id": "gr-instrumental-4-3"
+     }
+    ]
+   },
+   {
+    "t": "Debajo, encima, al lado",
+    "idea": "Para situar cosas: под (debajo), над (encima, sin tocar), за (detrás), пе́ред (delante), ря́дом с (al lado).",
+    "ej": [
+     {
+      "ru": "Кот под столо́м.",
+      "es": "El gato está debajo de la mesa.",
+      "v": "f"
+     },
+     {
+      "ru": "Маши́на стои́т за до́мом.",
+      "es": "El carro está detrás del edificio.",
+      "v": "m"
+     },
+     {
+      "ru": "Я живу́ ря́дом со шко́лой.",
+      "es": "Vivo al lado de la escuela.",
+      "v": "f"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Ла́мпа виси́т над … .",
+      "ops": [
+       "столо́м",
+       "стол",
+       "стола́"
+      ],
+      "exp": "",
+      "pat": "instrumental",
+      "hab": "gramatica",
+      "id": "gr-instrumental-5-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Мы ждём пе́ред … .",
+      "ops": [
+       "теа́тром",
+       "теа́тр",
+       "теа́тра"
+      ],
+      "exp": "",
+      "pat": "instrumental",
+      "hab": "gramatica",
+      "id": "gr-instrumental-5-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Апте́ка ря́дом с … .",
+      "ops": [
+       "ба́нком",
+       "банк",
+       "ба́нка"
+      ],
+      "exp": "",
+      "pat": "instrumental",
+      "hab": "gramatica",
+      "id": "gr-instrumental-5-3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "prefijos",
+  "t": "Entrar, salir, llegar: las piezas",
+  "idea": "La piececita de delante dibuja el movimiento: в- entra, вы- sale, при- llega, у- se va. El resto del verbo solo dice si vas a pie (-йти) o en transporte (-ехать). Si conoces la pieza, entiendes verbos que nunca has visto.",
+  "tabla": [
+   [
+    "Pieza",
+    "A pie",
+    "En transporte"
+   ],
+   [
+    "при-: llegar",
+    "прийти́, пришёл",
+    "прие́хать, прие́хал"
+   ],
+   [
+    "у-: irse",
+    "уйти́, ушёл",
+    "уе́хать, уе́хал"
+   ],
+   [
+    "в-: entrar",
+    "войти́, вошёл",
+    "въе́хать, въе́хал"
+   ],
+   [
+    "вы-: salir",
+    "вы́йти, вы́шел",
+    "вы́ехать, вы́ехал"
+   ],
+   [
+    "под-: acercarse",
+    "подойти́, подошёл",
+    "подъе́хать, подъе́хал"
+   ],
+   [
+    "до-: llegar hasta",
+    "дойти́, дошёл",
+    "дое́хать, дое́хал"
+   ],
+   [
+    "пере-: cruzar",
+    "перейти́, перешёл",
+    "перее́хать, перее́хал"
+   ],
+   [
+    "за-: pasar un momento",
+    "зайти́, зашёл",
+    "зае́хать, зае́хал"
+   ]
+  ],
+  "ejemplos": [
+   {
+    "ru": "Они́ вошли́ в ваго́н.",
+    "es": "Entraron en el vagón.",
+    "v": "f"
+   },
+   {
+    "ru": "Они́ вы́шли из до́ма.",
+    "es": "Salieron de casa.",
+    "v": "m"
+   },
+   {
+    "ru": "Мужчи́на подошёл к две́ри.",
+    "es": "El hombre se acercó a la puerta.",
+    "v": "f"
+   }
+  ],
+  "mas": [
+   "Cada pieza trae su preposición: войти́ в, вы́йти из, подойти́ к, дойти́ до, зайти́ в или к.",
+   "Para costumbres se usa la pareja con -ходить y -езжать: Он всегда́ прихо́дит по́здно. По́езд ухо́дит в семь.",
+   "En femenino y plural cae la ё: он вошёл, она́ вошла́, они́ вошли́.",
+   "перее́хать también es mudarse: Мы перее́хали в но́вую кварти́ру.",
+   "вы- siempre lleva el acento en el verbo terminado: вы́йти, вы́шел, вы́ехать."
+  ],
+  "tema": "prefijos",
+  "piso": "u07",
+  "partes": [
+   {
+    "t": "Llegar e irse",
+    "idea": "при- acerca hasta aquí, у- se lleva lejos. A pie: прийти́, уйти́. En transporte: прие́хать, уе́хать.",
+    "ej": [
+     {
+      "ru": "Он пришёл!",
+      "es": "¡Llegó!",
+      "v": "f"
+     },
+     {
+      "ru": "Она́ ушла́ час наза́д.",
+      "es": "Se fue hace una hora.",
+      "v": "m"
+     },
+     {
+      "ru": "Они́ прие́хали на маши́не.",
+      "es": "Llegaron en carro.",
+      "v": "f"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Анто́на нет, он уже́ … .",
+      "ops": [
+       "ушёл",
+       "пришёл",
+       "вошёл"
+      ],
+      "exp": "",
+      "pat": "prefijos",
+      "hab": "gramatica",
+      "id": "gr-prefijos-1-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Откро́й дверь, го́сти … !",
+      "ops": [
+       "пришли́",
+       "ушли́",
+       "вы́шли"
+      ],
+      "exp": "",
+      "pat": "prefijos",
+      "hab": "gramatica",
+      "id": "gr-prefijos-1-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Сестра́ … к нам на неде́лю.",
+      "ops": [
+       "прие́хала",
+       "уе́хала",
+       "вы́ехала"
+      ],
+      "exp": "",
+      "pat": "prefijos",
+      "hab": "gramatica",
+      "id": "gr-prefijos-1-3"
+     }
+    ]
+   },
+   {
+    "t": "Entrar y salir",
+    "idea": "в- hacia adentro, вы- hacia afuera. Con войти́ va в, con вы́йти va из.",
+    "ej": [
+     {
+      "ru": "Он вошёл в ко́мнату.",
+      "es": "Entró en la habitación.",
+      "v": "m"
+     },
+     {
+      "ru": "Мы вы́шли из метро́.",
+      "es": "Salimos del metro.",
+      "v": "f"
+     },
+     {
+      "ru": "Мо́жно войти́?",
+      "es": "¿Se puede entrar?",
+      "v": "m"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Она́ … из магази́на.",
+      "ops": [
+       "вы́шла",
+       "вошла́",
+       "подошла́"
+      ],
+      "exp": "",
+      "pat": "prefijos",
+      "hab": "gramatica",
+      "id": "gr-prefijos-2-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Он … в ваго́н и сел у окна́.",
+      "ops": [
+       "вошёл",
+       "вы́шел",
+       "дошёл"
+      ],
+      "exp": "",
+      "pat": "prefijos",
+      "hab": "gramatica",
+      "id": "gr-prefijos-2-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Мы вошли́ … .",
+      "ops": [
+       "в дом",
+       "из до́ма",
+       "к до́му"
+      ],
+      "exp": "",
+      "pat": "prefijos",
+      "hab": "gramatica",
+      "id": "gr-prefijos-2-3"
+     }
+    ]
+   },
+   {
+    "t": "Acercarse, llegar hasta, cruzar",
+    "idea": "подойти́ к es acercarse. дойти́ до es llegar hasta. перейти́ es cruzar.",
+    "ej": [
+     {
+      "ru": "Подойди́ ко мне.",
+      "es": "Acércate.",
+      "v": "f"
+     },
+     {
+      "ru": "Мы дошли́ до реки́.",
+      "es": "Llegamos hasta el río.",
+      "v": "m"
+     },
+     {
+      "ru": "Перейди́те у́лицу.",
+      "es": "Cruce la calle.",
+      "v": "f"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Он … к окну́.",
+      "ops": [
+       "подошёл",
+       "дошёл",
+       "перешёл"
+      ],
+      "exp": "",
+      "pat": "prefijos",
+      "hab": "gramatica",
+      "id": "gr-prefijos-3-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Как … до вокза́ла?",
+      "ops": [
+       "дойти́",
+       "подойти́",
+       "войти́"
+      ],
+      "exp": "",
+      "pat": "prefijos",
+      "hab": "gramatica",
+      "id": "gr-prefijos-3-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Осторо́жно, когда́ … у́лицу!",
+      "ops": [
+       "перехо́дишь",
+       "прихо́дишь",
+       "выхо́дишь"
+      ],
+      "exp": "",
+      "pat": "prefijos",
+      "hab": "gramatica",
+      "id": "gr-prefijos-3-3"
+     }
+    ]
+   },
+   {
+    "t": "Pasar un momento",
+    "idea": "зайти́ es una parada breve, de camino a otra cosa: a una tienda (в) o a casa de alguien (к).",
+    "ej": [
+     {
+      "ru": "Я зайду́ в апте́ку.",
+      "es": "Paso por la farmacia.",
+      "v": "m"
+     },
+     {
+      "ru": "Заходи́ к нам ве́чером!",
+      "es": "¡Pásate por casa esta noche!",
+      "v": "f"
+     },
+     {
+      "ru": "Он зашёл на мину́ту.",
+      "es": "Pasó un minuto.",
+      "v": "m"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "По доро́ге домо́й я … в магази́н.",
+      "ops": [
+       "зашёл",
+       "дошёл",
+       "перешёл"
+      ],
+      "exp": "",
+      "pat": "prefijos",
+      "hab": "gramatica",
+      "id": "gr-prefijos-4-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Я … к тебе́ за кни́гой.",
+      "ops": [
+       "зайду́",
+       "уйду́",
+       "дойду́"
+      ],
+      "exp": "",
+      "pat": "prefijos",
+      "hab": "gramatica",
+      "id": "gr-prefijos-4-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Мы зашли́ … по́сле рабо́ты.",
+      "ops": [
+       "к ба́бушке",
+       "до ба́бушки",
+       "из ба́бушки"
+      ],
+      "exp": "",
+      "pat": "prefijos",
+      "hab": "gramatica",
+      "id": "gr-prefijos-4-3"
+     }
+    ]
+   },
+   {
+    "t": "Una vez o siempre",
+    "idea": "Para algo que pasa una vez: -йти, -ехать. Para lo que se repite o está en marcha: -ходить, -езжать.",
+    "ej": [
+     {
+      "ru": "Он пришёл в семь.",
+      "es": "Llegó a las siete.",
+      "v": "f"
+     },
+     {
+      "ru": "Он всегда́ прихо́дит в семь.",
+      "es": "Siempre llega a las siete.",
+      "v": "m"
+     },
+     {
+      "ru": "По́езд ухо́дит че́рез час.",
+      "es": "El tren sale en una hora.",
+      "v": "f"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Ка́ждое у́тро она́ … из до́ма в во́семь.",
+      "ops": [
+       "выхо́дит",
+       "вы́шла",
+       "вы́йдет"
+      ],
+      "exp": "",
+      "pat": "prefijos",
+      "hab": "gramatica",
+      "id": "gr-prefijos-5-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Вчера́ он … о́чень по́здно.",
+      "ops": [
+       "пришёл",
+       "прихо́дит",
+       "придёт"
+      ],
+      "exp": "",
+      "pat": "prefijos",
+      "hab": "gramatica",
+      "id": "gr-prefijos-5-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Обы́чно го́сти … в суббо́ту.",
+      "ops": [
+       "приезжа́ют",
+       "прие́дут",
+       "прие́хали"
+      ],
+      "exp": "",
+      "pat": "prefijos",
+      "hab": "gramatica",
+      "id": "gr-prefijos-5-3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "reflexivos",
+  "t": "Verbos con -ся",
+  "idea": "El -ся del final se parece a nuestro «se», pero va siempre pegado. Tras vocal es -сь. A veces coincide con el español y a veces no.",
+  "tabla": [
+   [
+    "",
+    "учи́ться",
+    "занима́ться"
+   ],
+   [
+    "я",
+    "учу́сь",
+    "занима́юсь"
+   ],
+   [
+    "ты",
+    "у́чишься",
+    "занима́ешься"
+   ],
+   [
+    "он, она́",
+    "у́чится",
+    "занима́ется"
+   ],
+   [
+    "мы",
+    "у́чимся",
+    "занима́емся"
+   ],
+   [
+    "вы",
+    "у́читесь",
+    "занима́етесь"
+   ],
+   [
+    "они́",
+    "у́чатся",
+    "занима́ются"
+   ]
+  ],
+  "ejemplos": [
+   {
+    "ru": "Я учу́сь в университе́те.",
+    "es": "Estudio en la universidad.",
+    "v": "f"
+   },
+   {
+    "ru": "Магази́н открыва́ется в де́вять.",
+    "es": "La tienda abre a las nueve.",
+    "v": "m"
+   },
+   {
+    "ru": "Мы познако́мились в Москве́.",
+    "es": "Nos conocimos en Moscú.",
+    "v": "f"
+   },
+   {
+    "ru": "Не волну́йся!",
+    "es": "¡No te preocupes!",
+    "v": "m"
+   }
+  ],
+  "mas": [
+   "Coinciden con el español: одева́ться (vestirse), мы́ться (lavarse), встреча́ться (encontrarse).",
+   "No coinciden: боя́ться (temer), смея́ться (reír), нра́виться (gustar), наде́яться (esperar, tener esperanza), станови́ться (volverse).",
+   "Cosas que pasan solas: дверь откры́лась, фильм начался́, уро́к ко́нчился.",
+   "-тся y -ться suenan igual, como una «tsa»."
+  ],
+  "tema": "reflexivos",
+  "piso": null,
+  "partes": [
+   {
+    "t": "El «se» que va pegado",
+    "idea": "-ся tras consonante, -сь tras vocal. El verbo cambia como siempre y el -ся se queda al final.",
+    "ej": [
+     {
+      "ru": "Я учу́сь.",
+      "es": "Estudio.",
+      "v": "f"
+     },
+     {
+      "ru": "Ты у́чишься.",
+      "es": "Estudias.",
+      "v": "m"
+     },
+     {
+      "ru": "Он у́чится.",
+      "es": "Él estudia.",
+      "v": "f"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Где ты … ?",
+      "ops": [
+       "у́чишься",
+       "учу́сь",
+       "у́чатся"
+      ],
+      "exp": "",
+      "pat": "reflexivos",
+      "hab": "gramatica",
+      "id": "gr-reflexivos-1-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Я … ру́сским языко́м.",
+      "ops": [
+       "занима́юсь",
+       "занима́ется",
+       "занима́ешься"
+      ],
+      "exp": "",
+      "pat": "reflexivos",
+      "hab": "gramatica",
+      "id": "gr-reflexivos-1-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Они́ … в шко́ле.",
+      "ops": [
+       "у́чатся",
+       "у́чится",
+       "учу́сь"
+      ],
+      "exp": "",
+      "pat": "reflexivos",
+      "hab": "gramatica",
+      "id": "gr-reflexivos-1-3"
+     }
+    ]
+   },
+   {
+    "t": "Los que se parecen",
+    "idea": "Muchos son como en español: vestirse, lavarse, conocerse, encontrarse, despedirse.",
+    "ej": [
+     {
+      "ru": "Я бы́стро одева́юсь.",
+      "es": "Me visto rápido.",
+      "v": "m"
+     },
+     {
+      "ru": "Мы встреча́емся в пять.",
+      "es": "Nos encontramos a las cinco.",
+      "v": "f"
+     },
+     {
+      "ru": "Они́ познако́мились ле́том.",
+      "es": "Se conocieron en verano.",
+      "v": "m"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Где вы … ?",
+      "ops": [
+       "познако́мились",
+       "познако́мили",
+       "познако́мить"
+      ],
+      "exp": "",
+      "pat": "reflexivos",
+      "hab": "gramatica",
+      "id": "gr-reflexivos-2-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Мы ча́сто … в кафе́.",
+      "ops": [
+       "встреча́емся",
+       "встреча́ем",
+       "встреча́ться"
+      ],
+      "exp": "",
+      "pat": "reflexivos",
+      "hab": "gramatica",
+      "id": "gr-reflexivos-2-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Ребёнок сам … .",
+      "ops": [
+       "одева́ется",
+       "одева́ет",
+       "одева́ться"
+      ],
+      "exp": "",
+      "pat": "reflexivos",
+      "hab": "gramatica",
+      "id": "gr-reflexivos-2-3"
+     }
+    ]
+   },
+   {
+    "t": "Los que engañan",
+    "idea": "Estos llevan -ся y en español no llevan «se»: боя́ться (temer), смея́ться (reír), нра́виться (gustar), наде́яться (tener esperanza).",
+    "ej": [
+     {
+      "ru": "Я бою́сь соба́к.",
+      "es": "Les tengo miedo a los perros.",
+      "v": "f"
+     },
+     {
+      "ru": "Почему́ ты смеёшься?",
+      "es": "¿Por qué te ríes?",
+      "v": "m"
+     },
+     {
+      "ru": "Я наде́юсь, что всё бу́дет хорошо́.",
+      "es": "Espero que todo salga bien.",
+      "v": "f"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Она́ … темноты́.",
+      "ops": [
+       "бои́тся",
+       "бои́т",
+       "боя́ться"
+      ],
+      "exp": "",
+      "pat": "reflexivos",
+      "hab": "gramatica",
+      "id": "gr-reflexivos-3-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Мы гро́мко … .",
+      "ops": [
+       "смея́лись",
+       "смея́ли",
+       "смея́ться"
+      ],
+      "exp": "",
+      "pat": "reflexivos",
+      "hab": "gramatica",
+      "id": "gr-reflexivos-3-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Я …, что ты придёшь.",
+      "ops": [
+       "наде́юсь",
+       "наде́ю",
+       "наде́яться"
+      ],
+      "exp": "",
+      "pat": "reflexivos",
+      "hab": "gramatica",
+      "id": "gr-reflexivos-3-3"
+     }
+    ]
+   },
+   {
+    "t": "Cosas que pasan solas",
+    "idea": "Una puerta se abre, una película empieza. Si nadie hace la acción en la frase, aparece -ся.",
+    "ej": [
+     {
+      "ru": "Дверь откры́лась.",
+      "es": "La puerta se abrió.",
+      "v": "m"
+     },
+     {
+      "ru": "Фильм начина́ется в семь.",
+      "es": "La película empieza a las siete.",
+      "v": "f"
+     },
+     {
+      "ru": "Магази́н закрыва́ется.",
+      "es": "La tienda cierra.",
+      "v": "m"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Уро́к … в де́вять.",
+      "ops": [
+       "начина́ется",
+       "начина́ет",
+       "начина́ть"
+      ],
+      "exp": "",
+      "pat": "reflexivos",
+      "hab": "gramatica",
+      "id": "gr-reflexivos-4-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Он … дверь.",
+      "ops": [
+       "откры́л",
+       "откры́лся",
+       "открыва́ется"
+      ],
+      "exp": "",
+      "pat": "reflexivos",
+      "hab": "gramatica",
+      "id": "gr-reflexivos-4-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Кафе́ … в де́сять ве́чера.",
+      "ops": [
+       "закрыва́ется",
+       "закрыва́ет",
+       "закрыва́ть"
+      ],
+      "exp": "",
+      "pat": "reflexivos",
+      "hab": "gramatica",
+      "id": "gr-reflexivos-4-3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "comparar",
+  "t": "Comparar: más, menos, el mejor",
+  "idea": "Para decir «más grande» el ruso no añade una palabra: cambia el final. Casi siempre es -ее. «Que» es чем, con coma delante.",
+  "tabla": [
+   [
+    "Palabra",
+    "Más…",
+    "Ejemplo"
+   ],
+   [
+    "бы́стрый",
+    "быстре́е",
+    "По́езд быстре́е, чем авто́бус."
+   ],
+   [
+    "интере́сный",
+    "интере́снее",
+    "Кни́га интере́снее, чем фильм."
+   ],
+   [
+    "большо́й",
+    "бо́льше",
+    "Мой дом бо́льше."
+   ],
+   [
+    "ма́ленький",
+    "ме́ньше",
+    "Э́та ко́мната ме́ньше."
+   ],
+   [
+    "хоро́ший",
+    "лу́чше",
+    "Так лу́чше."
+   ],
+   [
+    "плохо́й",
+    "ху́же",
+    "Сего́дня пого́да ху́же."
+   ]
+  ],
+  "ejemplos": [
+   {
+    "ru": "Сего́дня тепле́е, чем вчера́.",
+    "es": "Hoy hace más calor que ayer.",
+    "v": "f"
+   },
+   {
+    "ru": "Мой брат ста́рше меня́.",
+    "es": "Mi hermano es mayor que yo.",
+    "v": "m"
+   },
+   {
+    "ru": "Э́то са́мый ста́рый дом в го́роде.",
+    "es": "Es el edificio más viejo de la ciudad.",
+    "v": "f"
+   },
+   {
+    "ru": "Говори́те ме́дленнее, пожа́луйста.",
+    "es": "Hable más despacio, por favor.",
+    "v": "m"
+   }
+  ],
+  "mas": [
+   "En vez de чем puedes poner lo comparado en genitivo: ста́рше, чем я = ста́рше меня́.",
+   "Cambian por dentro y conviene oírlos mucho: доро́же (дорого́й), деше́вле (дешёвый), бли́же (бли́зкий), да́льше (далеко́), гро́мче (гро́мкий), ти́ше (ти́хий), ра́ньше (ра́но), по́зже (по́здно).",
+   "«Mucho más»: гора́здо лу́чше, намно́го быстре́е.",
+   "«El más»: са́мый, que concuerda: са́мый большо́й, са́мая больша́я, са́мое большо́е."
+  ],
+  "tema": "comparar",
+  "piso": null,
+  "partes": [
+   {
+    "t": "Más…",
+    "idea": "Cambia el final por -ее: быстре́е, интере́снее, тепле́е. Sirve igual para él, ella y ellos.",
+    "ej": [
+     {
+      "ru": "По́езд быстре́е.",
+      "es": "El tren es más rápido.",
+      "v": "f"
+     },
+     {
+      "ru": "Сего́дня холодне́е.",
+      "es": "Hoy hace más frío.",
+      "v": "m"
+     },
+     {
+      "ru": "Э́та кни́га интере́снее.",
+      "es": "Este libro es más interesante.",
+      "v": "f"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Метро́ … , чем авто́бус.",
+      "ops": [
+       "быстре́е",
+       "бы́стрый",
+       "бы́стро"
+      ],
+      "exp": "",
+      "pat": "comparar",
+      "hab": "gramatica",
+      "id": "gr-comparar-1-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "За́втра бу́дет … .",
+      "ops": [
+       "тепле́е",
+       "тёплый",
+       "тёплая"
+      ],
+      "exp": "",
+      "pat": "comparar",
+      "hab": "gramatica",
+      "id": "gr-comparar-1-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Твоя́ ко́мната … мое́й.",
+      "ops": [
+       "светле́е",
+       "све́тлая",
+       "светло́"
+      ],
+      "exp": "",
+      "pat": "comparar",
+      "hab": "gramatica",
+      "id": "gr-comparar-1-3"
+     }
+    ]
+   },
+   {
+    "t": "Los de cada día",
+    "idea": "Los más usados son cortos y van por libre: бо́льше, ме́ньше, лу́чше, ху́же, доро́же, деше́вле.",
+    "ej": [
+     {
+      "ru": "Так лу́чше.",
+      "es": "Así es mejor.",
+      "v": "m"
+     },
+     {
+      "ru": "Э́тот телефо́н доро́же.",
+      "es": "Este teléfono es más caro.",
+      "v": "f"
+     },
+     {
+      "ru": "Мне ну́жно бо́льше вре́мени.",
+      "es": "Necesito más tiempo.",
+      "v": "m"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "На ры́нке о́вощи … .",
+      "ops": [
+       "деше́вле",
+       "дешёвый",
+       "дёшево"
+      ],
+      "exp": "",
+      "pat": "comparar",
+      "hab": "gramatica",
+      "id": "gr-comparar-2-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Мой го́род … , чем Москва́.",
+      "ops": [
+       "ме́ньше",
+       "ма́ленький",
+       "ма́ло"
+      ],
+      "exp": "",
+      "pat": "comparar",
+      "hab": "gramatica",
+      "id": "gr-comparar-2-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Сего́дня мне … , чем вчера́.",
+      "ops": [
+       "лу́чше",
+       "хоро́ший",
+       "хорошо́"
+      ],
+      "exp": "",
+      "pat": "comparar",
+      "hab": "gramatica",
+      "id": "gr-comparar-2-3"
+     }
+    ]
+   },
+   {
+    "t": "Más… que",
+    "idea": "Dos maneras iguales: чем con coma, o el final de «no hay» sin чем.",
+    "ej": [
+     {
+      "ru": "Я ста́рше, чем брат.",
+      "es": "Soy mayor que mi hermano.",
+      "v": "f"
+     },
+     {
+      "ru": "Я ста́рше бра́та.",
+      "es": "Soy mayor que mi hermano.",
+      "v": "m"
+     },
+     {
+      "ru": "Чай вкусне́е, чем ко́фе.",
+      "es": "El té está más rico que el café.",
+      "v": "f"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Она́ моло́же … .",
+      "ops": [
+       "меня́",
+       "я",
+       "мне"
+      ],
+      "exp": "",
+      "pat": "comparar",
+      "hab": "gramatica",
+      "id": "gr-comparar-3-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "А́нна вы́ше, … Ма́ша.",
+      "ops": [
+       "чем",
+       "что",
+       "как"
+      ],
+      "exp": "",
+      "pat": "comparar",
+      "hab": "gramatica",
+      "id": "gr-comparar-3-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Москва́ бо́льше … .",
+      "ops": [
+       "Каза́ни",
+       "Каза́нь",
+       "в Каза́ни"
+      ],
+      "exp": "",
+      "pat": "comparar",
+      "hab": "gramatica",
+      "id": "gr-comparar-3-3"
+     }
+    ]
+   },
+   {
+    "t": "El más",
+    "idea": "са́мый delante y la palabra normal detrás. Los dos concuerdan.",
+    "ej": [
+     {
+      "ru": "Э́то са́мый ста́рый дом.",
+      "es": "Es el edificio más viejo.",
+      "v": "m"
+     },
+     {
+      "ru": "Она́ моя́ са́мая лу́чшая подру́га.",
+      "es": "Es mi mejor amiga.",
+      "v": "f"
+     },
+     {
+      "ru": "Э́то са́мое краси́вое ме́сто.",
+      "es": "Es el lugar más bonito.",
+      "v": "m"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Байка́л — … глубо́кое о́зеро.",
+      "ops": [
+       "са́мое",
+       "са́мый",
+       "са́мая"
+      ],
+      "exp": "",
+      "pat": "comparar",
+      "hab": "gramatica",
+      "id": "gr-comparar-4-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Э́то … дли́нная у́лица.",
+      "ops": [
+       "са́мая",
+       "са́мый",
+       "са́мые"
+      ],
+      "exp": "",
+      "pat": "comparar",
+      "hab": "gramatica",
+      "id": "gr-comparar-4-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Зима́ — … холо́дное вре́мя го́да.",
+      "ops": [
+       "са́мое",
+       "са́мая",
+       "са́мые"
+      ],
+      "exp": "",
+      "pat": "comparar",
+      "hab": "gramatica",
+      "id": "gr-comparar-4-3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cual",
+  "t": "«Que» dentro de la frase: кото́рый",
+  "idea": "кото́рый es nuestro «que» para cosas y personas, pero se comporta como un adjetivo. Toma el género de la palabra de la que hablas, y el final según su papel en la segunda mitad. Truco: cámbialo por esa palabra y mira cómo quedaría.",
+  "tabla": [
+   [
+    "Papel en la 2.ª parte",
+    "masculino",
+    "femenino"
+   ],
+   [
+    "hace algo",
+    "друг, кото́рый зна́ет",
+    "подру́га, кото́рая зна́ет"
+   ],
+   [
+    "lo ves, lo lees",
+    "фильм, кото́рый я смотрю́",
+    "кни́га, кото́рую я чита́ю"
+   ],
+   [
+    "a quien ves (persona)",
+    "друг, кото́рого я жду",
+    "подру́га, кото́рую я жду"
+   ],
+   [
+    "le das, le escribes",
+    "друг, кото́рому я пишу́",
+    "подру́га, кото́рой я пишу́"
+   ],
+   [
+    "con quien",
+    "друг, с кото́рым я живу́",
+    "подру́га, с кото́рой я живу́"
+   ],
+   [
+    "en el que",
+    "дом, в кото́ром я живу́",
+    "кварти́ра, в кото́рой я живу́"
+   ]
+  ],
+  "ejemplos": [
+   {
+    "ru": "Мужчи́на, кото́рого они́ ви́дели в по́езде.",
+    "es": "El hombre al que vieron en el tren.",
+    "v": "f"
+   },
+   {
+    "ru": "Ра́дио, кото́рое рабо́тает без электри́чества.",
+    "es": "La radio que funciona sin electricidad.",
+    "v": "m"
+   },
+   {
+    "ru": "Плёнка, на кото́рой был го́лос де́душки.",
+    "es": "La cinta en la que estaba la voz del abuelo.",
+    "v": "f"
+   }
+  ],
+  "mas": [
+   "Plural para todos: друзья́, кото́рые…; кни́ги, кото́рые…",
+   "Neutro: письмо́, кото́рое пришло́.",
+   "Siempre lleva coma delante, y la preposición va pegada a él: дом, в кото́ром…",
+   "No se puede quitar, aunque en español a veces lo acortes.",
+   "что une de otra manera: Я зна́ю, что он до́ма. Ahí no hay una cosa descrita, sino un hecho."
+  ],
+  "tema": "cual",
+  "piso": "u08",
+  "partes": [
+   {
+    "t": "Un «que» con género",
+    "idea": "кото́рый copia el género de la cosa: él кото́рый, ella кото́рая, neutro кото́рое, varios кото́рые.",
+    "ej": [
+     {
+      "ru": "Друг, кото́рый живёт здесь.",
+      "es": "El amigo que vive aquí.",
+      "v": "f"
+     },
+     {
+      "ru": "Маши́на, кото́рая стои́т там.",
+      "es": "El carro que está allí.",
+      "v": "m"
+     },
+     {
+      "ru": "Лю́ди, кото́рые ждут.",
+      "es": "La gente que espera.",
+      "v": "f"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Где ключ, … лежа́л здесь?",
+      "ops": [
+       "кото́рый",
+       "кото́рая",
+       "кото́рое"
+      ],
+      "exp": "",
+      "pat": "cual",
+      "hab": "gramatica",
+      "id": "gr-cual-1-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Вот письмо́, … пришло́ у́тром.",
+      "ops": [
+       "кото́рое",
+       "кото́рый",
+       "кото́рая"
+      ],
+      "exp": "",
+      "pat": "cual",
+      "hab": "gramatica",
+      "id": "gr-cual-1-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Де́ти, … игра́ют во дворе́, шумя́т.",
+      "ops": [
+       "кото́рые",
+       "кото́рый",
+       "кото́рых"
+      ],
+      "exp": "",
+      "pat": "cual",
+      "hab": "gramatica",
+      "id": "gr-cual-1-3"
+     }
+    ]
+   },
+   {
+    "t": "Cuando tú ves, lees o buscas",
+    "idea": "Si la cosa recibe la acción, ella pasa a кото́рую. Con hombres y animales machos: кото́рого. Las cosas masculinas no cambian.",
+    "ej": [
+     {
+      "ru": "Кни́га, кото́рую я чита́ю.",
+      "es": "El libro que leo.",
+      "v": "m"
+     },
+     {
+      "ru": "Фильм, кото́рый я смотрю́.",
+      "es": "La película que veo.",
+      "v": "f"
+     },
+     {
+      "ru": "Друг, кото́рого я жду.",
+      "es": "El amigo al que espero.",
+      "v": "m"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Пе́сня, … ты поёшь, краси́вая.",
+      "ops": [
+       "кото́рую",
+       "кото́рая",
+       "кото́рой"
+      ],
+      "exp": "",
+      "pat": "cual",
+      "hab": "gramatica",
+      "id": "gr-cual-2-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Вот стол, … я купи́л.",
+      "ops": [
+       "кото́рый",
+       "кото́рого",
+       "кото́рому"
+      ],
+      "exp": "",
+      "pat": "cual",
+      "hab": "gramatica",
+      "id": "gr-cual-2-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Челове́к, … ты и́щешь, ушёл.",
+      "ops": [
+       "кото́рого",
+       "кото́рый",
+       "кото́рому"
+      ],
+      "exp": "",
+      "pat": "cual",
+      "hab": "gramatica",
+      "id": "gr-cual-2-3"
+     }
+    ]
+   },
+   {
+    "t": "Con preposición",
+    "idea": "La preposición pasa delante: «la casa en la que», дом, в кото́ром. Femenino: в кото́рой.",
+    "ej": [
+     {
+      "ru": "Дом, в кото́ром я живу́.",
+      "es": "La casa en la que vivo.",
+      "v": "f"
+     },
+     {
+      "ru": "Подру́га, с кото́рой я говори́л.",
+      "es": "La amiga con la que hablé.",
+      "v": "m"
+     },
+     {
+      "ru": "Лю́ди, с кото́рыми я рабо́таю.",
+      "es": "La gente con la que trabajo.",
+      "v": "f"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Го́род, в … я роди́лся.",
+      "ops": [
+       "кото́ром",
+       "кото́рый",
+       "кото́рой"
+      ],
+      "exp": "",
+      "pat": "cual",
+      "hab": "gramatica",
+      "id": "gr-cual-3-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Шко́ла, в … она́ у́чится.",
+      "ops": [
+       "кото́рой",
+       "кото́рая",
+       "кото́рую"
+      ],
+      "exp": "",
+      "pat": "cual",
+      "hab": "gramatica",
+      "id": "gr-cual-3-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Друг, с … я е́ду.",
+      "ops": [
+       "кото́рым",
+       "кото́рый",
+       "кото́рого"
+      ],
+      "exp": "",
+      "pat": "cual",
+      "hab": "gramatica",
+      "id": "gr-cual-3-3"
+     }
+    ]
+   },
+   {
+    "t": "No todo «que» es кото́рый",
+    "idea": "Si explicas un hecho, es что: «sé que…». Si describes una cosa, es кото́рый. Para «quiero que…», что́бы con pasado.",
+    "ej": [
+     {
+      "ru": "Я зна́ю, что ты прав.",
+      "es": "Sé que tienes razón.",
+      "v": "m"
+     },
+     {
+      "ru": "Я зна́ю дом, кото́рый ты купи́л.",
+      "es": "Conozco la casa que compraste.",
+      "v": "f"
+     },
+     {
+      "ru": "Я хочу́, что́бы ты пришёл.",
+      "es": "Quiero que vengas.",
+      "v": "m"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Он сказа́л, … придёт по́здно.",
+      "ops": [
+       "что",
+       "кото́рый",
+       "кото́рое"
+      ],
+      "exp": "",
+      "pat": "cual",
+      "hab": "gramatica",
+      "id": "gr-cual-4-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Кни́га, … лежи́т на столе́, моя́.",
+      "ops": [
+       "кото́рая",
+       "что́бы",
+       "потому́ что"
+      ],
+      "exp": "",
+      "pat": "cual",
+      "hab": "gramatica",
+      "id": "gr-cual-4-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Ма́ма хо́чет, … я пригото́вил у́жин.",
+      "ops": [
+       "что́бы",
+       "что",
+       "кото́рый"
+      ],
+      "exp": "",
+      "pat": "cual",
+      "hab": "gramatica",
+      "id": "gr-cual-4-3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "condicion",
+  "t": "Si pasa, si pasara: е́сли y бы",
+  "idea": "Hay dos «si». Uno habla de algo posible: е́сли con futuro en las dos partes. El otro imagina lo que no es: е́сли бы con pasado en las dos partes, aunque hables de hoy.",
+  "tabla": [
+   [
+    "",
+    "Primera parte",
+    "Segunda parte"
+   ],
+   [
+    "posible",
+    "Е́сли бу́дет дождь,",
+    "я оста́нусь до́ма."
+   ],
+   [
+    "imaginado",
+    "Е́сли бы я знал,",
+    "я бы сказа́л."
+   ],
+   [
+    "deseo",
+    "Я бы вы́пил ча́ю.",
+    ""
+   ],
+   [
+    "consejo",
+    "На твоём ме́сте я бы подожда́л.",
+    ""
+   ]
+  ],
+  "ejemplos": [
+   {
+    "ru": "Е́сли ты придёшь, я пригото́влю у́жин.",
+    "es": "Si vienes, prepararé la cena.",
+    "v": "f"
+   },
+   {
+    "ru": "Е́сли бы у меня́ бы́ло вре́мя, я бы пое́хал с тобо́й.",
+    "es": "Si tuviera tiempo, iría contigo.",
+    "v": "m"
+   },
+   {
+    "ru": "Я хоте́л бы ко́фе.",
+    "es": "Quisiera un café.",
+    "v": "f"
+   },
+   {
+    "ru": "Что бы ты сде́лал?",
+    "es": "¿Qué harías tú?",
+    "v": "m"
+   }
+  ],
+  "mas": [
+   "En español dices «si vienes» en presente. En ruso es futuro: е́сли ты придёшь.",
+   "бы nunca cambia y le gusta ir en segundo lugar o detrás del verbo.",
+   "El mismo бы sirve para «haría» y «habría hecho»: lo aclara el contexto.",
+   "Я хоте́л бы… (ella: Я хоте́ла бы…) es la forma amable de pedir."
+  ],
+  "tema": "condicion",
+  "piso": null,
+  "partes": [
+   {
+    "t": "Si pasa…",
+    "idea": "Algo que puede ocurrir: е́сли y futuro en las dos partes. En español la primera va en presente; en ruso no.",
+    "ej": [
+     {
+      "ru": "Е́сли бу́дет дождь, я оста́нусь до́ма.",
+      "es": "Si llueve, me quedaré en casa.",
+      "v": "f"
+     },
+     {
+      "ru": "Е́сли ты придёшь, я бу́ду рад.",
+      "es": "Si vienes, me alegraré.",
+      "v": "m"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Е́сли он … , скажи́ ему́, что я ушёл.",
+      "ops": [
+       "позвони́т",
+       "позвони́л",
+       "звони́л"
+      ],
+      "exp": "",
+      "pat": "condicion",
+      "hab": "gramatica",
+      "id": "gr-condicion-1-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Е́сли за́втра … тепло́, мы пойдём на пляж.",
+      "ops": [
+       "бу́дет",
+       "бы́ло",
+       "быть"
+      ],
+      "exp": "",
+      "pat": "condicion",
+      "hab": "gramatica",
+      "id": "gr-condicion-1-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Я помогу́ тебе́, е́сли … вре́мя.",
+      "ops": [
+       "бу́дет",
+       "бы́ло",
+       "быть"
+      ],
+      "exp": "",
+      "pat": "condicion",
+      "hab": "gramatica",
+      "id": "gr-condicion-1-3"
+     }
+    ]
+   },
+   {
+    "t": "Si pasara…",
+    "idea": "Algo imaginado: е́сли бы y pasado, y otro бы en la segunda parte.",
+    "ej": [
+     {
+      "ru": "Е́сли бы я знал, я бы сказа́л.",
+      "es": "Si lo supiera, lo diría.",
+      "v": "m"
+     },
+     {
+      "ru": "Е́сли бы бы́ло тепло́, мы бы гуля́ли.",
+      "es": "Si hiciera calor, pasearíamos.",
+      "v": "f"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Е́сли … у меня́ бы́ло вре́мя, я бы пришёл.",
+      "ops": [
+       "бы",
+       "бу́дет",
+       "что"
+      ],
+      "exp": "",
+      "pat": "condicion",
+      "hab": "gramatica",
+      "id": "gr-condicion-2-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Е́сли бы ты позвони́л, я … тебя́ встре́тил.",
+      "ops": [
+       "бы",
+       "бу́ду",
+       "бу́дет"
+      ],
+      "exp": "",
+      "pat": "condicion",
+      "hab": "gramatica",
+      "id": "gr-condicion-2-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Е́сли бы я … бога́тым, я бы купи́л дом.",
+      "ops": [
+       "был",
+       "бу́ду",
+       "есть"
+      ],
+      "exp": "",
+      "pat": "condicion",
+      "hab": "gramatica",
+      "id": "gr-condicion-2-3"
+     }
+    ]
+   },
+   {
+    "t": "Quisiera y te aconsejo",
+    "idea": "бы solo, sin «si», suaviza: pedir con amabilidad, desear o aconsejar.",
+    "ej": [
+     {
+      "ru": "Я хоте́л бы чай.",
+      "es": "Quisiera un té.",
+      "v": "f"
+     },
+     {
+      "ru": "Я бы сейча́с поспа́л.",
+      "es": "Ahora dormiría un rato.",
+      "v": "m"
+     },
+     {
+      "ru": "На твоём ме́сте я бы подожда́л.",
+      "es": "Yo en tu lugar esperaría.",
+      "v": "f"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Я хоте́ла … заказа́ть сто́лик.",
+      "ops": [
+       "бы",
+       "бу́ду",
+       "что́бы"
+      ],
+      "exp": "",
+      "pat": "condicion",
+      "hab": "gramatica",
+      "id": "gr-condicion-3-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "На твоём ме́сте я бы … врачу́.",
+      "ops": [
+       "позвони́л",
+       "позвоню́",
+       "позвони́"
+      ],
+      "exp": "",
+      "pat": "condicion",
+      "hab": "gramatica",
+      "id": "gr-condicion-3-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Что бы ты … на моём ме́сте?",
+      "ops": [
+       "сде́лал",
+       "сде́лаешь",
+       "сде́лать"
+      ],
+      "exp": "",
+      "pat": "condicion",
+      "hab": "gramatica",
+      "id": "gr-condicion-3-3"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "imperativo",
   "t": "Pedir y mandar",
   "idea": "Parte de la forma «ellos», quita el final y añade й después de vocal o и después de consonante. Para «usted» o para varios, suma -те.",
