@@ -1,0 +1,185 @@
+[
+ {
+  "id": "caja",
+  "t": "Una letra y el gato se mueve",
+  "d": "в коробку / в коробке",
+  "tema": "lugar",
+  "nivel": "A1",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "Este gato va a hacer dos cosas. Y en ruso, la diferencia está en una sola letra.",
+    "p": 0.35
+   },
+   {
+    "k": "a2",
+    "v": "f",
+    "dice": "Кот пры́гнул в коро́бку.",
+    "p": 0.25
+   },
+   {
+    "k": "a3",
+    "v": "e",
+    "dice": "El gato saltó a la caja.",
+    "p": 0.7
+   },
+   {
+    "k": "a4",
+    "v": "f",
+    "dice": "Кот в коро́бке.",
+    "p": 0.25
+   },
+   {
+    "k": "a5",
+    "v": "e",
+    "dice": "El gato está en la caja.",
+    "p": 0.6
+   },
+   {
+    "k": "b1",
+    "v": "e",
+    "dice": "En español cambiamos la palabrita: a la caja, en la caja.",
+    "p": 0.3
+   },
+   {
+    "k": "b2",
+    "v": "e",
+    "dice": "En ruso, la palabrita es la misma las dos veces. Lo que cambia es el final.",
+    "p": 0.45
+   },
+   {
+    "k": "b3",
+    "v": "f",
+    "dice": "В коро́бку.",
+    "p": 0.2
+   },
+   {
+    "k": "b4",
+    "v": "e",
+    "dice": "Termina en u: hay movimiento. El gato va hacia allá.",
+    "p": 0.45
+   },
+   {
+    "k": "b5",
+    "v": "f",
+    "dice": "В коро́бке.",
+    "p": 0.2
+   },
+   {
+    "k": "b6",
+    "v": "e",
+    "dice": "Termina en e: ya está ahí, quieto.",
+    "p": 0.6
+   },
+   {
+    "k": "c1",
+    "v": "e",
+    "dice": "Funciona con muchísimas palabras. Mira: voy a la escuela.",
+    "p": 0.25
+   },
+   {
+    "k": "c2",
+    "v": "f",
+    "dice": "Я иду́ в шко́лу.",
+    "p": 0.5
+   },
+   {
+    "k": "c3",
+    "v": "e",
+    "dice": "Estoy en la escuela.",
+    "p": 0.25
+   },
+   {
+    "k": "c4",
+    "v": "f",
+    "dice": "Я в шко́ле.",
+    "p": 0.7
+   },
+   {
+    "k": "d1",
+    "v": "e",
+    "dice": "¿Y si la palabra no acaba en a, como parque?",
+    "p": 0.2
+   },
+   {
+    "k": "d2",
+    "v": "f",
+    "dice": "Парк.",
+    "p": 0.35
+   },
+   {
+    "k": "d3",
+    "v": "e",
+    "dice": "Quieto, igual: termina en e.",
+    "p": 0.25
+   },
+   {
+    "k": "d4",
+    "v": "f",
+    "dice": "Я в па́рке.",
+    "p": 0.5
+   },
+   {
+    "k": "d5",
+    "v": "e",
+    "dice": "Y con movimiento, se queda como está.",
+    "p": 0.25
+   },
+   {
+    "k": "d6",
+    "v": "f",
+    "dice": "Я иду́ в парк.",
+    "p": 0.8
+   },
+   {
+    "k": "e1",
+    "v": "e",
+    "dice": "Te toca. ¿Va hacia el techo, o ya está en él?",
+    "p": 0.3
+   },
+   {
+    "k": "e2",
+    "v": "f",
+    "dice": "Кот на кры́ше.",
+    "p": 2.6
+   },
+   {
+    "k": "e3",
+    "v": "e",
+    "dice": "Ya está. Termina en e.",
+    "p": 0.6
+   },
+   {
+    "k": "e4",
+    "v": "e",
+    "dice": "¿Y ahora?",
+    "p": 0.2
+   },
+   {
+    "k": "e5",
+    "v": "f",
+    "dice": "Кот идёт на кры́шу.",
+    "p": 2.6
+   },
+   {
+    "k": "e6",
+    "v": "e",
+    "dice": "Va hacia allá. Termina en u.",
+    "p": 0.7
+   },
+   {
+    "k": "f1",
+    "v": "e",
+    "dice": "Si se mueve, u. Si ya está, e.",
+    "p": 0.5
+   },
+   {
+    "k": "f2",
+    "v": "e",
+    "dice": "Y con eso ya sabes más ruso que este gato.",
+    "p": 1.6
+   }
+  ]
+ }
+]

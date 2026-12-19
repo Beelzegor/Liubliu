@@ -14,8 +14,8 @@ CONTENIDO = os.path.join(BASE, "contenido")
 AUDIO = os.path.join(BASE, "audio")
 VIDEOS_CACHE = os.path.join(AUDIO, "videos_canales.json")
 LOCK = threading.RLock()
-ARCHIVOS = ("unidades.json", "historias.json", "tarjetas.json", "dialogos.json", "gramatica.json", "pronunciacion.json", "banco.json", "palabras.json", "juegos.json", "numeros.json")
-VOCES = {"f": "ru-RU-SvetlanaNeural", "n": "ru-RU-SvetlanaNeural", "m": "ru-RU-DmitryNeural"}
+ARCHIVOS = ("unidades.json", "historias.json", "tarjetas.json", "dialogos.json", "gramatica.json", "pronunciacion.json", "banco.json", "palabras.json", "juegos.json", "numeros.json", "cortos.json")
+VOCES = {"f": "ru-RU-SvetlanaNeural", "n": "ru-RU-SvetlanaNeural", "m": "ru-RU-DmitryNeural", "e": "es-MX-JorgeNeural"}
 
 
 # ---------- voz ----------
@@ -61,7 +61,7 @@ def crear_audio(t, voz):
         try:
 
             async def generar():
-                await asyncio.wait_for(edge_tts.Communicate(limpio(t), VOCES[voz], rate="-8%").save(tmp), 12)
+                await asyncio.wait_for(edge_tts.Communicate(limpio(t), VOCES[voz], rate="+0%" if voz == "e" else "-8%").save(tmp), 12)
 
             asyncio.run(generar())
             if os.path.getsize(tmp) < 500:
@@ -87,6 +87,8 @@ def frases_del_curso(archivos=ARCHIVOS):
             for k in ("ru", "frase", "modelo"):
                 if isinstance(o.get(k), str) and re.search("[а-яё]", o[k].lower()):
                     yield o[k], ("m" if k == "modelo" else v)
+            if isinstance(o.get("dice"), str):  # guiones de los cortos, en español o en ruso
+                yield o["dice"], v
             for x in o.values():
                 if isinstance(x, (list, dict)):
                     yield from andar(x)
