@@ -8,6 +8,10 @@ for u in unidades.UNIDADES:
     p=next(e for e in u['escenas'] if e['tipo']=='patron'); k,t=TIT[u['id']]
     HOJAS.append(hoja(k,t,p['idea'],p['tabla'],[(x['ru'],x['es']) for x in p['ejemplos']],p['mas'],k,u['id']))
 HOJAS+=[
+hoja("numeros","Los números, por piezas","Solo hay que aprender diez números y dos rebeldes. Los demás se arman con tres colas: -надцать («sobre diez»), -десят («dieces») y -сот («cientos»).",
+[["","11 a 19","Decenas"],["1","оди'ннадцать","де'сять"],["2","двена'дцать","два'дцать"],["3","трина'дцать","три'дцать"],["4","четы'рнадцать","со'рок"],["5","пятна'дцать","пятьдеся'т"],["6","шестна'дцать","шестьдеся'т"],["7","семна'дцать","се'мьдесят"],["8","восемна'дцать","во'семьдесят"],["9","девятна'дцать","девяно'сто"]],
+[("два'дцать во'семь","28"),("со'рок четы'ре","44"),("пятьдеся'т три","53"),("сто","100")],
+["Cientos: сто, две'сти, три'ста, четы'реста, пятьсо'т, шестьсо'т, семьсо'т, восемьсо'т, девятьсо'т. Y 1000, ты'сяча.","Del 11 al 19 la fuerza cae en на: пятна'дцать. Solo 11 y 14 la tienen antes: оди'ннадцать, четы'рнадцать.","La ь va al final hasta el 30 (пятна'дцать, три'дцать) y en medio del 50 al 80 (пятьдеся'т).","Antes de una palabra femenina, 1 es одна' y 2 es две: одна' мину'та, два'дцать две мину'ты. Con neutro, одно'.","Años y autobuses usan la forma de orden, pero solo cambia la última pieza: два'дцать восьмо'й, el 28."]),
 hoja("casos","Mapa de los seis casos","El ruso cambia el final de la palabra según su papel en la frase. No hace falta aprenderlos como lista: cada uno contesta a una pregunta. Vuelve aquí cuando quieras ubicarte.",
 [["Caso y para qué sirve","сестра'","брат"],["Nominativo: quién hace, lo que gusta","сестра'","брат"],["Genitivo: de quién, no hay, desde","сестры'","бра'та"],["Dativo: a quién, hacia quién","сестре'","бра'ту"],["Acusativo: a quién ves, a dónde","сестру'","бра'та"],["Instrumental: con quién, con qué","сестро'й","бра'том"],["Preposicional: dónde, sobre qué","о сестре'","о бра'те"]],
 [("Сестра' спит.","La hermana duerme."),("У меня' нет сестры'.","No tengo hermana."),("Я звоню' сестре'.","Llamo a mi hermana."),("Я ви'жу сестру'.","Veo a mi hermana."),("Я живу' с сестро'й.","Vivo con mi hermana."),("Я ду'маю о сестре'.","Pienso en mi hermana.")],
@@ -42,8 +46,8 @@ hoja("reflexivos","Verbos con -ся","El -ся del final se parece a nuestro «s
 ["Coinciden con el español: одева'ться (vestirse), мы'ться (lavarse), встреча'ться (encontrarse).","No coinciden: боя'ться (temer), смея'ться (reír), нра'виться (gustar), наде'яться (esperar, tener esperanza), станови'ться (volverse).","Cosas que pasan solas: дверь откры'лась, фильм начался', уро'к ко'нчился.","-тся y -ться suenan igual, como una «tsa»."],"reflexivos"),
 ]
 from partes import P
-import partes2
-ORDEN=["lugar","gustar","tiempo","concordancia","genitivo","presente","acusativo","movimiento","instrumental","prefijos","reflexivos","comparar","cual","condicion","imperativo","casos"]
+import partes2, partes3
+ORDEN=["numeros","lugar","gustar","tiempo","concordancia","genitivo","presente","acusativo","movimiento","instrumental","prefijos","reflexivos","comparar","cual","condicion","imperativo","casos"]
 HOJAS.sort(key=lambda x:ORDEN.index(x['id']))
 for x in HOJAS:
     x['partes']=[dict(t=p['t'],idea=p['idea'],ej=[dict(ru=a,es=b,v="fm"[(i+n)%2]) for n,(a,b) in enumerate(p['ej'])],

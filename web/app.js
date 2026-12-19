@@ -99,7 +99,7 @@ function tarjeta(c,otra){
   if(tipo==="jerga")x=`<div class="big">${ru(c.ru)}</div><p><b>${h(c.es)}</b></p><p class="nota es">${h(c.nota)}</p><div class="aud" style="margin:16px 0 0">${son(c.ru,c.v,0)}</div>`;
   if(tipo==="trampa")x=`<p>«${h(c.es)}» no se dice así:</p><p class="malo" lang="ru">${h(c.mal)}</p><div class="big" style="margin-top:12px">${ru(c.ru)}</div><div class="aud" style="margin:0">${son(c.ru,c.v)}</div><p class="nota">${h(c.exp)}</p>`;
   if(tipo==="dialogo")x=`<h3 style="margin-bottom:8px">${h(c.t)}</h3>${lineas(c.lineas)}<p class="nota">${h(c.nota)}</p><div class="aud" style="margin:14px 0 0"><button class="btn sec" data-todo>Escuchar completo</button></div>`;
-  if(tipo==="cultura")x=`<h3>${h(c.t)}</h3><p style="margin:10px 0 16px">${h(c.es)}</p><div class="lin">${son(c.ru,c.v)}<div>${ru(c.ru)}<div class="es">${h(c.res)}</div></div></div>`;
+  if(tipo==="cultura")x=`<h3 lang="ru">${h(c.t)}</h3><p style="margin:10px 0 16px">${h(c.es)}</p><div class="lin">${son(c.ru,c.v)}<div>${ru(c.ru)}<div class="es">${h(c.res)}</div></div></div>`;
   if(tipo==="micro")x=`<h3 lang="ru">${ver(c.t)}</h3>${lineas(c.lineas,1)}<div class="aud" style="margin:14px 0 0"><button class="btn" data-todo>Escuchar la historia</button></div>`;
   if(tipo==="oido")x=`<p style="margin-bottom:12px">¿Qué oyes?</p>${aud(c.ru,c.v)}<div class="ej"></div>`;
   a.innerHTML=e+`<div class="cu">${x}</div>`+pie(c);
@@ -391,11 +391,11 @@ function archivo(A){return `<p style="margin:10px 0 18px">Tus hojas en PDF y tu 
 /* ================= RUTAS ================= */
 function ir(){
   limpiar.forEach(f=>f());limpiar=[];parar();soltarMicro();usaCampo(null);$("#globo").hidden=$("#aviso").hidden=true;M.onclick=null;
-  const [r,a,b]=(location.hash.slice(1)||"descubrir").split("/");const sec={escena:"camino",palabras:"camino",pronunciar:"camino",gramatica:"camino",tema:"camino",llamar:"hablar",simulacro:"mio"}[r]||r;
+  const [r,a,b]=(location.hash.slice(1)||"descubrir").split("/");const sec={escena:"camino",palabras:"camino",pronunciar:"camino",gramatica:"camino",tema:"camino",numeros:"camino",llamar:"hablar",simulacro:"mio"}[r]||r;
   document.querySelectorAll("#nav a").forEach(x=>x.hash==="#"+sec?x.setAttribute("aria-current","page"):x.removeAttribute("aria-current"));
-  scrollTo(0,0);({descubrir,camino,jugar:JUEGOS.pantalla,videos:()=>location.replace("#jugar"),historias,hablar,mio,escena,llamar:k=>VOZIA.pantalla(k),palabras:ESTUDIO.palabras,pronunciar:ESTUDIO.pronuncia,gramatica:ESTUDIO.gramatica,tema:ESTUDIO.tema,simulacro:ESTUDIO.simulacro}[r]||descubrir)(a,b);M.focus({preventScroll:true})}
+  scrollTo(0,0);({descubrir,camino,jugar:JUEGOS.pantalla,numeros:NUMEROS.pantalla,videos:()=>location.replace("#jugar"),historias,hablar,mio,escena,llamar:k=>VOZIA.pantalla(k),palabras:ESTUDIO.palabras,pronunciar:ESTUDIO.pronuncia,gramatica:ESTUDIO.gramatica,tema:ESTUDIO.tema,simulacro:ESTUDIO.simulacro}[r]||descubrir)(a,b);M.focus({preventScroll:true})}
 (async()=>{try{
-  const n=["unidades","historias","tarjetas","dialogos","glosario","palabras","banco","pronunciacion","gramatica","juegos"];
+  const n=["unidades","historias","tarjetas","dialogos","glosario","palabras","banco","pronunciacion","gramatica","juegos","numeros"];
   const r=await Promise.all([...n.map(x=>api(`/contenido/${x}.json`)),api("/api/videos"),api("/api/estado")]);n.forEach((x,i)=>D[x]=r[i]);D.videos=r[n.length];S=r[n.length+1];S.repaso||={};S.simulacros||=[];S.videos||={};S.llamadas||=[];
   addEventListener("hashchange",ir);ir();
   if(window.LOCAL)LOCAL.iniciar(()=>{S=LOCAL.estado();if(/^#?(camino|mio)?$/.test(location.hash.slice(1))&&!campo&&location.hash)ir()});

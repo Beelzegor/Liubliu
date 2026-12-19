@@ -2,11 +2,11 @@
 import collections,sys
 import unidades as u, unidades2, palabras as p, banco as b, gramatica as gm
 from base import *
-b.nuevas(); import banco2; banco2.nuevas2(); import tarjetas3; tarjetas3.mas()
+b.nuevas(); import banco2; banco2.nuevas2(); import tarjetas3; tarjetas3.mas(); import numeros; numeros.tarjetas()
 save('unidades.json',u.UNIDADES); save('historias.json',hist); save('dialogos.json',dial); save('tarjetas.json',C)
 save('palabras.json',p.PAL); save('banco.json',{"temas":b.B,"simulacro":b.S}); save('pronunciacion.json',b.PRON)
-save('gramatica.json',gm.HOJAS); import juegos; save('juegos.json',juegos.JUEGOS)
-TODO=[juegos.JUEGOS,gm.HOJAS,u.UNIDADES,hist,dial,C,p.PAL,b.B,b.S,b.PRON]
+save('gramatica.json',gm.HOJAS); import juegos; save('juegos.json',juegos.JUEGOS); save('numeros.json',numeros.NUM)
+TODO=[numeros.NUM,juegos.JUEGOS,gm.HOJAS,u.UNIDADES,hist,dial,C,p.PAL,b.B,b.S,b.PRON]
 CY=r"[а-яёА-ЯЁ\u0301]+"
 bad=collections.Counter(); doble=collections.Counter(); formas={}
 def z(o,k=None):
@@ -47,4 +47,4 @@ def w(o):
     elif isinstance(o,list): [w(x) for x in o]
     elif isinstance(o,dict): [w(v) for k,v in o.items() if k in('ru','frase','lineas','turnos','ops','modelo','texto','ejemplos','habla','escribe','escenas','items')]
 w([hist,u.UNIDADES,dial,C,p.PAL]); RU=lambda o:[RU(x) for x in o] if isinstance(o,list) else [w(v) if k=='ru' else RU(v) for k,v in o.items()] if isinstance(o,dict) else 0
-RU(juegos.JUEGOS); print(len(gl),'glosas; faltan:',' '.join(sorted(x for x in F if x not in gl)))
+RU([juegos.JUEGOS,numeros.NUM]); print(len(gl),'glosas; faltan:',' '.join(sorted(x for x in F if x not in gl)))

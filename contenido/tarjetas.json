@@ -6001,5 +6001,514 @@
     "es": "Asiente y no pregunta la dirección."
    }
   ]
+ },
+ {
+  "id": "cultura-47",
+  "tipo": "cultura",
+  "escena": "reloj",
+  "pat": null,
+  "t": "11 es «uno sobre diez»",
+  "es": "-надцать es на де́сять dicho deprisa: «sobre diez». Así, двена́дцать es «dos sobre diez», y de ahí salen todos hasta el 19.",
+  "ru": "пятна́дцать",
+  "res": "15: пят + на + дцать",
+  "v": "f"
+ },
+ {
+  "id": "cultura-48",
+  "tipo": "cultura",
+  "escena": null,
+  "pat": null,
+  "t": "Dos dieces, tres dieces",
+  "es": "Ese mismo -дцать, sin на, es «diez» a secas: два́дцать es «dos dieces» y три́дцать, «tres dieces».",
+  "ru": "два́дцать",
+  "res": "20: два + дцать",
+  "v": "f"
+ },
+ {
+  "id": "cultura-49",
+  "tipo": "cultura",
+  "escena": null,
+  "pat": null,
+  "t": "Cinco dieces",
+  "es": "Del 50 al 80 pones el número y -десят: пятьдеся́т, шестьдеся́т, се́мьдесят, во́семьдесят. Es casi la palabra де́сять entera.",
+  "ru": "пятьдеся́т",
+  "res": "50: пять + десят",
+  "v": "f"
+ },
+ {
+  "id": "cultura-50",
+  "tipo": "cultura",
+  "escena": "noche",
+  "pat": null,
+  "t": "Los dos rebeldes",
+  "es": "De las decenas, solo dos no siguen la fórmula: со́рок (40) y девяно́сто (90). Apréndete esas dos y las demás se arman solas.",
+  "ru": "со́рок, девяно́сто",
+  "res": "40, 90",
+  "v": "f"
+ },
+ {
+  "id": "cultura-51",
+  "tipo": "cultura",
+  "escena": null,
+  "pat": null,
+  "t": "Sin «y»",
+  "es": "En español dices «cincuenta y tres». En ruso las pones juntas, sin nada en medio: пятьдеся́т три.",
+  "ru": "пятьдеся́т три",
+  "res": "53: cincuenta tres",
+  "v": "f"
+ },
+ {
+  "id": "cultura-52",
+  "tipo": "cultura",
+  "escena": null,
+  "pat": null,
+  "t": "El 28 por piezas",
+  "es": "два́дцать (20) y во́семь (8): два́дцать во́семь. Cambia la última y tienes 21, 22, 23… hasta 29.",
+  "ru": "два́дцать во́семь",
+  "res": "28",
+  "v": "f"
+ },
+ {
+  "id": "cultura-53",
+  "tipo": "cultura",
+  "escena": null,
+  "pat": null,
+  "t": "El 44 suena a trabalenguas",
+  "es": "со́рок es la pieza rebelde; четы́ре, la de siempre. 44 es со́рок четы́ре y 45, со́рок пять.",
+  "ru": "со́рок четы́ре",
+  "res": "44",
+  "v": "f"
+ },
+ {
+  "id": "cultura-54",
+  "tipo": "cultura",
+  "escena": "telefono",
+  "pat": null,
+  "t": "¿15 o 50?",
+  "es": "Escucha la cola. Si oyes -на́дцать, es del 11 al 19. Si oyes -деся́т, son decenas: пятна́дцать es 15 y пятьдеся́т, 50.",
+  "ru": "Не пятна́дцать, а пятьдеся́т.",
+  "res": "No quince, sino cincuenta.",
+  "v": "f"
+ },
+ {
+  "id": "cultura-55",
+  "tipo": "cultura",
+  "escena": "reloj",
+  "pat": null,
+  "t": "¿12 o 20?",
+  "es": "двена́дцать lleva на: «dos sobre diez», 12. два́дцать no lo lleva: «dos dieces», 20. Esa sílaba lo decide todo.",
+  "ru": "Не двена́дцать, а два́дцать.",
+  "res": "No doce, sino veinte.",
+  "v": "f"
+ },
+ {
+  "id": "cultura-56",
+  "tipo": "cultura",
+  "escena": null,
+  "pat": null,
+  "t": "Cien, doscientos, quinientos",
+  "es": "100 es сто. Luego hay tres colas: две́сти; три́ста y четы́реста; y de 500 a 900, siempre -сот: пятьсо́т, шестьсо́т…",
+  "ru": "пятьсо́т",
+  "res": "500: пять + сот",
+  "v": "f"
+ },
+ {
+  "id": "cultura-57",
+  "tipo": "cultura",
+  "escena": null,
+  "pat": null,
+  "t": "Números largos",
+  "es": "Se leen de izquierda a derecha, pieza a pieza: 347 es три́ста со́рок семь. Nunca hay «y».",
+  "ru": "три́ста со́рок семь",
+  "res": "347",
+  "v": "f"
+ },
+ {
+  "id": "cultura-58",
+  "tipo": "cultura",
+  "escena": null,
+  "pat": null,
+  "t": "La letra ь se muda",
+  "es": "Hasta el 30, la ь va al final: пятна́дцать. Del 50 al 80 va en medio: пятьдеся́т. Al escribir, es la pista para no confundirlos.",
+  "ru": "шестна́дцать, шестьдеся́т",
+  "res": "16, 60",
+  "v": "f"
+ },
+ {
+  "id": "cultura-59",
+  "tipo": "cultura",
+  "escena": "te",
+  "pat": null,
+  "t": "Un rublo, dos rublos, cinco rublos",
+  "es": "Mira la última palabra del número. Con оди́н: рубль. Con два, три, четы́ре: рубля́. Con las demás: рубле́й.",
+  "ru": "Два́дцать оди́н рубль, два́дцать пять рубле́й.",
+  "res": "21 rublos, 25 rublos.",
+  "v": "f"
+ },
+ {
+  "id": "cultura-60",
+  "tipo": "cultura",
+  "escena": null,
+  "pat": null,
+  "t": "Del 11 al 14, ojo",
+  "es": "Acaban en -надцать, así que no cuentan como «uno» ni «dos»: оди́ннадцать рубле́й, двена́дцать лет.",
+  "ru": "Мне двена́дцать лет.",
+  "res": "Tengo doce años.",
+  "v": "f"
+ },
+ {
+  "id": "cultura-61",
+  "tipo": "cultura",
+  "escena": "telefono",
+  "pat": null,
+  "t": "Teléfonos a trozos",
+  "es": "Los números de teléfono se dicen en grupos: tres cifras, tres, dos y dos. Por eso conviene reconocer decenas de golpe.",
+  "ru": "со́рок пять, шестьдеся́т семь",
+  "res": "45, 67",
+  "v": "f"
+ },
+ {
+  "id": "cultura-62",
+  "tipo": "cultura",
+  "escena": "puerta",
+  "pat": null,
+  "t": "Cuarenta cuarentas",
+  "es": "со́рок es tan raro que nadie sabe del todo de dónde viene. Una teoría: era un fardo de cuarenta pieles, lo justo para un abrigo.",
+  "ru": "со́рок",
+  "res": "40",
+  "v": "f"
+ },
+ {
+  "id": "cultura-63",
+  "tipo": "cultura",
+  "escena": "ventana",
+  "pat": null,
+  "t": "El número de los chistes",
+  "es": "En los chistes rusos, el número que más sale es el 40: es la graduación típica del vodka y también la de una buena helada.",
+  "ru": "Ми́нус со́рок!",
+  "res": "¡Cuarenta bajo cero!",
+  "v": "f"
+ },
+ {
+  "id": "oido-77",
+  "tipo": "oido",
+  "escena": "puerta",
+  "pat": null,
+  "ru": "Кварти́ра пятьдеся́т три.",
+  "ops": [
+   "Apartamento 53",
+   "Apartamento 15",
+   "Apartamento 35"
+  ],
+  "exp": "пятьдеся́т: cinco dieces, 50. Y три, 3.",
+  "v": "f"
+ },
+ {
+  "id": "oido-78",
+  "tipo": "oido",
+  "escena": null,
+  "pat": null,
+  "ru": "Мне два́дцать во́семь лет.",
+  "ops": [
+   "Tengo 28 años",
+   "Tengo 18 años",
+   "Tengo 82 años"
+  ],
+  "exp": "два́дцать во́семь: 20 y 8. 18 sería восемна́дцать.",
+  "v": "m"
+ },
+ {
+  "id": "oido-79",
+  "tipo": "oido",
+  "escena": "te",
+  "pat": null,
+  "ru": "С вас со́рок четы́ре рубля́.",
+  "ops": [
+   "Son 44 rublos",
+   "Son 14 rublos",
+   "Son 404 rublos"
+  ],
+  "exp": "со́рок es 40, la pieza rebelde.",
+  "v": "f"
+ },
+ {
+  "id": "oido-80",
+  "tipo": "oido",
+  "escena": "patio",
+  "pat": null,
+  "ru": "Авто́бус но́мер двена́дцать.",
+  "ops": [
+   "Autobús 12",
+   "Autobús 20",
+   "Autobús 2"
+  ],
+  "exp": "Lleva на: «dos sobre diez».",
+  "v": "m"
+ },
+ {
+  "id": "oido-81",
+  "tipo": "oido",
+  "escena": "tren",
+  "pat": null,
+  "ru": "По́езд че́рез шестьдеся́т мину́т.",
+  "ops": [
+   "El tren sale en 60 minutos",
+   "El tren sale en 16 minutos",
+   "El tren sale en 6 minutos"
+  ],
+  "exp": "-десят: seis dieces.",
+  "v": "f"
+ },
+ {
+  "id": "oido-82",
+  "tipo": "oido",
+  "escena": null,
+  "pat": null,
+  "ru": "Здесь девяно́сто де́вять страни́ц.",
+  "ops": [
+   "Aquí hay 99 páginas",
+   "Aquí hay 19 páginas",
+   "Aquí hay 90 páginas"
+  ],
+  "exp": "девяно́сто es el otro rebelde: 90.",
+  "v": "f"
+ },
+ {
+  "id": "oido-83",
+  "tipo": "oido",
+  "escena": null,
+  "pat": null,
+  "ru": "Моему́ отцу́ пятьдеся́т оди́н год.",
+  "ops": [
+   "Mi padre tiene 51 años",
+   "Mi padre tiene 15 años",
+   "Mi padre tiene 61 años"
+  ],
+  "exp": "Acaba en оди́н, por eso год.",
+  "v": "m"
+ },
+ {
+  "id": "oido-84",
+  "tipo": "oido",
+  "escena": "te",
+  "pat": null,
+  "ru": "Э́то сто́ит три́ста рубле́й.",
+  "ops": [
+   "Cuesta 300 rublos",
+   "Cuesta 30 rublos",
+   "Cuesta 13 rublos"
+  ],
+  "exp": "-ста: cientos.",
+  "v": "f"
+ },
+ {
+  "id": "oido-85",
+  "tipo": "oido",
+  "escena": "ascensor",
+  "pat": null,
+  "ru": "Я живу́ на семна́дцатом этаже́.",
+  "ops": [
+   "Vivo en el piso 17",
+   "Vivo en el piso 7",
+   "Vivo en el piso 70"
+  ],
+  "exp": "Lleva -надцат-: siete sobre diez.",
+  "v": "m"
+ },
+ {
+  "id": "oido-86",
+  "tipo": "oido",
+  "escena": "metro",
+  "pat": null,
+  "ru": "Сто два́дцать челове́к.",
+  "ops": [
+   "120 personas",
+   "112 personas",
+   "20 personas"
+  ],
+  "exp": "сто, 100, y два́дцать, 20.",
+  "v": "f"
+ },
+ {
+  "id": "trampa-57",
+  "tipo": "trampa",
+  "escena": null,
+  "pat": "genitivo",
+  "es": "Veintiocho",
+  "mal": "двадцать и восемь",
+  "ru": "два́дцать во́семь",
+  "exp": "Sin и: las piezas van seguidas.",
+  "v": "f"
+ },
+ {
+  "id": "trampa-58",
+  "tipo": "trampa",
+  "escena": null,
+  "pat": "genitivo",
+  "es": "Cuarenta",
+  "mal": "четырдесят",
+  "ru": "со́рок",
+  "exp": "Por la fórmula debería existir, pero 40 va por libre: со́рок.",
+  "v": "f"
+ },
+ {
+  "id": "trampa-59",
+  "tipo": "trampa",
+  "escena": null,
+  "pat": "genitivo",
+  "es": "Tengo 21 años",
+  "mal": "Мне двадцать один лет",
+  "ru": "Мне два́дцать оди́н год.",
+  "exp": "Manda la última palabra: оди́н год.",
+  "v": "f"
+ },
+ {
+  "id": "trampa-60",
+  "tipo": "trampa",
+  "escena": null,
+  "pat": "genitivo",
+  "es": "Veintidós chicas",
+  "mal": "двадцать два девушки",
+  "ru": "два́дцать две де́вушки",
+  "exp": "Con femenino, два pasa a две, también dentro de un número largo.",
+  "v": "f"
+ },
+ {
+  "id": "dialogo-38",
+  "tipo": "dialogo",
+  "escena": "te",
+  "pat": null,
+  "t": "¿Cuánto es?",
+  "lineas": [
+   {
+    "v": "f",
+    "ru": "С вас пятьдеся́т рубле́й.",
+    "es": "Son cincuenta rublos."
+   },
+   {
+    "v": "m",
+    "ru": "Пятна́дцать?",
+    "es": "¿Quince?"
+   },
+   {
+    "v": "f",
+    "ru": "Пятьдеся́т.",
+    "es": "Cincuenta."
+   },
+   {
+    "v": "m",
+    "ru": "Жаль.",
+    "es": "Lástima."
+   }
+  ],
+  "nota": "-на́дцать o -деся́т: 35 rublos de diferencia."
+ },
+ {
+  "id": "dialogo-39",
+  "tipo": "dialogo",
+  "escena": "patio",
+  "pat": null,
+  "t": "El autobús correcto",
+  "lineas": [
+   {
+    "v": "m",
+    "ru": "Э́то два́дцать восьмо́й?",
+    "es": "¿Este es el 28?"
+   },
+   {
+    "v": "f",
+    "ru": "Нет, со́рок восьмо́й.",
+    "es": "No, el 48."
+   },
+   {
+    "v": "m",
+    "ru": "А где два́дцать восьмо́й?",
+    "es": "¿Y dónde está el 28?"
+   },
+   {
+    "v": "f",
+    "ru": "Уже́ уе́хал.",
+    "es": "Ya se fue."
+   }
+  ],
+  "nota": "Para autobuses se usa «vigésimo octavo»: solo cambia la última pieza."
+ },
+ {
+  "id": "dialogo-40",
+  "tipo": "dialogo",
+  "escena": "te",
+  "pat": null,
+  "t": "¿Cuántos años tienes?",
+  "lineas": [
+   {
+    "v": "f",
+    "ru": "Ско́лько вам лет?",
+    "es": "¿Cuántos años tiene?"
+   },
+   {
+    "v": "m",
+    "ru": "Три́дцать де́вять.",
+    "es": "Treinta y nueve."
+   },
+   {
+    "v": "f",
+    "ru": "Вы э́то говори́ли год наза́д.",
+    "es": "Eso dijo hace un año."
+   },
+   {
+    "v": "m",
+    "ru": "Я не меня́ю мне́ние.",
+    "es": "No cambio de opinión."
+   }
+  ],
+  "nota": "Para la edad basta con el número: la palabra лет se entiende."
+ },
+ {
+  "id": "micro-32",
+  "tipo": "micro",
+  "escena": "noche",
+  "pat": null,
+  "t": "Обра́тный счёт",
+  "lineas": [
+   {
+    "v": "n",
+    "ru": "По ра́дио го́лос счита́ет: пять, четы́ре, три, два…",
+    "es": "En la radio una voz cuenta: cinco, cuatro, tres, dos…"
+   },
+   {
+    "v": "n",
+    "ru": "На сло́ве «оди́н» свет пога́с.",
+    "es": "Al decir «uno», se fue la luz."
+   },
+   {
+    "v": "n",
+    "ru": "Го́лос сказа́л: «Тепе́рь ты».",
+    "es": "La voz dijo: «Ahora tú»."
+   }
+  ]
+ },
+ {
+  "id": "micro-33",
+  "tipo": "micro",
+  "escena": "ascensor",
+  "pat": null,
+  "t": "Со́рок ступе́ней",
+  "lineas": [
+   {
+    "v": "n",
+    "ru": "Ка́ждый день я счита́ю ступе́ни. Их со́рок.",
+    "es": "Cada día cuento los escalones. Son cuarenta."
+   },
+   {
+    "v": "n",
+    "ru": "Сего́дня их со́рок одна́.",
+    "es": "Hoy son cuarenta y uno."
+   },
+   {
+    "v": "n",
+    "ru": "После́дняя была́ тёплая.",
+    "es": "El último estaba tibio."
+   }
+  ]
  }
 ]

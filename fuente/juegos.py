@@ -41,7 +41,7 @@ for i,l in enumerate(LUG):
        "va":F(f"Кот {va}.",{"puerta":"El gato fue hacia la puerta.","trasarmario":"El gato fue detrás del armario.","trassillon":"El gato fue detrás del sillón."}.get(k,f"El gato se metió o saltó: {es}."),V(i+1)),
        "no":F(f"Кот не {D_[no][1]}, а {esta}.",f"El gato no está {D_[no][3]}, sino {es}.",V(i))}
     if k!='puerta': x["busca"]=F(f"Ищи' {esta}.",f"Busca {es}.",'m'); x["mira"]=F(f"Посмотри' {bus}.",f"Mira {es}.",'m')
-    cuarto.append(x)
+    x["raton"]=F(f"Мышь {esta}.",f"El ratón está {es}.",V(i+1)); cuarto.append(x)
 NUM="ноль оди'н два три четы'ре пять шесть семь во'семь де'вять".split()
 clave={"orden":[F("Пе'рвая ци'фра.","La primera cifra.",'m'),F("Втора'я ци'фра.","La segunda cifra.",'m'),F("Тре'тья ци'фра.","La tercera cifra.",'m')],
  "num":[F(n+".",e,'m') for n,e in zip(NUM,"cero uno dos tres cuatro cinco seis siete ocho nueve".split())],
@@ -113,10 +113,11 @@ p|джи'нсы|jeans|Siempre en plural.
 p|но'жницы|tijeras|Siempre en plural, como en español.
 p|роди'тели|padres|Plural: -и.'''.split('\n')
 MOY={"m":"мой","f":"моя'","n":"моё","p":"мои'"}; ROJ={"m":"кра'сный","f":"кра'сная","n":"кра'сное","p":"кра'сные"}
+UNO={"m":"оди'н","f":"одна'","n":"одно'","p":"одни'"}; EST={"m":"э'тот","f":"э'та","n":"э'то","p":"э'ти"}
 REG={"m":"Acaba en consonante: masculino.","f":"Acaba en -а: femenino.","n":"Acaba en -о: neutro.","p":"Son varios, o siempre va en plural."}
-mud={"cajas":[{"g":g,"mio":MOY[g],"rojo":ROJ[g]} for g in "mfnp"],"faciles":[],"dificiles":[]}
+mud={"cajas":[{"g":g,"mio":MOY[g],"rojo":ROJ[g],"uno":UNO[g],"este":EST[g]} for g in "mfnp"],"faciles":[],"dificiles":[]}
 for i,l in enumerate(COSAS):
-    g,r,e=l.split('|'); mud["faciles"].append({"g":g,"t":r,"es":e,"nota":REG[g],"mio":F(f"{MOY[g].capitalize()} {r}.",e,V(i)),"rojo":F(f"{ROJ[g].capitalize()} {r}.",e,V(i+1))})
+    g,r,e=l.split('|'); mud["faciles"].append({"g":g,"t":r,"es":e,"nota":REG[g],"mio":F(f"{MOY[g].capitalize()} {r}.",e,V(i)),"rojo":F(f"{ROJ[g].capitalize()} {r}.",e,V(i+1)),"uno":F(f"{UNO[g].capitalize()} {r}.",e,V(i)),"este":F(f"{EST[g].capitalize()} {r}.",e,V(i+1))})
 for i,l in enumerate(DIF):
     g,r,e,n=l.split('|'); mud["dificiles"].append({"g":g,"t":r,"es":e,"nota":n,"mio":F(f"{MOY[g].capitalize()} {r}.",e,V(i))})
 # ---------- tienda ----------

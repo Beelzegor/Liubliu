@@ -1,5 +1,653 @@
 [
  {
+  "id": "numeros",
+  "t": "Los números, por piezas",
+  "idea": "Solo hay que aprender diez números y dos rebeldes. Los demás se arman con tres colas: -надцать («sobre diez»), -десят («dieces») y -сот («cientos»).",
+  "tabla": [
+   [
+    "",
+    "11 a 19",
+    "Decenas"
+   ],
+   [
+    "1",
+    "оди́ннадцать",
+    "де́сять"
+   ],
+   [
+    "2",
+    "двена́дцать",
+    "два́дцать"
+   ],
+   [
+    "3",
+    "трина́дцать",
+    "три́дцать"
+   ],
+   [
+    "4",
+    "четы́рнадцать",
+    "со́рок"
+   ],
+   [
+    "5",
+    "пятна́дцать",
+    "пятьдеся́т"
+   ],
+   [
+    "6",
+    "шестна́дцать",
+    "шестьдеся́т"
+   ],
+   [
+    "7",
+    "семна́дцать",
+    "се́мьдесят"
+   ],
+   [
+    "8",
+    "восемна́дцать",
+    "во́семьдесят"
+   ],
+   [
+    "9",
+    "девятна́дцать",
+    "девяно́сто"
+   ]
+  ],
+  "ejemplos": [
+   {
+    "ru": "два́дцать во́семь",
+    "es": "28",
+    "v": "f"
+   },
+   {
+    "ru": "со́рок четы́ре",
+    "es": "44",
+    "v": "m"
+   },
+   {
+    "ru": "пятьдеся́т три",
+    "es": "53",
+    "v": "f"
+   },
+   {
+    "ru": "сто",
+    "es": "100",
+    "v": "m"
+   }
+  ],
+  "mas": [
+   "Cientos: сто, две́сти, три́ста, четы́реста, пятьсо́т, шестьсо́т, семьсо́т, восемьсо́т, девятьсо́т. Y 1000, ты́сяча.",
+   "Del 11 al 19 la fuerza cae en на: пятна́дцать. Solo 11 y 14 la tienen antes: оди́ннадцать, четы́рнадцать.",
+   "La ь va al final hasta el 30 (пятна́дцать, три́дцать) y en medio del 50 al 80 (пятьдеся́т).",
+   "Antes de una palabra femenina, 1 es одна́ y 2 es две: одна́ мину́та, два́дцать две мину́ты. Con neutro, одно́.",
+   "Años y autobuses usan la forma de orden, pero solo cambia la última pieza: два́дцать восьмо́й, el 28."
+  ],
+  "tema": null,
+  "piso": null,
+  "partes": [
+   {
+    "t": "Las diez que sí hay que saber",
+    "idea": "Del 0 al 10 no hay truco, pero son las únicas que debes aprender de memoria. Con ellas se arma todo lo demás. Óyelas en dos grupos: hasta el 5, y del 6 al 10, que acaban todas en -ь.",
+    "ej": [
+     {
+      "ru": "оди́н, два, три, четы́ре, пять",
+      "es": "1, 2, 3, 4, 5",
+      "v": "f"
+     },
+     {
+      "ru": "шесть, семь, во́семь, де́вять, де́сять",
+      "es": "6, 7, 8, 9, 10",
+      "v": "m"
+     },
+     {
+      "ru": "ноль",
+      "es": "0",
+      "v": "f"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "7 es … .",
+      "ops": [
+       "семь",
+       "шесть",
+       "во́семь"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-numeros-1-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "9 es … .",
+      "ops": [
+       "де́вять",
+       "де́сять",
+       "во́семь"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-numeros-1-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "4 es … .",
+      "ops": [
+       "четы́ре",
+       "три",
+       "шесть"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-numeros-1-3"
+     }
+    ]
+   },
+   {
+    "t": "Del 11 al 19: «sobre diez»",
+    "idea": "-надцать es на де́сять gastado por el uso: «sobre diez». Número + на + дцать. Hay dos detalles: en 12 se usa две, y los que acaban en -ь o -е pierden esa letra: пять, пятна́дцать.",
+    "ej": [
+     {
+      "ru": "двена́дцать",
+      "es": "12: две + на + дцать",
+      "v": "m"
+     },
+     {
+      "ru": "пятна́дцать",
+      "es": "15: пят + на + дцать",
+      "v": "f"
+     },
+     {
+      "ru": "восемна́дцать",
+      "es": "18: восем + на + дцать",
+      "v": "m"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "17 es … .",
+      "ops": [
+       "семна́дцать",
+       "се́мьдесят",
+       "семьсо́т"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-numeros-2-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "13 es … .",
+      "ops": [
+       "трина́дцать",
+       "три́дцать",
+       "три́ста"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-numeros-2-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "19 es … .",
+      "ops": [
+       "девятна́дцать",
+       "девяно́сто",
+       "де́вять"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-numeros-2-3"
+     }
+    ]
+   },
+   {
+    "t": "20 y 30: dieces sueltos",
+    "idea": "Quita на y ya no es «sobre diez», sino «dieces»: два́дцать, dos dieces; три́дцать, tres dieces. Esa sílaba separa el 12 del 20 y el 13 del 30.",
+    "ej": [
+     {
+      "ru": "два́дцать",
+      "es": "20: два + дцать",
+      "v": "f"
+     },
+     {
+      "ru": "три́дцать",
+      "es": "30: три + дцать",
+      "v": "m"
+     },
+     {
+      "ru": "двена́дцать, два́дцать",
+      "es": "12, 20",
+      "v": "f"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "30 es … .",
+      "ops": [
+       "три́дцать",
+       "трина́дцать",
+       "три́ста"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-numeros-3-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "20 es … .",
+      "ops": [
+       "два́дцать",
+       "двена́дцать",
+       "две́сти"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-numeros-3-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "12 es … .",
+      "ops": [
+       "двена́дцать",
+       "два́дцать",
+       "два"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-numeros-3-3"
+     }
+    ]
+   },
+   {
+    "t": "De 50 a 80: con -десят",
+    "idea": "Pon el número entero y añade -десят, que es casi де́сять. En 50 y 60 la fuerza va al final; en 70 y 80, al principio.",
+    "ej": [
+     {
+      "ru": "пятьдеся́т",
+      "es": "50: пять + десят",
+      "v": "m"
+     },
+     {
+      "ru": "шестьдеся́т",
+      "es": "60: шесть + десят",
+      "v": "f"
+     },
+     {
+      "ru": "се́мьдесят, во́семьдесят",
+      "es": "70, 80",
+      "v": "m"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "50 es … .",
+      "ops": [
+       "пятьдеся́т",
+       "пятна́дцать",
+       "пятьсо́т"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-numeros-4-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "80 es … .",
+      "ops": [
+       "во́семьдесят",
+       "восемна́дцать",
+       "восемьсо́т"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-numeros-4-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "60 es … .",
+      "ops": [
+       "шестьдеся́т",
+       "шестна́дцать",
+       "шесть"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-numeros-4-3"
+     }
+    ]
+   },
+   {
+    "t": "Los rebeldes: 40 y 90",
+    "idea": "Solo dos decenas no siguen la fórmula: со́рок y девяно́сто. No intentes armarlas: estas dos se aprenden tal cual.",
+    "ej": [
+     {
+      "ru": "со́рок",
+      "es": "40",
+      "v": "f"
+     },
+     {
+      "ru": "девяно́сто",
+      "es": "90",
+      "v": "m"
+     },
+     {
+      "ru": "со́рок четы́ре, девяно́сто де́вять",
+      "es": "44, 99",
+      "v": "f"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "40 es … .",
+      "ops": [
+       "со́рок",
+       "четы́рнадцать",
+       "четы́реста"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-numeros-5-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "90 es … .",
+      "ops": [
+       "девяно́сто",
+       "девятна́дцать",
+       "девятьсо́т"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-numeros-5-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "14 es … .",
+      "ops": [
+       "четы́рнадцать",
+       "со́рок",
+       "четы́ре"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-numeros-5-3"
+     }
+    ]
+   },
+   {
+    "t": "Juntar: 28, 44, 53",
+    "idea": "Decena y unidad, una al lado de la otra y sin «y». Con esto ya puedes decir cualquier número hasta el 99.",
+    "ej": [
+     {
+      "ru": "два́дцать во́семь",
+      "es": "28: 20 + 8",
+      "v": "m"
+     },
+     {
+      "ru": "со́рок четы́ре",
+      "es": "44: 40 + 4",
+      "v": "f"
+     },
+     {
+      "ru": "пятьдеся́т три",
+      "es": "53: 50 + 3",
+      "v": "m"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "53 es … .",
+      "ops": [
+       "пятьдеся́т три",
+       "три́дцать пять",
+       "пятна́дцать три"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-numeros-6-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "28 es … .",
+      "ops": [
+       "два́дцать во́семь",
+       "во́семьдесят два",
+       "два́дцать и во́семь"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-numeros-6-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "96 es … .",
+      "ops": [
+       "девяно́сто шесть",
+       "шестьдеся́т де́вять",
+       "девятна́дцать шесть"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-numeros-6-3"
+     }
+    ]
+   },
+   {
+    "t": "Oído fino: 15 o 50",
+    "idea": "No te fijes en el principio, que es casi igual. Espera la cola: -на́дцать es del 11 al 19; -деся́т, decenas.",
+    "ej": [
+     {
+      "ru": "пятна́дцать, пятьдеся́т",
+      "es": "15, 50",
+      "v": "f"
+     },
+     {
+      "ru": "шестна́дцать, шестьдеся́т",
+      "es": "16, 60",
+      "v": "m"
+     },
+     {
+      "ru": "семна́дцать, се́мьдесят",
+      "es": "17, 70",
+      "v": "f"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "шестьдеся́т es … .",
+      "ops": [
+       "60",
+       "16",
+       "6"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-numeros-7-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "восемна́дцать es … .",
+      "ops": [
+       "18",
+       "80",
+       "8"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-numeros-7-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "се́мьдесят es … .",
+      "ops": [
+       "70",
+       "17",
+       "700"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-numeros-7-3"
+     }
+    ]
+   },
+   {
+    "t": "Cientos y mil",
+    "idea": "100 es сто. Luego cambian un poco las colas: две́сти, три́ста, четы́реста, y de 500 a 900 siempre -сот. 1000 es ты́сяча. Después sigues poniendo piezas.",
+    "ej": [
+     {
+      "ru": "сто, две́сти, три́ста, четы́реста",
+      "es": "100, 200, 300, 400",
+      "v": "m"
+     },
+     {
+      "ru": "пятьсо́т, шестьсо́т, семьсо́т",
+      "es": "500, 600, 700",
+      "v": "f"
+     },
+     {
+      "ru": "три́ста со́рок семь",
+      "es": "347",
+      "v": "m"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "500 es … .",
+      "ops": [
+       "пятьсо́т",
+       "пятьдеся́т",
+       "пятна́дцать"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-numeros-8-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "200 es … .",
+      "ops": [
+       "две́сти",
+       "два́дцать",
+       "двена́дцать"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-numeros-8-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "128 es … .",
+      "ops": [
+       "сто два́дцать во́семь",
+       "сто и два́дцать во́семь",
+       "две́сти во́семь"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-numeros-8-3"
+     }
+    ]
+   },
+   {
+    "t": "Contar cosas",
+    "idea": "Mira solo la última palabra del número. оди́н: рубль, год. два, три, четы́ре: рубля́, го́да. Las demás: рубле́й, лет. Del 11 al 14 cuentan como «las demás».",
+    "ej": [
+     {
+      "ru": "два́дцать оди́н рубль",
+      "es": "21 rublos",
+      "v": "f"
+     },
+     {
+      "ru": "со́рок три рубля́",
+      "es": "43 rublos",
+      "v": "m"
+     },
+     {
+      "ru": "Мне пятна́дцать лет.",
+      "es": "Tengo quince años.",
+      "v": "f"
+     }
+    ],
+    "items": [
+     {
+      "tipo": "opcion",
+      "q": "Мне два́дцать два … .",
+      "ops": [
+       "го́да",
+       "год",
+       "лет"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-numeros-9-1"
+     },
+     {
+      "tipo": "opcion",
+      "q": "Мне три́дцать пять … .",
+      "ops": [
+       "лет",
+       "го́да",
+       "год"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-numeros-9-2"
+     },
+     {
+      "tipo": "opcion",
+      "q": "С вас двена́дцать … .",
+      "ops": [
+       "рубле́й",
+       "рубля́",
+       "рубль"
+      ],
+      "exp": "",
+      "pat": null,
+      "hab": "gramatica",
+      "id": "gr-numeros-9-3"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "lugar",
   "t": "Dónde, a dónde, de dónde",
   "idea": "En español cambias la palabrita: en, a, de. En ruso cambias la palabrita y también el final del lugar. Todo depende de una pregunta: ¿está, va o viene?",
