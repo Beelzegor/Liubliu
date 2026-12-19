@@ -3,3 +3,4 @@ __pycache__/
 audio/videos_canales.json
 *.db
 config.json
+!anki/liubliu/config.json
