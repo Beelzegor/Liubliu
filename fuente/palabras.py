@@ -245,9 +245,10 @@ PAL=[]
 from palabras2 import V2
 from palabras3 import V3
 from palabras4 import V4A,V4B
+from palabras5 import V5
 # útiles para la historia, pero fuera del nivel básico: se repasan y no cuentan para medir A2
 EXTRA={"подва'л","та'йна","мая'к","води'тель","вме'сто","меню'","немно'го","о'фис","па'рень","посу'да","ску'чный","туале'т","холоди'льник","шум","гря'зный","стра'нный"}
-for i,l in enumerate((V+'\n'+V2+'\n'+V3+'\n'+V4A+'\n'+V4B).split('\n')):
+for i,l in enumerate((V+'\n'+V2+'\n'+V3+'\n'+V4A+'\n'+V4B+'\n'+V5).split('\n')):
     ru,es,ej,tr=l.split('|')
     if ru=='возраст': ru="во'зраст"
     if ru=='чтобы': ru="что'бы"

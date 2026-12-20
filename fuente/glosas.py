@@ -16,8 +16,9 @@ from glosas10 import G10
 from glosas11 import G11
 from glosas12 import G12
 from glosas13 import G13
+from glosas14 import G14
 def completar(viejo):
     g=dict(viejo)
-    for p in (G2+'|'+G3+'|'+G4+'|'+G5+"|"+G8+"|"+G9+"|"+G10+"|"+G11+"|"+G12+"|"+G13).replace('\n','|').split('|'):
+    for p in (G2+'|'+G3+'|'+G4+'|'+G5+"|"+G8+"|"+G9+"|"+G10+"|"+G11+"|"+G12+"|"+G13+"|"+G14).replace('\n','|').split('|'):
         k,v=p.split('=',1); g[k]=v
     return g

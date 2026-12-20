@@ -6,7 +6,7 @@
 
 Se aprende con historias, audio, conversaciones y videos. Sin rachas, sin puntos y sin avisos que te persigan.
 
-Por ahora cubre de A1 hasta el comienzo de B1: ocho unidades con una historia de misterio, 837 palabras con su propio mazo de repaso (FSRS 6, con ajuste a la memoria de cada quien) y una medición del vocabulario A2, pronunciación, casi 400 ejercicios sueltos, llamadas por voz con IA (con tu propia clave gratuita de Gemini), videos cortos, doce minijuegos, los números por piezas, y un simulacro A2. Las unidades 9 a 12, camino a B1, están pendientes.
+Por ahora cubre de A1 hasta el comienzo de B1: ocho unidades con una historia de misterio, 1036 palabras con su propio mazo de repaso (FSRS 6, con ajuste a la memoria de cada quien) y una medición del vocabulario A2, pronunciación, casi 400 ejercicios sueltos, llamadas por voz con IA (con tu propia clave gratuita de Gemini), videos cortos, doce minijuegos, los números por piezas, y un simulacro A2. Las unidades 9 a 12, camino a B1, están pendientes.
 
 ## Instalarla
 
