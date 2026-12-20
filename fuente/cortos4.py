@@ -91,7 +91,7 @@ calle("comosedice","Tres preguntas y nunca te trabas","Как э́то по-ру
 ("e1","e","Con tres preguntas, todo el mundo es tu profesor.",1.6)],[
 E("a1","cuarto",T("Как э'то [по-ру'сски:v]?","a2",s="¿cómo se dice esto en ruso?"),ani("gato",160,s=1.1,habla=["a2"]),obj("lampara",400,740,1.4),obj("duda",400,560,.8,"a2")),
 E("b1","liso",T("Как [сказа'ть:v]…","b2","b4",s="¿cómo decirlo…?",t=84),T("Что э'то [зна'чит:t]?","b5",s="¿qué significa eso?"),ani("gata",270,s=1.25,habla=["b2","b5"]),obj("duda",130,540,.8,"b2"),obj("duda",410,540,.8,"b5")),
-E("d1","cuarto",TT("d2"),T("Как э'то по-ру'сски?","d2","d3",s="¿cómo se dice esto en ruso?"),T("Э'то [ла'мпа:v]","d3",s="esto es una lámpara",t=84),reto([["Как э'то по-ру'сски?","","v"],["Что э'то зна'чит?","","t"]],0,"d1.b","d2",y=345,t=34),ani("gato",110,s=.95,habla=["d2"]),obj("lampara",265,750,1.2),ani("perro",430,s=.95,habla=["d3"])),
+E("d1","cuarto",TT("d2"),T("Как э'то по-ру'сски?","d2","d3",s="¿cómo se dice esto en ruso?"),T("Э'то [ла'мпа:v]","d3",s="esto es una lámpara",t=84),reto([["Как э'то|по-ру'сски?","","v"],["Что э'то|зна'чит?","","t"]],0,"d1.b","d2",y=345,t=34),ani("gato",110,s=.95,habla=["d2"]),obj("lampara",265,750,1.2),ani("perro",430,s=.95,habla=["d3"])),
 E("e1","parque",ani("gato",110,s=.9,emo="feliz"),ani("perro",270,s=.95,emo="feliz"),ani("oso",430,s=1,emo="feliz"))])
 
 calle("suerte","Para desear suerte, al diablo","Ни пу́ха ни пера́!","genitivo","B1",[
@@ -126,7 +126,7 @@ curioso("brindis","El brindis que los rusos no dicen","За здоро́вье!"
 E("a1","vino",T("На здоро'вье!","a2",s="¿el brindis ruso?"),tacha(270,470,"a3+.6",190),obj("copa",215,470,1.2,seco=1,r=.15),obj("copa",325,470,1.2,seco=1,r=-.15),ani("oso",270,s=1.15,habla=["a2"])),
 E("b1","cocina",T("Спаси'бо, о'чень вку'сно!","b2","b3",s="gracias, ¡muy rico!"),T("[На здоро'вье!:t]","b3",s="¡que aproveche!"),ani("gata",150,s=1.05,habla=["b2"],emos=[["b2.b","feliz"]]),ani("oso",410,s=1.1,habla=["b3"]),obj("blin",280,600,.9,flota=1)),
 E("c1","fiesta",T("[За:v] вас!","c2","c4",s="¡por ustedes!",t=96),T("[За:v] здоро'вье!","c4",s="¡por la salud!"),ani("oso",400,s=1.1,habla=["c2","c4"]),ani("gato",140,s=1.05,emo="feliz"),obj("copa",225,600,1,"c2",r=.12),obj("copa",315,600,1,"c2",r=-.12)),
-E("d1","fiesta",TT("d2"),T("[За:v] здоро'вье!","d2",s="¡por la salud!"),reto([["На здоро'вье!","","t"],["За здоро'вье!","","v"]],1,"d1.b","d2",y=345,t=34),ani("gato",140,s=1.05,emos=[["d2","feliz"]]),ani("perro",400,s=1.05,habla=["d2"]),obj("leche",270,610,1,flota=1)),
+E("d1","fiesta",TT("d2"),T("[За:v] здоро'вье!","d2",s="¡por la salud!"),reto([["На|здоро'вье!","","t"],["За|здоро'вье!","","v"]],1,"d1.b","d2",y=345,t=34),ani("gato",140,s=1.05,emos=[["d2","feliz"]]),ani("perro",400,s=1.05,habla=["d2"]),obj("leche",270,610,1,flota=1)),
 E("e1","fiesta",ani("gato",270,s=1.35,emo="feliz",saluda=1),obj("pez",440,740,1))])
 
 curioso("plaza","La Plaza Roja no es por el color","Кра́сная пло́щадь","concordancia","A1",[
@@ -162,7 +162,7 @@ curioso("sasha","¿Sasha es él o ella?","Са́ша","tiempo","A1",[
 E("a1","vino",T("[Са'ша:v]","a1",t=100),ani("perro",150,s=1.05),ani("gata",390,s=1.05),obj("duda",270,480,1.1,"a2",a="a3"),txt("[Алекса'ндр:t]",430,"a3+1",x=144,t=36),txt("[Алекса'ндра:v]",430,"a3+2",x=396,t=36)),
 E("b1","liso",T("Мари'я  →  [Ма'ша:v]","b2","b3"),T("Дми'трий  →  [Ди'ма:v]","b3","b4"),T("Екатери'на  →  [Ка'тя:v]","b4"),ani("gata",270,s=1.15,de="b2",a="b3"),ani("oso",270,s=1.25,de="b3",a="b4"),ani("gata",270,s=1.15,de="b4",a="b5"),ani("oso",270,s=1.35,de="b5",emo="feliz"),ani("gato",270,s=1.1,a="b2")),
 E("c1","noche",T("Са'ша [спал:t]","c2","c4",s="él durmió",t=80),T("Са'ша спал[а':v]","c4",s="ella durmió",t=80),ani("perro",270,s=1.3,p="duerme",de="c2",a="c4"),ani("gata",270,s=1.3,p="duerme",de="c4"),ani("gato",270,s=1.1,a="c2")),
-E("d1","cuarto2",TT("d2"),T("Са'ша чита'л[а:v]","d3",s="ella leía",t=80),T("Са'ша чита'ла","d2","d3",t=80),reto([["él","","t"],["ella","","v"]],1,"d2.b","d3",y=345,de="d2"),obj("libro",270,600,1.2,flota=1),ani("gata",270,s=.95,de="d3")),
+E("d1","cuarto2",TT("d2"),T("Са'ша чита'л[а:v]","d3",s="ella leía",t=80),T("Са'ша чита'ла","d2","d3",t=80),reto([["él","","t"],["ella","","v"]],1,"d2.b","d3",y=345,de="d2"),obj("libro",270,600,1.2,a="d3",flota=1),ani("gata",270,s=1.15,de="d3")),
 E("e1","noche",ani("perro",150,s=1.05,emo="feliz"),ani("gata",390,s=1.05,emo="feliz"))],ir="#tema/concordancia")
 
 curioso("sputnik","Sputnik quiere decir otra cosa","Спу́тник","instrumental","A2",[
@@ -176,7 +176,7 @@ E("b1","liso",piezas([["с","con","v","b1+1.4"],["пут","camino","t","b1+2.1"]
 E("c1","via",T("Счастли'вого [пути':t]!","c2",s="¡feliz camino!"),obj("tren",300,772,1.05,seco=1)),
 E("c4","calle",T("шко'ль[ник:r]","c5",s="escolar",t=88),ani("gato",-60,s=1.1,x2=330,m=["c4","c5.b"],mochila=1)),
 E("d1","espacio",TT("d2"),T("[путь:t]","d2",s="camino",t=96),reto([["luna","","v"],["camino","","t"]],1,"d1.b","d2",y=345),piezas([["с","","n"],["ПУТ","","t"],["ник","","n"]],500,t=66),ani("gato",270,s=1)),
-E("e1","espacio",obj("tierra",270,400,1.4),obj("satelite",420,300,.7,flota=1),ani("gato",270,s=1.1,emo="feliz"))])
+E("e1","espacio",obj("tierra",190,430,1.4),obj("satelite",340,330,.7,flota=1),ani("gato",270,s=1.1,emo="feliz"))])
 
 curioso("sinombre","El animal que nadie nombraba","медве́дь","acusativo","A2",[
 ("a1","e","Los antiguos eslavos le temían tanto al oso, que no decían su nombre.",.3),("a2","e","Le pusieron un apodo: el que come miel.",.25),("a3","f","Медве'дь.",.35),("a4","e","El apodo se quedó. Y el nombre de verdad, se perdió.",.7),
@@ -196,7 +196,7 @@ curioso("vozmetro","La voz del metro es un mapa","Сле́дующая ста́�
 ("c1","e","Y esta la vas a oír en cada parada.",.2),("c2","f","Осторо'жно, две'ри закрыва'ются.",.35),("c3","e","Cuidado, las puertas se cierran.",.7),
 ("d1","e","Te toca. ¿Vas al centro, o te alejas?",.2),("d2","m","Сле'дующая ста'нция — Театра'льная.",2.8),("d3","e","Voz de hombre: al centro.",.6),
 ("e1","e","Él te lleva. Ella te regresa a casa.",1.6)],[
-E("a1","vagon",obj("metro",270,330,1,"a1+.5"),ani("gato",270,s=1.15)),
+E("a1","vagon",obj("metro",270,290,.85,"a1+.5"),ani("gato",270,s=1.15)),
 E("b1","vagon",T("[Сле'дующая ста'нция:v]…","b2","b3",s="próxima estación… → al centro"),T("[Сле'дующая ста'нция:v]…","b4",s="próxima estación… → a las afueras"),ani("perro",150,s=1.1,habla=["b2"],a="b3"),ani("gata",150,s=1.1,habla=["b4"],de="b3"),ani("gato",400,s=1)),
 E("c1","vagon",T("[Осторо'жно:r], две'ри закрыва'ются","c2",s="cuidado, las puertas se cierran"),ani("gato",270,s=1.2,emos=[["c2","triste"]])),
 E("d1","vagon",TT("d2"),T("Сле'дующая ста'нция…","d2",s="próxima estación…"),reto([["al centro","","v"],["me alejo","","t"]],0,"d2.b","d3",y=345,de="d2"),ani("gato",270,s=1.15,emos=[["d3","feliz"]])),
@@ -223,7 +223,7 @@ curioso("dosanos","Dos Años Nuevos al año","С Но́вым го́дом!","in
 E("a1","fiesta",T("[С:v] Но'вым го'дом!","a2",s="¡feliz Año Nuevo!"),obj("arbolito",400,690,1.6,seco=1),ani("gato",160,s=1.1,habla=["a2"],emos=[["a3","feliz"]])),
 E("b1","invierno",carta(144,420,"t",[["1",110,20],["enero",32,70]],"b1+.5",h=200),carta(396,420,"v",[["13–14",70,10],["enero",32,70]],"b1+2.4",h=200),T("[Ста'рый:v] Но'вый год","b2",s="el viejo Año Nuevo"),ani("gata",270,s=1,habla=["b2"])),
 E("c1","fiesta",T("[С:v] днём рожде'ния!","c2","c4",s="¡feliz cumpleaños!"),T("[С:v] пра'здником!","c4",s="¡felices fiestas!"),txt("[С:v] …!",230,a="c2",t=110,g=800),ani("perro",150,s=1.05,habla=["c2","c4"],emo="feliz"),obj("arbolito",400,690,1.6,seco=1)),
-E("d1","fiesta",TT("d2"),T("[С:v] Но'вым го'дом!","d2",s="¡feliz Año Nuevo!"),reto([["С Но'вым го'дом!","","v"],["С днём рожде'ния!","","t"]],0,"d1.b","d2",y=345,t=34),ani("gato",120,s=.95,emos=[["d2","feliz"]]),ani("gata",280,s=.95,habla=["d2"],emos=[["d2.b","feliz"]]),obj("arbolito",440,710,1.3,seco=1)),
+E("d1","fiesta",TT("d2"),T("[С:v] Но'вым го'дом!","d2",s="¡feliz Año Nuevo!"),reto([["С Но'вым|го'дом!","","v"],["С днём|рожде'ния!","","t"]],0,"d1.b","d2",y=345,t=34),ani("gato",120,s=.95,emos=[["d2","feliz"]]),ani("gata",280,s=.95,habla=["d2"],emos=[["d2.b","feliz"]]),obj("arbolito",440,710,1.3,seco=1)),
 E("e1","fiesta",ani("gato",230,812,1.35,p="duerme"),obj("espina",440,790,.9))])
 
 curioso("disfraz","Letras disfrazadas","Р · С · Н · В","presente","A1",[
@@ -235,7 +235,7 @@ curioso("disfraz","Letras disfrazadas","Р · С · Н · В","presente","A1",[
 E("a1","calle",obj("restaurante",270,610,1.5,seco=1),txt("¿pectopa?",230,a="a2",t=84,g=800),T("[рестора'н:v]","a2",s="restaurante",t=84),ani("gato",130,s=.75,habla=["a2"],seco=1)),
 E("b1","liso",*[x for i,(l,m,s,c) in enumerate([("Р","p","r","v"),("С","c","s","t"),("Н","h","n","b"),("В","b","v","r")]) for x in (carta(84+i*124,330,c,[[l,100,30],["= "+s,42,86]],f"b{i+1}",w=114,h=230),)],ani("gato",270,s=1.15)),
 E("c1","bosque",T("[спорт:v]","c2","c4",s="deporte",t=96),T("[вино':t]","c4",s="vino",t=96),obj("pesa",270,500,1.4,"c2","c4"),obj("copa",270,490,1.5,"c4"),ani("gato",270,s=1,habla=["c2","c4"])),
-E("d1","noche",TT("d2"),T("[сон:v]","d2",s="sueño",t=100),txt("СОН",480,t=130,g=800,a="d2"),reto([["sueño","","v"],["coh…","","t"]],0,"d1.b","d2",y=345,t=38),ani("gato",270,s=1.1,a="d2"),ani("gato",270,812,1.3,p="duerme",de="d2")),
+E("d1","noche",TT("d2"),T("[сон:v]","d2",s="sueño",t=100),txt("СОН",530,t=96,g=800,a="d2"),reto([["sueño","","v"],["coh…","","t"]],0,"d1.b","d2",y=345,t=38),ani("gato",270,s=1.1,a="d2"),ani("gato",270,812,1.3,p="duerme",de="d2")),
 E("e1","liso",txt("Р  С  Н  В",250,t=96,g=800),ani("gato",270,s=1.35,emo="feliz"))],ir="#pronunciar")
 
 curioso("elefante","De una mosca, un elefante","из му́хи слона́","genitivo","B1",[
@@ -281,7 +281,7 @@ gram("cuarenta","Cuarenta no quiso","со́рок","numeros","A1",[
 ("c1","e","Después vuelve el orden.",.2),("c2","f","Пятьдеся'т. Шестьдеся'т. Се'мьдесят. Во'семьдесят.",.35),("c3","e","Cinco dieces, seis, siete, ocho. Hasta el noventa, que también salió raro.",.2),("c4","f","Девяно'сто.",.7),
 ("d1","e","Te toca. ¿Qué número es?",.2),("d2","f","Со'рок.",2.8),("d3","e","Cuarenta. El rebelde.",.6),
 ("e1","e","Dos rebeldes: cuarenta y noventa. Los demás, por fórmula.",1.7)],[
-E("a1","bosque",piezas([["два","2","u","a1+1.6"],["дцать","10","d","a1+1.8"]],250,a="a3",t=54,x=145,sep=2),piezas([["три","3","u","a1+2.3"],["дцать","10","d","a1+2.5"]],250,a="a3",t=54,x=400,sep=2),txt("20",430,"a1+1.8","a3",x=145,t=110,g=800),txt("30",430,"a1+2.5","a3",x=400,t=110,g=800),T("[со'рок:r]","a4",s="cuarenta",t=96),txt("40",460,"a3",t=170,g=800),ani("gato",270,s=1,emos=[["a3","enojo"]])),
+E("a1","bosque",piezas([["два","2","u","a1+1.6"],["дцать","10","d","a1+1.8"]],250,a="a3",t=36,x=145,sep=2),piezas([["три","3","u","a1+2.3"],["дцать","10","d","a1+2.5"]],250,a="a3",t=36,x=400,sep=2),txt("20",430,"a1+1.8","a3",x=145,t=110,g=800),txt("30",430,"a1+2.5","a3",x=400,t=110,g=800),T("[со'рок:r]","a4",s="cuarenta",t=96),txt("40",460,"a3",t=170,g=800),ani("gato",270,s=1,emos=[["a3","enojo"]])),
 E("b1","mercado",T("[со'рок:r]","b1",s="¿un atado de 40 pieles?",t=96),ani("perro",270,s=1.2),txt("[40:v]",470,"b1+1.5",t=130,g=800)),
 E("c1","liso",*[x for i,(a,n) in enumerate([("пять","50"),("шесть","60"),("семь","70"),("во'семь","80")]) for x in (piezas([[a,"","u"],["десят","","d"]],180+i*88,f"c2+{i*1.05:.2f}","c4",t=42,x=200,sep=2),txt(n,198+i*88,f"c2+{i*1.05:.2f}","c4",x=440,t=58,g=800))],T("[девяно'сто:r]","c4",s="noventa",t=88),txt("90",460,"c4",t=170,g=800),ani("raton",270,s=.85,habla=["c2","c4"])),
 E("d1","cuarto",TT("d2"),T("[со'рок:r]","d3",s="cuarenta",t=96),reto([["14","","t"],["40","","r"],["60","","b"]],1,"d2.b","d3",y=345,t=58,de="d2"),ani("gato",270,s=1.2)),
@@ -305,7 +305,7 @@ gram("terminaste","¿Leías, o ya lo leíste?","чита́л · прочита́
 ("d1","e","Te toca. Terminaste la tarea. ¿Cuál dices?",2.8),("d2","m","Я сде'лал!",.3),("d3","e","Lo hice. Hay resultado.",.6),
 ("d4","e","¿Y qué hiciste toda la tarde, aunque no acabaras?",2.8),("d5","m","Я чита'л.",.3),("d6","e","Estuve leyendo. Sin resultado, pero contento.",.6),
 ("e1","e","Yo duermo en película. Nunca hay foto final.",1.7)],[
-E("a1","cuarto2",T("Я [чита'л:t] кни'гу","a1","a3",s="estaba leyendo un libro"),T("Я [про:v]чита'л кни'гу","a3",s="leí el libro (entero)"),ani("perro",170,s=1.15,habla=["a1","a3"],emos=[["a4","feliz"]]),obj("libro",400,720,1.2),txt("pág. 3",480,"a2+1.5","a3",t=64,g=800),txt("FIN",480,"a4+.5",t=100,g=800)),
+E("a1","cuarto2",T("Я [чита'л:t] кни'гу","a1","a3",s="estaba leyendo un libro"),T("Я [про:v]чита'л кни'гу","a3",s="leí el libro (entero)"),ani("perro",170,s=1.15,habla=["a1","a3"],emos=[["a4","feliz"]]),obj("libro",400,720,1.2),txt("pág. 3",490,"a2+1.5","a3",x=170,t=64,g=800),txt("FIN",490,"a4+.5",x=170,t=100,g=800)),
 E("b1","liso",carta(144,400,"t",[["película",38,-40],["…",80,30]],"b1+1.5",h=200,a="b2"),carta(396,400,"v",[["foto final",36,-40],["✓",70,40]],"b1+2.8",h=200,a="b2"),T("де'лал  ·  [с:v]де'лал","b2","b4",s="hacía · hice"),T("писа'л  ·  [на:v]писа'л","b4",s="escribía · escribí"),ani("perro",270,s=1.1,habla=["b2","b4"])),
 E("d1","cuarto2",TT("d2"),T("Я [с:v]де'лал!","d2",s="¡lo hice!",t=84),reto([["де'лал","","t"],["сде'лал","","v"]],1,"d1.b","d2",y=345),ani("perro",270,s=1.15,habla=["d2"],emos=[["d2.b","feliz"]])),
 E("d4","parque",txt("Otra más",190,a="d5",t=84,g=800),T("Я [чита'л:t]","d5",s="estuve leyendo",t=84),reto([["чита'л","","t"],["прочита'л","","v"]],0,"d4.b","d5",y=345,t=38),ani("perro",170,s=1.1,habla=["d5"],emos=[["d6","feliz"]]),obj("libro",390,730,1.1)),

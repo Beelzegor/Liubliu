@@ -145,7 +145,7 @@ curioso("maletas","Antes de viajar, siéntate","Прися́дем на доро
 E("a1","cuarto",T("[Прися'дем:v] на доро'жку","a2",s="sentémonos para el camino"),obj("maleta",420,750,1.15,seco=1),ani("gato",-70,s=1,x2=180,m=["a1","a1.b"]),),
 E("b1","cuarto",txt("…",300,"b1.b-.3","b2",t=150,g=800),T("Где [па'спорт:v]?","b3",s="¿dónde está el pasaporte?"),ani("gato",110,s=.9,habla=["b3"],emos=[["b3","triste"]]),ani("gata",265,s=.9),obj("maleta",420,750,1.15,seco=1),obj("pasaporte",420,530,1.1,"b4",flota=1)),
 E("c1","via",T("[Счастли'вого пути'!:t]","c2",s="¡buen viaje!"),obj("tren",320,772,1.05,seco=1)),
-E("d1","calle",TT("d2"),T("[Счастли'вого пути'!:t]","d2",s="¡buen viaje!"),reto([["Счастли'вого пути'!","","t"],["С днём рожде'ния!","","v"]],0,"d1.b","d2",y=345,t=34),ani("gato",130,s=.95,habla=["d2"],emos=[["d2","feliz"]]),ani("gata",310,s=.95),obj("maleta",450,756,1)),
+E("d1","calle",TT("d2"),T("[Счастли'вого пути'!:t]","d2",s="¡buen viaje!"),reto([["Счастли'вого|пути'!","","t"],["С днём|рожде'ния!","","v"]],0,"d1.b","d2",y=345,t=34),ani("gato",130,s=.95,habla=["d2"],emos=[["d2","feliz"]]),ani("gata",310,s=.95),obj("maleta",450,756,1)),
 E("e1","noche",ani("gato",230,812,1.35,emo="feliz"),obj("maleta",430,756,1.15))])
 
 calle("nichego","Nada, no pasa nada, nada mal","Ничего́","genitivo","A2",[
