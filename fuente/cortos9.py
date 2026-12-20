@@ -13,7 +13,7 @@ def S(f,p,*l,mas=()): return f,p,l,mas
 def A(k,x,y=806,s=1,**o): return ani(k,x,y,round(s*TAM.get(k,1),2),**({"gorro":GORRO[k]} if k in GORRO else {}),**o)
 def cap(n,es,ru,nivel,escenas,preg,ops,ok,exp,fin,ultimo=0):
     R=SER; id=f"{R['id']}-{n}"; o=R["base"]+n
-    L=[("a1","e",f"{R['es']}. Capítulo {NUM[n-1]}: {es}."+(R["intro"] if n==1 else ""),.3),("a2","f","Глава' "+ORD[n-1]+".",.6,"n",f"Capítulo {NUM[n-1]}.")]
+    L=[("a1","e",f"{R['es']}. Capítulo {NUM[n-1]}: {es}{'' if es[-1] in '?!' else '.'}"+(R["intro"] if n==1 else ""),.3),("a2","f","Глава' "+ORD[n-1]+".",.6,"n",f"Capítulo {NUM[n-1]}.")]
     X=[E("a1",R["fuera"],txt(R["ru"],170,t=62,g=800),txt(f"Глава' {n}",250,t=44,g=700),txt(ru,330,"a2",t=56 if len(ru)<15 else 44,g=800),txt(es,384,"a2+.3",t=30,g=600),A("gato",270,s=1.05))]
     def escena(q,sc,pausa=1.35):
         f,p,l,mas=sc; els=[]; ks=[]
