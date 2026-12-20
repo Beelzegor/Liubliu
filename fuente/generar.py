@@ -2,7 +2,7 @@
 import collections,sys
 import unidades as u, unidades2, palabras as p, banco as b, gramatica as gm
 from base import *
-b.nuevas(); import banco2; banco2.nuevas2(); import tarjetas3; tarjetas3.mas(); import numeros; numeros.tarjetas()
+b.nuevas(); import banco2; banco2.nuevas2(); import tarjetas3; tarjetas3.mas(); import numeros; numeros.tarjetas(); import tarjetas4; tarjetas4.mas()
 save('unidades.json',u.UNIDADES); save('historias.json',hist); save('dialogos.json',dial); save('tarjetas.json',C)
 save('palabras.json',p.PAL); save('banco.json',{"temas":b.B,"simulacro":b.S}); save('pronunciacion.json',b.PRON)
 save('gramatica.json',gm.HOJAS); import juegos; save('juegos.json',juegos.JUEGOS); save('numeros.json',numeros.NUM)

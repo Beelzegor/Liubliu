@@ -4435,7 +4435,7 @@
    {
     "v": "m",
     "ru": "Хо́чешь торт?",
-    "es": "¿Quieres tarta?"
+    "es": "¿Quieres torta?"
    },
    {
     "v": "f",
@@ -4975,7 +4975,7 @@
    {
     "v": "m",
     "ru": "Дава́йте. Я бою́сь высоты́.",
-    "es": "Vale. Me dan miedo las alturas."
+    "es": "Dale. Me dan miedo las alturas."
    }
   ],
   "nota": "ве́рхняя y ни́жняя: la litera de arriba y la de abajo."
@@ -5406,7 +5406,7 @@
   "escena": null,
   "pat": null,
   "ru": "Ору́!",
-  "es": "¡Me parto!",
+  "es": "¡Me muero de risa!",
   "nota": "Literalmente «grito». Se escribe cuando algo da mucha risa.",
   "v": "m"
  },
@@ -5416,7 +5416,7 @@
   "escena": null,
   "pat": null,
   "ru": "Чува́к.",
-  "es": "Tío, colega.",
+  "es": "Compadre, viejo.",
   "nota": "Como «dude». Suena un poco a película doblada.",
   "v": "m"
  },
@@ -5426,7 +5426,7 @@
   "escena": null,
   "pat": null,
   "ru": "Лох.",
-  "es": "Pringado, ingenuo.",
+  "es": "Tonto, ingenuo.",
   "nota": "Es un insulto, aunque leve. Mejor entenderlo que usarlo.",
   "v": "m"
  },
@@ -5437,7 +5437,7 @@
   "pat": null,
   "ru": "Халя́ва.",
   "es": "Algo gratis.",
-  "nota": "Lo que se consigue sin pagar ni esforzarse. на халя́ву: de gorra.",
+  "nota": "Lo que se consigue sin pagar ni esforzarse. на халя́ву: sin pagar.",
   "v": "m"
  },
  {
@@ -5456,7 +5456,7 @@
   "escena": null,
   "pat": null,
   "ru": "Ба́бки.",
-  "es": "Dinero, pasta.",
+  "es": "Dinero, plata.",
   "nota": "También significa «ancianas». El contexto ayuda.",
   "v": "m"
  },
@@ -5536,7 +5536,7 @@
   "escena": null,
   "pat": null,
   "ru": "Не пари́сь.",
-  "es": "No te rayes.",
+  "es": "No te agobies.",
   "nota": "па́риться es sudar en la banya, y también agobiarse.",
   "v": "m"
  },
@@ -6508,6 +6508,2510 @@
     "v": "n",
     "ru": "После́дняя была́ тёплая.",
     "es": "El último estaba tibio."
+   }
+  ]
+ },
+ {
+  "id": "frase-154",
+  "tipo": "frase",
+  "escena": null,
+  "pat": "tiempo",
+  "ru": "Я как раз об э́том ду́мал.",
+  "es": "Justo estaba pensando en eso.",
+  "nota": "как раз es «justo». Una mujer: ду́мала.",
+  "v": "m"
+ },
+ {
+  "id": "frase-155",
+  "tipo": "frase",
+  "escena": "reloj",
+  "pat": "concordancia",
+  "ru": "Мне ну́жно пять мину́т.",
+  "es": "Necesito cinco minutos.",
+  "nota": "Lo que necesitas manda sobre ну́жно: мне нужна́ по́мощь, мне ну́жен сове́т.",
+  "v": "m"
+ },
+ {
+  "id": "frase-156",
+  "tipo": "frase",
+  "escena": "telefono",
+  "pat": "prefijos",
+  "ru": "Я по́зже перезвоню́.",
+  "es": "Te llamo más tarde.",
+  "nota": "пере- le da la idea de «otra vez»: devolver la llamada.",
+  "v": "f"
+ },
+ {
+  "id": "frase-157",
+  "tipo": "frase",
+  "escena": null,
+  "pat": null,
+  "ru": "Не обраща́й внима́ния.",
+  "es": "No le hagas caso.",
+  "nota": "Literalmente, «no dirijas atención».",
+  "v": "f"
+ },
+ {
+  "id": "frase-158",
+  "tipo": "frase",
+  "escena": null,
+  "pat": null,
+  "ru": "Я не специа́льно!",
+  "es": "¡No fue a propósito!",
+  "nota": "La primera frase que aprende cualquier niño con hermanos.",
+  "v": "m"
+ },
+ {
+  "id": "frase-159",
+  "tipo": "frase",
+  "escena": null,
+  "pat": null,
+  "ru": "Э́то того́ сто́ит.",
+  "es": "Vale la pena.",
+  "nota": "Al revés: э́то того́ не сто́ит.",
+  "v": "f"
+ },
+ {
+  "id": "frase-160",
+  "tipo": "frase",
+  "escena": "ascensor",
+  "pat": null,
+  "ru": "Я случа́йно нажа́л.",
+  "es": "Lo apreté sin querer.",
+  "nota": "случа́йно es «por casualidad, sin querer».",
+  "v": "m"
+ },
+ {
+  "id": "frase-161",
+  "tipo": "frase",
+  "escena": null,
+  "pat": "gustar",
+  "ru": "Мне лень.",
+  "es": "Me da flojera.",
+  "nota": "лень es «pereza», y así, sola, ya hace la frase. Muy usada los domingos.",
+  "v": "m"
+ },
+ {
+  "id": "frase-162",
+  "tipo": "frase",
+  "escena": "noche",
+  "pat": "genitivo",
+  "ru": "У меня́ нет сил.",
+  "es": "No me quedan fuerzas.",
+  "nota": "сил es «de fuerzas», en plural. Después de нет, siempre genitivo.",
+  "v": "f"
+ },
+ {
+  "id": "frase-163",
+  "tipo": "frase",
+  "escena": "puerta",
+  "pat": null,
+  "ru": "Дава́й помогу́.",
+  "es": "Deja que te ayude.",
+  "nota": "дава́й más un verbo en futuro: ofrecerse a hacer algo.",
+  "v": "m"
+ },
+ {
+  "id": "frase-164",
+  "tipo": "frase",
+  "escena": "metro",
+  "pat": "lugar",
+  "ru": "Я уже́ в доро́ге.",
+  "es": "Ya voy en camino.",
+  "nota": "Literalmente, «ya estoy en el camino».",
+  "v": "f"
+ },
+ {
+  "id": "frase-165",
+  "tipo": "frase",
+  "escena": null,
+  "pat": "lugar",
+  "ru": "Я застря́л в про́бке.",
+  "es": "Estoy atascado en el tráfico.",
+  "nota": "про́бка es un corcho, y también el tráfico detenido.",
+  "v": "m"
+ },
+ {
+  "id": "frase-166",
+  "tipo": "frase",
+  "escena": null,
+  "pat": null,
+  "ru": "Смотря́ како́й.",
+  "es": "Depende de cuál.",
+  "nota": "смотря́ más una pregunta es «depende de…»: смотря́ где, смотря́ когда́.",
+  "v": "f"
+ },
+ {
+  "id": "frase-167",
+  "tipo": "frase",
+  "escena": null,
+  "pat": null,
+  "ru": "Я об э́том не знал.",
+  "es": "No lo sabía.",
+  "nota": "Saber «sobre» algo: знать об э́том.",
+  "v": "m"
+ },
+ {
+  "id": "frase-168",
+  "tipo": "frase",
+  "escena": "ventana",
+  "pat": "genitivo",
+  "ru": "Всё зави́сит от пого́ды.",
+  "es": "Todo depende del clima.",
+  "nota": "зави́сеть от y genitivo. En español decimos «de»; en ruso, «desde».",
+  "v": "f"
+ },
+ {
+  "id": "frase-169",
+  "tipo": "frase",
+  "escena": "te",
+  "pat": "condicion",
+  "ru": "Мне бы ко́фе.",
+  "es": "Me caería bien un café.",
+  "nota": "бы suaviza el pedido. Ni siquiera hace falta un verbo.",
+  "v": "m"
+ },
+ {
+  "id": "frase-170",
+  "tipo": "frase",
+  "escena": null,
+  "pat": null,
+  "ru": "Переста́нь!",
+  "es": "¡Ya basta!",
+  "nota": "Para que alguien deje de hacer algo. Más cariñoso: ну переста́нь.",
+  "v": "f"
+ },
+ {
+  "id": "frase-171",
+  "tipo": "frase",
+  "escena": null,
+  "pat": null,
+  "ru": "Я так и знал!",
+  "es": "¡Lo sabía!",
+  "nota": "Una mujer: я так и зна́ла!",
+  "v": "m"
+ },
+ {
+  "id": "frase-172",
+  "tipo": "frase",
+  "escena": null,
+  "pat": null,
+  "ru": "Ско́лько мо́жно!",
+  "es": "¡Hasta cuándo!",
+  "nota": "Parece una pregunta, pero es una queja.",
+  "v": "f"
+ },
+ {
+  "id": "frase-173",
+  "tipo": "frase",
+  "escena": null,
+  "pat": "gustar",
+  "ru": "Мне так ка́жется.",
+  "es": "Eso me parece.",
+  "nota": "La opinión «te llega»: мне ка́жется, тебе́ ка́жется.",
+  "v": "m"
+ },
+ {
+  "id": "frase-174",
+  "tipo": "frase",
+  "escena": null,
+  "pat": null,
+  "ru": "Не зна́ю, что сказа́ть.",
+  "es": "No sé qué decir.",
+  "nota": "La coma es obligatoria en ruso antes de что.",
+  "v": "f"
+ },
+ {
+  "id": "frase-175",
+  "tipo": "frase",
+  "escena": null,
+  "pat": "tiempo",
+  "ru": "Я сде́лаю всё, что смогу́.",
+  "es": "Haré todo lo que pueda.",
+  "nota": "смогу́ es futuro: en ruso los dos verbos van en futuro.",
+  "v": "m"
+ },
+ {
+  "id": "frase-176",
+  "tipo": "frase",
+  "escena": null,
+  "pat": null,
+  "ru": "Я к э́тому не привы́к.",
+  "es": "No estoy acostumbrado a esto.",
+  "nota": "привы́кнуть к y dativo. Una mujer: не привы́кла.",
+  "v": "m"
+ },
+ {
+  "id": "frase-177",
+  "tipo": "frase",
+  "escena": "puerta",
+  "pat": "tiempo",
+  "ru": "Я на мину́тку.",
+  "es": "Vengo solo un momentito.",
+  "nota": "на y un tiempo: por cuánto piensas quedarte.",
+  "v": "f"
+ },
+ {
+  "id": "frase-178",
+  "tipo": "frase",
+  "escena": "te",
+  "pat": "lugar",
+  "ru": "Сади́сь, где хо́чешь.",
+  "es": "Siéntate donde quieras.",
+  "nota": "A un grupo, o de usted: сади́тесь, где хоти́те.",
+  "v": "f"
+ },
+ {
+  "id": "frase-179",
+  "tipo": "frase",
+  "escena": "reloj",
+  "pat": "tiempo",
+  "ru": "Я ничего́ не успева́ю.",
+  "es": "No me da tiempo de nada.",
+  "nota": "успе́ть es «alcanzar a hacer algo». El español no tiene un verbo tan exacto.",
+  "v": "f"
+ },
+ {
+  "id": "frase-180",
+  "tipo": "frase",
+  "escena": "tren",
+  "pat": "tiempo",
+  "ru": "Мы успе́ли!",
+  "es": "¡Llegamos a tiempo!",
+  "nota": "Se grita en la estación, sin aire.",
+  "v": "m"
+ },
+ {
+  "id": "frase-181",
+  "tipo": "frase",
+  "escena": null,
+  "pat": null,
+  "ru": "Я встал не с той ноги́.",
+  "es": "Me levanté con el pie izquierdo.",
+  "nota": "Literalmente, «no con ese pie».",
+  "v": "m"
+ },
+ {
+  "id": "frase-182",
+  "tipo": "frase",
+  "escena": null,
+  "pat": null,
+  "ru": "У меня́ к тебе́ вопро́с.",
+  "es": "Tengo una pregunta para ti.",
+  "nota": "к тебе́: la pregunta va hacia ti.",
+  "v": "f"
+ },
+ {
+  "id": "frase-183",
+  "tipo": "frase",
+  "escena": null,
+  "pat": "condicion",
+  "ru": "Ты не мог бы помо́чь?",
+  "es": "¿Podrías ayudarme?",
+  "nota": "Con не y бы, el favor suena más amable. A una mujer: ты не могла́ бы…?",
+  "v": "f"
+ },
+ {
+  "id": "frase-184",
+  "tipo": "frase",
+  "escena": null,
+  "pat": null,
+  "ru": "Хоро́ший вопро́с.",
+  "es": "Buena pregunta.",
+  "nota": "También sirve para ganar tiempo mientras piensas.",
+  "v": "m"
+ },
+ {
+  "id": "frase-185",
+  "tipo": "frase",
+  "escena": "te",
+  "pat": null,
+  "ru": "Я об э́том пожале́ю.",
+  "es": "Me voy a arrepentir de esto.",
+  "nota": "Frase ideal antes de probar algo muy picante.",
+  "v": "m"
+ },
+ {
+  "id": "frase-186",
+  "tipo": "frase",
+  "escena": null,
+  "pat": null,
+  "ru": "Кста́ти, как твоя́ рабо́та?",
+  "es": "Por cierto, ¿cómo va tu trabajo?",
+  "nota": "кста́ти cambia de tema con elegancia.",
+  "v": "f"
+ },
+ {
+  "id": "frase-187",
+  "tipo": "frase",
+  "escena": null,
+  "pat": null,
+  "ru": "Во-пе́рвых, э́то до́рого.",
+  "es": "En primer lugar, es caro.",
+  "nota": "Sigue во-вторы́х, en segundo lugar. Muy útil en el examen oral.",
+  "v": "m"
+ },
+ {
+  "id": "frase-188",
+  "tipo": "frase",
+  "escena": null,
+  "pat": null,
+  "ru": "С одно́й стороны́, ты прав.",
+  "es": "Por un lado, tienes razón.",
+  "nota": "Y después: с друго́й стороны́, por otro lado.",
+  "v": "f"
+ },
+ {
+  "id": "frase-189",
+  "tipo": "frase",
+  "escena": "ventana",
+  "pat": null,
+  "ru": "По-мо́ему, бу́дет дождь.",
+  "es": "Me parece que va a llover.",
+  "nota": "по-мо́ему: en mi opinión. Más corto que я ду́маю, что.",
+  "v": "f"
+ },
+ {
+  "id": "frase-190",
+  "tipo": "frase",
+  "escena": null,
+  "pat": null,
+  "ru": "Наско́лько я зна́ю, да.",
+  "es": "Hasta donde yo sé, sí.",
+  "nota": "Para contestar sin comprometerte del todo.",
+  "v": "m"
+ },
+ {
+  "id": "frase-191",
+  "tipo": "frase",
+  "escena": null,
+  "pat": null,
+  "ru": "Я соску́чился по до́му.",
+  "es": "Extraño mi casa.",
+  "nota": "по y dativo. Una mujer: соску́чилась.",
+  "v": "m"
+ },
+ {
+  "id": "frase-192",
+  "tipo": "frase",
+  "escena": null,
+  "pat": null,
+  "ru": "Я не в настрое́нии.",
+  "es": "No estoy de humor.",
+  "nota": "настрое́ние es el estado de ánimo.",
+  "v": "f"
+ },
+ {
+  "id": "frase-193",
+  "tipo": "frase",
+  "escena": "gato",
+  "pat": null,
+  "ru": "Он ведёт себя́ стра́нно.",
+  "es": "Se está portando raro.",
+  "nota": "вести́ себя́: «conducirse», comportarse.",
+  "v": "f"
+ },
+ {
+  "id": "frase-194",
+  "tipo": "frase",
+  "escena": null,
+  "pat": null,
+  "ru": "Возьми́ себя́ в ру́ки.",
+  "es": "Contrólate.",
+  "nota": "Literalmente, «tómate a ti mismo en las manos».",
+  "v": "m"
+ },
+ {
+  "id": "frase-195",
+  "tipo": "frase",
+  "escena": null,
+  "pat": "gustar",
+  "ru": "Мне повезло́!",
+  "es": "¡Tuve suerte!",
+  "nota": "La suerte le pasa a uno: мне, тебе́, ему́ повезло́.",
+  "v": "f"
+ },
+ {
+  "id": "frase-196",
+  "tipo": "frase",
+  "escena": null,
+  "pat": null,
+  "ru": "Как жаль!",
+  "es": "¡Qué lástima!",
+  "nota": "También, de algo concreto: жаль, что ты не пришёл.",
+  "v": "f"
+ },
+ {
+  "id": "frase-197",
+  "tipo": "frase",
+  "escena": "te",
+  "pat": "tiempo",
+  "ru": "Всё нала́дится.",
+  "es": "Todo se va a arreglar.",
+  "nota": "Un consuelo un poco más cálido que всё бу́дет хорошо́.",
+  "v": "f"
+ },
+ {
+  "id": "frase-198",
+  "tipo": "frase",
+  "escena": null,
+  "pat": null,
+  "ru": "Ни пу́ха ни пера́!",
+  "es": "¡Mucha suerte!",
+  "nota": "Literalmente, «ni pelusa ni pluma». Se responde: К чёрту! ¡Al diablo! No te ofendas, así se hace.",
+  "v": "f"
+ },
+ {
+  "id": "oido-87",
+  "tipo": "oido",
+  "escena": "noche",
+  "pat": "tiempo",
+  "ru": "Он прие́хал, когда́ я уже́ спал.",
+  "ops": [
+   "Llegó cuando yo ya dormía",
+   "Llegó y se durmió",
+   "Dormí hasta que llegó"
+  ],
+  "exp": "спал: dormía, estaba en eso. прие́хал: llegó, ya está hecho.",
+  "v": "m"
+ },
+ {
+  "id": "oido-88",
+  "tipo": "oido",
+  "escena": null,
+  "pat": "tiempo",
+  "ru": "Я до́лго чита́л э́ту кни́гу.",
+  "ops": [
+   "Pasé mucho tiempo leyendo el libro",
+   "Terminé el libro muy rápido",
+   "Leeré el libro más tarde"
+  ],
+  "exp": "чита́л habla del proceso. No dice si lo terminó.",
+  "v": "m"
+ },
+ {
+  "id": "oido-89",
+  "tipo": "oido",
+  "escena": "puerta",
+  "pat": "prefijos",
+  "ru": "Она́ вошла́ в ко́мнату.",
+  "ops": [
+   "Entró en la habitación",
+   "Salió de la habitación",
+   "Pasó junto a la habitación"
+  ],
+  "exp": "во-: hacia adentro. вы-: hacia afuera.",
+  "v": "f"
+ },
+ {
+  "id": "oido-90",
+  "tipo": "oido",
+  "escena": null,
+  "pat": "prefijos",
+  "ru": "Он вы́шел из магази́на.",
+  "ops": [
+   "Salió de la tienda",
+   "Entró en la tienda",
+   "Fue hasta la tienda"
+  ],
+  "exp": "вы- y из: de adentro hacia afuera.",
+  "v": "m"
+ },
+ {
+  "id": "oido-91",
+  "tipo": "oido",
+  "escena": null,
+  "pat": "prefijos",
+  "ru": "Мы прошли́ ми́мо апте́ки.",
+  "ops": [
+   "Pasamos frente a la farmacia",
+   "Entramos en la farmacia",
+   "Buscamos una farmacia"
+  ],
+  "exp": "ми́мо y genitivo: pasar junto a algo sin parar.",
+  "v": "f"
+ },
+ {
+  "id": "oido-92",
+  "tipo": "oido",
+  "escena": "puerta",
+  "pat": "prefijos",
+  "ru": "Я зайду́ к тебе́ ве́чером.",
+  "ops": [
+   "Paso por tu casa en la noche",
+   "Te llamo en la noche",
+   "Te espero en la noche"
+  ],
+  "exp": "зайти́: pasar un rato, de camino a otra cosa.",
+  "v": "m"
+ },
+ {
+  "id": "oido-93",
+  "tipo": "oido",
+  "escena": null,
+  "pat": "prefijos",
+  "ru": "Он перее́хал в друго́й го́род.",
+  "ops": [
+   "Se mudó a otra ciudad",
+   "Viajó por otra ciudad",
+   "Volvió de otra ciudad"
+  ],
+  "exp": "пере-: de un lado a otro. перее́хать es mudarse.",
+  "v": "f"
+ },
+ {
+  "id": "oido-94",
+  "tipo": "oido",
+  "escena": null,
+  "pat": "prefijos",
+  "ru": "Мы дошли́ до реки́.",
+  "ops": [
+   "Llegamos hasta el río",
+   "Cruzamos el río",
+   "Nos alejamos del río"
+  ],
+  "exp": "до- y до: hasta el punto final.",
+  "v": "m"
+ },
+ {
+  "id": "oido-95",
+  "tipo": "oido",
+  "escena": "telefono",
+  "pat": "condicion",
+  "ru": "Е́сли бы я знал, я бы позвони́л.",
+  "ops": [
+   "Si lo hubiera sabido, habría llamado",
+   "Si lo sé, llamo",
+   "Llamé porque lo sabía"
+  ],
+  "exp": "Dos бы: no pasó. No lo sabía y no llamó.",
+  "v": "m"
+ },
+ {
+  "id": "oido-96",
+  "tipo": "oido",
+  "escena": "ventana",
+  "pat": "condicion",
+  "ru": "Е́сли бу́дет дождь, мы оста́немся до́ма.",
+  "ops": [
+   "Si llueve, nos quedamos en casa",
+   "Llovió y nos quedamos en casa",
+   "Si llueve, salimos igual"
+  ],
+  "exp": "Sin бы y en futuro: puede pasar de verdad.",
+  "v": "f"
+ },
+ {
+  "id": "oido-97",
+  "tipo": "oido",
+  "escena": null,
+  "pat": "condicion",
+  "ru": "Я хочу́, что́бы ты пришёл.",
+  "ops": [
+   "Quiero que vengas",
+   "Quiero venir contigo",
+   "Quiero saber si viniste"
+  ],
+  "exp": "что́бы y el verbo en pasado: quieres que otro haga algo.",
+  "v": "f"
+ },
+ {
+  "id": "oido-98",
+  "tipo": "oido",
+  "escena": null,
+  "pat": "tiempo",
+  "ru": "Она́ попроси́ла меня́ подожда́ть.",
+  "ops": [
+   "Me pidió que esperara",
+   "Me preguntó si esperaba",
+   "Esperó a que yo pidiera"
+  ],
+  "exp": "попроси́ть es pedir. Preguntar es спроси́ть.",
+  "v": "f"
+ },
+ {
+  "id": "oido-99",
+  "tipo": "oido",
+  "escena": null,
+  "pat": "cual",
+  "ru": "Он спроси́л, где я живу́.",
+  "ops": [
+   "Preguntó dónde vivo",
+   "Dijo dónde vive",
+   "Me pidió vivir aquí"
+  ],
+  "exp": "спроси́л: preguntó. En ruso no hace falta cambiar el tiempo del segundo verbo.",
+  "v": "f"
+ },
+ {
+  "id": "oido-100",
+  "tipo": "oido",
+  "escena": null,
+  "pat": "cual",
+  "ru": "Фильм, кото́рый ты посове́товал, отли́чный.",
+  "ops": [
+   "La película que recomendaste es excelente",
+   "Te recomiendo una película excelente",
+   "La película que viste era mala"
+  ],
+  "exp": "кото́рый ты посове́товал: la que tú recomendaste.",
+  "v": "f"
+ },
+ {
+  "id": "oido-101",
+  "tipo": "oido",
+  "escena": "telefono",
+  "pat": "cual",
+  "ru": "Де́вушка, кото́рой я звони́л, не отве́тила.",
+  "ops": [
+   "La chica a la que llamé no contestó",
+   "La chica que me llamó no contestó",
+   "No llamé a la chica que contestó"
+  ],
+  "exp": "кото́рой, en dativo: a la que.",
+  "v": "m"
+ },
+ {
+  "id": "oido-102",
+  "tipo": "oido",
+  "escena": null,
+  "pat": "instrumental",
+  "ru": "Я познако́мился с её бра́том.",
+  "ops": [
+   "Conocí a su hermano",
+   "Conocí a su hermana",
+   "Vi a su hermano ayer"
+  ],
+  "exp": "с y instrumental: бра́том. De ella: её, que no cambia nunca.",
+  "v": "m"
+ },
+ {
+  "id": "oido-103",
+  "tipo": "oido",
+  "escena": null,
+  "pat": "instrumental",
+  "ru": "Он стал врачо́м.",
+  "ops": [
+   "Se hizo médico",
+   "Fue al médico",
+   "Busca un médico"
+  ],
+  "exp": "стать y instrumental: convertirse en algo.",
+  "v": "f"
+ },
+ {
+  "id": "oido-104",
+  "tipo": "oido",
+  "escena": "patio",
+  "pat": "instrumental",
+  "ru": "Маши́на стои́т за до́мом.",
+  "ops": [
+   "El carro está detrás de la casa",
+   "El carro está delante de la casa",
+   "El carro está junto a la casa"
+  ],
+  "exp": "за y instrumental: detrás. Delante: пе́ред до́мом.",
+  "v": "f"
+ },
+ {
+  "id": "oido-105",
+  "tipo": "oido",
+  "escena": "noche",
+  "pat": "instrumental",
+  "ru": "Пе́ред сном я чита́ю.",
+  "ops": [
+   "Leo antes de dormir",
+   "Me duermo leyendo",
+   "Leo después de dormir"
+  ],
+  "exp": "пе́ред y instrumental: justo antes.",
+  "v": "m"
+ },
+ {
+  "id": "oido-106",
+  "tipo": "oido",
+  "escena": "reloj",
+  "pat": "genitivo",
+  "ru": "У нас ма́ло вре́мени.",
+  "ops": [
+   "Tenemos poco tiempo",
+   "Tenemos mucho tiempo",
+   "No tenemos reloj"
+  ],
+  "exp": "ма́ло: poco. мно́го: mucho. Las dos van con genitivo.",
+  "v": "f"
+ },
+ {
+  "id": "oido-107",
+  "tipo": "oido",
+  "escena": "tren",
+  "pat": "genitivo",
+  "ru": "Я прие́хал без чемода́на.",
+  "ops": [
+   "Vine sin maleta",
+   "Perdí la maleta",
+   "Vine con una maleta"
+  ],
+  "exp": "без y genitivo: sin.",
+  "v": "m"
+ },
+ {
+  "id": "oido-108",
+  "tipo": "oido",
+  "escena": null,
+  "pat": "genitivo",
+  "ru": "Ему́ не хвата́ет де́нег.",
+  "ops": [
+   "Le falta dinero",
+   "Le sobra dinero",
+   "No quiere dinero"
+  ],
+  "exp": "не хвата́ет: no alcanza. Lo que falta va en genitivo.",
+  "v": "f"
+ },
+ {
+  "id": "oido-109",
+  "tipo": "oido",
+  "escena": null,
+  "pat": "genitivo",
+  "ru": "Э́то пода́рок для сестры́.",
+  "ops": [
+   "Es un regalo para mi hermana",
+   "Es un regalo de mi hermana",
+   "Mi hermana no tiene regalo"
+  ],
+  "exp": "для: para. De parte de ella sería от сестры́.",
+  "v": "m"
+ },
+ {
+  "id": "oido-110",
+  "tipo": "oido",
+  "escena": null,
+  "pat": "genitivo",
+  "ru": "Э́то пода́рок от сестры́.",
+  "ops": [
+   "Es un regalo de mi hermana",
+   "Es un regalo para mi hermana",
+   "Mi hermana quiere un regalo"
+  ],
+  "exp": "от: de parte de. Para ella sería для сестры́.",
+  "v": "f"
+ },
+ {
+  "id": "oido-111",
+  "tipo": "oido",
+  "escena": null,
+  "pat": "gustar",
+  "ru": "Ей бо́льше нра́вится ле́то.",
+  "ops": [
+   "A ella le gusta más el verano",
+   "A ella ya no le gusta el verano",
+   "Su verano fue más largo"
+  ],
+  "exp": "бо́льше нра́вится: gusta más.",
+  "v": "m"
+ },
+ {
+  "id": "oido-112",
+  "tipo": "oido",
+  "escena": null,
+  "pat": "gustar",
+  "ru": "Нам понра́вился ваш го́род.",
+  "ops": [
+   "Nos gustó su ciudad",
+   "Nos gusta vivir en la ciudad",
+   "A ustedes les gustó la ciudad"
+  ],
+  "exp": "понра́вился: gustó, ya pasó. El que gusta es el го́род.",
+  "v": "f"
+ },
+ {
+  "id": "oido-113",
+  "tipo": "oido",
+  "escena": "reloj",
+  "pat": "tiempo",
+  "ru": "Я бо́льше не бу́ду опа́здывать.",
+  "ops": [
+   "No volveré a llegar tarde",
+   "Voy a llegar más tarde",
+   "Nunca he llegado tarde"
+  ],
+  "exp": "бо́льше не: ya no, nunca más.",
+  "v": "m"
+ },
+ {
+  "id": "oido-114",
+  "tipo": "oido",
+  "escena": "telefono",
+  "pat": "tiempo",
+  "ru": "Он то́лько что позвони́л.",
+  "ops": [
+   "Acaba de llamar",
+   "Solo llama él",
+   "Va a llamar ahora"
+  ],
+  "exp": "то́лько что: hace un momento.",
+  "v": "f"
+ },
+ {
+  "id": "oido-115",
+  "tipo": "oido",
+  "escena": null,
+  "pat": "tiempo",
+  "ru": "Я живу́ здесь с де́тства.",
+  "ops": [
+   "Vivo aquí desde niño",
+   "Vivo aquí con niños",
+   "Viví aquí de niño"
+  ],
+  "exp": "с y genitivo: desde. Como el verbo está en presente, sigue ahí.",
+  "v": "m"
+ },
+ {
+  "id": "oido-116",
+  "tipo": "oido",
+  "escena": null,
+  "pat": "tiempo",
+  "ru": "Рабо́та должна́ быть гото́ва к пя́тнице.",
+  "ops": [
+   "El trabajo debe estar listo para el viernes",
+   "El trabajo empieza el viernes",
+   "El trabajo se terminó el viernes"
+  ],
+  "exp": "к y un día: para ese día, como fecha límite.",
+  "v": "f"
+ },
+ {
+  "id": "oido-117",
+  "tipo": "oido",
+  "escena": null,
+  "pat": "instrumental",
+  "ru": "Чем ты занима́ешься?",
+  "ops": [
+   "¿A qué te dedicas?",
+   "¿Qué te pasa?",
+   "¿Con quién vives?"
+  ],
+  "exp": "занима́ться y instrumental: dedicarse a algo. También: ¿qué estás haciendo?",
+  "v": "f"
+ },
+ {
+  "id": "oido-118",
+  "tipo": "oido",
+  "escena": null,
+  "pat": null,
+  "ru": "Говори́те поме́дленнее, пожа́луйста.",
+  "ops": [
+   "Hable más despacio, por favor",
+   "Hable más alto, por favor",
+   "Hable con él, por favor"
+  ],
+  "exp": "по- le quita dureza: «un poco más despacio».",
+  "v": "m"
+ },
+ {
+  "id": "oido-119",
+  "tipo": "oido",
+  "escena": "puerta",
+  "pat": null,
+  "ru": "Кварти́ра сдаётся.",
+  "ops": [
+   "El apartamento se alquila",
+   "El apartamento se vende",
+   "El apartamento está sucio"
+  ],
+  "exp": "сдаётся: se alquila. Se vende sería продаётся.",
+  "v": "f"
+ },
+ {
+  "id": "oido-120",
+  "tipo": "oido",
+  "escena": "puerta",
+  "pat": "lugar",
+  "ru": "Вход с друго́й стороны́.",
+  "ops": [
+   "Se entra por el otro lado",
+   "La salida está enfrente",
+   "No hay otra entrada"
+  ],
+  "exp": "Un cartel clásico, siempre en la puerta que acabas de empujar.",
+  "v": "m"
+ },
+ {
+  "id": "trampa-61",
+  "tipo": "trampa",
+  "escena": null,
+  "pat": "lugar",
+  "es": "Voy a casa de un amigo",
+  "mal": "Я иду у друга",
+  "ru": "Я иду́ к дру́гу.",
+  "exp": "Si vas, к y dativo. Si ya estás allí, у y genitivo: я у дру́га.",
+  "v": "f"
+ },
+ {
+  "id": "trampa-62",
+  "tipo": "trampa",
+  "escena": null,
+  "pat": "lugar",
+  "es": "Vengo del trabajo",
+  "mal": "Я иду из работы",
+  "ru": "Я иду́ с рабо́ты.",
+  "exp": "Si vas «на», vuelves «с»: на рабо́ту, с рабо́ты. Con «в», vuelves «из».",
+  "v": "f"
+ },
+ {
+  "id": "trampa-63",
+  "tipo": "trampa",
+  "escena": null,
+  "pat": "lugar",
+  "es": "Vivo en la calle Pushkin",
+  "mal": "Я живу в улице Пушкина",
+  "ru": "Я живу́ на у́лице Пу́шкина.",
+  "exp": "La calle va con на, como una superficie.",
+  "v": "f"
+ },
+ {
+  "id": "trampa-64",
+  "tipo": "trampa",
+  "escena": null,
+  "pat": "lugar",
+  "es": "Estoy en el aeropuerto",
+  "mal": "Я на аэропорту",
+  "ru": "Я в аэропорту́.",
+  "exp": "Aeropuerto va con в. Y la terminación especial -у́ sale en pocas palabras: в лесу́, в саду́, в аэропорту́.",
+  "v": "f"
+ },
+ {
+  "id": "trampa-65",
+  "tipo": "trampa",
+  "escena": null,
+  "pat": "prefijos",
+  "es": "Salí de casa a las ocho",
+  "mal": "Я ушёл дом в восемь",
+  "ru": "Я вы́шел из до́ма в во́семь.",
+  "exp": "Salir de un lugar: вы́йти из y genitivo. La preposición no se puede quitar.",
+  "v": "f"
+ },
+ {
+  "id": "trampa-66",
+  "tipo": "trampa",
+  "escena": null,
+  "pat": "gustar",
+  "es": "Me gustaba leer",
+  "mal": "Я нравился читать",
+  "ru": "Мне нра́вилось чита́ть.",
+  "exp": "A quien le gusta va en dativo. Y como «leer» no tiene género, el verbo va en neutro.",
+  "v": "f"
+ },
+ {
+  "id": "trampa-67",
+  "tipo": "trampa",
+  "escena": null,
+  "pat": "gustar",
+  "es": "Necesito un consejo",
+  "mal": "Я нужен совет",
+  "ru": "Мне ну́жен сове́т.",
+  "exp": "Я ну́жен quiere decir «me necesitan a mí». Bonito, pero es otra cosa.",
+  "v": "f"
+ },
+ {
+  "id": "trampa-68",
+  "tipo": "trampa",
+  "escena": null,
+  "pat": "instrumental",
+  "es": "Soy ingeniero",
+  "mal": "Я есть инженером",
+  "ru": "Я инжене́р.",
+  "exp": "En presente, nada de instrumental ni de есть. Eso queda para el pasado: я был инжене́ром.",
+  "v": "f"
+ },
+ {
+  "id": "trampa-69",
+  "tipo": "trampa",
+  "escena": null,
+  "pat": "instrumental",
+  "es": "Quiero ser médico",
+  "mal": "Я хочу быть врач",
+  "ru": "Я хочу́ стать врачо́м.",
+  "exp": "Después de быть y стать, la profesión va en instrumental.",
+  "v": "f"
+ },
+ {
+  "id": "trampa-70",
+  "tipo": "trampa",
+  "escena": null,
+  "pat": "instrumental",
+  "es": "Estoy contento con el trabajo",
+  "mal": "Я доволен с работой",
+  "ru": "Я дово́лен рабо́той.",
+  "exp": "дово́лен ya pide instrumental, sin ninguna preposición.",
+  "v": "f"
+ },
+ {
+  "id": "trampa-71",
+  "tipo": "trampa",
+  "escena": null,
+  "pat": "instrumental",
+  "es": "Me interesa la historia",
+  "mal": "Я интересую история",
+  "ru": "Я интересу́юсь исто́рией.",
+  "exp": "Dos cosas: el verbo lleva -сь, y lo que te interesa va en instrumental.",
+  "v": "f"
+ },
+ {
+  "id": "trampa-72",
+  "tipo": "trampa",
+  "escena": null,
+  "pat": "genitivo",
+  "es": "No tengo hermanas",
+  "mal": "У меня нет сёстры",
+  "ru": "У меня́ нет сестёр.",
+  "exp": "нет y genitivo plural. сестёр no lleva terminación, pero gana una ё.",
+  "v": "f"
+ },
+ {
+  "id": "trampa-73",
+  "tipo": "trampa",
+  "escena": null,
+  "pat": "genitivo",
+  "es": "Hay mucha gente",
+  "mal": "Много люди",
+  "ru": "Здесь мно́го люде́й.",
+  "exp": "мно́го pide genitivo plural: люде́й.",
+  "v": "f"
+ },
+ {
+  "id": "trampa-74",
+  "tipo": "trampa",
+  "escena": null,
+  "pat": "genitivo",
+  "es": "Dos años",
+  "mal": "два лет",
+  "ru": "два го́да",
+  "exp": "Con 2, 3 y 4: го́да. Desde 5: лет, que viene de otra palabra.",
+  "v": "f"
+ },
+ {
+  "id": "trampa-75",
+  "tipo": "trampa",
+  "escena": null,
+  "pat": "genitivo",
+  "es": "Le tengo miedo a los perros",
+  "mal": "Я боюсь собаки",
+  "ru": "Я бою́сь соба́к.",
+  "exp": "боя́ться y genitivo. Si dices соба́ки, se entiende que es un solo perro en concreto.",
+  "v": "f"
+ },
+ {
+  "id": "trampa-76",
+  "tipo": "trampa",
+  "escena": null,
+  "pat": "concordancia",
+  "es": "Le pregunté a mi mamá",
+  "mal": "Я спросил маме",
+  "ru": "Я спроси́л ма́му.",
+  "exp": "спроси́ть va con acusativo, o con у ма́мы. En dativo, nunca.",
+  "v": "f"
+ },
+ {
+  "id": "trampa-77",
+  "tipo": "trampa",
+  "escena": null,
+  "pat": "concordancia",
+  "es": "Ella se casó",
+  "mal": "Она женилась",
+  "ru": "Она́ вы́шла за́муж.",
+  "exp": "жени́ться lo hace él. Ella «sale tras el marido»: вы́йти за́муж.",
+  "v": "f"
+ },
+ {
+  "id": "trampa-78",
+  "tipo": "trampa",
+  "escena": null,
+  "pat": "concordancia",
+  "es": "Mi dinero",
+  "mal": "мой деньги",
+  "ru": "мои́ де́ньги",
+  "exp": "де́ньги solo existe en plural, como «tijeras».",
+  "v": "f"
+ },
+ {
+  "id": "trampa-79",
+  "tipo": "trampa",
+  "escena": null,
+  "pat": "concordancia",
+  "es": "Esta noticia es buena",
+  "mal": "Эта новости хорошая",
+  "ru": "Э́то хоро́шая но́вость.",
+  "exp": "но́вость termina en ь y es femenina. Las palabras en -ость casi siempre lo son.",
+  "v": "f"
+ },
+ {
+  "id": "trampa-80",
+  "tipo": "trampa",
+  "escena": null,
+  "pat": "tiempo",
+  "es": "Todos los días compro pan",
+  "mal": "Каждый день я куплю хлеб",
+  "ru": "Ка́ждый день я покупа́ю хлеб.",
+  "exp": "Lo que se repite pide imperfectivo: покупа́ть. куплю́ es una sola vez, en el futuro.",
+  "v": "f"
+ },
+ {
+  "id": "trampa-81",
+  "tipo": "trampa",
+  "escena": null,
+  "pat": "tiempo",
+  "es": "Cuando llegue, te llamo",
+  "mal": "Когда я приезжаю, я тебе позвоню",
+  "ru": "Когда́ я прие́ду, я тебе́ позвоню́.",
+  "exp": "Si todavía no pasó, los dos verbos van en futuro.",
+  "v": "f"
+ },
+ {
+  "id": "trampa-82",
+  "tipo": "trampa",
+  "escena": null,
+  "pat": "tiempo",
+  "es": "Empecé a estudiar ruso",
+  "mal": "Я начал выучить русский",
+  "ru": "Я на́чал учи́ть ру́сский.",
+  "exp": "Después de нача́ть y ко́нчить, siempre imperfectivo: estás en el proceso.",
+  "v": "f"
+ },
+ {
+  "id": "trampa-83",
+  "tipo": "trampa",
+  "escena": null,
+  "pat": "condicion",
+  "es": "Si tuviera tiempo, iría",
+  "mal": "Если я буду время, я пойду",
+  "ru": "Е́сли бы у меня́ бы́ло вре́мя, я бы пошёл.",
+  "exp": "Lo imaginario lleva бы en las dos partes y el verbo en pasado.",
+  "v": "f"
+ },
+ {
+  "id": "trampa-84",
+  "tipo": "trampa",
+  "escena": null,
+  "pat": "cual",
+  "es": "La casa donde vivo",
+  "mal": "Дом, который я живу",
+  "ru": "Дом, в кото́ром я живу́.",
+  "exp": "Si el verbo pide в, la preposición se pone delante de кото́рый.",
+  "v": "f"
+ },
+ {
+  "id": "trampa-85",
+  "tipo": "trampa",
+  "escena": null,
+  "pat": "cual",
+  "es": "El amigo con el que hablé",
+  "mal": "Друг, который я говорил с",
+  "ru": "Друг, с кото́рым я говори́л.",
+  "exp": "La preposición nunca se queda al final. Va antes, como en español.",
+  "v": "f"
+ },
+ {
+  "id": "trampa-86",
+  "tipo": "trampa",
+  "escena": null,
+  "pat": "concordancia",
+  "es": "No quiero nada",
+  "mal": "Я хочу ничего",
+  "ru": "Я ничего́ не хочу́.",
+  "exp": "Doble negación obligatoria, igual que en español: ничего́ не.",
+  "v": "f"
+ },
+ {
+  "id": "dialogo-41",
+  "tipo": "dialogo",
+  "escena": "gato",
+  "pat": null,
+  "t": "El gato y la torta",
+  "lineas": [
+   {
+    "v": "f",
+    "ru": "Где торт?",
+    "es": "¿Dónde está la torta?"
+   },
+   {
+    "v": "m",
+    "ru": "Я не ел!",
+    "es": "¡Yo no comí!"
+   },
+   {
+    "v": "f",
+    "ru": "А кто съел?",
+    "es": "¿Y quién se la comió?"
+   },
+   {
+    "v": "m",
+    "ru": "Кот.",
+    "es": "El gato."
+   },
+   {
+    "v": "f",
+    "ru": "С ви́лкой?",
+    "es": "¿Con tenedor?"
+   }
+  ],
+  "nota": "съел: se lo comió entero. ел habría sido solo «estaba comiendo»."
+ },
+ {
+  "id": "dialogo-42",
+  "tipo": "dialogo",
+  "escena": "puerta",
+  "pat": null,
+  "t": "Salir de casa",
+  "lineas": [
+   {
+    "v": "m",
+    "ru": "Ты взяла́ ключи́?",
+    "es": "¿Agarraste las llaves?"
+   },
+   {
+    "v": "f",
+    "ru": "Я ду́мала, ты взял.",
+    "es": "Pensé que tú las habías agarrado."
+   },
+   {
+    "v": "m",
+    "ru": "А дверь?",
+    "es": "¿Y la puerta?"
+   },
+   {
+    "v": "f",
+    "ru": "Уже́ закры́та.",
+    "es": "Ya está cerrada."
+   }
+  ],
+  "nota": "взял y забы́л: las dos palabras del pánico en la puerta."
+ },
+ {
+  "id": "dialogo-43",
+  "tipo": "dialogo",
+  "escena": null,
+  "pat": null,
+  "t": "En el médico",
+  "lineas": [
+   {
+    "v": "f",
+    "ru": "На что жа́луетесь?",
+    "es": "¿Qué molestias tiene?"
+   },
+   {
+    "v": "m",
+    "ru": "Я пло́хо сплю.",
+    "es": "Duermo mal."
+   },
+   {
+    "v": "f",
+    "ru": "А ко́фе пьёте?",
+    "es": "¿Y toma café?"
+   },
+   {
+    "v": "m",
+    "ru": "То́лько шесть ча́шек.",
+    "es": "Solo seis tazas."
+   }
+  ],
+  "nota": "На что жа́луетесь? es «¿de qué se queja?», la pregunta de siempre en la consulta."
+ },
+ {
+  "id": "dialogo-44",
+  "tipo": "dialogo",
+  "escena": "reloj",
+  "pat": null,
+  "t": "La reunión",
+  "lineas": [
+   {
+    "v": "f",
+    "ru": "Ты был на встре́че?",
+    "es": "¿Estuviste en la reunión?"
+   },
+   {
+    "v": "m",
+    "ru": "Был. Два часа́.",
+    "es": "Estuve. Dos horas."
+   },
+   {
+    "v": "f",
+    "ru": "И что реши́ли?",
+    "es": "¿Y qué decidieron?"
+   },
+   {
+    "v": "m",
+    "ru": "Встре́титься ещё раз.",
+    "es": "Reunirnos otra vez."
+   }
+  ],
+  "nota": "Был, solo, ya es «sí, estuve»: en ruso se contesta repitiendo el verbo."
+ },
+ {
+  "id": "dialogo-45",
+  "tipo": "dialogo",
+  "escena": "puerta",
+  "pat": null,
+  "t": "Alquilando",
+  "lineas": [
+   {
+    "v": "m",
+    "ru": "Кварти́ра ещё сдаётся?",
+    "es": "¿Todavía se alquila el apartamento?"
+   },
+   {
+    "v": "f",
+    "ru": "Да. Тёплая, ти́хая.",
+    "es": "Sí. Cálido, tranquilo."
+   },
+   {
+    "v": "m",
+    "ru": "А сосе́ди?",
+    "es": "¿Y los vecinos?"
+   },
+   {
+    "v": "f",
+    "ru": "Оди́н. Он игра́ет на трубе́.",
+    "es": "Uno. Toca la trompeta."
+   }
+  ],
+  "nota": "за ме́сяц: por mes."
+ },
+ {
+  "id": "dialogo-46",
+  "tipo": "dialogo",
+  "escena": "telefono",
+  "pat": null,
+  "t": "Mensaje sin respuesta",
+  "lineas": [
+   {
+    "v": "f",
+    "ru": "Он прочита́л и не отве́тил.",
+    "es": "Lo leyó y no contestó."
+   },
+   {
+    "v": "m",
+    "ru": "Когда́?",
+    "es": "¿Cuándo?"
+   },
+   {
+    "v": "f",
+    "ru": "Мину́ту наза́д.",
+    "es": "Hace un minuto."
+   },
+   {
+    "v": "m",
+    "ru": "Дай ему́ две.",
+    "es": "Dale dos."
+   }
+  ],
+  "nota": "прочита́л: ya lo leyó. Dos palomitas azules y silencio."
+ },
+ {
+  "id": "dialogo-47",
+  "tipo": "dialogo",
+  "escena": "reloj",
+  "pat": null,
+  "t": "Perdí el vuelo",
+  "lineas": [
+   {
+    "v": "m",
+    "ru": "Извини́те, мой рейс уже́ улете́л?",
+    "es": "Disculpe, ¿mi vuelo ya salió?"
+   },
+   {
+    "v": "f",
+    "ru": "Вчера́.",
+    "es": "Ayer."
+   },
+   {
+    "v": "m",
+    "ru": "А когда́ сле́дующий?",
+    "es": "¿Y cuándo sale el siguiente?"
+   },
+   {
+    "v": "f",
+    "ru": "За́втра. Не опозда́йте.",
+    "es": "Mañana. No llegue tarde."
+   }
+  ],
+  "nota": "рейс es el vuelo, con número y hora. полёт es el hecho de volar."
+ },
+ {
+  "id": "dialogo-48",
+  "tipo": "dialogo",
+  "escena": "te",
+  "pat": null,
+  "t": "La receta",
+  "lineas": [
+   {
+    "v": "m",
+    "ru": "Ба́бушка, ско́лько муки́?",
+    "es": "Abuela, ¿cuánta harina?"
+   },
+   {
+    "v": "f",
+    "ru": "На глаз.",
+    "es": "A ojo."
+   },
+   {
+    "v": "m",
+    "ru": "А са́хара?",
+    "es": "¿Y azúcar?"
+   },
+   {
+    "v": "f",
+    "ru": "По вку́су.",
+    "es": "Al gusto."
+   },
+   {
+    "v": "m",
+    "ru": "А ско́лько печь?",
+    "es": "¿Y cuánto tiempo al horno?"
+   },
+   {
+    "v": "f",
+    "ru": "Пока́ не бу́дет гото́во.",
+    "es": "Hasta que esté listo."
+   }
+  ],
+  "nota": "на глаз: a ojo. Así están escritas todas las recetas de abuela."
+ },
+ {
+  "id": "dialogo-49",
+  "tipo": "dialogo",
+  "escena": null,
+  "pat": null,
+  "t": "Gimnasio",
+  "lineas": [
+   {
+    "v": "f",
+    "ru": "Ты хо́дишь в спортза́л?",
+    "es": "¿Vas al gimnasio?"
+   },
+   {
+    "v": "m",
+    "ru": "Да, второ́й год.",
+    "es": "Sí, llevo dos años."
+   },
+   {
+    "v": "f",
+    "ru": "И ско́лько раз ты был?",
+    "es": "¿Y cuántas veces has ido?"
+   },
+   {
+    "v": "m",
+    "ru": "Два.",
+    "es": "Dos."
+   }
+  ],
+  "nota": "со сле́дующей неде́ли: a partir de la próxima semana."
+ },
+ {
+  "id": "dialogo-50",
+  "tipo": "dialogo",
+  "escena": "ventana",
+  "pat": null,
+  "t": "El paraguas",
+  "lineas": [
+   {
+    "v": "f",
+    "ru": "Возьми́ зонт на вся́кий слу́чай.",
+    "es": "Llévate el paraguas por si acaso."
+   },
+   {
+    "v": "m",
+    "ru": "Не на́до, со́лнце.",
+    "es": "No hace falta, hay sol."
+   },
+   {
+    "v": "f",
+    "ru": "Ну смотри́.",
+    "es": "Bueno, tú sabrás."
+   },
+   {
+    "v": "m",
+    "ru": "Алло́… Ты была́ права́.",
+    "es": "Aló… Tenías razón."
+   }
+  ],
+  "nota": "на вся́кий слу́чай: por si acaso."
+ },
+ {
+  "id": "dialogo-51",
+  "tipo": "dialogo",
+  "escena": null,
+  "pat": null,
+  "t": "Taller de carros",
+  "lineas": [
+   {
+    "v": "m",
+    "ru": "Что с маши́ной?",
+    "es": "¿Qué tiene el carro?"
+   },
+   {
+    "v": "f",
+    "ru": "Что́-то стучи́т.",
+    "es": "Algo hace ruido."
+   },
+   {
+    "v": "m",
+    "ru": "Где?",
+    "es": "¿Dónde?"
+   },
+   {
+    "v": "f",
+    "ru": "В бага́жнике.",
+    "es": "En el baúl."
+   }
+  ],
+  "nota": "стучи́т: hace toc, toc. Así se explican los ruidos del carro."
+ },
+ {
+  "id": "dialogo-52",
+  "tipo": "dialogo",
+  "escena": "noche",
+  "pat": null,
+  "t": "Partida nocturna",
+  "lineas": [
+   {
+    "v": "f",
+    "ru": "Ты ещё игра́ешь?",
+    "es": "¿Sigues jugando?"
+   },
+   {
+    "v": "m",
+    "ru": "После́дняя игра́!",
+    "es": "¡La última partida!"
+   },
+   {
+    "v": "f",
+    "ru": "Ты э́то говори́л в по́лночь.",
+    "es": "Eso dijiste a medianoche."
+   },
+   {
+    "v": "m",
+    "ru": "Мы проигра́ли. Нельзя́ так зако́нчить.",
+    "es": "Perdimos. No se puede terminar así."
+   }
+  ],
+  "nota": "после́дняя игра́: la última partida. Nunca lo es."
+ },
+ {
+  "id": "dialogo-53",
+  "tipo": "dialogo",
+  "escena": null,
+  "pat": null,
+  "t": "Lag",
+  "lineas": [
+   {
+    "v": "m",
+    "ru": "Почему́ ты стои́шь?",
+    "es": "¿Por qué estás parado?"
+   },
+   {
+    "v": "f",
+    "ru": "У меня́ лага́ет!",
+    "es": "¡Tengo lag!"
+   },
+   {
+    "v": "m",
+    "ru": "А пи́цца в руке́?",
+    "es": "¿Y la pizza en la mano?"
+   },
+   {
+    "v": "f",
+    "ru": "Э́то то́же лаг.",
+    "es": "Eso también es lag."
+   }
+  ],
+  "nota": "У меня́ лага́ет: se me traba la conexión o el juego."
+ },
+ {
+  "id": "dialogo-54",
+  "tipo": "dialogo",
+  "escena": null,
+  "pat": null,
+  "t": "En la recepción",
+  "lineas": [
+   {
+    "v": "f",
+    "ru": "На чьё и́мя брони́ровали?",
+    "es": "¿A nombre de quién reservó?"
+   },
+   {
+    "v": "m",
+    "ru": "На моё.",
+    "es": "Al mío."
+   },
+   {
+    "v": "f",
+    "ru": "А как вас зову́т?",
+    "es": "¿Y cómo se llama usted?"
+   },
+   {
+    "v": "m",
+    "ru": "Хоро́ший вопро́с. Я о́чень уста́л.",
+    "es": "Buena pregunta. Estoy muy cansado."
+   }
+  ],
+  "nota": "на чьё и́мя: a nombre de quién."
+ },
+ {
+  "id": "dialogo-55",
+  "tipo": "dialogo",
+  "escena": null,
+  "pat": null,
+  "t": "Regalo",
+  "lineas": [
+   {
+    "v": "f",
+    "ru": "Угада́й, что я тебе́ купи́ла.",
+    "es": "Adivina qué te compré."
+   },
+   {
+    "v": "m",
+    "ru": "Носки́?",
+    "es": "¿Medias?"
+   },
+   {
+    "v": "f",
+    "ru": "Как ты узна́л?!",
+    "es": "¡¿Cómo supiste?!"
+   },
+   {
+    "v": "m",
+    "ru": "Де́сять лет уга́дываю.",
+    "es": "Llevo diez años adivinando."
+   }
+  ],
+  "nota": "Угада́й! es ¡adivina! уга́дывать: estar adivinando, una y otra vez."
+ },
+ {
+  "id": "dialogo-56",
+  "tipo": "dialogo",
+  "escena": null,
+  "pat": null,
+  "t": "El ruso es fácil",
+  "lineas": [
+   {
+    "v": "m",
+    "ru": "Ру́сский язы́к лёгкий?",
+    "es": "¿El ruso es fácil?"
+   },
+   {
+    "v": "f",
+    "ru": "О́чень. Шесть падеже́й.",
+    "es": "Mucho. Seis casos."
+   },
+   {
+    "v": "m",
+    "ru": "А исключе́ния есть?",
+    "es": "¿Y hay excepciones?"
+   },
+   {
+    "v": "f",
+    "ru": "Есть. Иногда́ э́то пра́вило.",
+    "es": "Sí. A veces son la regla."
+   }
+  ],
+  "nota": "паде́ж es «caso». Hay seis."
+ },
+ {
+  "id": "dialogo-57",
+  "tipo": "dialogo",
+  "escena": null,
+  "pat": null,
+  "t": "En la biblioteca",
+  "lineas": [
+   {
+    "v": "f",
+    "ru": "Вы взя́ли кни́гу на неде́лю.",
+    "es": "Se llevó el libro por una semana."
+   },
+   {
+    "v": "m",
+    "ru": "Да, я зна́ю.",
+    "es": "Sí, lo sé."
+   },
+   {
+    "v": "f",
+    "ru": "В про́шлом году́.",
+    "es": "El año pasado."
+   },
+   {
+    "v": "m",
+    "ru": "Я ме́дленно чита́ю по-ру́сски.",
+    "es": "Leo despacio en ruso."
+   }
+  ],
+  "nota": "на неде́лю: por una semana."
+ },
+ {
+  "id": "dialogo-58",
+  "tipo": "dialogo",
+  "escena": "noche",
+  "pat": null,
+  "t": "Silencio sospechoso",
+  "lineas": [
+   {
+    "v": "m",
+    "ru": "Как ти́хо.",
+    "es": "Qué silencio."
+   },
+   {
+    "v": "f",
+    "ru": "Сли́шком ти́хо.",
+    "es": "Demasiado silencio."
+   },
+   {
+    "v": "m",
+    "ru": "Где де́ти?",
+    "es": "¿Dónde están los niños?"
+   },
+   {
+    "v": "f",
+    "ru": "И где кра́ски?",
+    "es": "¿Y dónde están las pinturas?"
+   }
+  ],
+  "nota": "подозри́тельно: sospechosamente. Todo padre conoce esta palabra."
+ },
+ {
+  "id": "dialogo-59",
+  "tipo": "dialogo",
+  "escena": "te",
+  "pat": null,
+  "t": "Primera cita",
+  "lineas": [
+   {
+    "v": "f",
+    "ru": "Расскажи́ о себе́.",
+    "es": "Cuéntame de ti."
+   },
+   {
+    "v": "m",
+    "ru": "Я люблю́ живо́тных и тишину́.",
+    "es": "Me gustan los animales y el silencio."
+   },
+   {
+    "v": "f",
+    "ru": "А шу́мные компа́нии?",
+    "es": "¿Y los grupos ruidosos?"
+   },
+   {
+    "v": "m",
+    "ru": "Я люблю́ живо́тных и тишину́.",
+    "es": "Me gustan los animales y el silencio."
+   }
+  ],
+  "nota": "Расскажи́ о себе́: cuéntame de ti. También cae en el examen oral."
+ },
+ {
+  "id": "dialogo-60",
+  "tipo": "dialogo",
+  "escena": null,
+  "pat": null,
+  "t": "En el museo",
+  "lineas": [
+   {
+    "v": "f",
+    "ru": "Карти́ны нельзя́ тро́гать!",
+    "es": "¡No se pueden tocar los cuadros!"
+   },
+   {
+    "v": "m",
+    "ru": "Я не тро́гаю, я сплю.",
+    "es": "No los toco, estoy durmiendo."
+   },
+   {
+    "v": "f",
+    "ru": "На дива́не восемна́дцатого ве́ка?!",
+    "es": "¡¿En un sofá del siglo dieciocho?!"
+   }
+  ],
+  "nota": "тро́гать рука́ми: tocar con las manos. Instrumental sin preposición."
+ },
+ {
+  "id": "cultura-64",
+  "tipo": "cultura",
+  "escena": "patio",
+  "pat": null,
+  "t": "El banco del portal",
+  "es": "Frente a muchos edificios hay un banco donde se sientan las vecinas mayores. Saben quién entra, con quién y a qué hora.",
+  "ru": "Ба́бушки всё зна́ют.",
+  "res": "Las abuelas lo saben todo.",
+  "v": "f"
+ },
+ {
+  "id": "cultura-65",
+  "tipo": "cultura",
+  "escena": "puerta",
+  "pat": null,
+  "t": "El gorro es un tema serio",
+  "es": "En invierno, salir sin gorro provoca comentarios de la familia, de los vecinos y hasta de desconocidos en la parada.",
+  "ru": "Где твоя́ ша́пка?",
+  "res": "¿Dónde está tu gorro?",
+  "v": "f"
+ },
+ {
+  "id": "cultura-66",
+  "tipo": "cultura",
+  "escena": "te",
+  "pat": null,
+  "t": "Kvas",
+  "es": "Квас es una bebida fermentada, por lo general de pan de centeno. En verano se vendía en la calle desde tanques amarillos con ruedas.",
+  "ru": "Холо́дный квас, пожа́луйста.",
+  "res": "Un kvas frío, por favor.",
+  "v": "f"
+ },
+ {
+  "id": "cultura-67",
+  "tipo": "cultura",
+  "escena": "te",
+  "pat": null,
+  "t": "La bolsa de bolsas",
+  "es": "En muchas cocinas hay una bolsa llena de bolsas. Se llama паке́т с паке́тами y nadie se atreve a botarla.",
+  "ru": "Паке́т лежи́т в паке́те.",
+  "res": "La bolsa está dentro de la bolsa.",
+  "v": "f"
+ },
+ {
+  "id": "cultura-68",
+  "tipo": "cultura",
+  "escena": null,
+  "pat": null,
+  "t": "Matrioska",
+  "es": "La primera se hizo a finales del siglo XIX, y su nombre viene de Матрёна, un nombre de mujer.",
+  "ru": "В матрёшке ещё одна́ матрёшка.",
+  "res": "Dentro de la matrioska hay otra matrioska.",
+  "v": "f"
+ },
+ {
+  "id": "cultura-69",
+  "tipo": "cultura",
+  "escena": "tren",
+  "pat": null,
+  "t": "El Transiberiano tiene reloj propio",
+  "es": "Durante décadas, todos los trenes de Rusia usaron la hora de Moscú. Podías estar en Vladivostok y leer un boleto siete horas atrasado.",
+  "ru": "Э́то моско́вское вре́мя?",
+  "res": "¿Esta es hora de Moscú?",
+  "v": "f"
+ },
+ {
+  "id": "cultura-70",
+  "tipo": "cultura",
+  "escena": "ventana",
+  "pat": null,
+  "t": "Vitaminas en frasco",
+  "es": "En otoño se preparan conservas: pepinillos, tomates, mermelada. El balcón se convierte en despensa.",
+  "ru": "Ба́бушка сде́лала варе́нье.",
+  "res": "La abuela hizo mermelada.",
+  "v": "f"
+ },
+ {
+  "id": "cultura-71",
+  "tipo": "cultura",
+  "escena": "puerta",
+  "pat": null,
+  "t": "El pan y la sal",
+  "es": "A los invitados importantes y a los recién casados se los recibe con un pan redondo y sal. De ahí viene la palabra para «hospitalario»: хлебосо́льный.",
+  "ru": "Хлеб да соль!",
+  "res": "¡Pan y sal!",
+  "v": "f"
+ },
+ {
+  "id": "cultura-72",
+  "tipo": "cultura",
+  "escena": "ventana",
+  "pat": null,
+  "t": "Dos azules",
+  "es": "El azul son dos colores: си́ний es azul oscuro y голубо́й es celeste. Para un ruso son tan distintos como rojo y rosado.",
+  "ru": "Не́бо голубо́е, а мо́ре си́нее.",
+  "res": "El cielo es celeste y el mar es azul.",
+  "v": "f"
+ },
+ {
+  "id": "cultura-73",
+  "tipo": "cultura",
+  "escena": null,
+  "pat": null,
+  "t": "La mano y el brazo",
+  "es": "рука́ es la mano y también el brazo. нога́ es el pie y también la pierna. El contexto dice hasta dónde llega.",
+  "ru": "У меня́ боли́т рука́.",
+  "res": "Me duele el brazo, o la mano.",
+  "v": "f"
+ },
+ {
+  "id": "cultura-74",
+  "tipo": "cultura",
+  "escena": "reloj",
+  "pat": null,
+  "t": "Los meses no llevan mayúscula",
+  "es": "янва́рь, суббо́та, ру́сский: meses, días e idiomas van en minúscula, igual que en español.",
+  "ru": "Я роди́лся в январе́.",
+  "res": "Nací en enero.",
+  "v": "f"
+ },
+ {
+  "id": "cultura-75",
+  "tipo": "cultura",
+  "escena": null,
+  "pat": null,
+  "t": "Gagarin dijo «vámonos»",
+  "es": "Al despegar el 12 de abril de 1961, Yuri Gagarin dijo una palabra que hoy todo el mundo repite al arrancar cualquier cosa.",
+  "ru": "Пое́хали!",
+  "res": "¡Vámonos!",
+  "v": "f"
+ },
+ {
+  "id": "cultura-76",
+  "tipo": "cultura",
+  "escena": null,
+  "pat": null,
+  "t": "Palabras que engañan",
+  "es": "Магази́н es una tienda, фами́лия es el apellido y арти́ст es un actor o cantante. Parecen español, pero te engañan.",
+  "ru": "Как ва́ша фами́лия?",
+  "res": "¿Cuál es su apellido?",
+  "v": "f"
+ },
+ {
+  "id": "cultura-77",
+  "tipo": "cultura",
+  "escena": "ventana",
+  "pat": null,
+  "t": "La nieve tiene calendario",
+  "es": "La primera nieve puede caer en octubre. Es пе́рвый снег, y mucha gente la anuncia como si fuera noticia.",
+  "ru": "Смотри́, пе́рвый снег!",
+  "res": "¡Mira, la primera nieve!",
+  "v": "f"
+ },
+ {
+  "id": "cultura-78",
+  "tipo": "cultura",
+  "escena": null,
+  "pat": null,
+  "t": "Krokodil Guena",
+  "es": "Un cocodrilo que trabaja de cocodrilo en el zoológico y toca el acordeón en su cumpleaños. Es el mejor amigo de Cheburashka.",
+  "ru": "Крокоди́л игра́ет на гармо́шке.",
+  "res": "El cocodrilo toca el acordeón.",
+  "v": "f"
+ },
+ {
+  "id": "cultura-79",
+  "tipo": "cultura",
+  "escena": "patio",
+  "pat": null,
+  "t": "Hockey en el patio",
+  "es": "En invierno, muchos patios se inundan a propósito: el agua se congela y ya hay pista. Se llama коро́бка, «caja», por las vallas de madera.",
+  "ru": "Пойдём на като́к!",
+  "res": "¡Vamos a la pista de hielo!",
+  "v": "f"
+ },
+ {
+  "id": "jerga-39",
+  "tipo": "jerga",
+  "escena": null,
+  "pat": null,
+  "ru": "Коро́че…",
+  "es": "En resumen…",
+  "nota": "La muletilla número uno. Suele abrir historias muy largas.",
+  "v": "m"
+ },
+ {
+  "id": "jerga-40",
+  "tipo": "jerga",
+  "escena": null,
+  "pat": null,
+  "ru": "Ти́па.",
+  "es": "Como que, tipo.",
+  "nota": "Igual que «tipo» en español: rellena mientras piensas.",
+  "v": "m"
+ },
+ {
+  "id": "jerga-41",
+  "tipo": "jerga",
+  "escena": null,
+  "pat": null,
+  "ru": "Блин!",
+  "es": "¡Caramba!",
+  "nota": "Literalmente, «panqueque». Reemplaza a una palabra mucho peor.",
+  "v": "m"
+ },
+ {
+  "id": "jerga-42",
+  "tipo": "jerga",
+  "escena": null,
+  "pat": null,
+  "ru": "Пипе́ц.",
+  "es": "Qué desastre.",
+  "nota": "Suave, pero informal. Para cuando todo salió mal.",
+  "v": "m"
+ },
+ {
+  "id": "jerga-43",
+  "tipo": "jerga",
+  "escena": null,
+  "pat": null,
+  "ru": "И́мба.",
+  "es": "Está rotísimo.",
+  "nota": "Del inglés imbalanced. En juegos, algo demasiado fuerte; fuera de ellos, algo buenísimo.",
+  "v": "m"
+ },
+ {
+  "id": "jerga-44",
+  "tipo": "jerga",
+  "escena": null,
+  "pat": null,
+  "ru": "И́зи.",
+  "es": "Fácil.",
+  "nota": "Del inglés easy. En un chat de juego, casi siempre es para molestar.",
+  "v": "m"
+ },
+ {
+  "id": "jerga-45",
+  "tipo": "jerga",
+  "escena": null,
+  "pat": null,
+  "ru": "Я в де́ле.",
+  "es": "Cuenta conmigo.",
+  "nota": "Literalmente, «estoy en el asunto».",
+  "v": "m"
+ },
+ {
+  "id": "jerga-46",
+  "tipo": "jerga",
+  "escena": null,
+  "pat": null,
+  "ru": "Не гони́.",
+  "es": "No inventes.",
+  "nota": "Para quien exagera. También puede ser «no corras».",
+  "v": "m"
+ },
+ {
+  "id": "jerga-47",
+  "tipo": "jerga",
+  "escena": null,
+  "pat": null,
+  "ru": "Ду́шно.",
+  "es": "Qué intenso, qué pesado.",
+  "nota": "Es «sofocante», por falta de aire. En jerga, alguien que corrige cada detalle es ду́шный.",
+  "v": "m"
+ },
+ {
+  "id": "jerga-48",
+  "tipo": "jerga",
+  "escena": null,
+  "pat": null,
+  "ru": "Вайб.",
+  "es": "Vibra, ambiente.",
+  "nota": "Del inglés vibe. хоро́ший вайб: buena vibra.",
+  "v": "m"
+ },
+ {
+  "id": "jerga-49",
+  "tipo": "jerga",
+  "escena": null,
+  "pat": null,
+  "ru": "Респе́кт!",
+  "es": "¡Respeto!",
+  "nota": "Reconocer que alguien lo hizo muy bien.",
+  "v": "m"
+ },
+ {
+  "id": "jerga-50",
+  "tipo": "jerga",
+  "escena": null,
+  "pat": null,
+  "ru": "Всё пучко́м.",
+  "es": "Todo bien.",
+  "nota": "Literalmente, «todo en manojo», como las hierbas atadas. Suena relajado.",
+  "v": "m"
+ },
+ {
+  "id": "jerga-51",
+  "tipo": "jerga",
+  "escena": null,
+  "pat": null,
+  "ru": "По хо́ду.",
+  "es": "Parece que.",
+  "nota": "по хо́ду, мы опозда́ли: parece que llegamos tarde.",
+  "v": "m"
+ },
+ {
+  "id": "jerga-52",
+  "tipo": "jerga",
+  "escena": null,
+  "pat": null,
+  "ru": "Я вы́пал.",
+  "es": "Me morí de la impresión.",
+  "nota": "Literalmente, «me caí hacia afuera». Cuando algo te deja sin palabras.",
+  "v": "m"
+ },
+ {
+  "id": "jerga-53",
+  "tipo": "jerga",
+  "escena": null,
+  "pat": null,
+  "ru": "Чи́лить.",
+  "es": "Estar de relax.",
+  "nota": "Del inglés chill. я чи́лю: estoy relajado, no me molesten.",
+  "v": "m"
+ },
+ {
+  "id": "jerga-54",
+  "tipo": "jerga",
+  "escena": null,
+  "pat": null,
+  "ru": "Фигня́.",
+  "es": "Una tontería.",
+  "nota": "Vale para algo sin importancia o de mala calidad. Informal.",
+  "v": "m"
+ },
+ {
+  "id": "micro-34",
+  "tipo": "micro",
+  "escena": "reloj",
+  "pat": null,
+  "t": "Буди́льник",
+  "lineas": [
+   {
+    "v": "n",
+    "ru": "Я живу́ оди́н.",
+    "es": "Vivo solo."
+   },
+   {
+    "v": "n",
+    "ru": "У́тром буди́льник не звони́л.",
+    "es": "Por la mañana no sonó el despertador."
+   },
+   {
+    "v": "n",
+    "ru": "Кто́-то вы́ключил его́ и написа́л: «Поспи́ ещё».",
+    "es": "Alguien lo apagó y escribió: «Duerme un poco más»."
+   }
+  ]
+ },
+ {
+  "id": "micro-35",
+  "tipo": "micro",
+  "escena": "te",
+  "pat": null,
+  "t": "Чек",
+  "lineas": [
+   {
+    "v": "n",
+    "ru": "Я купи́л хлеб и молоко́.",
+    "es": "Compré pan y leche."
+   },
+   {
+    "v": "n",
+    "ru": "В че́ке бы́ло три това́ра.",
+    "es": "En el recibo había tres productos."
+   },
+   {
+    "v": "n",
+    "ru": "Тре́тий — «свеча́».",
+    "es": "El tercero: «vela»."
+   },
+   {
+    "v": "n",
+    "ru": "Ве́чером вы́ключили свет.",
+    "es": "Por la noche se fue la luz."
+   }
+  ]
+ },
+ {
+  "id": "micro-36",
+  "tipo": "micro",
+  "escena": "noche",
+  "pat": null,
+  "t": "Тень",
+  "lineas": [
+   {
+    "v": "n",
+    "ru": "Я иду́ под фонаря́ми.",
+    "es": "Camino bajo los faroles."
+   },
+   {
+    "v": "n",
+    "ru": "Моя́ тень идёт впереди́ меня́.",
+    "es": "Mi sombra va delante de mí."
+   },
+   {
+    "v": "n",
+    "ru": "Я останови́лся. Она́ — нет.",
+    "es": "Me detuve. Ella no."
+   }
+  ]
+ },
+ {
+  "id": "micro-37",
+  "tipo": "micro",
+  "escena": "gato",
+  "pat": null,
+  "t": "Кот и дверь",
+  "lineas": [
+   {
+    "v": "n",
+    "ru": "Ко́шка про́сит откры́ть дверь.",
+    "es": "La gata pide que le abran la puerta."
+   },
+   {
+    "v": "n",
+    "ru": "Я открыва́ю. Она́ не выхо́дит.",
+    "es": "Abro. No sale."
+   },
+   {
+    "v": "n",
+    "ru": "Она́ про́сто впусти́ла кого́-то.",
+    "es": "Solo dejó entrar a alguien."
+   }
+  ]
+ },
+ {
+  "id": "micro-38",
+  "tipo": "micro",
+  "escena": "telefono",
+  "pat": null,
+  "t": "Перево́дчик",
+  "lineas": [
+   {
+    "v": "n",
+    "ru": "Моя́ соба́ка ла́ет на шкаф.",
+    "es": "Mi perra le ladra al armario."
+   },
+   {
+    "v": "n",
+    "ru": "Я включи́л перево́дчик для соба́к.",
+    "es": "Encendí el traductor para perros."
+   },
+   {
+    "v": "n",
+    "ru": "Он написа́л: «Выходи́, мы тебя́ ви́дим».",
+    "es": "Escribió: «Sal, te estamos viendo»."
+   }
+  ]
+ },
+ {
+  "id": "micro-39",
+  "tipo": "micro",
+  "escena": "te",
+  "pat": null,
+  "t": "Ба́бушкин суп",
+  "lineas": [
+   {
+    "v": "n",
+    "ru": "Ба́бушка звони́т: «Суп на плите́».",
+    "es": "Llama la abuela: «La sopa está en la estufa»."
+   },
+   {
+    "v": "n",
+    "ru": "Я прихожу́, суп ещё горя́чий.",
+    "es": "Llego, y la sopa todavía está caliente."
+   },
+   {
+    "v": "n",
+    "ru": "Ба́бушка живёт в друго́м го́роде.",
+    "es": "La abuela vive en otra ciudad."
+   },
+   {
+    "v": "n",
+    "ru": "Она́ прие́хала без звонка́. Сюрпри́з!",
+    "es": "Vino sin avisar. ¡Sorpresa!"
+   }
+  ]
+ },
+ {
+  "id": "micro-40",
+  "tipo": "micro",
+  "escena": "tren",
+  "pat": null,
+  "t": "Ме́сто у окна́",
+  "lineas": [
+   {
+    "v": "n",
+    "ru": "Ря́дом со мной сиди́т стари́к.",
+    "es": "A mi lado va sentado un viejo."
+   },
+   {
+    "v": "n",
+    "ru": "Он ма́шет ка́ждому до́му.",
+    "es": "Saluda con la mano a cada casa."
+   },
+   {
+    "v": "n",
+    "ru": "«Вы всех там зна́ете?» — «Нет. Но вдруг кто́-то ждёт».",
+    "es": "«¿Conoce a todos ahí?» «No. Pero quizás alguien espera»."
+   }
+  ]
+ },
+ {
+  "id": "micro-41",
+  "tipo": "micro",
+  "escena": "ascensor",
+  "pat": null,
+  "t": "Лифтёр",
+  "lineas": [
+   {
+    "v": "n",
+    "ru": "Лифт застря́л. Го́лос говори́т: «Не волну́йтесь».",
+    "es": "El ascensor se trabó. Una voz dice: «No se preocupe»."
+   },
+   {
+    "v": "n",
+    "ru": "Че́рез час прие́хал ма́стер.",
+    "es": "Una hora después llegó el técnico."
+   },
+   {
+    "v": "n",
+    "ru": "«С кем вы говори́ли? Связь не рабо́тает».",
+    "es": "«¿Con quién hablaba? El intercomunicador no funciona»."
+   }
+  ]
+ },
+ {
+  "id": "micro-42",
+  "tipo": "micro",
+  "escena": "metro",
+  "pat": null,
+  "t": "Телефо́н",
+  "lineas": [
+   {
+    "v": "n",
+    "ru": "В метро́ я нашёл чужо́й телефо́н.",
+    "es": "En el metro encontré un teléfono ajeno."
+   },
+   {
+    "v": "n",
+    "ru": "Он зазвони́л. На экра́не бы́ло моё и́мя.",
+    "es": "Sonó. En la pantalla estaba mi nombre."
+   }
+  ]
+ },
+ {
+  "id": "micro-43",
+  "tipo": "micro",
+  "escena": "te",
+  "pat": null,
+  "t": "Слова́рь",
+  "lineas": [
+   {
+    "v": "n",
+    "ru": "Я учу́ но́вый язы́к.",
+    "es": "Estoy aprendiendo un idioma nuevo."
+   },
+   {
+    "v": "n",
+    "ru": "Сего́дня я по́нял пе́сню.",
+    "es": "Hoy entendí una canción."
+   },
+   {
+    "v": "n",
+    "ru": "Пото́м я по́нял, что она́ гру́стная.",
+    "es": "Después entendí que era triste."
+   },
+   {
+    "v": "n",
+    "ru": "Ра́ньше я под неё танцева́л.",
+    "es": "Antes yo la bailaba."
+   }
+  ]
+ },
+ {
+  "id": "micro-44",
+  "tipo": "micro",
+  "escena": "puerta",
+  "pat": null,
+  "t": "Сосе́дка",
+  "lineas": [
+   {
+    "v": "n",
+    "ru": "Сосе́дка ка́ждый день остава́лась до́ма одна́.",
+    "es": "La vecina se quedaba sola en casa todos los días."
+   },
+   {
+    "v": "n",
+    "ru": "Я попроси́л у неё соль. Соль у меня́ была́.",
+    "es": "Le pedí sal. Yo tenía sal."
+   },
+   {
+    "v": "n",
+    "ru": "Тепе́рь мы ка́ждый день пьём чай.",
+    "es": "Ahora tomamos té todos los días."
+   }
+  ]
+ },
+ {
+  "id": "micro-45",
+  "tipo": "micro",
+  "escena": "noche",
+  "pat": null,
+  "t": "Игро́к",
+  "lineas": [
+   {
+    "v": "n",
+    "ru": "Мой брат давно́ не игра́ет.",
+    "es": "Mi hermano no juega desde hace mucho."
+   },
+   {
+    "v": "n",
+    "ru": "Вчера́ его́ персона́ж был онла́йн.",
+    "es": "Ayer su personaje estaba en línea."
+   },
+   {
+    "v": "n",
+    "ru": "Он стоя́л у воро́т и маха́л мне руко́й.",
+    "es": "Estaba junto al portón y me saludaba con la mano."
+   }
+  ]
+ },
+ {
+  "id": "micro-46",
+  "tipo": "micro",
+  "escena": "te",
+  "pat": null,
+  "t": "По́вар",
+  "lineas": [
+   {
+    "v": "n",
+    "ru": "В рестора́не мне принесли́ суп.",
+    "es": "En el restaurante me trajeron una sopa."
+   },
+   {
+    "v": "n",
+    "ru": "Я сказа́л: «Я ничего́ не зака́зывал».",
+    "es": "Dije: «Yo no pedí nada»."
+   },
+   {
+    "v": "n",
+    "ru": "«Ещё нет», — отве́тил официа́нт.",
+    "es": "«Todavía no», contestó el mesero."
+   }
+  ]
+ },
+ {
+  "id": "micro-47",
+  "tipo": "micro",
+  "escena": "ventana",
+  "pat": null,
+  "t": "Снег",
+  "lineas": [
+   {
+    "v": "n",
+    "ru": "У́тром весь двор был бе́лый.",
+    "es": "Por la mañana todo el patio estaba blanco."
+   },
+   {
+    "v": "n",
+    "ru": "На снегу́ была́ одна́ доро́жка следо́в.",
+    "es": "En la nieve había un solo rastro de huellas."
+   },
+   {
+    "v": "n",
+    "ru": "Она́ начина́лась посреди́ двора́.",
+    "es": "Empezaba en medio del patio."
    }
   ]
  }

@@ -202,7 +202,7 @@ Quiero agua|Я хочу вода|Я хочу' воды'.|Un poco de algo: вод
 # título | nota | escena | f:ruso=español ; m:...
 DI='''En la farmacia|от ка'шля es «contra la tos»: con от va la enfermedad.||f:Что вас беспоко'ит?=¿Qué le molesta?;m:У меня' ка'шель.=Tengo tos.;f:Давно'?=¿Desde hace mucho?;m:Три дня.=Tres días.;f:Вот, от ка'шля.=Aquí tiene, para la tos.
 El gato y la cama|слезь es «bájate». El gato entiende, pero no está de acuerdo.|gato|f:Кот опя'ть на крова'ти!=¡El gato otra vez en la cama!;m:Скажи' ему', что нельзя'.=Dile que no se puede.;f:Я говори'ла.=Se lo dije.;m:И что он?=¿Y él qué?;f:Спит.=Duerme.
-Dieta|с понеде'льника: desde el lunes. Así empiezan todas las dietas.|te|m:Хо'чешь торт?=¿Quieres tarta?;f:Нет, я на дие'те.=No, estoy a dieta.;m:Он шокола'дный.=Es de chocolate.;f:Дие'та с понеде'льника.=La dieta es desde el lunes.
+Dieta|с понеде'льника: desde el lunes. Así empiezan todas las dietas.|te|m:Хо'чешь торт?=¿Quieres torta?;f:Нет, я на дие'те.=No, estoy a dieta.;m:Он шокола'дный.=Es de chocolate.;f:Дие'та с понеде'льника.=La dieta es desde el lunes.
 Cinco minutos más|ещё пять мину'т es una medida de tiempo muy flexible.|reloj|f:Встава'й, уже' во'семь!=¡Levántate, ya son las ocho!;m:Ещё пять мину'т.=Cinco minutos más.;f:Ты э'то сказа'л в семь.=Eso dijiste a las siete.
 Perdido|пря'мо y нале'во: con esas dos ya puedes seguir a alguien.|patio|m:Извини'те, где метро'?=Disculpe, ¿dónde está el metro?;f:Иди'те пря'мо, пото'м нале'во.=Siga recto y luego a la izquierda.;m:Далеко'?=¿Está lejos?;f:Нет, пять мину'т.=No, cinco minutos.
 Wifi|паро'ль es la contraseña. Suele preguntarse antes que el menú.|te|m:Како'й у вас паро'ль от вайфа'я?=¿Cuál es la clave del wifi?;f:«Снача'ла ко'фе».=«Primero café».;m:Хорошо', оди'н ко'фе.=Bueno, un café.;f:Нет, э'то паро'ль.=No, esa es la clave.
@@ -221,7 +221,7 @@ El vecino nuevo|над ва'ми: encima de ustedes.|puerta|m:Здра'вств�
 Libro|Чем ко'нчилось? pregunta cómo acabó.||m:Ты дочита'ла кни'гу?=¿Terminaste el libro?;f:Да.=Sí.;m:И чем всё ко'нчилось?=¿Y cómo acabó todo?;f:После'дней страни'цы нет.=Falta la última página.
 Vacaciones|на мо'ре sirve para «al mar» y para «en el mar».|tren|f:Куда' ты пое'дешь ле'том?=¿A dónde irás en verano?;m:На мо'ре. А ты?=Al mar. ¿Y tú?;f:На дива'н.=Al sofá.
 Plantas|поли'ть es regar.|ventana|f:Ты поли'л цветы'?=¿Regaste las flores?;m:Да, ка'ждый день.=Sí, todos los días.;f:Они' пла'стиковые.=Son de plástico.
-En el tren|ве'рхняя y ни'жняя: la litera de arriba y la de abajo.|tren|f:У вас ве'рхнее ме'сто?=¿Tiene la litera de arriba?;m:Да.=Sí.;f:Дава'йте поменя'емся?=¿Cambiamos?;m:Дава'йте. Я бою'сь высоты'.=Vale. Me dan miedo las alturas.'''
+En el tren|ве'рхняя y ни'жняя: la litera de arriba y la de abajo.|tren|f:У вас ве'рхнее ме'сто?=¿Tiene la litera de arriba?;m:Да.=Sí.;f:Дава'йте поменя'емся?=¿Cambiamos?;m:Дава'йте. Я бою'сь высоты'.=Dale. Me dan miedo las alturas.'''
 # título | texto | ruso | español | escena
 CU='''El 1 de septiembre|Es el День зна'ний, el primer día de escuela en todo el país. Los niños van con flores para la maestra.|С Днём зна'ний!|¡Feliz Día del Conocimiento!|patio
 Año Nuevo antes que Navidad|La gran fiesta es la noche del 31: árbol, regalos y cena son de Año Nuevo. La Navidad ortodoxa llega después, el 7 de enero.|С Но'вым го'дом!|¡Feliz Año Nuevo!|noche
@@ -263,12 +263,12 @@ JE='''Го!|¡Vamos!|Del inglés go, recortado de todo. Vale como respuesta comp
 Отста'нь!|¡Déjame!|Para quien insiste demasiado. Con cariño o sin él.
 Прико'льно.|Qué curioso, qué divertido.|De прико'л, broma. Informal y muy frecuente.
 Обло'м.|Qué chasco.|Cuando un plan se cae en el último momento.
-Ору'!|¡Me parto!|Literalmente «grito». Se escribe cuando algo da mucha risa.
-Чува'к.|Tío, colega.|Como «dude». Suena un poco a película doblada.
-Лох.|Pringado, ingenuo.|Es un insulto, aunque leve. Mejor entenderlo que usarlo.
-Халя'ва.|Algo gratis.|Lo que se consigue sin pagar ni esforzarse. на халя'ву: de gorra.
+Ору'!|¡Me muero de risa!|Literalmente «grito». Se escribe cuando algo da mucha risa.
+Чува'к.|Compadre, viejo.|Como «dude». Suena un poco a película doblada.
+Лох.|Tonto, ingenuo.|Es un insulto, aunque leve. Mejor entenderlo que usarlo.
+Халя'ва.|Algo gratis.|Lo que se consigue sin pagar ni esforzarse. на халя'ву: sin pagar.
 Тусо'вка.|Fiesta, reunión.|También el grupo de gente con el que andas.
-Ба'бки.|Dinero, pasta.|También significa «ancianas». El contexto ayuda.
+Ба'бки.|Dinero, plata.|También significa «ancianas». El contexto ayuda.
 Вали' отсю'да.|Lárgate de aquí.|Brusco. Lo oirás en películas.
 Ты го'нишь?|¿Me estás tomando el pelo?|гнать es «empujar, correr» y, en jerga, decir disparates.
 Тупи'ть.|Estar espeso.|я туплю': hoy no me funciona la cabeza.
@@ -276,7 +276,7 @@ JE='''Го!|¡Vamos!|Del inglés go, recortado de todo. Vale como respuesta comp
 Хайп.|Moda, revuelo.|Del inglés hype.
 Лайк.|Un «me gusta».|поста'вить лайк es «poner» un me gusta.
 Ку!|¡Hola!|Saludo de chat, muy corto y juvenil.
-Не пари'сь.|No te rayes.|па'риться es sudar en la banya, y también agobiarse.
+Не пари'сь.|No te agobies.|па'риться es sudar en la banya, y también agobiarse.
 Кайф!|¡Qué gustazo!|Para un placer sencillo: una ducha, un café, el silencio.'''
 # título | escena | ruso=español ; ...
 MI='''Часы'|reloj|Мои' часы' останови'лись в три часа'.=Mi reloj se detuvo a las tres.;Я купи'л но'вые.=Compré otro.;Они' то'же пока'зывают три.=También marca las tres.;И на у'лице всё ещё темно'.=Y afuera sigue oscuro.
