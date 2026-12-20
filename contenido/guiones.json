@@ -185,7 +185,7 @@
  {
   "id": "h-vecinos",
   "t": "Cinco vecinos",
-  "d": "Сосе'ди",
+  "d": "Сосе́ди",
   "tema": "lugar",
   "nivel": "A1",
   "lineas": [
@@ -3913,7 +3913,7 @@
  {
   "id": "h-pescado",
   "t": "¿Quién se comió el pescado?",
-  "d": "Где ры'ба?",
+  "d": "Где ры́ба?",
   "tema": "lugar",
   "nivel": "A1",
   "lineas": [
@@ -7916,7 +7916,7 @@
  {
   "id": "h-caja",
   "t": "La caja",
-  "d": "Коро'бка",
+  "d": "Коро́бка",
   "tema": "lugar",
   "nivel": "A2",
   "lineas": [
@@ -11916,7 +11916,7 @@
  {
   "id": "h-paraguas",
   "t": "Un paraguas para cinco",
-  "d": "Оди'н зонт",
+  "d": "Оди́н зонт",
   "tema": "lugar",
   "nivel": "A2",
   "lineas": [
@@ -15711,7 +15711,7 @@
  {
   "id": "h-medico",
   "t": "El gato va al médico",
-  "d": "Кот у врача'",
+  "d": "Кот у врача́",
   "tema": "lugar",
   "nivel": "A2",
   "lineas": [
@@ -19672,7 +19672,7 @@
  {
   "id": "h-tren",
   "t": "El tren equivocado",
-  "d": "Не тот по'езд",
+  "d": "Не тот по́езд",
   "tema": "lugar",
   "nivel": "A2",
   "lineas": [
@@ -22275,7 +22275,7 @@
  {
   "id": "h-sorpresa",
   "t": "Nadie se acuerda",
-  "d": "Сюрпри'з",
+  "d": "Сюрпри́з",
   "tema": "lugar",
   "nivel": "A2",
   "lineas": [
@@ -24902,13 +24902,6 @@
       ]
      },
      {
-      "q": "obj",
-      "k": "blin",
-      "x": 250,
-      "y": 770,
-      "s": 0.8
-     },
-     {
       "q": "ani",
       "k": "gata",
       "x": 110,
@@ -26880,7 +26873,7 @@
  {
   "id": "h-bosque",
   "t": "No estamos perdidos",
-  "d": "В лесу'",
+  "d": "В лесу́",
   "tema": "lugar",
   "nivel": "B1",
   "lineas": [
@@ -29139,7 +29132,7 @@
  {
   "id": "h-trabajo",
   "t": "Primer día de trabajo",
-  "d": "Но'вая рабо'та",
+  "d": "Но́вая рабо́та",
   "tema": "lugar",
   "nivel": "B1",
   "lineas": [
@@ -31096,7 +31089,7 @@
  {
   "id": "h-partida",
   "t": "La última partida",
-  "d": "После'дняя ка'тка",
+  "d": "После́дняя ка́тка",
   "tema": "lugar",
   "nivel": "A2",
   "lineas": [
@@ -33035,7 +33028,7 @@
  {
   "id": "h-arbolito",
   "t": "El arbolito más calentito",
-  "d": "Но'вый год",
+  "d": "Но́вый год",
   "tema": "lugar",
   "nivel": "B1",
   "lineas": [

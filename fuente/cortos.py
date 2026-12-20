@@ -49,6 +49,7 @@ def acentos(o):  # apóstrofo tras vocal rusa -> acento
     return o
 def guardar(dest):
     for c in CORTOS:
+        c["d"]=acentos(c["d"])
         if "esc" in c: c["esc"]=acentos(c["esc"])
     for c in CORTOS: c["lineas"]=[{"k":k,"v":v,"dice":t.replace("'","\u0301"),"p":p,**({"q":o[0],"es":o[1]} if o else {})} if not isinstance(l,dict) else l for l in c["lineas"] for k,v,t,p,*o in [l if not isinstance(l,dict) else (0,0,'',0)]]
     json.dump(CORTOS,open(os.path.join(dest,"guiones.json"),"w",encoding="utf-8"),ensure_ascii=False,indent=1)

@@ -89,7 +89,7 @@ hist("h-ruido","El ruido de la cocina","Кто там?","B1",[
 S("cuarto","gata@270",("n","Но'чью Со'ня услы'шала шум.","De noche, Sonia oyó un ruido."),("gata","Кто там?","¿Quién anda ahí?"),("n","Никто' не отве'тил.","Nadie respondió.")),
 S("cuarto2","gata@130 perro@390",("gata","Ша'рик, просни'сь! На ку'хне кто'-то есть.","¡Sharik, despierta! Hay alguien en la cocina."),("perro","Мо'жет быть, э'то привиде'ние?","¿Y si es un fantasma?"),mas=[obj("fantasma",270,520,1,"@2",flota=1)]),
 S("cocina","gata@110:triste perro@260:triste",("n","Они' ти'хо откры'ли дверь.","Abrieron la puerta en silencio."),("n","Там сиде'л бе'лый кот.","Allí estaba sentado un gato blanco."),mas=[ani("blanco",430,s=1,de="@2")]),
-S("cocina","gata@110",("gato","Э'то мука'. Я хоте'л сде'лать блины'.","Es harina. Quería hacer panqueques."),mas=[ani("blanco",390,s=1.15,habla=["@1"]),obj("blin",250,770,.8)])],
+S("cocina","gata@110",("gato","Э'то мука'. Я хоте'л сде'лать блины'.","Es harina. Quería hacer panqueques."),mas=[ani("blanco",390,s=1.15,habla=["@1"])])],
 "¿Por qué estaba blanco el gato?",["del susto","por la harina"],1,"Por la harina. El fantasma quería panqueques.",("perro","А блины' есть?","¿Y hay panqueques?"))
 
 hist("h-bosque","No estamos perdidos","В лесу'","B1",[
