@@ -373,7 +373,7 @@ async function mio(){
   <section class="bloq"><h2>A tu gusto</h2><div class="fila"><label><input type="checkbox" id="ac" ${acentos()?"checked":""}> Mostrar los acentos</label><label><input type="checkbox" id="sl" ${solo()?"checked":""}> En Descubrir, que suene solo al deslizar</label><label>Velocidad <select id="ve"><option value="0.8">Pausada</option><option value="1">Normal</option><option value="1.15">Rápida</option></select></label><label>Colores <select id="te"><option value="">Como el sistema</option><option value="claro">Claro</option><option value="oscuro">Oscuro</option></select></label></div></section>
   ${window.LOCAL?LOCAL.panel():`<section class="bloq"><details><summary><span style="font:800 32px/1 Sofia">Archivo</span></summary>${A?archivo(A):"<p>No pude leer el archivo.</p>"}</details></section>`}`;
   if(window.LOCAL)LOCAL.enlazar(mio);
-  $("#ve").value=String(mem.get("vel",1));$("#te").value=document.documentElement.dataset.tema||"";
+  $("#ve").value=String(mem.get("vel",1));$("#re").value=String(mem.get("ret",.9));$("#re").onchange=e=>mem.set("ret",+e.target.value);$("#te").value=document.documentElement.dataset.tema||"";
   $("#ac").onchange=e=>{mem.set("acentos",e.target.checked);ir()};$("#sl").onchange=e=>mem.set("solo",e.target.checked);$("#ve").onchange=e=>mem.set("vel",+e.target.value);
   $("#te").onchange=e=>{const v=e.target.value;if(v)document.documentElement.dataset.tema=v;else delete document.documentElement.dataset.tema;try{v?localStorage.setItem("tema",v):localStorage.removeItem("tema")}catch(x){}};
   $("#pg").onclick=async()=>{const p=$("#pp").value.trim();if(!p)return aviso("Escribe el puntaje.");try{await api("/api/pushkin",{puntaje:p,nivel:$("#pn").value});mio()}catch(e){aviso(e.message)}};
@@ -400,7 +400,7 @@ function ir(){
   scrollTo(0,0);({descubrir,camino,jugar:JUEGOS.pantalla,numeros:NUMEROS.pantalla,corto:CORTOS.pantalla,leer:CORTOS.leer,cortos:CORTOS.lista,videos:()=>location.replace("#jugar"),historias,hablar,mio,escena,llamar:k=>VOZIA.pantalla(k),palabras:ESTUDIO.palabras,pronunciar:ESTUDIO.pronuncia,gramatica:ESTUDIO.gramatica,tema:ESTUDIO.tema,simulacro:ESTUDIO.simulacro}[r]||descubrir)(a,b);M.focus({preventScroll:true})}
 (async()=>{try{
   const n=["unidades","historias","tarjetas","dialogos","glosario","palabras","banco","pronunciacion","gramatica","juegos","numeros","cortos"];
-  const r=await Promise.all([...n.map(x=>api(`/contenido/${x}.json`)),api("/api/videos"),api("/api/estado")]);n.forEach((x,i)=>D[x]=r[i]);D.videos=r[n.length];S=r[n.length+1];S.repaso||={};S.simulacros||=[];S.videos||={};S.llamadas||=[];S.medidas||=[];
+  const r=await Promise.all([...n.map(x=>api(`/contenido/${x}.json`)),api("/api/videos"),api("/api/estado")]);n.forEach((x,i)=>D[x]=r[i]);D.videos=r[n.length];S=r[n.length+1];S.repaso||={};S.simulacros||=[];S.videos||={};S.llamadas||=[];S.medidas||=[];S.hist||={};MEMORIA.usa(S.ajuste&&S.ajuste.w);
   addEventListener("hashchange",ir);ir();
   if(window.LOCAL)LOCAL.iniciar(()=>{S=LOCAL.estado();if(/^#?(camino|mio)?$/.test(location.hash.slice(1))&&!campo&&location.hash)ir()});
   setTimeout(()=>api("/api/videos").then(v=>D.videos=v).catch(()=>{}),25000);

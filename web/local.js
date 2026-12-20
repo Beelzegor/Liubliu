@@ -2,7 +2,7 @@
 /* Versión web: guarda el progreso en este dispositivo y, si quieres, lo sincroniza con un gist secreto de tu GitHub. */
 const LOCAL=(()=>{
 const K="ruso-progreso",A="liubliu-progreso.json",HAB=["escucha","lectura","gramatica"],PAT=["lugar","gustar","tiempo","concordancia","genitivo"],NP={lugar:"dónde, a dónde y de dónde",gustar:"lo que te gusta y necesitas",tiempo:"pasado, presente y futuro",concordancia:"género y de quién es algo",genitivo:"lo que falta y lo que se cuenta"},NH={escucha:"escucha",lectura:"lectura",gramatica:"gramática"};
-const vacio=()=>({formato:1,evidencia:[],guardados:{},escenas:{},vistos:{},escritos:{},pushkin:[],videos:{},llamadas:[],repaso:{},simulacros:[],medidas:[]});
+const vacio=()=>({formato:1,evidencia:[],guardados:{},escenas:{},vistos:{},escritos:{},pushkin:[],videos:{},llamadas:[],repaso:{},simulacros:[],medidas:[],hist:{},ajuste:null});
 const lee=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}};
 let P={...vacio(),...lee(K,{})},lista=[],meta,audios={},ver=null;
 const hoy=()=>{const d=new Date(Date.now()-4*36e5);return new Date(d-d.getTimezoneOffset()*6e4).toISOString().slice(0,10)};
@@ -18,6 +18,8 @@ function unir(a,b){
   for(const o of [a.videos||{},b.videos||{}])for(const k in o){const v=r.videos[k],n=o[k];if(!v){r.videos[k]={...n,seg:{...n.seg}};continue}const seg={...v.seg};for(const d in n.seg)seg[d]=Math.max(seg[d]||0,n.seg[d]);r.videos[k]={...(n.t>v.t?n:v),seg}}
   for(const o of [a.repaso||{},b.repaso||{}])for(const k in o)if(!r.repaso[k]||o[k].u>r.repaso[k].u)r.repaso[k]=o[k];
   const sm=new Map();for(const x of [...(a.simulacros||[]),...(b.simulacros||[])])sm.set(x.t,x);r.simulacros=[...sm.values()].sort((x,y)=>y.t-x.t);
+  for(const o of [a.hist||{},b.hist||{}])for(const k in o)r.hist[k]=r.hist[k]?MEMORIA.une(r.hist[k],o[k]):o[k];
+  r.ajuste=[a.ajuste,b.ajuste].filter(Boolean).sort((x,y)=>y.t-x.t)[0]||null;
   const md=new Map();for(const x of [...(a.medidas||[]),...(b.medidas||[])])md.set(x.t,x);r.medidas=[...md.values()].sort((x,y)=>y.t-x.t).slice(0,30);
   const ll=new Map();for(const x of [...(a.llamadas||[]),...(b.llamadas||[])])ll.set(x.t,x);r.llamadas=[...ll.values()].sort((x,y)=>y.t-x.t).slice(0,20);
   const pu=new Map();for(const x of [...(a.pushkin||[]),...(b.pushkin||[])])pu.set([x.day,x.puntaje,x.nivel].join("|"),x);r.pushkin=[...pu.values()].sort((x,y)=>x.t-y.t);return r}
@@ -32,14 +34,14 @@ function senal(){
   for(const k of HAB){const v=habilidades[k];if(v.n<m.min_por_habilidad)falta.push("Más respuestas tuyas de "+NH[k]);else if(v.pct<min)falta.push("Más aciertos a la primera en "+NH[k]);else if(v.dias<m.dias_distintos)falta.push("Que "+NH[k]+" te salga también otros días")}
   for(const k of PAT){const v=patrones[k];if(v.n<m.min_por_patron)falta.push("Más práctica de «"+NP[k]+"»");else if(v.pct<min)falta.push("Que «"+NP[k]+"» te salga a la primera más a menudo")}
   /* vocabulario: dos tercios de la lista, por repaso o por una medición */
-  const sabe=lista.filter(i=>{const a=P.repaso[i];return a&&(a.s??[.4,1,3,7,16,35,80][a.e])>=3}).length;if(lista.length&&sabe<.66*lista.length&&!P.medidas.some(x=>x.lo>=.66&&x.t>desde&&x.tot>=lista.length))falta.push("Recordar dos tercios de las palabras de la lista A2");
+  const sabe=lista.filter(i=>{const a=P.repaso[i];return a&&(a.s??[.4,1,3,7,16,35,80][a.e])>=2}).length;if(lista.length&&sabe<.66*lista.length&&!P.medidas.some(x=>x.lo>=.66&&x.t>desde&&x.tot>=lista.length))falta.push("Recordar dos tercios de las palabras de la lista A2");
   const u=P.simulacros.find(x=>x.t>desde),sim=u&&u.total>=min&&Object.values(u.pct).every(x=>x>=66),ya=P.pushkin.some(x=>x.day&&/A2|B/.test(x.nivel));
   if(!falta.length&&!sim)falta.push("El simulacro A2");
   return {estado:ya?"superado":falta.length>1||falta.length&&!/simulacro/.test(falta[0])?"todavia_no":sim?"listo":"simulacro",habilidades,patrones,falta:ya?[]:falta}}
 function estado(){
   const ult={};P.evidencia.forEach(e=>ult[e.item]=e.ok);
   return {escenas:Object.keys(P.escenas),guardados:Object.entries(P.guardados).filter(([,g])=>g.on).sort((a,b)=>b[1].t-a[1].t).map(([k,g])=>{const i=k.indexOf("/");return {tipo:k.slice(0,i),id:k.slice(i+1),datos:g.datos}}),
-    vistos:JSON.parse(JSON.stringify(P.vistos)),escritos:Object.fromEntries(Object.entries(P.escritos).map(([k,v])=>[k,v.texto])),practicados:Object.keys(ult),fallos:Object.keys(ult).filter(k=>!ult[k]),videos:Object.fromEntries(Object.entries(P.videos).map(([k,v])=>[k,{...v,seg:Object.values(v.seg).reduce((a,b)=>a+b,0)}])),llamadas:[...P.llamadas],repaso:{...P.repaso},simulacros:[...P.simulacros],medidas:[...P.medidas],voz:true,senal:senal().estado}}
+    vistos:JSON.parse(JSON.stringify(P.vistos)),escritos:Object.fromEntries(Object.entries(P.escritos).map(([k,v])=>[k,v.texto])),practicados:Object.keys(ult),fallos:Object.keys(ult).filter(k=>!ult[k]),videos:Object.fromEntries(Object.entries(P.videos).map(([k,v])=>[k,{...v,seg:Object.values(v.seg).reduce((a,b)=>a+b,0)}])),llamadas:[...P.llamadas],repaso:{...P.repaso},simulacros:[...P.simulacros],medidas:[...P.medidas],hist:{...P.hist},ajuste:P.ajuste,voz:true,senal:senal().estado}}
 const json=async u=>{const r=await fetch(u);if(!r.ok)throw new Error("No pude cargar "+u);return r.json()};
 async function api(u,b){
   const t=Date.now();
@@ -56,7 +58,9 @@ async function api(u,b){
     else if(u==="/api/visto")P.vistos[b.id]=[(P.vistos[b.id]?.[0]||0)+1,t/1e3];
     else if(u==="/api/escrito")P.escritos[b.id]={texto:String(b.texto).slice(0,5000),t};
     else if(u==="/api/pushkin")P.pushkin.push({t,day:hoy(),puntaje:b.puntaje,nivel:b.nivel,nota:""});
-    else if(u==="/api/repaso")P.repaso[b.id]={e:b.e,t:b.t,u:b.u,n:b.n,s:b.s,d:b.d};
+    else if(u==="/api/repaso"){P.repaso[b.id]={e:b.e,t:b.t,u:b.u,n:b.n,s:b.s,d:b.d,f:b.f,c:b.c};const v=P.hist[b.id]||"";P.hist[b.id]=MEMORIA.anota(b.corrige?v.split(",").slice(0,-1).join(","):v,b.u,b.g)}
+    else if(u==="/api/repasos")for(const [k,v] of b.l)P.repaso[k]=v;
+    else if(u==="/api/ajuste")P.ajuste=b;
     else if(u==="/api/simulacro")P.simulacros=[b,...P.simulacros];
     else if(u==="/api/medida")P.medidas=[b,...P.medidas].slice(0,30);
     else if(u==="/api/llamada")P.llamadas=[b,...P.llamadas].slice(0,20);
