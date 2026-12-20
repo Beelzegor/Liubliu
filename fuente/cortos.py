@@ -36,10 +36,11 @@ from cortos3 import CORTOS3
 from cortos4 import CORTOS4
 from cortos5 import CORTOS5
 from cortos6 import CORTOS6
+from cortos7 import CORTOS7
 # se alternan para que nunca salgan varios seguidos del mismo tipo
 from itertools import zip_longest
-_todos=CORTOS6+CORTOS5+CORTOS4+CORTOS3+CORTOS2  # lo más nuevo, primero
-CORTOS+=[c for q in zip_longest(*[[c for c in _todos if c.get("g","")==g] for g in ("pelea","bloques","moba","tiros","gamer","calle","curioso","")]) for c in q if c]
+_todos=CORTOS7+CORTOS6+CORTOS5+CORTOS4+CORTOS3+CORTOS2  # lo más nuevo, primero
+CORTOS+=[c for q in zip_longest(*[[c for c in _todos if c.get("g","")==g] for g in ("","vida","truco","sonido","pelea","bloques","moba","tiros","gamer","calle","curioso")]) for c in q if c]
 def acentos(o):  # apóstrofo tras vocal rusa -> acento
     if isinstance(o,str): return re.sub("(?<=[аеёиоуыэюяАЕИОУЫЭЮЯ])'","\u0301",o)
     if isinstance(o,list) or isinstance(o,tuple): return [acentos(x) for x in o]

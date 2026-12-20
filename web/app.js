@@ -65,27 +65,29 @@ document.addEventListener("click",e=>{if(e.target.closest("[data-tecl]")){mem.se
 
 /* ================= DESCUBRIR ================= */
 let recientes=[],turno=0,cartas=0;
+/* nada vuelve el mismo día mientras quede otra cosa: ni en la misma sesión ni al recargar */
+const hace=i=>S.vistos[i]?Date.now()/1e3-S.vistos[i][1]:1e9,frio=(l,id,h=12)=>{const f=l.filter(x=>hace(id(x))>h*3600);return f.length?f:l};
 function mazo(){
   const fuera=i=>recientes.includes(i);
   const peso=i=>S.vistos[i]?S.vistos[i][1]/1e5+Math.random()*2:Math.random();
-  const tj=D.tarjetas.filter(x=>!fuera(x.id)).sort((a,b)=>{const va=!!S.vistos[a.id],vb=!!S.vistos[b.id];return va-vb||peso(a.id)-peso(b.id)});
-  const vd=D.videos.videos.filter(v=>v.corto&&!fuera("v"+v.id)&&!tiene("ocultar",v.id)).sort((a,b)=>{const va=!!S.vistos["v"+a.id],vb=!!S.vistos["v"+b.id];return va-vb||peso("v"+a.id)-peso("v"+b.id)});
+  const tj=frio(D.tarjetas.filter(x=>!fuera(x.id)),x=>x.id).sort((a,b)=>{const va=!!S.vistos[a.id],vb=!!S.vistos[b.id];return va-vb||peso(a.id)-peso(b.id)});
+  const vd=frio(D.videos.videos.filter(v=>v.corto&&!fuera("v"+v.id)&&!tiene("ocultar",v.id)),v=>"v"+v.id).sort((a,b)=>{const va=!!S.vistos["v"+a.id],vb=!!S.vistos["v"+b.id];return va-vb||peso("v"+a.id)-peso("v"+b.id)});
   return {tj,vd};
 }
 const flojos=()=>new Set(D.unidades.flatMap(u=>u.escenas).flatMap(e=>e.items||[]).filter(x=>S.fallos.includes(x.id)).map(x=>x.pat));
 function siguiente(){
   turno++;const {tj,vd}=mazo();let x=null;
-  /* los cortos propios abren Descubrir y salen uno de cada cuatro mientras queden sin ver; los vistos vuelven de vez en cuando */
-  const pr=(turno===1||turno%4===0)&&D.cortos.find(c=>!S.vistos["c-"+c.id]&&!recientes.includes("c-"+c.id))||turno%12===0&&[...D.cortos].sort((a,b)=>(S.vistos["c-"+a.id]?.[1]||0)-(S.vistos["c-"+b.id]?.[1]||0)).find(c=>!recientes.includes("c-"+c.id));if(pr){recientes.push("c-"+pr.id);return {propio:pr}}
+  /* los cortos propios abren Descubrir y salen uno de cada cuatro: primero los que no has visto, después los que viste hace más tiempo */
+  const pr=(turno===1||turno%4===0)&&[...D.cortos].filter(c=>!recientes.includes("c-"+c.id)&&hace("c-"+c.id)>12*3600).sort((a,b)=>(S.vistos["c-"+a.id]?.[1]||0)-(S.vistos["c-"+b.id]?.[1]||0))[0];if(pr){recientes.push("c-"+pr.id);return {propio:pr}}
   /* de cada cinco pantallas, dos son videos; de cada cinco tarjetas, una es vocabulario y otra un juego */
   if((turno%5===2||turno%5===0)&&navigator.onLine!==false&&vd.length){
     const ult=recientes.filter(i=>i[0]==="v").slice(-2).map(i=>D.videos.videos.find(v=>"v"+v.id===i)?.c);
-    x=vd.find(v=>!ult.includes(v.c))||vd[0];recientes.push("v"+x.id);if(recientes.length>60)recientes.shift();return {video:x}}
+    x=vd.find(v=>!ult.includes(v.c))||vd[0];recientes.push("v"+x.id);if(recientes.length>400)recientes.shift();return {video:x}}
   cartas++;if(cartas%5===3&&D.palabras.length)return {voc:1};if(cartas%5===0&&D.palabras.length>20)return {juego:1};
-  const vuelve=cartas%7===0&&D.tarjetas.find(c=>!recientes.includes(c.id)&&(S.fallos.includes(c.id)||tiene("tarjeta",c.id)||(c.pat&&flojos().has(c.pat)))&&(S.vistos[c.id]||c.pat));
+  const vuelve=cartas%7===0&&D.tarjetas.find(c=>!recientes.includes(c.id)&&hace(c.id)>2700&&(S.fallos.includes(c.id)||tiene("tarjeta",c.id)||(c.pat&&flojos().has(c.pat)))&&(S.vistos[c.id]||c.pat));
   const ultT=D.tarjetas.find(c=>c.id===recientes.filter(i=>i[0]!=="v"||i.includes("-")).at(-1))?.tipo;
   x=vuelve||tj.find(c=>c.tipo!==ultT&&!!S.vistos[c.id]===!!S.vistos[tj[0].id])||tj[0];
-  if(!x)return null;recientes.push(x.id);if(recientes.length>60)recientes.shift();return {tarjeta:x,otra:!!S.vistos[x.id]};
+  if(!x)return null;recientes.push(x.id);if(recientes.length>400)recientes.shift();return {tarjeta:x,otra:!!S.vistos[x.id]};
 }
 const pie=(c)=>`<div class="pie"><button data-guarda="${c.id}">${tiene("tarjeta",c.id)?"Guardada":"Guardar"}</button></div>`;
 const aud=(t,v)=>`<div class="aud">${son(t,v,0)}${lento(t,v)}</div>`;
