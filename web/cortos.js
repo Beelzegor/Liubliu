@@ -112,7 +112,7 @@ function prepara(C){if(!C.L){C.L=Object.fromEntries(C.lineas.map(l=>[l.k,l]));if
 function pinta(cv,C,t,sub=true){prepara(C);const c=cv.getContext("2d"),w=cv.width,hh=cv.height,e=Math.min(w/AN,hh/AL),ox=(w-AN*e)/2,oy=(hh-AL*e)/2;c.setTransform(e,0,0,e,ox,oy);c.globalAlpha=1;const v={x:-ox/e-2,y:-oy/e-2,w:w/e+4,h:hh/e+4},G=pincel(c);C.esc?EC.escena(G,C,t,v):E[C.id](G,C,t,v);if(sub)subtitulo(G,C,t)}
 function tarjeta(C){
   const a=document.createElement("article");a.className="s s-v s-p";a.dataset.id="c-"+C.id;
-  a.innerHTML=`<div class="vert"><canvas></canvas><button class="gesto" aria-label="Reproducir o pausar: ${h(C.t)}"><span class="play">${ICO.play}</span></button><input class="avance" type="range" min="0" max="${C.dura}" step="0.1" value="0" aria-label="Avance"></div><div class="bajo"><div><b>${h(C.t)}</b><span lang="ru">${h(C.d)}</span></div><button data-otra>Otra vez</button><button data-pr>Practicar</button></div>`;
+  a.innerHTML=`<div class="vert"><canvas></canvas><button class="gesto" aria-label="Reproducir o pausar: ${h(C.t)}"><span class="play">${ICO.play}</span></button><input class="avance" type="range" min="0" max="${C.dura}" step="0.1" value="0" aria-label="Avance"></div><div class="bajo"><div><b>${h(C.t)}</b><span lang="ru">${h(C.d)}</span></div><button data-otra>Otra vez</button><button data-pr>${C.g==="historia"?"Leer":"Practicar"}</button></div>`;
   const cv=$("canvas",a),au=new Audio(),pl=$(".play",a),av=$(".avance",a);let url="",baja=null;
   /* entero en memoria: así funciona sin conexión y se puede avanzar */
   const carga=()=>baja??=fetch("./cortos/"+C.mp3).then(r=>{if(!r.ok)throw 0;return r.blob()}).then(b=>{if(fuera)return;url=URL.createObjectURL(b);au.src=url}).catch(()=>{baja=null;throw 0});let id=0,t0=0,r0=0,dentro=false,fuera=false;carga().catch(()=>{});
@@ -132,8 +132,14 @@ function pantalla(id){
   limpiar.push(()=>{ob.disconnect();hechas.forEach(a=>{a.sale();a.suelta()});document.body.classList.remove("inm")})}
 const visto=id=>{S.vistos[id]=[(S.vistos[id]?.[0]||0)+1,Date.now()/1e3];manda("/api/visto",{id})};
 /* todos, con portada y por secciones */
-const SEC=[["","Gramática"],["vida","Para la vida diaria"],["sonido","Cómo suena"],["truco","Trucos de vocabulario"],["pelea","Juegos de pelea"],["moba","MOBA"],["tiros","Shooters"],["bloques","Minecraft y Hytale"],["gamer","Jerga gamer"],["calle","De la calle"],["curioso","Curiosidades"]];
+const SEC=[["historia","Historias"],["","Gramática"],["vida","Para la vida diaria"],["sonido","Cómo suena"],["truco","Trucos de vocabulario"],["pelea","Juegos de pelea"],["moba","MOBA"],["tiros","Shooters"],["bloques","Minecraft y Hytale"],["gamer","Jerga gamer"],["calle","De la calle"],["curioso","Curiosidades"]];
 function lista(){
   M.onclick=irA;M.innerHTML=`<div class="barra" style="max-width:none"><button class="btn sec" data-ir="#camino">Volver</button></div><div class="cab"><div><h1>Cortos</h1><p>Una idea por video, explicada en español. También salen en Descubrir.</p></div></div><div class="ctn">${SEC.map(([g,n],i)=>`<button data-sec="${i}">${n}</button>`).join("")}</div>${SEC.map(([g,n])=>{const l=D.cortos.map((c,i)=>[c,i]).filter(([c])=>(c.g||"")===g);return l.length?`<h2 class="ctg" id="ct-${SEC.findIndex(q=>q[0]===g)}">${n}</h2><div class="cts">${l.map(([c,i])=>`<button data-ir="#corto/${c.id}"><canvas width="324" height="496" data-i="${i}" aria-hidden="true"></canvas><b>${h(c.t)}</b><span lang="ru">${h(c.d)}</span></button>`).join("")}</div>`:""}).join("")}`;
   M.querySelectorAll("[data-sec]").forEach(b=>b.onclick=()=>$("#ct-"+b.dataset.sec).scrollIntoView({block:"start"}));document.fonts.ready.then(()=>M.querySelectorAll(".cts canvas").forEach(cv=>{const C=prepara(D.cortos[cv.dataset.i]),l=C.lineas.find(l=>l.v!=="e"),t=C.esc?l.b-.1:C.L.a4.b,g=document.createElement("canvas");g.width=324;g.height=576;pinta(g,C,t,false);cv.getContext("2d").drawImage(g,0,-42)}))}
-return {pinta,tarjeta,pantalla,lista}})();
+/* el texto de una historia: cada frase con su voz y cada palabra con su significado */
+function leer(id){
+  const i=D.cortos.findIndex(c=>c.id===id),C=D.cortos[i];if(!C||C.g!=="historia"){location.replace("#cortos");return}
+  const ls=C.lineas.filter(l=>l.es).map(l=>({ru:l.dice,es:l.es,v:l.v})),otra=D.cortos.filter(c=>c.g==="historia"),sig=otra[(otra.indexOf(C)+1)%otra.length];
+  M.onclick=irA;M.innerHTML=`<div class="barra"><button class="btn sec" data-ir="#cortos">Volver</button></div><div class="hoja"><h1 lang="ru">${ver(C.d)}</h1><p class="es" style="margin:6px 0 16px">${h(C.t)}. Toca una palabra para ver qué significa.</p><div class="fila" style="margin-bottom:12px"><button class="btn" data-todo>Escuchar completo</button><button class="btn sec" data-ir="#corto/${C.id}">Ver el corto</button></div>${lineas(ls)}<div class="fila" style="margin-top:22px"><button class="btn sec" data-ir="#corto/${sig.id}">Otra historia: ${h(sig.t)}</button></div></div>`;
+  $("[data-todo]",M).onclick=e=>{e.stopPropagation();todo(ls)}}
+return {pinta,tarjeta,pantalla,lista,leer}})();

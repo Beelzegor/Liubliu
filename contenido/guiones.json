@@ -183,6 +183,473 @@
   ]
  },
  {
+  "id": "h-vecinos",
+  "t": "Cinco vecinos",
+  "d": "Сосе'ди",
+  "tema": "lugar",
+  "nivel": "A1",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "Historia: Cinco vecinos. Escucha, y al final te pregunto.",
+    "p": 0.5
+   },
+   {
+    "k": "b1",
+    "v": "f",
+    "dice": "Э́то дом.",
+    "p": 1.35,
+    "q": "n",
+    "es": "Esta es una casa."
+   },
+   {
+    "k": "b2",
+    "v": "f",
+    "dice": "Здесь живу́т пять друзе́й.",
+    "p": 1.35,
+    "q": "n",
+    "es": "Aquí viven cinco amigos."
+   },
+   {
+    "k": "c1",
+    "v": "f",
+    "dice": "Э́то Ча́йник. Он кот.",
+    "p": 1.35,
+    "q": "n",
+    "es": "Este es Tetera. Es un gato."
+   },
+   {
+    "k": "c2",
+    "v": "m",
+    "dice": "Я люблю́ ры́бу и спать.",
+    "p": 1.35,
+    "q": "gato",
+    "es": "Me gustan el pescado y dormir."
+   },
+   {
+    "k": "d1",
+    "v": "f",
+    "dice": "Э́то Ша́рик. Он игра́ет весь день.",
+    "p": 1.35,
+    "q": "n",
+    "es": "Este es Sharik. Juega todo el día."
+   },
+   {
+    "k": "d2",
+    "v": "m",
+    "dice": "Где мой мяч?",
+    "p": 1.35,
+    "q": "perro",
+    "es": "¿Dónde está mi pelota?"
+   },
+   {
+    "k": "e1",
+    "v": "f",
+    "dice": "Э́то Со́ня. Она́ чита́ет.",
+    "p": 1.35,
+    "q": "n",
+    "es": "Esta es Sonia. Está leyendo."
+   },
+   {
+    "k": "e2",
+    "v": "f",
+    "dice": "Ти́хо, пожа́луйста!",
+    "p": 1.35,
+    "q": "gata",
+    "es": "¡Silencio, por favor!"
+   },
+   {
+    "k": "f1",
+    "v": "f",
+    "dice": "Э́то Ми́ша. Он большо́й и до́брый.",
+    "p": 1.35,
+    "q": "n",
+    "es": "Este es Misha. Es grande y bueno."
+   },
+   {
+    "k": "f2",
+    "v": "m",
+    "dice": "Кто хо́чет мёд?",
+    "p": 1.35,
+    "q": "oso",
+    "es": "¿Quién quiere miel?"
+   },
+   {
+    "k": "g1",
+    "v": "f",
+    "dice": "А э́то Пик. Он ма́ленький, но у́мный.",
+    "p": 1.35,
+    "q": "n",
+    "es": "Y este es Pik. Es pequeño, pero listo."
+   },
+   {
+    "k": "g2",
+    "v": "f",
+    "dice": "Я зна́ю всё!",
+    "p": 1.35,
+    "q": "raton",
+    "es": "¡Yo lo sé todo!"
+   },
+   {
+    "k": "p1",
+    "v": "e",
+    "dice": "Te toca. ¿Quién pide silencio porque está leyendo?",
+    "p": 3
+   },
+   {
+    "k": "p2",
+    "v": "e",
+    "dice": "Sonia, la gata. Sharik busca la pelota.",
+    "p": 0.8
+   },
+   {
+    "k": "z1",
+    "v": "m",
+    "dice": "А когда́ у́жин?",
+    "p": 2,
+    "q": "gato",
+    "es": "¿Y cuándo es la cena?"
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "vino",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Сосе́ди",
+      "y": 300,
+      "t": 88,
+      "g": 800
+     },
+     {
+      "q": "txt",
+      "tx": "Cinco vecinos",
+      "y": 370,
+      "de": "a1+.5",
+      "t": 30,
+      "g": 600
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.15,
+      "emo": "feliz"
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "calle",
+    "e": [
+     {
+      "q": "obj",
+      "k": "casa",
+      "x": 270,
+      "y": 650,
+      "s": 3,
+      "seco": 1
+     },
+     {
+      "q": "tira",
+      "tx": "Э́то дом.",
+      "de": "b1",
+      "s": "Esta es una casa.",
+      "sd": "b1.b-.1",
+      "t": 80,
+      "a": "b2"
+     },
+     {
+      "q": "tira",
+      "tx": "Здесь живу́т пять друзе́й.",
+      "de": "b2",
+      "s": "Aquí viven cinco amigos.",
+      "sd": "b2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "cocina",
+    "e": [
+     {
+      "q": "obj",
+      "k": "pez",
+      "x": 400,
+      "y": 700,
+      "s": 1.2,
+      "de": "c2",
+      "flota": 1
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 160,
+      "y": 806,
+      "s": 1.02,
+      "habla": [
+       "c2"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "Э́то Ча́йник. Он кот.",
+      "de": "c1",
+      "s": "Este es Tetera. Es un gato.",
+      "sd": "c1.b-.1",
+      "t": 60,
+      "a": "c2"
+     },
+     {
+      "q": "tira",
+      "tx": "Я люблю́ ры́бу и спать.",
+      "de": "c2",
+      "s": "Me gustan el pescado y dormir.",
+      "sd": "c2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "parque",
+    "e": [
+     {
+      "q": "obj",
+      "k": "pelota",
+      "x": 280,
+      "y": 780,
+      "x2": 620,
+      "y2": 780,
+      "m": [
+       "d1.b-.6",
+       "d2"
+      ],
+      "s": 1
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 170,
+      "y": 806,
+      "s": 1.02,
+      "habla": [
+       "d2"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "Э́то Ша́рик. Он игра́ет весь день.",
+      "de": "d1",
+      "s": "Este es Sharik. Juega todo el día.",
+      "sd": "d1.b-.1",
+      "t": 60,
+      "a": "d2"
+     },
+     {
+      "q": "tira",
+      "tx": "Где мой мяч?",
+      "de": "d2",
+      "s": "¿Dónde está mi pelota?",
+      "sd": "d2.b-.1",
+      "t": 80
+     }
+    ]
+   },
+   {
+    "d": "e1",
+    "f": "cuarto2",
+    "e": [
+     {
+      "q": "obj",
+      "k": "libro",
+      "x": 400,
+      "y": 700,
+      "s": 1.2
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 170,
+      "y": 806,
+      "s": 1.02,
+      "habla": [
+       "e2"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "Э́то Со́ня. Она́ чита́ет.",
+      "de": "e1",
+      "s": "Esta es Sonia. Está leyendo.",
+      "sd": "e1.b-.1",
+      "t": 60,
+      "a": "e2"
+     },
+     {
+      "q": "tira",
+      "tx": "Ти́хо, пожа́луйста!",
+      "de": "e2",
+      "s": "¡Silencio, por favor!",
+      "sd": "e2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "f1",
+    "f": "campo",
+    "e": [
+     {
+      "q": "obj",
+      "k": "miel",
+      "x": 410,
+      "y": 710,
+      "s": 1.4
+     },
+     {
+      "q": "ani",
+      "k": "oso",
+      "x": 190,
+      "y": 806,
+      "s": 1.2,
+      "habla": [
+       "f2"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "Э́то Ми́ша. Он большо́й и до́брый.",
+      "de": "f1",
+      "s": "Este es Misha. Es grande y bueno.",
+      "sd": "f1.b-.1",
+      "t": 60,
+      "a": "f2"
+     },
+     {
+      "q": "tira",
+      "tx": "Кто хо́чет мёд?",
+      "de": "f2",
+      "s": "¿Quién quiere miel?",
+      "sd": "f2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "g1",
+    "f": "cuarto",
+    "e": [
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 270,
+      "y": 806,
+      "s": 0.8,
+      "habla": [
+       "g2"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "А э́то Пик. Он ма́ленький, но у́мный.",
+      "de": "g1",
+      "s": "Y este es Pik. Es pequeño, pero listo.",
+      "sd": "g1.b-.1",
+      "t": 60,
+      "a": "g2"
+     },
+     {
+      "q": "tira",
+      "tx": "Я зна́ю всё!",
+      "de": "g2",
+      "s": "¡Yo lo sé todo!",
+      "sd": "g2.b-.1",
+      "t": 80
+     }
+    ]
+   },
+   {
+    "d": "p1",
+    "f": "calle",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "Sharik",
+        "",
+        "v"
+       ],
+       [
+        "Sonia",
+        "",
+        "t"
+       ]
+      ],
+      "ok": 1,
+      "p": "p1.b",
+      "r": "p2",
+      "y": 345,
+      "t": 38
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.2,
+      "emos": [
+       [
+        "p2",
+        "feliz"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "d": "z1",
+    "f": "noche",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.02,
+      "habla": [
+       "z1"
+      ],
+      "emo": "feliz"
+     },
+     {
+      "q": "tira",
+      "tx": "А когда́ у́жин?",
+      "de": "z1",
+      "s": "¿Y cuándo es la cena?",
+      "sd": "z1.b-.1",
+      "t": 60
+     }
+    ]
+   }
+  ],
+  "ir": "#leer/h-vecinos",
+  "g": "historia"
+ },
+ {
   "id": "veoalgato",
   "t": "Veo la mesa, veo al gato",
   "d": "ви́жу стол · ви́жу кота́",
@@ -3442,6 +3909,462 @@
   ],
   "ir": "#palabras",
   "g": "curioso"
+ },
+ {
+  "id": "h-pescado",
+  "t": "¿Quién se comió el pescado?",
+  "d": "Где ры'ба?",
+  "tema": "lugar",
+  "nivel": "A1",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "Historia: ¿Quién se comió el pescado? Escucha, y al final te pregunto.",
+    "p": 0.5
+   },
+   {
+    "k": "b1",
+    "v": "f",
+    "dice": "У́тром на столе́ была́ ры́ба.",
+    "p": 1.35,
+    "q": "n",
+    "es": "Por la mañana había un pescado en la mesa."
+   },
+   {
+    "k": "b2",
+    "v": "f",
+    "dice": "Днём ры́бы нет.",
+    "p": 1.35,
+    "q": "n",
+    "es": "Al mediodía, el pescado no está."
+   },
+   {
+    "k": "c1",
+    "v": "f",
+    "dice": "Кто съел ры́бу?",
+    "p": 1.35,
+    "q": "gata",
+    "es": "¿Quién se comió el pescado?"
+   },
+   {
+    "k": "c2",
+    "v": "m",
+    "dice": "Я не зна́ю. Я спал.",
+    "p": 1.35,
+    "q": "gato",
+    "es": "No sé. Yo estaba durmiendo."
+   },
+   {
+    "k": "d1",
+    "v": "f",
+    "dice": "Ша́рик, э́то ты?",
+    "p": 1.35,
+    "q": "gata",
+    "es": "Sharik, ¿fuiste tú?"
+   },
+   {
+    "k": "d2",
+    "v": "m",
+    "dice": "Нет! Я не люблю́ ры́бу.",
+    "p": 1.35,
+    "q": "perro",
+    "es": "¡No! No me gusta el pescado."
+   },
+   {
+    "k": "e1",
+    "v": "f",
+    "dice": "Пик, э́то ты?",
+    "p": 1.35,
+    "q": "gata",
+    "es": "Pik, ¿fuiste tú?"
+   },
+   {
+    "k": "e2",
+    "v": "f",
+    "dice": "Нет. Но я ви́дел, кто э́то был.",
+    "p": 1.35,
+    "q": "raton",
+    "es": "No. Pero vi quién fue."
+   },
+   {
+    "k": "e3",
+    "v": "f",
+    "dice": "У него́ чёрный хвост и жёлтые глаза́.",
+    "p": 1.35,
+    "q": "raton",
+    "es": "Tiene la cola negra y los ojos amarillos."
+   },
+   {
+    "k": "f1",
+    "v": "f",
+    "dice": "Ча́йник!",
+    "p": 1.35,
+    "q": "gata",
+    "es": "¡Tetera!"
+   },
+   {
+    "k": "f2",
+    "v": "m",
+    "dice": "Я съел её во сне.",
+    "p": 1.35,
+    "q": "gato",
+    "es": "Me lo comí dormido."
+   },
+   {
+    "k": "p1",
+    "v": "e",
+    "dice": "Te toca. ¿Quién se comió el pescado?",
+    "p": 3
+   },
+   {
+    "k": "p2",
+    "v": "e",
+    "dice": "El gato. Cola negra, ojos amarillos, y cero vergüenza.",
+    "p": 0.8
+   },
+   {
+    "k": "z1",
+    "v": "f",
+    "dice": "На у́жин бы́ло молоко́.",
+    "p": 2,
+    "q": "n",
+    "es": "De cena hubo leche."
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "vino",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Где ры́ба?",
+      "y": 300,
+      "t": 88,
+      "g": 800
+     },
+     {
+      "q": "txt",
+      "tx": "¿Quién se comió el pescado?",
+      "y": 370,
+      "de": "a1+.5",
+      "t": 30,
+      "g": 600
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.15,
+      "emo": "feliz"
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "cocina",
+    "e": [
+     {
+      "q": "obj",
+      "k": "mesa",
+      "x": 270,
+      "y": 740,
+      "s": 1.6,
+      "seco": 1
+     },
+     {
+      "q": "obj",
+      "k": "pez",
+      "x": 270,
+      "y": 660,
+      "s": 1.2,
+      "a": "b2",
+      "seco": 1
+     },
+     {
+      "q": "obj",
+      "k": "espina",
+      "x": 270,
+      "y": 668,
+      "s": 1.1,
+      "de": "b2"
+     },
+     {
+      "q": "tira",
+      "tx": "У́тром на столе́ была́ ры́ба.",
+      "de": "b1",
+      "s": "Por la mañana había un pescado en la mesa.",
+      "sd": "b1.b-.1",
+      "t": 60,
+      "a": "b2"
+     },
+     {
+      "q": "tira",
+      "tx": "Днём ры́бы нет.",
+      "de": "b2",
+      "s": "Al mediodía, el pescado no está.",
+      "sd": "b2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "cocina",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 140,
+      "y": 806,
+      "s": 1.02,
+      "habla": [
+       "c1"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 400,
+      "y": 806,
+      "s": 1.02,
+      "habla": [
+       "c2"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "Кто съел ры́бу?",
+      "de": "c1",
+      "s": "¿Quién se comió el pescado?",
+      "sd": "c1.b-.1",
+      "t": 60,
+      "a": "c2"
+     },
+     {
+      "q": "tira",
+      "tx": "Я не зна́ю. Я спал.",
+      "de": "c2",
+      "s": "No sé. Yo estaba durmiendo.",
+      "sd": "c2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "parque",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 140,
+      "y": 806,
+      "s": 1.02,
+      "habla": [
+       "d1"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 400,
+      "y": 806,
+      "s": 1.02,
+      "habla": [
+       "d2"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "Ша́рик, э́то ты?",
+      "de": "d1",
+      "s": "Sharik, ¿fuiste tú?",
+      "sd": "d1.b-.1",
+      "t": 60,
+      "a": "d2"
+     },
+     {
+      "q": "tira",
+      "tx": "Нет! Я не люблю́ ры́бу.",
+      "de": "d2",
+      "s": "¡No! No me gusta el pescado.",
+      "sd": "d2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "e1",
+    "f": "cuarto",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 140,
+      "y": 806,
+      "s": 1.02,
+      "habla": [
+       "e1"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 400,
+      "y": 806,
+      "s": 0.8,
+      "habla": [
+       "e2",
+       "e3"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "Пик, э́то ты?",
+      "de": "e1",
+      "s": "Pik, ¿fuiste tú?",
+      "sd": "e1.b-.1",
+      "t": 60,
+      "a": "e2"
+     },
+     {
+      "q": "tira",
+      "tx": "Нет. Но я ви́дел, кто э́то был.",
+      "de": "e2",
+      "s": "No. Pero vi quién fue.",
+      "sd": "e2.b-.1",
+      "t": 60,
+      "a": "e3"
+     },
+     {
+      "q": "tira",
+      "tx": "У него́ чёрный хвост и жёлтые глаза́.",
+      "de": "e3",
+      "s": "Tiene la cola negra y los ojos amarillos.",
+      "sd": "e3.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "f1",
+    "f": "cocina",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 140,
+      "y": 806,
+      "s": 1.02,
+      "habla": [
+       "f1"
+      ],
+      "emo": "enojo"
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 400,
+      "y": 806,
+      "s": 1.02,
+      "habla": [
+       "f2"
+      ],
+      "emo": "triste"
+     },
+     {
+      "q": "tira",
+      "tx": "Ча́йник!",
+      "de": "f1",
+      "s": "¡Tetera!",
+      "sd": "f1.b-.1",
+      "t": 80,
+      "a": "f2"
+     },
+     {
+      "q": "tira",
+      "tx": "Я съел её во сне.",
+      "de": "f2",
+      "s": "Me lo comí dormido.",
+      "sd": "f2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "p1",
+    "f": "cocina",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "el gato",
+        "",
+        "v"
+       ],
+       [
+        "el perro",
+        "",
+        "t"
+       ]
+      ],
+      "ok": 0,
+      "p": "p1.b",
+      "r": "p2",
+      "y": 345,
+      "t": 38
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.2,
+      "emos": [
+       [
+        "p2",
+        "feliz"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "d": "z1",
+    "f": "noche",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.02,
+      "emo": "feliz"
+     },
+     {
+      "q": "tira",
+      "tx": "На у́жин бы́ло молоко́.",
+      "de": "z1",
+      "s": "De cena hubo leche.",
+      "sd": "z1.b-.1",
+      "t": 60
+     }
+    ]
+   }
+  ],
+  "ir": "#leer/h-pescado",
+  "g": "historia"
  },
  {
   "id": "dale",
@@ -6991,6 +7914,471 @@
   "g": "curioso"
  },
  {
+  "id": "h-caja",
+  "t": "La caja",
+  "d": "Коро'бка",
+  "tema": "lugar",
+  "nivel": "A2",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "Historia: La caja. Escucha, y al final te pregunto.",
+    "p": 0.5
+   },
+   {
+    "k": "b1",
+    "v": "f",
+    "dice": "Пришла́ больша́я посы́лка.",
+    "p": 1.35,
+    "q": "n",
+    "es": "Llegó un paquete grande."
+   },
+   {
+    "k": "b2",
+    "v": "f",
+    "dice": "Э́то мои́ но́вые кни́ги!",
+    "p": 1.35,
+    "q": "gata",
+    "es": "¡Son mis libros nuevos!"
+   },
+   {
+    "k": "c1",
+    "v": "f",
+    "dice": "Со́ня откры́ла коро́бку и взяла́ кни́ги.",
+    "p": 1.35,
+    "q": "n",
+    "es": "Sonia abrió la caja y sacó los libros."
+   },
+   {
+    "k": "c2",
+    "v": "m",
+    "dice": "А что э́то?",
+    "p": 1.35,
+    "q": "gato",
+    "es": "¿Y esto qué es?"
+   },
+   {
+    "k": "c3",
+    "v": "f",
+    "dice": "Э́то про́сто коро́бка.",
+    "p": 1.35,
+    "q": "gata",
+    "es": "Es solo una caja."
+   },
+   {
+    "k": "d1",
+    "v": "f",
+    "dice": "Ча́йник сел в коро́бку.",
+    "p": 1.35,
+    "q": "n",
+    "es": "Tetera se metió en la caja."
+   },
+   {
+    "k": "d2",
+    "v": "m",
+    "dice": "Тепе́рь э́то мой дом.",
+    "p": 1.35,
+    "q": "gato",
+    "es": "Ahora esta es mi casa."
+   },
+   {
+    "k": "e1",
+    "v": "m",
+    "dice": "Мо́жно войти́?",
+    "p": 1.35,
+    "q": "oso",
+    "es": "¿Puedo entrar?"
+   },
+   {
+    "k": "e2",
+    "v": "m",
+    "dice": "Нельзя́. Ты большо́й.",
+    "p": 1.35,
+    "q": "gato",
+    "es": "No se puede. Eres grande."
+   },
+   {
+    "k": "f1",
+    "v": "f",
+    "dice": "А мне мо́жно?",
+    "p": 1.35,
+    "q": "raton",
+    "es": "¿Y yo puedo?"
+   },
+   {
+    "k": "f2",
+    "v": "m",
+    "dice": "Тебе́ мо́жно. Ты как поду́шка.",
+    "p": 1.35,
+    "q": "gato",
+    "es": "Tú sí. Eres como una almohada."
+   },
+   {
+    "k": "p1",
+    "v": "e",
+    "dice": "Te toca. ¿Qué venía dentro de la caja?",
+    "p": 3
+   },
+   {
+    "k": "p2",
+    "v": "e",
+    "dice": "Libros. Pero lo importante era la caja.",
+    "p": 0.8
+   },
+   {
+    "k": "z1",
+    "v": "f",
+    "dice": "В сле́дующий раз я куплю́ две коро́бки.",
+    "p": 2,
+    "q": "gata",
+    "es": "La próxima vez compro dos cajas."
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "vino",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Коро́бка",
+      "y": 300,
+      "t": 88,
+      "g": 800
+     },
+     {
+      "q": "txt",
+      "tx": "La caja",
+      "y": 370,
+      "de": "a1+.5",
+      "t": 30,
+      "g": 600
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.15,
+      "emo": "feliz"
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "cuarto",
+    "e": [
+     {
+      "q": "obj",
+      "k": "caja",
+      "x": 400,
+      "y": 740,
+      "s": 1.7,
+      "seco": 1
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 150,
+      "y": 806,
+      "s": 1.02,
+      "habla": [
+       "b2"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "Пришла́ больша́я посы́лка.",
+      "de": "b1",
+      "s": "Llegó un paquete grande.",
+      "sd": "b1.b-.1",
+      "t": 60,
+      "a": "b2"
+     },
+     {
+      "q": "tira",
+      "tx": "Э́то мои́ но́вые кни́ги!",
+      "de": "b2",
+      "s": "¡Son mis libros nuevos!",
+      "sd": "b2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "cuarto",
+    "e": [
+     {
+      "q": "obj",
+      "k": "caja",
+      "x": 430,
+      "y": 750,
+      "s": 1.4,
+      "seco": 1
+     },
+     {
+      "q": "obj",
+      "k": "libro",
+      "x": 130,
+      "y": 560,
+      "s": 0.9,
+      "de": "c1.b-.5"
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 130,
+      "y": 806,
+      "s": 1.02,
+      "habla": [
+       "c3"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.02,
+      "habla": [
+       "c2"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "Со́ня откры́ла коро́бку и взяла́ кни́ги.",
+      "de": "c1",
+      "s": "Sonia abrió la caja y sacó los libros.",
+      "sd": "c1.b-.1",
+      "t": 60,
+      "a": "c2"
+     },
+     {
+      "q": "tira",
+      "tx": "А что э́то?",
+      "de": "c2",
+      "s": "¿Y esto qué es?",
+      "sd": "c2.b-.1",
+      "t": 80,
+      "a": "c3"
+     },
+     {
+      "q": "tira",
+      "tx": "Э́то про́сто коро́бка.",
+      "de": "c3",
+      "s": "Es solo una caja.",
+      "sd": "c3.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "cuarto",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.45,
+      "p": "caja",
+      "habla": [
+       "d2"
+      ],
+      "emo": "feliz"
+     },
+     {
+      "q": "tira",
+      "tx": "Ча́йник сел в коро́бку.",
+      "de": "d1",
+      "s": "Tetera se metió en la caja.",
+      "sd": "d1.b-.1",
+      "t": 60,
+      "a": "d2"
+     },
+     {
+      "q": "tira",
+      "tx": "Тепе́рь э́то мой дом.",
+      "de": "d2",
+      "s": "Ahora esta es mi casa.",
+      "sd": "d2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "e1",
+    "f": "cuarto",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 380,
+      "y": 806,
+      "s": 1.2,
+      "p": "caja",
+      "habla": [
+       "e2"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "oso",
+      "x": 120,
+      "y": 806,
+      "s": 1.2,
+      "habla": [
+       "e1"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "Мо́жно войти́?",
+      "de": "e1",
+      "s": "¿Puedo entrar?",
+      "sd": "e1.b-.1",
+      "t": 60,
+      "a": "e2"
+     },
+     {
+      "q": "tira",
+      "tx": "Нельзя́. Ты большо́й.",
+      "de": "e2",
+      "s": "No se puede. Eres grande.",
+      "sd": "e2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "f1",
+    "f": "cuarto",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 380,
+      "y": 806,
+      "s": 1.2,
+      "p": "caja",
+      "habla": [
+       "f2"
+      ],
+      "emos": [
+       [
+        "f2.b",
+        "feliz"
+       ]
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 120,
+      "y": 806,
+      "s": 0.8,
+      "habla": [
+       "f1"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "А мне мо́жно?",
+      "de": "f1",
+      "s": "¿Y yo puedo?",
+      "sd": "f1.b-.1",
+      "t": 60,
+      "a": "f2"
+     },
+     {
+      "q": "tira",
+      "tx": "Тебе́ мо́жно. Ты как поду́шка.",
+      "de": "f2",
+      "s": "Tú sí. Eres como una almohada.",
+      "sd": "f2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "p1",
+    "f": "cuarto",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "libros",
+        "",
+        "v"
+       ],
+       [
+        "pescado",
+        "",
+        "t"
+       ]
+      ],
+      "ok": 0,
+      "p": "p1.b",
+      "r": "p2",
+      "y": 345,
+      "t": 38
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.2,
+      "emos": [
+       [
+        "p2",
+        "feliz"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "d": "z1",
+    "f": "noche",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 270,
+      "y": 806,
+      "s": 1.02,
+      "habla": [
+       "z1"
+      ],
+      "emo": "feliz"
+     },
+     {
+      "q": "tira",
+      "tx": "В сле́дующий раз я куплю́ две коро́бки.",
+      "de": "z1",
+      "s": "La próxima vez compro dos cajas.",
+      "sd": "z1.b-.1",
+      "t": 60
+     }
+    ]
+   }
+  ],
+  "ir": "#leer/h-caja",
+  "g": "historia"
+ },
+ {
   "id": "edad",
   "t": "¿Cuántos años tienes?",
   "d": "год · го́да · лет",
@@ -10526,6 +11914,466 @@
   "g": "curioso"
  },
  {
+  "id": "h-paraguas",
+  "t": "Un paraguas para cinco",
+  "d": "Оди'н зонт",
+  "tema": "lugar",
+  "nivel": "A2",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "Historia: Un paraguas para cinco. Escucha, y al final te pregunto.",
+    "p": 0.5
+   },
+   {
+    "k": "b1",
+    "v": "f",
+    "dice": "Друзья́ гуля́ют в па́рке.",
+    "p": 1.35,
+    "q": "n",
+    "es": "Los amigos pasean por el parque."
+   },
+   {
+    "k": "b2",
+    "v": "m",
+    "dice": "Како́й хоро́ший день!",
+    "p": 1.35,
+    "q": "perro",
+    "es": "¡Qué buen día!"
+   },
+   {
+    "k": "c1",
+    "v": "f",
+    "dice": "Вдруг пошёл дождь.",
+    "p": 1.35,
+    "q": "n",
+    "es": "De pronto empezó a llover."
+   },
+   {
+    "k": "c2",
+    "v": "f",
+    "dice": "У кого́ есть зонт?",
+    "p": 1.35,
+    "q": "gata",
+    "es": "¿Quién tiene un paraguas?"
+   },
+   {
+    "k": "c3",
+    "v": "f",
+    "dice": "У меня́ есть!",
+    "p": 1.35,
+    "q": "raton",
+    "es": "¡Yo tengo!"
+   },
+   {
+    "k": "d1",
+    "v": "f",
+    "dice": "Но зонт о́чень ма́ленький.",
+    "p": 1.35,
+    "q": "n",
+    "es": "Pero el paraguas es muy pequeño."
+   },
+   {
+    "k": "e1",
+    "v": "m",
+    "dice": "Иди́те сюда́!",
+    "p": 1.35,
+    "q": "oso",
+    "es": "¡Vengan acá!"
+   },
+   {
+    "k": "e2",
+    "v": "f",
+    "dice": "Ми́ша — как большо́й зонт.",
+    "p": 1.35,
+    "q": "n",
+    "es": "Misha es como un paraguas grande."
+   },
+   {
+    "k": "f1",
+    "v": "f",
+    "dice": "Спаси́бо, Ми́ша! А ты?",
+    "p": 1.35,
+    "q": "gata",
+    "es": "¡Gracias, Misha! ¿Y tú?"
+   },
+   {
+    "k": "f2",
+    "v": "m",
+    "dice": "Я люблю́ дождь.",
+    "p": 1.35,
+    "q": "oso",
+    "es": "A mí me gusta la lluvia."
+   },
+   {
+    "k": "p1",
+    "v": "e",
+    "dice": "Te toca. ¿Quién tenía un paraguas?",
+    "p": 3
+   },
+   {
+    "k": "p2",
+    "v": "e",
+    "dice": "El ratón. Pero el que los cubrió a todos fue Misha.",
+    "p": 0.8
+   },
+   {
+    "k": "z1",
+    "v": "m",
+    "dice": "А я люблю́ дом.",
+    "p": 2,
+    "q": "gato",
+    "es": "Y a mí me gusta la casa."
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "vino",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Оди́н зонт",
+      "y": 300,
+      "t": 88,
+      "g": 800
+     },
+     {
+      "q": "txt",
+      "tx": "Un paraguas para cinco",
+      "y": 370,
+      "de": "a1+.5",
+      "t": 30,
+      "g": 600
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.15,
+      "emo": "feliz"
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "parque",
+    "e": [
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 130,
+      "y": 806,
+      "s": 1.02,
+      "habla": [
+       "b2"
+      ],
+      "emo": "feliz"
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 270,
+      "y": 806,
+      "s": 1.02
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 410,
+      "y": 806,
+      "s": 1.02
+     },
+     {
+      "q": "tira",
+      "tx": "Друзья́ гуля́ют в па́рке.",
+      "de": "b1",
+      "s": "Los amigos pasean por el parque.",
+      "sd": "b1.b-.1",
+      "t": 60,
+      "a": "b2"
+     },
+     {
+      "q": "tira",
+      "tx": "Како́й хоро́ший день!",
+      "de": "b2",
+      "s": "¡Qué buen día!",
+      "sd": "b2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "lluvia",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 140,
+      "y": 806,
+      "s": 1.02,
+      "habla": [
+       "c2"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 400,
+      "y": 806,
+      "s": 0.8,
+      "habla": [
+       "c3"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "Вдруг пошёл дождь.",
+      "de": "c1",
+      "s": "De pronto empezó a llover.",
+      "sd": "c1.b-.1",
+      "t": 60,
+      "a": "c2"
+     },
+     {
+      "q": "tira",
+      "tx": "У кого́ есть зонт?",
+      "de": "c2",
+      "s": "¿Quién tiene un paraguas?",
+      "sd": "c2.b-.1",
+      "t": 60,
+      "a": "c3"
+     },
+     {
+      "q": "tira",
+      "tx": "У меня́ есть!",
+      "de": "c3",
+      "s": "¡Yo tengo!",
+      "sd": "c3.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "lluvia",
+    "e": [
+     {
+      "q": "obj",
+      "k": "paraguas",
+      "x": 270,
+      "y": 610,
+      "s": 0.8
+     },
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 270,
+      "y": 806,
+      "s": 0.8,
+      "emo": "feliz"
+     },
+     {
+      "q": "tira",
+      "tx": "Но зонт о́чень ма́ленький.",
+      "de": "d1",
+      "s": "Pero el paraguas es muy pequeño.",
+      "sd": "d1.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "e1",
+    "f": "lluvia",
+    "e": [
+     {
+      "q": "ani",
+      "k": "oso",
+      "x": 270,
+      "y": 806,
+      "s": 2.1,
+      "habla": [
+       "e1"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 110,
+      "y": 812,
+      "s": 0.6,
+      "de": "e2",
+      "emo": "feliz"
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 210,
+      "y": 822,
+      "s": 0.6,
+      "de": "e2+.2",
+      "emo": "feliz"
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 330,
+      "y": 822,
+      "s": 0.6,
+      "de": "e2+.4",
+      "emo": "feliz"
+     },
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 430,
+      "y": 812,
+      "s": 0.5,
+      "de": "e2+.6",
+      "emo": "feliz"
+     },
+     {
+      "q": "tira",
+      "tx": "Иди́те сюда́!",
+      "de": "e1",
+      "s": "¡Vengan acá!",
+      "sd": "e1.b-.1",
+      "t": 60,
+      "a": "e2"
+     },
+     {
+      "q": "tira",
+      "tx": "Ми́ша — как большо́й зонт.",
+      "de": "e2",
+      "s": "Misha es como un paraguas grande.",
+      "sd": "e2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "f1",
+    "f": "lluvia",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 130,
+      "y": 806,
+      "s": 1.02,
+      "habla": [
+       "f1"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "oso",
+      "x": 390,
+      "y": 806,
+      "s": 1.2,
+      "habla": [
+       "f2"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "Спаси́бо, Ми́ша! А ты?",
+      "de": "f1",
+      "s": "¡Gracias, Misha! ¿Y tú?",
+      "sd": "f1.b-.1",
+      "t": 60,
+      "a": "f2"
+     },
+     {
+      "q": "tira",
+      "tx": "Я люблю́ дождь.",
+      "de": "f2",
+      "s": "A mí me gusta la lluvia.",
+      "sd": "f2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "p1",
+    "f": "parque",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "el ratón",
+        "",
+        "v"
+       ],
+       [
+        "el oso",
+        "",
+        "t"
+       ]
+      ],
+      "ok": 0,
+      "p": "p1.b",
+      "r": "p2",
+      "y": 345,
+      "t": 38
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.2,
+      "emos": [
+       [
+        "p2",
+        "feliz"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "d": "z1",
+    "f": "noche",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.02,
+      "habla": [
+       "z1"
+      ],
+      "emo": "feliz"
+     },
+     {
+      "q": "tira",
+      "tx": "А я люблю́ дом.",
+      "de": "z1",
+      "s": "Y a mí me gusta la casa.",
+      "sd": "z1.b-.1",
+      "t": 60
+     }
+    ]
+   }
+  ],
+  "ir": "#leer/h-paraguas",
+  "g": "historia"
+ },
+ {
   "id": "necesito",
   "t": "Necesito ayuda",
   "d": "ну́жен · нужна́ · ну́жно",
@@ -13859,6 +15707,415 @@
    }
   ],
   "g": "curioso"
+ },
+ {
+  "id": "h-medico",
+  "t": "El gato va al médico",
+  "d": "Кот у врача'",
+  "tema": "lugar",
+  "nivel": "A2",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "Historia: El gato va al médico. Escucha, y al final te pregunto.",
+    "p": 0.5
+   },
+   {
+    "k": "b1",
+    "v": "f",
+    "dice": "Ча́йник, пора́ мыть посу́ду.",
+    "p": 1.35,
+    "q": "gata",
+    "es": "Tetera, toca lavar los platos."
+   },
+   {
+    "k": "b2",
+    "v": "m",
+    "dice": "Не могу́. У меня́ боли́т ла́па.",
+    "p": 1.35,
+    "q": "gato",
+    "es": "No puedo. Me duele la pata."
+   },
+   {
+    "k": "c1",
+    "v": "f",
+    "dice": "Они́ пошли́ к врачу́.",
+    "p": 1.35,
+    "q": "n",
+    "es": "Fueron al médico."
+   },
+   {
+    "k": "c2",
+    "v": "m",
+    "dice": "Кака́я ла́па боли́т?",
+    "p": 1.35,
+    "q": "oso",
+    "es": "¿Qué pata te duele?"
+   },
+   {
+    "k": "c3",
+    "v": "m",
+    "dice": "Э́та. Нет, э́та!",
+    "p": 1.35,
+    "q": "gato",
+    "es": "Esta. ¡No, esta!"
+   },
+   {
+    "k": "d1",
+    "v": "m",
+    "dice": "Поня́тно. Э́то серьёзно.",
+    "p": 1.35,
+    "q": "oso",
+    "es": "Entiendo. Es grave."
+   },
+   {
+    "k": "d2",
+    "v": "m",
+    "dice": "Тебе́ нельзя́ есть ры́бу неде́лю.",
+    "p": 1.35,
+    "q": "oso",
+    "es": "No puedes comer pescado en una semana."
+   },
+   {
+    "k": "e1",
+    "v": "m",
+    "dice": "Ой! Уже́ не боли́т!",
+    "p": 1.35,
+    "q": "gato",
+    "es": "¡Uy! ¡Ya no me duele!"
+   },
+   {
+    "k": "e2",
+    "v": "f",
+    "dice": "Э́то бы́ло чу́до.",
+    "p": 1.35,
+    "q": "n",
+    "es": "Fue un milagro."
+   },
+   {
+    "k": "p1",
+    "v": "e",
+    "dice": "Te toca. ¿Le dolía la pata de verdad?",
+    "p": 3
+   },
+   {
+    "k": "p2",
+    "v": "e",
+    "dice": "No. Le dolían los platos.",
+    "p": 0.8
+   },
+   {
+    "k": "z1",
+    "v": "f",
+    "dice": "Ве́чером Ча́йник мыл посу́ду.",
+    "p": 2,
+    "q": "n",
+    "es": "Por la noche, Tetera lavaba los platos."
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "vino",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Кот у врача́",
+      "y": 300,
+      "t": 88,
+      "g": 800
+     },
+     {
+      "q": "txt",
+      "tx": "El gato va al médico",
+      "y": 370,
+      "de": "a1+.5",
+      "t": 30,
+      "g": 600
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.15,
+      "emo": "feliz"
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "cocina",
+    "e": [
+     {
+      "q": "obj",
+      "k": "plato",
+      "x": 270,
+      "y": 590,
+      "s": 0.9
+     },
+     {
+      "q": "obj",
+      "k": "plato",
+      "x": 270,
+      "y": 566,
+      "s": 0.9
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 140,
+      "y": 806,
+      "s": 1.02,
+      "habla": [
+       "b1"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 400,
+      "y": 806,
+      "s": 1.02,
+      "habla": [
+       "b2"
+      ],
+      "emo": "triste"
+     },
+     {
+      "q": "tira",
+      "tx": "Ча́йник, пора́ мыть посу́ду.",
+      "de": "b1",
+      "s": "Tetera, toca lavar los platos.",
+      "sd": "b1.b-.1",
+      "t": 60,
+      "a": "b2"
+     },
+     {
+      "q": "tira",
+      "tx": "Не могу́. У меня́ боли́т ла́па.",
+      "de": "b2",
+      "s": "No puedo. Me duele la pata.",
+      "sd": "b2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "cuarto2",
+    "e": [
+     {
+      "q": "obj",
+      "k": "botiquin",
+      "x": 270,
+      "y": 570,
+      "s": 1
+     },
+     {
+      "q": "ani",
+      "k": "oso",
+      "x": 390,
+      "y": 806,
+      "s": 1.2,
+      "habla": [
+       "c2"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 130,
+      "y": 806,
+      "s": 1.02,
+      "habla": [
+       "c3"
+      ],
+      "emo": "triste"
+     },
+     {
+      "q": "tira",
+      "tx": "Они́ пошли́ к врачу́.",
+      "de": "c1",
+      "s": "Fueron al médico.",
+      "sd": "c1.b-.1",
+      "t": 60,
+      "a": "c2"
+     },
+     {
+      "q": "tira",
+      "tx": "Кака́я ла́па боли́т?",
+      "de": "c2",
+      "s": "¿Qué pata te duele?",
+      "sd": "c2.b-.1",
+      "t": 60,
+      "a": "c3"
+     },
+     {
+      "q": "tira",
+      "tx": "Э́та. Нет, э́та!",
+      "de": "c3",
+      "s": "Esta. ¡No, esta!",
+      "sd": "c3.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "cuarto2",
+    "e": [
+     {
+      "q": "obj",
+      "k": "prohibido",
+      "x": 270,
+      "y": 570,
+      "s": 1,
+      "de": "d2"
+     },
+     {
+      "q": "ani",
+      "k": "oso",
+      "x": 390,
+      "y": 806,
+      "s": 1.2,
+      "habla": [
+       "d1",
+       "d2"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 130,
+      "y": 806,
+      "s": 1.02
+     },
+     {
+      "q": "tira",
+      "tx": "Поня́тно. Э́то серьёзно.",
+      "de": "d1",
+      "s": "Entiendo. Es grave.",
+      "sd": "d1.b-.1",
+      "t": 60,
+      "a": "d2"
+     },
+     {
+      "q": "tira",
+      "tx": "Тебе́ нельзя́ есть ры́бу неде́лю.",
+      "de": "d2",
+      "s": "No puedes comer pescado en una semana.",
+      "sd": "d2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "e1",
+    "f": "cuarto2",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.02,
+      "habla": [
+       "e1"
+      ],
+      "emo": "feliz"
+     },
+     {
+      "q": "tira",
+      "tx": "Ой! Уже́ не боли́т!",
+      "de": "e1",
+      "s": "¡Uy! ¡Ya no me duele!",
+      "sd": "e1.b-.1",
+      "t": 60,
+      "a": "e2"
+     },
+     {
+      "q": "tira",
+      "tx": "Э́то бы́ло чу́до.",
+      "de": "e2",
+      "s": "Fue un milagro.",
+      "sd": "e2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "p1",
+    "f": "cocina",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "sí",
+        "",
+        "v"
+       ],
+       [
+        "no",
+        "",
+        "t"
+       ]
+      ],
+      "ok": 1,
+      "p": "p1.b",
+      "r": "p2",
+      "y": 345,
+      "t": 38
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.2,
+      "emos": [
+       [
+        "p2",
+        "feliz"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "d": "z1",
+    "f": "noche",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.02,
+      "emo": "feliz"
+     },
+     {
+      "q": "tira",
+      "tx": "Ве́чером Ча́йник мыл посу́ду.",
+      "de": "z1",
+      "s": "Por la noche, Tetera lavaba los platos.",
+      "sd": "z1.b-.1",
+      "t": 60
+     }
+    ]
+   }
+  ],
+  "ir": "#leer/h-medico",
+  "g": "historia"
  },
  {
   "id": "seopuedo",
@@ -17413,6 +19670,351 @@
   "g": "curioso"
  },
  {
+  "id": "h-tren",
+  "t": "El tren equivocado",
+  "d": "Не тот по'езд",
+  "tema": "lugar",
+  "nivel": "A2",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "Historia: El tren equivocado. Escucha, y al final te pregunto.",
+    "p": 0.5
+   },
+   {
+    "k": "b1",
+    "v": "f",
+    "dice": "Ша́рик е́дет к ба́бушке.",
+    "p": 1.35,
+    "q": "n",
+    "es": "Sharik va a casa de su abuela."
+   },
+   {
+    "k": "b2",
+    "v": "m",
+    "dice": "Оди́н биле́т, пожа́луйста!",
+    "p": 1.35,
+    "q": "perro",
+    "es": "¡Un boleto, por favor!"
+   },
+   {
+    "k": "c1",
+    "v": "f",
+    "dice": "Он сел в по́езд и усну́л.",
+    "p": 1.35,
+    "q": "n",
+    "es": "Se subió al tren y se durmió."
+   },
+   {
+    "k": "d1",
+    "v": "m",
+    "dice": "Извини́те, когда́ бу́дет дере́вня?",
+    "p": 1.35,
+    "q": "perro",
+    "es": "Disculpe, ¿cuándo llegamos al pueblo?"
+   },
+   {
+    "k": "d2",
+    "v": "f",
+    "dice": "Дере́вня? Э́то по́езд на мо́ре!",
+    "p": 1.35,
+    "q": "raton",
+    "es": "¿Al pueblo? ¡Este tren va al mar!"
+   },
+   {
+    "k": "e1",
+    "v": "f",
+    "dice": "Ша́рик вы́шел. Пе́ред ним бы́ло мо́ре.",
+    "p": 1.35,
+    "q": "n",
+    "es": "Sharik bajó. Delante de él estaba el mar."
+   },
+   {
+    "k": "e2",
+    "v": "m",
+    "dice": "Ба́бушка, я опозда́ю. На неде́лю.",
+    "p": 1.35,
+    "q": "perro",
+    "es": "Abuela, voy a llegar tarde. Una semana."
+   },
+   {
+    "k": "p1",
+    "v": "e",
+    "dice": "Te toca. ¿A dónde llegó Sharik?",
+    "p": 3
+   },
+   {
+    "k": "p2",
+    "v": "e",
+    "dice": "Al mar. Se durmió en el tren equivocado. O en el correcto.",
+    "p": 0.8
+   },
+   {
+    "k": "z1",
+    "v": "f",
+    "dice": "Ба́бушка то́же прие́хала на мо́ре.",
+    "p": 2,
+    "q": "n",
+    "es": "La abuela también vino al mar."
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "vino",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Не тот по́езд",
+      "y": 300,
+      "t": 88,
+      "g": 800
+     },
+     {
+      "q": "txt",
+      "tx": "El tren equivocado",
+      "y": 370,
+      "de": "a1+.5",
+      "t": 30,
+      "g": 600
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.15,
+      "emo": "feliz"
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "calle",
+    "e": [
+     {
+      "q": "obj",
+      "k": "maleta",
+      "x": 370,
+      "y": 756,
+      "s": 1.1
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 180,
+      "y": 806,
+      "s": 1.02,
+      "habla": [
+       "b2"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "Ша́рик е́дет к ба́бушке.",
+      "de": "b1",
+      "s": "Sharik va a casa de su abuela.",
+      "sd": "b1.b-.1",
+      "t": 60,
+      "a": "b2"
+     },
+     {
+      "q": "tira",
+      "tx": "Оди́н биле́т, пожа́луйста!",
+      "de": "b2",
+      "s": "¡Un boleto, por favor!",
+      "sd": "b2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "vagon",
+    "e": [
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 270,
+      "y": 812,
+      "s": 1.3,
+      "p": "duerme"
+     },
+     {
+      "q": "tira",
+      "tx": "Он сел в по́езд и усну́л.",
+      "de": "c1",
+      "s": "Se subió al tren y se durmió.",
+      "sd": "c1.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "vagon",
+    "e": [
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 150,
+      "y": 806,
+      "s": 1.02,
+      "habla": [
+       "d1"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 400,
+      "y": 806,
+      "s": 0.8,
+      "habla": [
+       "d2"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "Извини́те, когда́ бу́дет дере́вня?",
+      "de": "d1",
+      "s": "Disculpe, ¿cuándo llegamos al pueblo?",
+      "sd": "d1.b-.1",
+      "t": 60,
+      "a": "d2"
+     },
+     {
+      "q": "tira",
+      "tx": "Дере́вня? Э́то по́езд на мо́ре!",
+      "de": "d2",
+      "s": "¿Al pueblo? ¡Este tren va al mar!",
+      "sd": "d2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "e1",
+    "f": "playa",
+    "e": [
+     {
+      "q": "obj",
+      "k": "telefono",
+      "x": 370,
+      "y": 640,
+      "s": 1,
+      "de": "e2"
+     },
+     {
+      "q": "obj",
+      "k": "maleta",
+      "x": 420,
+      "y": 756,
+      "s": 1
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 180,
+      "y": 806,
+      "s": 1.02,
+      "habla": [
+       "e2"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "Ша́рик вы́шел. Пе́ред ним бы́ло мо́ре.",
+      "de": "e1",
+      "s": "Sharik bajó. Delante de él estaba el mar.",
+      "sd": "e1.b-.1",
+      "t": 60,
+      "a": "e2"
+     },
+     {
+      "q": "tira",
+      "tx": "Ба́бушка, я опозда́ю. На неде́лю.",
+      "de": "e2",
+      "s": "Abuela, voy a llegar tarde. Una semana.",
+      "sd": "e2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "p1",
+    "f": "calle",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "al pueblo",
+        "",
+        "v"
+       ],
+       [
+        "al mar",
+        "",
+        "t"
+       ]
+      ],
+      "ok": 1,
+      "p": "p1.b",
+      "r": "p2",
+      "y": 345,
+      "t": 38
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.2,
+      "emos": [
+       [
+        "p2",
+        "feliz"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "d": "z1",
+    "f": "noche",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.02,
+      "emo": "feliz"
+     },
+     {
+      "q": "tira",
+      "tx": "Ба́бушка то́же прие́хала на мо́ре.",
+      "de": "z1",
+      "s": "La abuela también vino al mar.",
+      "sd": "z1.b-.1",
+      "t": 60
+     }
+    ]
+   }
+  ],
+  "ir": "#leer/h-tren",
+  "g": "historia"
+ },
+ {
   "id": "tengoque",
   "t": "Tengo que irme",
   "d": "до́лжен · должна́ · на́до",
@@ -19671,6 +22273,432 @@
   "g": "curioso"
  },
  {
+  "id": "h-sorpresa",
+  "t": "Nadie se acuerda",
+  "d": "Сюрпри'з",
+  "tema": "lugar",
+  "nivel": "A2",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "Historia: Nadie se acuerda. Escucha, y al final te pregunto.",
+    "p": 0.5
+   },
+   {
+    "k": "b1",
+    "v": "f",
+    "dice": "Сего́дня у Ми́ши день рожде́ния.",
+    "p": 1.35,
+    "q": "n",
+    "es": "Hoy es el cumpleaños de Misha."
+   },
+   {
+    "k": "b2",
+    "v": "m",
+    "dice": "Никто́ не по́мнит.",
+    "p": 1.35,
+    "q": "oso",
+    "es": "Nadie se acuerda."
+   },
+   {
+    "k": "c1",
+    "v": "m",
+    "dice": "Со́ня, како́й сего́дня день?",
+    "p": 1.35,
+    "q": "oso",
+    "es": "Sonia, ¿qué día es hoy?"
+   },
+   {
+    "k": "c2",
+    "v": "f",
+    "dice": "Вто́рник. Мне пора́!",
+    "p": 1.35,
+    "q": "gata",
+    "es": "Martes. ¡Me tengo que ir!"
+   },
+   {
+    "k": "d1",
+    "v": "m",
+    "dice": "Ша́рик, пойдём гуля́ть?",
+    "p": 1.35,
+    "q": "oso",
+    "es": "Sharik, ¿vamos a pasear?"
+   },
+   {
+    "k": "d2",
+    "v": "m",
+    "dice": "Не могу́. Я о́чень за́нят.",
+    "p": 1.35,
+    "q": "perro",
+    "es": "No puedo. Estoy muy ocupado."
+   },
+   {
+    "k": "e1",
+    "v": "f",
+    "dice": "Ми́ша пришёл домо́й. В до́ме темно́.",
+    "p": 1.35,
+    "q": "n",
+    "es": "Misha llegó a casa. La casa está a oscuras."
+   },
+   {
+    "k": "f1",
+    "v": "f",
+    "dice": "С днём рожде́ния!",
+    "p": 1.35,
+    "q": "gata",
+    "es": "¡Feliz cumpleaños!"
+   },
+   {
+    "k": "f2",
+    "v": "m",
+    "dice": "Вы по́мнили!",
+    "p": 1.35,
+    "q": "oso",
+    "es": "¡Se acordaban!"
+   },
+   {
+    "k": "p1",
+    "v": "e",
+    "dice": "Te toca. ¿Por qué tenían todos tanta prisa?",
+    "p": 3
+   },
+   {
+    "k": "p2",
+    "v": "e",
+    "dice": "Estaban preparando la fiesta. Ocupadísimos, sí.",
+    "p": 0.8
+   },
+   {
+    "k": "z1",
+    "v": "m",
+    "dice": "Торт был с ры́бой. Э́то моя́ иде́я.",
+    "p": 2,
+    "q": "gato",
+    "es": "El pastel era de pescado. Fue idea mía."
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "vino",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Сюрпри́з",
+      "y": 300,
+      "t": 88,
+      "g": 800
+     },
+     {
+      "q": "txt",
+      "tx": "Nadie se acuerda",
+      "y": 370,
+      "de": "a1+.5",
+      "t": 30,
+      "g": 600
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.15,
+      "emo": "feliz"
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "calle",
+    "e": [
+     {
+      "q": "ani",
+      "k": "oso",
+      "x": 270,
+      "y": 806,
+      "s": 1.2,
+      "habla": [
+       "b2"
+      ],
+      "emo": "triste"
+     },
+     {
+      "q": "tira",
+      "tx": "Сего́дня у Ми́ши день рожде́ния.",
+      "de": "b1",
+      "s": "Hoy es el cumpleaños de Misha.",
+      "sd": "b1.b-.1",
+      "t": 60,
+      "a": "b2"
+     },
+     {
+      "q": "tira",
+      "tx": "Никто́ не по́мнит.",
+      "de": "b2",
+      "s": "Nadie se acuerda.",
+      "sd": "b2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "calle",
+    "e": [
+     {
+      "q": "ani",
+      "k": "oso",
+      "x": 390,
+      "y": 806,
+      "s": 1.2,
+      "habla": [
+       "c1"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 130,
+      "y": 806,
+      "s": 1.02,
+      "habla": [
+       "c2"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "Со́ня, како́й сего́дня день?",
+      "de": "c1",
+      "s": "Sonia, ¿qué día es hoy?",
+      "sd": "c1.b-.1",
+      "t": 60,
+      "a": "c2"
+     },
+     {
+      "q": "tira",
+      "tx": "Вто́рник. Мне пора́!",
+      "de": "c2",
+      "s": "Martes. ¡Me tengo que ir!",
+      "sd": "c2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "parque",
+    "e": [
+     {
+      "q": "ani",
+      "k": "oso",
+      "x": 390,
+      "y": 806,
+      "s": 1.2,
+      "habla": [
+       "d1"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 130,
+      "y": 806,
+      "s": 1.02,
+      "habla": [
+       "d2"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "Ша́рик, пойдём гуля́ть?",
+      "de": "d1",
+      "s": "Sharik, ¿vamos a pasear?",
+      "sd": "d1.b-.1",
+      "t": 60,
+      "a": "d2"
+     },
+     {
+      "q": "tira",
+      "tx": "Не могу́. Я о́чень за́нят.",
+      "de": "d2",
+      "s": "No puedo. Estoy muy ocupado.",
+      "sd": "d2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "e1",
+    "f": "noche",
+    "e": [
+     {
+      "q": "obj",
+      "k": "casa",
+      "x": 400,
+      "y": 690,
+      "s": 2
+     },
+     {
+      "q": "ani",
+      "k": "oso",
+      "x": 150,
+      "y": 806,
+      "s": 1.2,
+      "emo": "triste"
+     },
+     {
+      "q": "tira",
+      "tx": "Ми́ша пришёл домо́й. В до́ме темно́.",
+      "de": "e1",
+      "s": "Misha llegó a casa. La casa está a oscuras.",
+      "sd": "e1.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "f1",
+    "f": "fiesta",
+    "e": [
+     {
+      "q": "ani",
+      "k": "oso",
+      "x": 270,
+      "y": 806,
+      "s": 1.35,
+      "habla": [
+       "f2"
+      ],
+      "emos": [
+       [
+        "f2",
+        "feliz"
+       ]
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 80,
+      "y": 806,
+      "s": 0.8,
+      "habla": [
+       "f1"
+      ],
+      "emo": "feliz"
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 460,
+      "y": 806,
+      "s": 0.8,
+      "emo": "feliz"
+     },
+     {
+      "q": "obj",
+      "k": "pastel",
+      "x": 270,
+      "y": 790,
+      "s": 0.9,
+      "seco": 1
+     },
+     {
+      "q": "tira",
+      "tx": "С днём рожде́ния!",
+      "de": "f1",
+      "s": "¡Feliz cumpleaños!",
+      "sd": "f1.b-.1",
+      "t": 60,
+      "a": "f2"
+     },
+     {
+      "q": "tira",
+      "tx": "Вы по́мнили!",
+      "de": "f2",
+      "s": "¡Se acordaban!",
+      "sd": "f2.b-.1",
+      "t": 80
+     }
+    ]
+   },
+   {
+    "d": "p1",
+    "f": "calle",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "por la fiesta",
+        "",
+        "v"
+       ],
+       [
+        "por trabajo",
+        "",
+        "t"
+       ]
+      ],
+      "ok": 0,
+      "p": "p1.b",
+      "r": "p2",
+      "y": 345,
+      "t": 38
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.2,
+      "emos": [
+       [
+        "p2",
+        "feliz"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "d": "z1",
+    "f": "noche",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.02,
+      "habla": [
+       "z1"
+      ],
+      "emo": "feliz"
+     },
+     {
+      "q": "tira",
+      "tx": "Торт был с ры́бой. Э́то моя́ иде́я.",
+      "de": "z1",
+      "s": "El pastel era de pescado. Fue idea mía.",
+      "sd": "z1.b-.1",
+      "t": 60
+     }
+    ]
+   }
+  ],
+  "ir": "#leer/h-sorpresa",
+  "g": "historia"
+ },
+ {
   "id": "entrarsalir",
   "t": "Entró, salió, entró, salió",
   "d": "вошёл · вы́шел",
@@ -21591,6 +24619,388 @@
   "g": "curioso"
  },
  {
+  "id": "h-ruido",
+  "t": "El ruido de la cocina",
+  "d": "Кто там?",
+  "tema": "lugar",
+  "nivel": "B1",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "Historia: El ruido de la cocina. Escucha, y al final te pregunto.",
+    "p": 0.5
+   },
+   {
+    "k": "b1",
+    "v": "f",
+    "dice": "Но́чью Со́ня услы́шала шум.",
+    "p": 1.35,
+    "q": "n",
+    "es": "De noche, Sonia oyó un ruido."
+   },
+   {
+    "k": "b2",
+    "v": "f",
+    "dice": "Кто там?",
+    "p": 1.35,
+    "q": "gata",
+    "es": "¿Quién anda ahí?"
+   },
+   {
+    "k": "b3",
+    "v": "f",
+    "dice": "Никто́ не отве́тил.",
+    "p": 1.35,
+    "q": "n",
+    "es": "Nadie respondió."
+   },
+   {
+    "k": "c1",
+    "v": "f",
+    "dice": "Ша́рик, просни́сь! На ку́хне кто́-то есть.",
+    "p": 1.35,
+    "q": "gata",
+    "es": "¡Sharik, despierta! Hay alguien en la cocina."
+   },
+   {
+    "k": "c2",
+    "v": "m",
+    "dice": "Мо́жет быть, э́то привиде́ние?",
+    "p": 1.35,
+    "q": "perro",
+    "es": "¿Y si es un fantasma?"
+   },
+   {
+    "k": "d1",
+    "v": "f",
+    "dice": "Они́ ти́хо откры́ли дверь.",
+    "p": 1.35,
+    "q": "n",
+    "es": "Abrieron la puerta en silencio."
+   },
+   {
+    "k": "d2",
+    "v": "f",
+    "dice": "Там сиде́л бе́лый кот.",
+    "p": 1.35,
+    "q": "n",
+    "es": "Allí estaba sentado un gato blanco."
+   },
+   {
+    "k": "e1",
+    "v": "m",
+    "dice": "Э́то мука́. Я хоте́л сде́лать блины́.",
+    "p": 1.35,
+    "q": "gato",
+    "es": "Es harina. Quería hacer panqueques."
+   },
+   {
+    "k": "p1",
+    "v": "e",
+    "dice": "Te toca. ¿Por qué estaba blanco el gato?",
+    "p": 3
+   },
+   {
+    "k": "p2",
+    "v": "e",
+    "dice": "Por la harina. El fantasma quería panqueques.",
+    "p": 0.8
+   },
+   {
+    "k": "z1",
+    "v": "m",
+    "dice": "А блины́ есть?",
+    "p": 2,
+    "q": "perro",
+    "es": "¿Y hay panqueques?"
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "vino",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Кто там?",
+      "y": 300,
+      "t": 88,
+      "g": 800
+     },
+     {
+      "q": "txt",
+      "tx": "El ruido de la cocina",
+      "y": 370,
+      "de": "a1+.5",
+      "t": 30,
+      "g": 600
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.15,
+      "emo": "feliz"
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "cuarto",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 270,
+      "y": 806,
+      "s": 1.02,
+      "habla": [
+       "b2"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "Но́чью Со́ня услы́шала шум.",
+      "de": "b1",
+      "s": "De noche, Sonia oyó un ruido.",
+      "sd": "b1.b-.1",
+      "t": 60,
+      "a": "b2"
+     },
+     {
+      "q": "tira",
+      "tx": "Кто там?",
+      "de": "b2",
+      "s": "¿Quién anda ahí?",
+      "sd": "b2.b-.1",
+      "t": 80,
+      "a": "b3"
+     },
+     {
+      "q": "tira",
+      "tx": "Никто́ не отве́тил.",
+      "de": "b3",
+      "s": "Nadie respondió.",
+      "sd": "b3.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "cuarto2",
+    "e": [
+     {
+      "q": "obj",
+      "k": "fantasma",
+      "x": 270,
+      "y": 520,
+      "s": 1,
+      "de": "c2",
+      "flota": 1
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 130,
+      "y": 806,
+      "s": 1.02,
+      "habla": [
+       "c1"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 390,
+      "y": 806,
+      "s": 1.02,
+      "habla": [
+       "c2"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "Ша́рик, просни́сь! На ку́хне кто́-то есть.",
+      "de": "c1",
+      "s": "¡Sharik, despierta! Hay alguien en la cocina.",
+      "sd": "c1.b-.1",
+      "t": 60,
+      "a": "c2"
+     },
+     {
+      "q": "tira",
+      "tx": "Мо́жет быть, э́то привиде́ние?",
+      "de": "c2",
+      "s": "¿Y si es un fantasma?",
+      "sd": "c2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "cocina",
+    "e": [
+     {
+      "q": "ani",
+      "k": "blanco",
+      "x": 430,
+      "y": 806,
+      "s": 1,
+      "de": "d2"
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 110,
+      "y": 806,
+      "s": 1.02,
+      "emo": "triste"
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 260,
+      "y": 806,
+      "s": 1.02,
+      "emo": "triste"
+     },
+     {
+      "q": "tira",
+      "tx": "Они́ ти́хо откры́ли дверь.",
+      "de": "d1",
+      "s": "Abrieron la puerta en silencio.",
+      "sd": "d1.b-.1",
+      "t": 60,
+      "a": "d2"
+     },
+     {
+      "q": "tira",
+      "tx": "Там сиде́л бе́лый кот.",
+      "de": "d2",
+      "s": "Allí estaba sentado un gato blanco.",
+      "sd": "d2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "e1",
+    "f": "cocina",
+    "e": [
+     {
+      "q": "ani",
+      "k": "blanco",
+      "x": 390,
+      "y": 806,
+      "s": 1.15,
+      "habla": [
+       "e1"
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "blin",
+      "x": 250,
+      "y": 770,
+      "s": 0.8
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 110,
+      "y": 806,
+      "s": 1.02
+     },
+     {
+      "q": "tira",
+      "tx": "Э́то мука́. Я хоте́л сде́лать блины́.",
+      "de": "e1",
+      "s": "Es harina. Quería hacer panqueques.",
+      "sd": "e1.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "p1",
+    "f": "cuarto",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "del susto",
+        "",
+        "v"
+       ],
+       [
+        "por la harina",
+        "",
+        "t"
+       ]
+      ],
+      "ok": 1,
+      "p": "p1.b",
+      "r": "p2",
+      "y": 345,
+      "t": 38
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.2,
+      "emos": [
+       [
+        "p2",
+        "feliz"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "d": "z1",
+    "f": "noche",
+    "e": [
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 270,
+      "y": 806,
+      "s": 1.02,
+      "habla": [
+       "z1"
+      ],
+      "emo": "feliz"
+     },
+     {
+      "q": "tira",
+      "tx": "А блины́ есть?",
+      "de": "z1",
+      "s": "¿Y hay panqueques?",
+      "sd": "z1.b-.1",
+      "t": 60
+     }
+    ]
+   }
+  ],
+  "ir": "#leer/h-ruido",
+  "g": "historia"
+ },
+ {
   "id": "voysiempre",
   "t": "Voy ahora, voy siempre",
   "d": "иду́ · хожу́",
@@ -23468,6 +26878,415 @@
   "g": "curioso"
  },
  {
+  "id": "h-bosque",
+  "t": "No estamos perdidos",
+  "d": "В лесу'",
+  "tema": "lugar",
+  "nivel": "B1",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "Historia: No estamos perdidos. Escucha, y al final te pregunto.",
+    "p": 0.5
+   },
+   {
+    "k": "b1",
+    "v": "f",
+    "dice": "Пик и Ча́йник пошли́ в лес за гриба́ми.",
+    "p": 1.35,
+    "q": "n",
+    "es": "Pik y Tetera fueron al bosque a buscar setas."
+   },
+   {
+    "k": "b2",
+    "v": "f",
+    "dice": "Я зна́ю доро́гу.",
+    "p": 1.35,
+    "q": "raton",
+    "es": "Yo conozco el camino."
+   },
+   {
+    "k": "c1",
+    "v": "f",
+    "dice": "Прошло́ три часа́.",
+    "p": 1.35,
+    "q": "n",
+    "es": "Pasaron tres horas."
+   },
+   {
+    "k": "c2",
+    "v": "m",
+    "dice": "Мы уже́ ви́дели э́то де́рево.",
+    "p": 1.35,
+    "q": "gato",
+    "es": "Ya vimos este árbol."
+   },
+   {
+    "k": "c3",
+    "v": "f",
+    "dice": "Э́то друго́е де́рево.",
+    "p": 1.35,
+    "q": "raton",
+    "es": "Es otro árbol."
+   },
+   {
+    "k": "d1",
+    "v": "m",
+    "dice": "Пик, мы заблуди́лись?",
+    "p": 1.35,
+    "q": "gato",
+    "es": "Pik, ¿estamos perdidos?"
+   },
+   {
+    "k": "d2",
+    "v": "f",
+    "dice": "Нет. Мы ме́дленно гуля́ем.",
+    "p": 1.35,
+    "q": "raton",
+    "es": "No. Paseamos despacio."
+   },
+   {
+    "k": "e1",
+    "v": "m",
+    "dice": "Приве́т! Что вы де́лаете в моём саду́?",
+    "p": 1.35,
+    "q": "oso",
+    "es": "¡Hola! ¿Qué hacen en mi jardín?"
+   },
+   {
+    "k": "e2",
+    "v": "f",
+    "dice": "Дом был в двух шага́х.",
+    "p": 1.35,
+    "q": "n",
+    "es": "La casa estaba a dos pasos."
+   },
+   {
+    "k": "p1",
+    "v": "e",
+    "dice": "Te toca. ¿Dónde estaban en realidad?",
+    "p": 3
+   },
+   {
+    "k": "p2",
+    "v": "e",
+    "dice": "En el jardín de Misha. Llevaban tres horas dando vueltas.",
+    "p": 0.8
+   },
+   {
+    "k": "z1",
+    "v": "m",
+    "dice": "Грибо́в нет. Зато́ есть мёд.",
+    "p": 2,
+    "q": "gato",
+    "es": "Setas no hay. Pero hay miel."
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "vino",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "В лесу́",
+      "y": 300,
+      "t": 88,
+      "g": 800
+     },
+     {
+      "q": "txt",
+      "tx": "No estamos perdidos",
+      "y": 370,
+      "de": "a1+.5",
+      "t": 30,
+      "g": 600
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.15,
+      "emo": "feliz"
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "parque",
+    "e": [
+     {
+      "q": "obj",
+      "k": "hongo",
+      "x": 270,
+      "y": 780,
+      "s": 0.9
+     },
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 130,
+      "y": 806,
+      "s": 0.8,
+      "habla": [
+       "b2"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 390,
+      "y": 806,
+      "s": 1.02
+     },
+     {
+      "q": "tira",
+      "tx": "Пик и Ча́йник пошли́ в лес за гриба́ми.",
+      "de": "b1",
+      "s": "Pik y Tetera fueron al bosque a buscar setas.",
+      "sd": "b1.b-.1",
+      "t": 60,
+      "a": "b2"
+     },
+     {
+      "q": "tira",
+      "tx": "Я зна́ю доро́гу.",
+      "de": "b2",
+      "s": "Yo conozco el camino.",
+      "sd": "b2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "bosquenoche",
+    "e": [
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 130,
+      "y": 806,
+      "s": 0.8,
+      "habla": [
+       "c3"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 390,
+      "y": 806,
+      "s": 1.02,
+      "habla": [
+       "c2"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "Прошло́ три часа́.",
+      "de": "c1",
+      "s": "Pasaron tres horas.",
+      "sd": "c1.b-.1",
+      "t": 60,
+      "a": "c2"
+     },
+     {
+      "q": "tira",
+      "tx": "Мы уже́ ви́дели э́то де́рево.",
+      "de": "c2",
+      "s": "Ya vimos este árbol.",
+      "sd": "c2.b-.1",
+      "t": 60,
+      "a": "c3"
+     },
+     {
+      "q": "tira",
+      "tx": "Э́то друго́е де́рево.",
+      "de": "c3",
+      "s": "Es otro árbol.",
+      "sd": "c3.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "bosquenoche",
+    "e": [
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 130,
+      "y": 806,
+      "s": 0.8,
+      "habla": [
+       "d2"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 390,
+      "y": 806,
+      "s": 1.02,
+      "habla": [
+       "d1"
+      ],
+      "emo": "enojo"
+     },
+     {
+      "q": "tira",
+      "tx": "Пик, мы заблуди́лись?",
+      "de": "d1",
+      "s": "Pik, ¿estamos perdidos?",
+      "sd": "d1.b-.1",
+      "t": 60,
+      "a": "d2"
+     },
+     {
+      "q": "tira",
+      "tx": "Нет. Мы ме́дленно гуля́ем.",
+      "de": "d2",
+      "s": "No. Paseamos despacio.",
+      "sd": "d2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "e1",
+    "f": "bosquenoche",
+    "e": [
+     {
+      "q": "obj",
+      "k": "casa",
+      "x": 270,
+      "y": 500,
+      "s": 1.2,
+      "de": "e2"
+     },
+     {
+      "q": "ani",
+      "k": "oso",
+      "x": 400,
+      "y": 806,
+      "s": 1.2,
+      "habla": [
+       "e1"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 230,
+      "y": 806,
+      "s": 1.02
+     },
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 90,
+      "y": 806,
+      "s": 0.8
+     },
+     {
+      "q": "tira",
+      "tx": "Приве́т! Что вы де́лаете в моём саду́?",
+      "de": "e1",
+      "s": "¡Hola! ¿Qué hacen en mi jardín?",
+      "sd": "e1.b-.1",
+      "t": 60,
+      "a": "e2"
+     },
+     {
+      "q": "tira",
+      "tx": "Дом был в двух шага́х.",
+      "de": "e2",
+      "s": "La casa estaba a dos pasos.",
+      "sd": "e2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "p1",
+    "f": "parque",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "en otro pueblo",
+        "",
+        "v"
+       ],
+       [
+        "en el jardín",
+        "",
+        "t"
+       ]
+      ],
+      "ok": 1,
+      "p": "p1.b",
+      "r": "p2",
+      "y": 345,
+      "t": 38
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.2,
+      "emos": [
+       [
+        "p2",
+        "feliz"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "d": "z1",
+    "f": "noche",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.02,
+      "habla": [
+       "z1"
+      ],
+      "emo": "feliz"
+     },
+     {
+      "q": "tira",
+      "tx": "Грибо́в нет. Зато́ есть мёд.",
+      "de": "z1",
+      "s": "Setas no hay. Pero hay miel.",
+      "sd": "z1.b-.1",
+      "t": 60
+     }
+    ]
+   }
+  ],
+  "ir": "#leer/h-bosque",
+  "g": "historia"
+ },
+ {
   "id": "elque",
   "t": "El gato que duerme",
   "d": "кото́рый",
@@ -25318,6 +29137,406 @@
   "g": "curioso"
  },
  {
+  "id": "h-trabajo",
+  "t": "Primer día de trabajo",
+  "d": "Но'вая рабо'та",
+  "tema": "lugar",
+  "nivel": "B1",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "Historia: Primer día de trabajo. Escucha, y al final te pregunto.",
+    "p": 0.5
+   },
+   {
+    "k": "b1",
+    "v": "f",
+    "dice": "Ча́йник нашёл рабо́ту в музе́е.",
+    "p": 1.35,
+    "q": "n",
+    "es": "Tetera consiguió trabajo en el museo."
+   },
+   {
+    "k": "b2",
+    "v": "m",
+    "dice": "Ты до́лжен лови́ть мыше́й.",
+    "p": 1.35,
+    "q": "oso",
+    "es": "Tienes que cazar ratones."
+   },
+   {
+    "k": "b3",
+    "v": "m",
+    "dice": "Поня́тно.",
+    "p": 1.35,
+    "q": "gato",
+    "es": "Entendido."
+   },
+   {
+    "k": "c1",
+    "v": "f",
+    "dice": "Но́чью пришла́ мышь. Э́то был Пик.",
+    "p": 1.35,
+    "q": "n",
+    "es": "De noche llegó un ratón. Era Pik."
+   },
+   {
+    "k": "c2",
+    "v": "f",
+    "dice": "Ты бу́дешь меня́ лови́ть?",
+    "p": 1.35,
+    "q": "raton",
+    "es": "¿Me vas a cazar?"
+   },
+   {
+    "k": "c3",
+    "v": "m",
+    "dice": "А ты бу́дешь чай?",
+    "p": 1.35,
+    "q": "gato",
+    "es": "¿Y tú quieres té?"
+   },
+   {
+    "k": "d1",
+    "v": "f",
+    "dice": "Они́ пи́ли чай и смотре́ли карти́ны.",
+    "p": 1.35,
+    "q": "n",
+    "es": "Tomaban té y miraban los cuadros."
+   },
+   {
+    "k": "e1",
+    "v": "m",
+    "dice": "Ну что, мы́ши бы́ли?",
+    "p": 1.35,
+    "q": "oso",
+    "es": "Y bien, ¿hubo ratones?"
+   },
+   {
+    "k": "e2",
+    "v": "m",
+    "dice": "Одна́. Но о́чень культу́рная.",
+    "p": 1.35,
+    "q": "gato",
+    "es": "Uno. Pero muy culto."
+   },
+   {
+    "k": "p1",
+    "v": "e",
+    "dice": "Te toca. ¿Qué hicieron esa noche el gato y el ratón?",
+    "p": 3
+   },
+   {
+    "k": "p2",
+    "v": "e",
+    "dice": "Tomaron té. La cacería quedó para otro día.",
+    "p": 0.8
+   },
+   {
+    "k": "z1",
+    "v": "f",
+    "dice": "Тепе́рь в музе́е рабо́тают дво́е.",
+    "p": 2,
+    "q": "n",
+    "es": "Ahora en el museo trabajan dos."
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "vino",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Но́вая рабо́та",
+      "y": 300,
+      "t": 66,
+      "g": 800
+     },
+     {
+      "q": "txt",
+      "tx": "Primer día de trabajo",
+      "y": 370,
+      "de": "a1+.5",
+      "t": 30,
+      "g": 600
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.15,
+      "emo": "feliz"
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "palacio",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 140,
+      "y": 806,
+      "s": 1.02,
+      "habla": [
+       "b3"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "oso",
+      "x": 390,
+      "y": 806,
+      "s": 1.2,
+      "habla": [
+       "b2"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "Ча́йник нашёл рабо́ту в музе́е.",
+      "de": "b1",
+      "s": "Tetera consiguió trabajo en el museo.",
+      "sd": "b1.b-.1",
+      "t": 60,
+      "a": "b2"
+     },
+     {
+      "q": "tira",
+      "tx": "Ты до́лжен лови́ть мыше́й.",
+      "de": "b2",
+      "s": "Tienes que cazar ratones.",
+      "sd": "b2.b-.1",
+      "t": 60,
+      "a": "b3"
+     },
+     {
+      "q": "tira",
+      "tx": "Поня́тно.",
+      "de": "b3",
+      "s": "Entendido.",
+      "sd": "b3.b-.1",
+      "t": 80
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "palacio",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 390,
+      "y": 806,
+      "s": 1.02,
+      "habla": [
+       "c3"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 130,
+      "y": 806,
+      "s": 0.8,
+      "habla": [
+       "c2"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "Но́чью пришла́ мышь. Э́то был Пик.",
+      "de": "c1",
+      "s": "De noche llegó un ratón. Era Pik.",
+      "sd": "c1.b-.1",
+      "t": 60,
+      "a": "c2"
+     },
+     {
+      "q": "tira",
+      "tx": "Ты бу́дешь меня́ лови́ть?",
+      "de": "c2",
+      "s": "¿Me vas a cazar?",
+      "sd": "c2.b-.1",
+      "t": 60,
+      "a": "c3"
+     },
+     {
+      "q": "tira",
+      "tx": "А ты бу́дешь чай?",
+      "de": "c3",
+      "s": "¿Y tú quieres té?",
+      "sd": "c3.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "palacio",
+    "e": [
+     {
+      "q": "obj",
+      "k": "te",
+      "x": 270,
+      "y": 760,
+      "s": 1
+     },
+     {
+      "q": "obj",
+      "k": "cuadro",
+      "x": 270,
+      "y": 480,
+      "s": 1.3,
+      "seco": 1
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 400,
+      "y": 806,
+      "s": 1.02,
+      "emo": "feliz"
+     },
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 130,
+      "y": 806,
+      "s": 0.8,
+      "emo": "feliz"
+     },
+     {
+      "q": "tira",
+      "tx": "Они́ пи́ли чай и смотре́ли карти́ны.",
+      "de": "d1",
+      "s": "Tomaban té y miraban los cuadros.",
+      "sd": "d1.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "e1",
+    "f": "palacio",
+    "e": [
+     {
+      "q": "ani",
+      "k": "oso",
+      "x": 390,
+      "y": 806,
+      "s": 1.2,
+      "habla": [
+       "e1"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 140,
+      "y": 806,
+      "s": 1.02,
+      "habla": [
+       "e2"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "Ну что, мы́ши бы́ли?",
+      "de": "e1",
+      "s": "Y bien, ¿hubo ratones?",
+      "sd": "e1.b-.1",
+      "t": 60,
+      "a": "e2"
+     },
+     {
+      "q": "tira",
+      "tx": "Одна́. Но о́чень культу́рная.",
+      "de": "e2",
+      "s": "Uno. Pero muy culto.",
+      "sd": "e2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "p1",
+    "f": "palacio",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "se pelearon",
+        "",
+        "v"
+       ],
+       [
+        "tomaron té",
+        "",
+        "t"
+       ]
+      ],
+      "ok": 1,
+      "p": "p1.b",
+      "r": "p2",
+      "y": 345,
+      "t": 38
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.2,
+      "emos": [
+       [
+        "p2",
+        "feliz"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "d": "z1",
+    "f": "noche",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.02,
+      "emo": "feliz"
+     },
+     {
+      "q": "tira",
+      "tx": "Тепе́рь в музе́е рабо́тают дво́е.",
+      "de": "z1",
+      "s": "Ahora en el museo trabajan dos.",
+      "sd": "z1.b-.1",
+      "t": 60
+     }
+    ]
+   }
+  ],
+  "ir": "#leer/h-trabajo",
+  "g": "historia"
+ },
+ {
   "id": "porque",
   "t": "¿Por qué? Porque sí",
   "d": "потому́ что · поэ́тому",
@@ -26875,6 +31094,431 @@
   "g": "curioso"
  },
  {
+  "id": "h-partida",
+  "t": "La última partida",
+  "d": "После'дняя ка'тка",
+  "tema": "lugar",
+  "nivel": "A2",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "Historia: La última partida. Escucha, y al final te pregunto.",
+    "p": 0.5
+   },
+   {
+    "k": "b1",
+    "v": "f",
+    "dice": "Час но́чи. Друзья́ игра́ют.",
+    "p": 1.35,
+    "q": "n",
+    "es": "Es la una de la madrugada. Los amigos juegan."
+   },
+   {
+    "k": "b2",
+    "v": "m",
+    "dice": "После́дняя ка́тка, и спать!",
+    "p": 1.35,
+    "q": "perro",
+    "es": "¡La última partida, y a dormir!"
+   },
+   {
+    "k": "c1",
+    "v": "f",
+    "dice": "Сза́ди!",
+    "p": 1.35,
+    "q": "raton",
+    "es": "¡Detrás!"
+   },
+   {
+    "k": "c2",
+    "v": "m",
+    "dice": "Где? Где?",
+    "p": 1.35,
+    "q": "perro",
+    "es": "¿Dónde? ¿Dónde?"
+   },
+   {
+    "k": "c3",
+    "v": "f",
+    "dice": "По́здно.",
+    "p": 1.35,
+    "q": "n",
+    "es": "Demasiado tarde."
+   },
+   {
+    "k": "d1",
+    "v": "f",
+    "dice": "Кто нас победи́л?",
+    "p": 1.35,
+    "q": "raton",
+    "es": "¿Quién nos ganó?"
+   },
+   {
+    "k": "d2",
+    "v": "f",
+    "dice": "И́мя игрока́ бы́ло «Ба́бушка».",
+    "p": 1.35,
+    "q": "n",
+    "es": "El nombre del jugador era: Abuela."
+   },
+   {
+    "k": "e1",
+    "v": "m",
+    "dice": "Ба́бушка?! Э́то ты?",
+    "p": 1.35,
+    "q": "perro",
+    "es": "¡¿Abuela?! ¿Eres tú?"
+   },
+   {
+    "k": "e2",
+    "v": "f",
+    "dice": "Иди́ спать, Ша́рик!",
+    "p": 1.35,
+    "q": "abuela",
+    "es": "¡Vete a dormir, Sharik!"
+   },
+   {
+    "k": "p1",
+    "v": "e",
+    "dice": "Te toca. ¿Quién les ganó la partida?",
+    "p": 3
+   },
+   {
+    "k": "p2",
+    "v": "e",
+    "dice": "La abuela. Y encima, lo mandó a dormir.",
+    "p": 0.8
+   },
+   {
+    "k": "z1",
+    "v": "f",
+    "dice": "Ещё одна́ ка́тка!",
+    "p": 2,
+    "q": "abuela",
+    "es": "¡Una partida más!"
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "vino",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "После́дняя ка́тка",
+      "y": 300,
+      "t": 66,
+      "g": 800
+     },
+     {
+      "q": "txt",
+      "tx": "La última partida",
+      "y": 370,
+      "de": "a1+.5",
+      "t": 30,
+      "g": 600
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.15,
+      "emo": "feliz"
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "setup",
+    "e": [
+     {
+      "q": "obj",
+      "k": "monitor",
+      "x": 430,
+      "y": 745,
+      "s": 1,
+      "seco": 1
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 130,
+      "y": 806,
+      "s": 1.02,
+      "habla": [
+       "b2"
+      ],
+      "cascos": 1
+     },
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 270,
+      "y": 806,
+      "s": 0.8,
+      "cascos": 1
+     },
+     {
+      "q": "tira",
+      "tx": "Час но́чи. Друзья́ игра́ют.",
+      "de": "b1",
+      "s": "Es la una de la madrugada. Los amigos juegan.",
+      "sd": "b1.b-.1",
+      "t": 60,
+      "a": "b2"
+     },
+     {
+      "q": "tira",
+      "tx": "После́дняя ка́тка, и спать!",
+      "de": "b2",
+      "s": "¡La última partida, y a dormir!",
+      "sd": "b2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "pixel",
+    "e": [
+     {
+      "q": "obj",
+      "k": "fantasma",
+      "x": 60,
+      "y": 640,
+      "s": 0.9,
+      "de": "c1",
+      "flota": 1
+     },
+     {
+      "q": "vida",
+      "y": 300,
+      "v": 0.8,
+      "v2": 0.02,
+      "m": [
+       "c2",
+       "c3"
+      ],
+      "de": "c1"
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 150,
+      "y": 806,
+      "s": 1.02,
+      "habla": [
+       "c2"
+      ],
+      "cascos": 1
+     },
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 390,
+      "y": 806,
+      "s": 0.8,
+      "habla": [
+       "c1"
+      ],
+      "cascos": 1
+     },
+     {
+      "q": "tira",
+      "tx": "Сза́ди!",
+      "de": "c1",
+      "s": "¡Detrás!",
+      "sd": "c1.b-.1",
+      "t": 80,
+      "a": "c2"
+     },
+     {
+      "q": "tira",
+      "tx": "Где? Где?",
+      "de": "c2",
+      "s": "¿Dónde? ¿Dónde?",
+      "sd": "c2.b-.1",
+      "t": 80,
+      "a": "c3"
+     },
+     {
+      "q": "tira",
+      "tx": "По́здно.",
+      "de": "c3",
+      "s": "Demasiado tarde.",
+      "sd": "c3.b-.1",
+      "t": 80
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "setup",
+    "e": [
+     {
+      "q": "obj",
+      "k": "monitor",
+      "x": 430,
+      "y": 745,
+      "s": 1,
+      "seco": 1
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 130,
+      "y": 806,
+      "s": 1.02,
+      "cascos": 1
+     },
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 270,
+      "y": 806,
+      "s": 0.8,
+      "habla": [
+       "d1"
+      ],
+      "cascos": 1
+     },
+     {
+      "q": "tira",
+      "tx": "Кто нас победи́л?",
+      "de": "d1",
+      "s": "¿Quién nos ganó?",
+      "sd": "d1.b-.1",
+      "t": 60,
+      "a": "d2"
+     },
+     {
+      "q": "tira",
+      "tx": "И́мя игрока́ бы́ло «Ба́бушка».",
+      "de": "d2",
+      "s": "El nombre del jugador era: Abuela.",
+      "sd": "d2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "e1",
+    "f": "setup",
+    "e": [
+     {
+      "q": "obj",
+      "k": "monitor",
+      "x": 410,
+      "y": 740,
+      "s": 1.2,
+      "seco": 1
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 170,
+      "y": 806,
+      "s": 1.02,
+      "habla": [
+       "e1"
+      ],
+      "emo": "triste",
+      "cascos": 1
+     },
+     {
+      "q": "tira",
+      "tx": "Ба́бушка?! Э́то ты?",
+      "de": "e1",
+      "s": "¡¿Abuela?! ¿Eres tú?",
+      "sd": "e1.b-.1",
+      "t": 60,
+      "a": "e2"
+     },
+     {
+      "q": "tira",
+      "tx": "Иди́ спать, Ша́рик!",
+      "de": "e2",
+      "s": "¡Vete a dormir, Sharik!",
+      "sd": "e2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "p1",
+    "f": "setup",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "un tramposo",
+        "",
+        "v"
+       ],
+       [
+        "la abuela",
+        "",
+        "t"
+       ]
+      ],
+      "ok": 1,
+      "p": "p1.b",
+      "r": "p2",
+      "y": 345,
+      "t": 38
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.2,
+      "emos": [
+       [
+        "p2",
+        "feliz"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "d": "z1",
+    "f": "noche",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.02,
+      "emo": "feliz"
+     },
+     {
+      "q": "tira",
+      "tx": "Ещё одна́ ка́тка!",
+      "de": "z1",
+      "s": "¡Una partida más!",
+      "sd": "z1.b-.1",
+      "t": 60
+     }
+    ]
+   }
+  ],
+  "ir": "#leer/h-partida",
+  "g": "historia"
+ },
+ {
   "id": "silueve",
   "t": "Si llueve, si yo fuera gato",
   "d": "е́сли · е́сли бы",
@@ -28387,6 +33031,414 @@
   ],
   "ir": "#pronunciar",
   "g": "curioso"
+ },
+ {
+  "id": "h-arbolito",
+  "t": "El arbolito más calentito",
+  "d": "Но'вый год",
+  "tema": "lugar",
+  "nivel": "B1",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "Historia: El arbolito más calentito. Escucha, y al final te pregunto.",
+    "p": 0.5
+   },
+   {
+    "k": "b1",
+    "v": "f",
+    "dice": "Три́дцать пе́рвое декабря́. Идёт снег.",
+    "p": 1.35,
+    "q": "n",
+    "es": "Treinta y uno de diciembre. Está nevando."
+   },
+   {
+    "k": "b2",
+    "v": "f",
+    "dice": "У нас нет ёлки!",
+    "p": 1.35,
+    "q": "gata",
+    "es": "¡No tenemos arbolito!"
+   },
+   {
+    "k": "c1",
+    "v": "f",
+    "dice": "Магази́ны уже́ закры́ты.",
+    "p": 1.35,
+    "q": "n",
+    "es": "Las tiendas ya están cerradas."
+   },
+   {
+    "k": "c2",
+    "v": "m",
+    "dice": "Что де́лать?",
+    "p": 1.35,
+    "q": "perro",
+    "es": "¿Qué hacemos?"
+   },
+   {
+    "k": "c3",
+    "v": "m",
+    "dice": "У меня́ есть иде́я.",
+    "p": 1.35,
+    "q": "oso",
+    "es": "Tengo una idea."
+   },
+   {
+    "k": "d1",
+    "v": "f",
+    "dice": "Ми́ша встал в це́нтре ко́мнаты.",
+    "p": 1.35,
+    "q": "n",
+    "es": "Misha se paró en el centro de la sala."
+   },
+   {
+    "k": "d2",
+    "v": "f",
+    "dice": "Друзья́ пове́сили на него́ игру́шки.",
+    "p": 1.35,
+    "q": "n",
+    "es": "Los amigos le colgaron adornos."
+   },
+   {
+    "k": "e1",
+    "v": "f",
+    "dice": "Са́мая тёплая ёлка в ми́ре!",
+    "p": 1.35,
+    "q": "raton",
+    "es": "¡El arbolito más calentito del mundo!"
+   },
+   {
+    "k": "e2",
+    "v": "f",
+    "dice": "С Но́вым го́дом!",
+    "p": 1.35,
+    "q": "gata",
+    "es": "¡Feliz Año Nuevo!"
+   },
+   {
+    "k": "p1",
+    "v": "e",
+    "dice": "Te toca. ¿Qué usaron como arbolito?",
+    "p": 3
+   },
+   {
+    "k": "p2",
+    "v": "e",
+    "dice": "A Misha. Calentito, y con hambre.",
+    "p": 0.8
+   },
+   {
+    "k": "z1",
+    "v": "m",
+    "dice": "Ёлка съе́ла весь торт.",
+    "p": 2,
+    "q": "gato",
+    "es": "El arbolito se comió todo el pastel."
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "vino",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Но́вый год",
+      "y": 300,
+      "t": 88,
+      "g": 800
+     },
+     {
+      "q": "txt",
+      "tx": "El arbolito más calentito",
+      "y": 370,
+      "de": "a1+.5",
+      "t": 30,
+      "g": 600
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.15,
+      "emo": "feliz"
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "invierno",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 140,
+      "y": 806,
+      "s": 1.02,
+      "habla": [
+       "b2"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 400,
+      "y": 806,
+      "s": 1.02
+     },
+     {
+      "q": "tira",
+      "tx": "Три́дцать пе́рвое декабря́. Идёт снег.",
+      "de": "b1",
+      "s": "Treinta y uno de diciembre. Está nevando.",
+      "sd": "b1.b-.1",
+      "t": 60,
+      "a": "b2"
+     },
+     {
+      "q": "tira",
+      "tx": "У нас нет ёлки!",
+      "de": "b2",
+      "s": "¡No tenemos arbolito!",
+      "sd": "b2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "invierno",
+    "e": [
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 130,
+      "y": 806,
+      "s": 1.02,
+      "habla": [
+       "c2"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "oso",
+      "x": 390,
+      "y": 806,
+      "s": 1.2,
+      "habla": [
+       "c3"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "Магази́ны уже́ закры́ты.",
+      "de": "c1",
+      "s": "Las tiendas ya están cerradas.",
+      "sd": "c1.b-.1",
+      "t": 60,
+      "a": "c2"
+     },
+     {
+      "q": "tira",
+      "tx": "Что де́лать?",
+      "de": "c2",
+      "s": "¿Qué hacemos?",
+      "sd": "c2.b-.1",
+      "t": 80,
+      "a": "c3"
+     },
+     {
+      "q": "tira",
+      "tx": "У меня́ есть иде́я.",
+      "de": "c3",
+      "s": "Tengo una idea.",
+      "sd": "c3.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "fiesta",
+    "e": [
+     {
+      "q": "ani",
+      "k": "oso",
+      "x": 270,
+      "y": 806,
+      "s": 1.7,
+      "emos": [
+       [
+        "d2",
+        "feliz"
+       ]
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "adornos",
+      "x": 270,
+      "y": 690,
+      "s": 1.7,
+      "de": "d2"
+     },
+     {
+      "q": "tira",
+      "tx": "Ми́ша встал в це́нтре ко́мнаты.",
+      "de": "d1",
+      "s": "Misha se paró en el centro de la sala.",
+      "sd": "d1.b-.1",
+      "t": 60,
+      "a": "d2"
+     },
+     {
+      "q": "tira",
+      "tx": "Друзья́ пове́сили на него́ игру́шки.",
+      "de": "d2",
+      "s": "Los amigos le colgaron adornos.",
+      "sd": "d2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "e1",
+    "f": "fiesta",
+    "e": [
+     {
+      "q": "ani",
+      "k": "oso",
+      "x": 270,
+      "y": 806,
+      "s": 1.5,
+      "emo": "feliz"
+     },
+     {
+      "q": "obj",
+      "k": "adornos",
+      "x": 270,
+      "y": 703,
+      "s": 1.5,
+      "seco": 1
+     },
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 90,
+      "y": 806,
+      "s": 0.75,
+      "habla": [
+       "e1"
+      ],
+      "emo": "feliz"
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 450,
+      "y": 806,
+      "s": 0.85,
+      "habla": [
+       "e2"
+      ],
+      "emo": "feliz"
+     },
+     {
+      "q": "tira",
+      "tx": "Са́мая тёплая ёлка в ми́ре!",
+      "de": "e1",
+      "s": "¡El arbolito más calentito del mundo!",
+      "sd": "e1.b-.1",
+      "t": 60,
+      "a": "e2"
+     },
+     {
+      "q": "tira",
+      "tx": "С Но́вым го́дом!",
+      "de": "e2",
+      "s": "¡Feliz Año Nuevo!",
+      "sd": "e2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "p1",
+    "f": "invierno",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "a Misha",
+        "",
+        "v"
+       ],
+       [
+        "una planta",
+        "",
+        "t"
+       ]
+      ],
+      "ok": 0,
+      "p": "p1.b",
+      "r": "p2",
+      "y": 345,
+      "t": 38
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.2,
+      "emos": [
+       [
+        "p2",
+        "feliz"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "d": "z1",
+    "f": "noche",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.02,
+      "habla": [
+       "z1"
+      ],
+      "emo": "feliz"
+     },
+     {
+      "q": "tira",
+      "tx": "Ёлка съе́ла весь торт.",
+      "de": "z1",
+      "s": "El arbolito se comió todo el pastel.",
+      "sd": "z1.b-.1",
+      "t": 60
+     }
+    ]
+   }
+  ],
+  "ir": "#leer/h-arbolito",
+  "g": "historia"
  },
  {
   "id": "supropio",

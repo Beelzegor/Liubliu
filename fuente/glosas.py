@@ -10,8 +10,9 @@ G2="""автобус=autobús|ана=Ana|анна=Anna|анне=Anna (a ella)|а
 from glosas3 import G3
 from glosas4 import G4
 from glosas5 import G5
+from glosas8 import G8
 def completar(viejo):
     g=dict(viejo)
-    for p in (G2+'|'+G3+'|'+G4+'|'+G5).replace('\n','|').split('|'):
+    for p in (G2+'|'+G3+'|'+G4+'|'+G5+"|"+G8).replace('\n','|').split('|'):
         k,v=p.split('=',1); g[k]=v
     return g

@@ -37,10 +37,11 @@ from cortos4 import CORTOS4
 from cortos5 import CORTOS5
 from cortos6 import CORTOS6
 from cortos7 import CORTOS7
+from cortos8 import CORTOS8
 # se alternan para que nunca salgan varios seguidos del mismo tipo
 from itertools import zip_longest
-_todos=CORTOS7+CORTOS6+CORTOS5+CORTOS4+CORTOS3+CORTOS2  # lo más nuevo, primero
-CORTOS+=[c for q in zip_longest(*[[c for c in _todos if c.get("g","")==g] for g in ("","vida","truco","sonido","pelea","bloques","moba","tiros","gamer","calle","curioso")]) for c in q if c]
+_todos=CORTOS8+CORTOS7+CORTOS6+CORTOS5+CORTOS4+CORTOS3+CORTOS2  # lo más nuevo, primero
+CORTOS+=[c for q in zip_longest(*[[c for c in _todos if c.get("g","")==g] for g in ("historia","","vida","truco","sonido","pelea","bloques","moba","tiros","gamer","calle","curioso")]) for c in q if c]
 def acentos(o):  # apóstrofo tras vocal rusa -> acento
     if isinstance(o,str): return re.sub("(?<=[аеёиоуыэюяАЕИОУЫЭЮЯ])'","\u0301",o)
     if isinstance(o,list) or isinstance(o,tuple): return [acentos(x) for x in o]
@@ -49,6 +50,6 @@ def acentos(o):  # apóstrofo tras vocal rusa -> acento
 def guardar(dest):
     for c in CORTOS:
         if "esc" in c: c["esc"]=acentos(c["esc"])
-    for c in CORTOS: c["lineas"]=[{"k":k,"v":v,"dice":t.replace("'","\u0301"),"p":p} if not isinstance(l,dict) else l for l in c["lineas"] for k,v,t,p in [l if not isinstance(l,dict) else (0,0,'',0)]]
+    for c in CORTOS: c["lineas"]=[{"k":k,"v":v,"dice":t.replace("'","\u0301"),"p":p,**({"q":o[0],"es":o[1]} if o else {})} if not isinstance(l,dict) else l for l in c["lineas"] for k,v,t,p,*o in [l if not isinstance(l,dict) else (0,0,'',0)]]
     json.dump(CORTOS,open(os.path.join(dest,"guiones.json"),"w",encoding="utf-8"),ensure_ascii=False,indent=1)
 if __name__=="__main__": guardar(os.path.join(os.path.dirname(os.path.abspath(__file__)),"..","contenido"))

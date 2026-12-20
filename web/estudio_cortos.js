@@ -12,6 +12,7 @@ const ESP={
  gata:{a:"#e8935a",b:"#f9dcc0",pa:"#cf7a43",ojo:"#8fd694",ni:"#12191d",ore:"pico",ro:K.rosa,lazo:"#c4264d"},
  perro:{a:"#b07a4b",b:"#f1dcc2",pa:"#94633a",ojo:"#fff",ni:"#2a1b12",ore:"caida",ro:"#3a2a22",hoc:1},
  oso:{a:"#7b5236",b:"#c79d76",pa:"#65422b",ojo:"#fff",ni:"#23150c",ore:"bola",ro:"#2b1a10",hoc:1},
+ blanco:{a:"#eef1f2",b:"#ffffff",pa:"#d5dbde",ojo:K.va,ni:"#12191d",ore:"pico",ro:K.rosa},
  raton:{a:"#aeb9c0",b:"#e6ecef",pa:"#95a2aa",ojo:"#fff",ni:"#1b2226",ore:"orejon",ro:"#f0a3ae"}};
 function cara(G,P,{ojo=1,mira=0,boca=0,oreja=0,emo="",cascos=0}={}){
   const s1=[-1,1];
@@ -116,6 +117,11 @@ const O={
  fantasma(G,t){const b=Math.sin(t*4)*4;G.forma(`M-40 44V-10Q-40-54 0-54Q40-54 40-10V44L27 ${32+b}L13 44L0 ${32-b}L-13 44L-27 ${32+b}Z`,"#b9a6e8");G.elip(-14,-14,11,13,"#fff");G.elip(14,-14,11,13,"#fff");G.elip(-12,-12,5,7,K.tinta);G.elip(16,-12,5,7,K.tinta);G.traza("M-26-34l18 8M26-34l-18 8","#5a4a8c",4);G.traza("M-10 14q10-8 20 0","#5a4a8c",4)},
  fuego(G,t){const f=Math.sin(t*11)*5,g=Math.cos(t*8)*5;G.forma(`M0 50Q-48 46-38 2Q-32-14-24-6Q-26-46 ${f} -64Q10-34 22-22Q30-30 ${28+g} -36Q52 4 36 32Q24 50 0 50Z`,"#e8662c");G.forma(`M0 48Q-28 44-22 16Q-16 0-8 4Q-8-20 ${4+g*.5} -32Q8-8 18 2Q32 24 18 38Q12 48 0 48Z`,"#f6b73c");G.elip(0,34,11,13,"#fff3c4")},
  borsch(G,t){G.forma("M-58-10H58Q52 40 18 44H-18Q-52 40-58-10Z","#f5eedd");G.elip(0,-10,58,14,"#e3dccb");G.elip(0,-9,50,10,"#a9264a");G.elip(4,-12,17,6,"#fff");G.traza("M-28-10l8-3M28-8l8 2M-12-5l6 2","#59a867",4);G.rect(-58,8,116,6,"#c4264d");for(const i of [-18,16]){const q=t*1.6+i;G.traza(`M${i}-30q${Math.sin(q)*9}-12 0-22t0-18`,"#ffffff88",5)}},
+ pelota(G,t){G.con(0,0,()=>{G.elip(0,0,26,26,"#e0385f");G.forma("M-26 0Q0-12 26 0Q0 12-26 0Z","#fff");G.elip(-9,-13,6,4,"#ffffff88",-.5)},{r:t*4})},
+ paraguas(G){G.rect(-3,-40,6,92,"#8d5f41",3);G.traza("M0 50q0 14 12 12","#8d5f41",6);G.forma("M-86-2Q-80-74 0-78Q80-74 86-2Q72-16 58-2Q44-16 29-2Q14-16 0-2Q-14-16-29-2Q-44-16-58-2Q-72-16-86-2Z","#e0385f");G.forma("M-29-2Q-30-60 0-78Q30-60 29-2Q14-16 0-2Q-14-16-29-2Z","#f4a3b7")},
+ hongo(G){G.forma("M-14 0H14L18 38Q0 46-18 38Z","#f5eedd");G.forma("M-44 6Q-44-44 0-46Q44-44 44 6Q0 16-44 6Z","#c0622f");for(const [x,y,r] of [[-18,-18,7],[10,-28,6],[22,-8,6]])G.elip(x,y,r,r*.8,"#e58a3f")},
+ cuadro(G){G.rect(-78,-58,156,116,"#f1c84b",3);G.rect(-68,-48,136,96,"#7cc4f2");G.rect(-68,14,136,34,"#59a867");G.elip(36,-22,13,13,"#fff3c4");O.casa&&G.con(-22,14,()=>O.casa(G),{s:.5})},
+ adornos(G,t){G.traza("M-40-52Q0-26 42-48M-48-22Q4 8 50-18M-50 14Q0 40 50 18","#2f7a4f",5);[[-28,-42],[4,-36],[32,-42],[-34,-12],[0,-4],[34,-8],[-32,24],[6,31],[36,24]].forEach(([x,y],i)=>{G.elip(x,y+5,7,7,["#e0385f","#f6b73c","#7cc4f2"][i%3]);if(Math.sin(t*4+i*2)>.2)G.elip(x,y+5,13,13,"#ffffff44")});G.con(0,-128,()=>{for(let i=0;i<5;i++)G.con(0,0,()=>G.poli([[-9,0],[9,0],[0,-24]],"#f6b73c"),{r:i*TAU/5})})},
  mesa(G){G.rect(-80,-32,160,16,"#b07a4b",4);G.rect(-68,-18,13,64,"#8d5f41",3);G.rect(55,-18,13,64,"#8d5f41",3)},
  pastel(G,t){G.rect(-66,40,132,10,"#dfe8ee",5);G.rect(-54,-4,108,46,"#f2c6d0",8);G.forma("M-54 8V-4Q-54-12-46-12H46Q54-12 54-4V8Q44 24 34 8Q24 24 14 8Q4 24-6 8Q-16 24-26 8Q-38 24-54 8Z","#e0385f");for(const x of [-26,0,26]){G.rect(x-3,-38,6,26,"#8fe3d8",2);const f=Math.sin(t*9+x)*2;G.elip(x+f*.4,-46,5,9+f*.6,"#f6b73c")}},
  reloj(G,h){G.elip(0,0,56,56,"#39444c");G.elip(0,0,48,48,"#fffaf0");for(let i=0;i<12;i++)G.con(0,0,()=>G.rect(-2,-44,4,i%3?6:11,"#39444c"),{r:i*TAU/12});G.con(0,0,()=>G.rect(-3.5,-38,7,42,"#39444c",3));G.con(0,0,()=>G.rect(-4.5,-25,9,30,"#e0385f",4),{r:h*TAU/12});G.elip(0,0,6,6,"#39444c")},
@@ -181,12 +187,13 @@ const F={
  bloquesnoche(G,v,t,sv){F.bloques(G,v,t,sv,1)},
  mina(G,v,t){G.rect(v.x,v.y,v.w,v.h,"#4a4f58");for(let y=Math.floor(v.y/60)-1;y*60<744;y++)for(let x=Math.floor(v.x/60)-1;x*60<v.x+v.w;x++){const k=((x*7+y*13)%5+5)%5;G.rect(x*60,y*60+24,58,58,["#545a64","#4f555f","#5a606a","#50565f","#565c66"][k]);if(y>4&&((x*11+y*5)%17+17)%17===0)for(const [a,b] of [[12,14],[34,24],[18,38]])G.rect(x*60+a,y*60+24+b,11,9,k%2?"#8fe3d8":"#e0b092")}for(const x of [60,480]){const f=Math.sin(t*9+x)*2;G.elip(x,470,70+f*3,70+f*3,"#f6b73c1c");G.rect(x-5,470,10,38,"#8a5c35");G.rect(x-8,456+f,16,16,"#f6b73c");G.rect(x-4,460,8,8,"#fff3c4")}G.rect(v.x,744,v.w,v.y+v.h-744,"#3a3f47");for(let i=0;i<14;i++)G.rect(i*42-10,744,40,16,i%2?"#666c76":"#5e646e")},
  lava(G,v,t){F.mina(G,v,t);G.rect(v.x,640,v.w,v.y+v.h-640,"#2a2d33");G.rect(210,640,120,60,"#5e646e");G.rect(v.x,640,210-v.x,60,"#5e646e");G.rect(330,640,v.w,60,"#5e646e");G.rect(v.x,760,v.w,v.y+v.h-760,"#e8662c");for(let i=-1;i<14;i++){const h=Math.sin(t*2+i*1.3)*8;G.rect(i*44,752+h,44,24,"#f6b73c")}for(let i=0;i<6;i++){const q=(t*.5+i/6)%1;G.rect(40+i*90,820-q*150,10,10,`rgba(255,243,196,${1-q})`)}},
+ bosquenoche(G,v,t){F.noche(G,v,t);for(const [x,h,c] of [[-30,330,"#1d3448"],[90,390,"#1a3042"],[240,300,"#1d3448"],[350,400,"#1a3042"],[480,350,"#1d3448"]]){G.rect(x+34,744-60,18,60,"#172a3a");for(let i=0;i<4;i++){const y=744-40-i*h/4.6,w=74-i*13;G.poli([[x+43-w,y],[x+43+w,y],[x+43,y-h/2.6]],c)}}},
  liso(G,v){G.rect(v.x,v.y,v.w,v.h,K.noche);G.elip(270,520,330,330,"#20364f");G.elip(270,520,220,220,"#284261")},vino(G,v){G.rect(v.x,v.y,v.w,v.h,"#5e2238");G.elip(270,520,330,330,"#6c2942");G.elip(270,520,220,220,"#7b314d")},bosque(G,v){G.rect(v.x,v.y,v.w,v.h,"#1f4b3d");G.elip(270,520,330,330,"#26594a");G.elip(270,520,220,220,"#2f6857")}};
 
 /* ---------- elementos del guion ---------- */
 const caja=(G,x,y,w,al,col,r=14)=>G.rect(x-w/2,y-al/2,w,al,col,r);
 const Q={
- tira(G,C,e,t,v){const a=sale(lim((t-e.t0)/.28))*lim((e.t1-t)/.16),y=e.y||190,s=e.t||60;if(a<=0)return;const al=s*1.62+(e.s?38:0);G.rect(v.x,y-s*1.12,v.w,al,`rgba(13,26,36,${.84*a})`);G.renglon(marca(e.tx),270,y,s,{a});if(e.s)G.renglon([[e.s,"#cfe0e4"]],270,y+s*.5+20,26,{a,w:500})},
+ tira(G,C,e,t,v){const a=sale(lim((t-e.t0)/.28))*lim((e.t1-t)/.16),y=e.y||190,s=e.t||60;if(a<=0)return;const al=s*1.62+(e.s?38:0);G.rect(v.x,y-s*1.12,v.w,al,`rgba(13,26,36,${.84*a})`);G.renglon(marca(e.tx),270,y,s,{a});if(e.s)G.renglon([[e.s,"#cfe0e4"]],270,y+s*.5+20,e.sd?28:26,{a:e.sd?a*lim((t-e.sd)/.25):a,w:e.sd?600:500})},
  txt(G,C,e,t){const p=lim((t-e.t0)/.4),a=lim((e.t1-t)/.16);G.con(e.x??270,e.y,()=>{const s=e.t||44;if(e.caja){G.fuente(s,700);const w=Math.max(e.w||0,G.c.measureText(e.tx.replace(/\[([^\]]+):[a-z]\]/g,"$1")).width+44);caja(G,0,-s*.34,w,s*1.5,COL[e.caja]||e.caja)}G.renglon(marca(e.tx,e.caja||claro?K.tinta:B),0,0,s,{w:e.g||700})},{s:reb(p)||.01,a})},
  ani(G,C,e,t){const P=ESP[e.k||"gato"],s=e.s||1;let x=e.x,y=e.y||806,dir=e.dir||1;const habla=(e.habla||[]).some(k=>t>=C.L[k].a&&t<C.L[k].b)?Math.abs(Math.sin(t*10.5))*.7+.3*Math.abs(Math.sin(t*17)):0;let emo=e.emo||"";for(const [k,m] of e.emos||[])if(t>=C.T(k))emo=m;const o={s,dir,ojo:parpadeo(t+x*.01),mira:e.mira??Math.sin(t*.9+x)*.5,boca:habla,emo,brazo:e.saluda,cascos:e.cascos};
   const en=e.seco?1:reb(lim((t-e.t0)/.4)),a=lim((e.t1-t)/.18);G.con(0,0,()=>{let p=e.p||"sienta";if(e.x2!==undefined){const [m0,m1]=e.m,q=lim((t-m0)/(m1-m0));x=mez(e.x,e.x2,e.suave?sua(q):q);if(e.x2<e.x)o.dir=-1;p=q>0&&q<1?"anda":e.p2||p;o.paso=(x-e.x)*.055/s*(o.dir)}
@@ -215,5 +222,5 @@ function escena(G,C,t,v){
 function prepara(C){
   C.T=s=>{if(typeof s==="number")return s;const m=/^([a-z]\d+)(\.b)?([+-][\d.]+)?$/.exec(s);if(!m||!C.L[m[1]])throw Error(C.id+": tiempo "+s);return C.L[m[1]][m[2]?"b":"a"]+(+m[3]||0)};
   C.esc.forEach((s,i)=>{s.sv=s.e.some(x=>x.q==="reto"||x.q==="carta"||x.q==="obj"&&x.y<600);s.t0=i?C.T(s.d):0;s.t1=i+1<C.esc.length?C.T(C.esc[i+1].d)-.12:C.dura+9});
-  for(const s of C.esc)for(const e of s.e){e.t0=e.de?C.T(e.de)-.08:s.t0-.12;e.t1=e.a?C.T(e.a)-.06:s.t1;if(e.m)e.m=e.m.map(C.T);if(e.q==="piezas")e.l.forEach((q,i)=>q.t=q[3]?C.T(q[3]):e.t0+i*.25);if(e.q==="reto"){e.rt=C.T(e.r);e.qt=C.T(e.p)}}}
+  for(const s of C.esc)for(const e of s.e){e.t0=e.de?C.T(e.de)-.08:s.t0-.12;e.t1=e.a?C.T(e.a)-.06:s.t1;if(e.sd)e.sd=C.T(e.sd);if(e.m)e.m=e.m.map(C.T);if(e.q==="piezas")e.l.forEach((q,i)=>q.t=q[3]?C.T(q[3]):e.t0+i*.25);if(e.q==="reto"){e.rt=C.T(e.r);e.qt=C.T(e.p)}}}
 return {escena,prepara,ESP,O,F,Q}};

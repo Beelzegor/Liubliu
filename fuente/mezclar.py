@@ -5,8 +5,10 @@ import numpy as np
 B=os.path.join(os.path.dirname(os.path.abspath(__file__)),".."); sys.path[:0]=[B,os.path.join(B,"fuente")]
 import cortos, taller
 SR=44100; rng=np.random.default_rng(7)
-def lee(r):
-    x=np.frombuffer(subprocess.run(["ffmpeg","-v","error","-i",r,"-ac","1","-ar",str(SR),"-f","f32le","-"],capture_output=True,check=True).stdout,np.float32).copy()
+# cada personaje de las historias tiene su tono
+TONO={"gato":1.1,"gata":1.07,"perro":.98,"oso":.83,"raton":1.27,"abuela":.88}
+def lee(r,tono=1):
+    x=np.frombuffer(subprocess.run(["ffmpeg","-v","error","-i",r,*(["-af",f"aresample={SR},asetrate={int(SR*tono)},aresample={SR},atempo={1/tono:.4f}"] if tono!=1 else []),"-ac","1","-ar",str(SR),"-f","f32le","-"],capture_output=True,check=True).stdout,np.float32).copy()
     m=np.abs(x)>.012*max(1e-6,np.abs(x).max())*1.6; i=np.flatnonzero(m); x=x[max(0,i[0]-int(.03*SR)):i[-1]+int(.09*SR)]
     v=np.abs(x)>.05*np.abs(x).max(); x*= .11/np.sqrt(np.mean(x[v]**2)); n=int(.02*SR); x[:n]*=np.linspace(0,1,n); x[-n:]*=np.linspace(1,0,n); return x
 t_=lambda d:np.arange(int(d*SR))/SR
@@ -43,7 +45,7 @@ def mezcla(c):
     for l in c["lineas"]:
         r=taller.ruta_audio(l["dice"],l["v"])
         if not os.path.exists(r): print("falta la voz:",c["id"],l["dice"]); return False
-        x=lee(r)*(1.12 if l["v"]!="e" else 1); l["a"]=round(t,3); t+=len(x)/SR; l["b"]=round(t,3); t+=l["p"]; pz+=[x,np.zeros(int(l["p"]*SR))]; t=sum(map(len,pz))/SR
+        x=lee(r,TONO.get(l.get("q"),1))*(1.12 if l["v"]!="e" else 1); l["a"]=round(t,3); t+=len(x)/SR; l["b"]=round(t,3); t+=l["p"]; pz+=[x,np.zeros(int(l["p"]*SR))]; t=sum(map(len,pz))/SR
     v=np.concatenate(pz); d=len(v)/SR; c["dura"]=round(d,2); y=v.copy()
     for x,k in (efectos2(c) if "esc" in c else efectos({l["k"]:l for l in c["lineas"]})):
         f=FX[k](); a=max(0,int(x*SR)); y[a:a+len(f)]+=f[:len(y)-a]
