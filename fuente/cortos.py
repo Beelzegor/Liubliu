@@ -32,7 +32,10 @@ CORTOS=[{"id":"caja","t":"Una letra y el gato se mueve","d":"в коробку /
 ("f1","e","Si se mueve, u. Si ya está, e.",.5),
 ("f2","e","Y con eso ya sabes más ruso que este gato.",1.6)]}]
 from cortos2 import CORTOS2
-CORTOS+=CORTOS2
+from cortos3 import CORTOS3
+# se alternan para que nunca salgan varios seguidos del mismo tipo
+from itertools import zip_longest
+CORTOS+=[c for q in zip_longest([c for c in CORTOS3 if c["g"]=="calle"],[c for c in CORTOS3 if c["g"]=="curioso"],CORTOS2) for c in q if c]
 def acentos(o):  # apóstrofo tras vocal rusa -> acento
     if isinstance(o,str): return re.sub("(?<=[аеёиоуыэюяАЕИОУЫЭЮЯ])'","\u0301",o)
     if isinstance(o,list) or isinstance(o,tuple): return [acentos(x) for x in o]

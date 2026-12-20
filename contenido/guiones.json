@@ -183,6 +183,748 @@
   ]
  },
  {
+  "id": "davai",
+  "t": "La palabra que lo hace todo",
+  "d": "Дава́й!",
+  "tema": "imperativo",
+  "nivel": "A1",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "Si solo aprendes una palabra de la calle, que sea esta.",
+    "p": 0.3
+   },
+   {
+    "k": "a2",
+    "v": "f",
+    "dice": "Дава́й!",
+    "p": 0.4
+   },
+   {
+    "k": "a3",
+    "v": "e",
+    "dice": "Sirve para casi todo.",
+    "p": 0.6
+   },
+   {
+    "k": "b1",
+    "v": "e",
+    "dice": "Te proponen algo, y dices que sí.",
+    "p": 0.25
+   },
+   {
+    "k": "b2",
+    "v": "m",
+    "dice": "Пойдём в кафе́?",
+    "p": 0.3
+   },
+   {
+    "k": "b3",
+    "v": "f",
+    "dice": "Дава́й!",
+    "p": 0.3
+   },
+   {
+    "k": "b4",
+    "v": "e",
+    "dice": "Dale.",
+    "p": 0.7
+   },
+   {
+    "k": "c1",
+    "v": "e",
+    "dice": "O el plan lo propones tú.",
+    "p": 0.25
+   },
+   {
+    "k": "c2",
+    "v": "f",
+    "dice": "Дава́й посмо́трим фильм.",
+    "p": 0.3
+   },
+   {
+    "k": "c3",
+    "v": "e",
+    "dice": "Veamos una película.",
+    "p": 0.7
+   },
+   {
+    "k": "d1",
+    "v": "e",
+    "dice": "Y hasta sirve para despedirte.",
+    "p": 0.25
+   },
+   {
+    "k": "d2",
+    "v": "m",
+    "dice": "Ну, дава́й, пока́!",
+    "p": 0.3
+   },
+   {
+    "k": "d3",
+    "v": "e",
+    "dice": "Bueno, dale, chao.",
+    "p": 0.7
+   },
+   {
+    "k": "e1",
+    "v": "e",
+    "dice": "Te toca. Un amigo te invita, y tú quieres ir.",
+    "p": 0.2
+   },
+   {
+    "k": "e2",
+    "v": "m",
+    "dice": "Пойдём в парк?",
+    "p": 2.8
+   },
+   {
+    "k": "e3",
+    "v": "f",
+    "dice": "Дава́й!",
+    "p": 0.3
+   },
+   {
+    "k": "e4",
+    "v": "e",
+    "dice": "Dale. Y al parque.",
+    "p": 0.6
+   },
+   {
+    "k": "f1",
+    "v": "e",
+    "dice": "Una palabra. Media conversación.",
+    "p": 1.5
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "calle",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.25,
+      "habla": [
+       "a2"
+      ],
+      "emos": [
+       [
+        "a2",
+        "feliz"
+       ]
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "[Дава́й!:v]",
+      "de": "a2",
+      "s": "¡dale!",
+      "t": 100
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "calle",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "Пойдём в кафе́?",
+      "de": "b2",
+      "a": "b3",
+      "s": "¿vamos a un café?",
+      "t": 76
+     },
+     {
+      "q": "tira",
+      "tx": "[Дава́й!:v]",
+      "de": "b3",
+      "s": "¡dale!",
+      "t": 76
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 140,
+      "y": 806,
+      "s": 1,
+      "habla": [
+       "b2"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 400,
+      "y": 806,
+      "s": 1,
+      "habla": [
+       "b3"
+      ],
+      "emos": [
+       [
+        "b3",
+        "feliz"
+       ]
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "cafe",
+      "x": 270,
+      "y": 560,
+      "s": 1,
+      "de": "b2+.5",
+      "flota": 1
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "cuarto2",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "[Дава́й:v] посмо́трим фильм",
+      "de": "c2",
+      "s": "veamos una película",
+      "t": 76
+     },
+     {
+      "q": "obj",
+      "k": "tele",
+      "x": 270,
+      "y": 500,
+      "s": 1.25,
+      "de": "c2+.6"
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 160,
+      "y": 806,
+      "s": 0.95,
+      "habla": [
+       "c2"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 390,
+      "y": 806,
+      "s": 0.95,
+      "emos": [
+       [
+        "c3",
+        "feliz"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "parque",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "Ну, [дава́й:v], пока́!",
+      "de": "d2",
+      "s": "bueno, dale, chao",
+      "t": 76
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 150,
+      "y": 806,
+      "s": 1
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 380,
+      "y": 806,
+      "s": 1.05,
+      "habla": [
+       "d2"
+      ],
+      "saluda": 1
+     }
+    ]
+   },
+   {
+    "d": "e1",
+    "f": "calle",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "a": "e2",
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "tira",
+      "tx": "Пойдём в парк?",
+      "de": "e2",
+      "a": "e3",
+      "s": "¿vamos al parque?",
+      "t": 76
+     },
+     {
+      "q": "tira",
+      "tx": "[Дава́й!:v]",
+      "de": "e3",
+      "s": "¡dale!",
+      "t": 76
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "Дава́й!",
+        "",
+        "v"
+       ],
+       [
+        "Пока́!",
+        "",
+        "t"
+       ]
+      ],
+      "ok": 0,
+      "p": "e2.b",
+      "r": "e3",
+      "y": 345,
+      "de": "e2"
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 390,
+      "y": 806,
+      "s": 1,
+      "habla": [
+       "e2"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 150,
+      "y": 806,
+      "s": 1,
+      "habla": [
+       "e3"
+      ],
+      "emos": [
+       [
+        "e3",
+        "feliz"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "d": "f1",
+    "f": "parque",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "[Дава́й!:v]",
+      "s": "dale · vamos · bueno, chao",
+      "t": 90
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": -70,
+      "y": 806,
+      "s": 1,
+      "x2": 300,
+      "m": [
+       "f1",
+       "f1.b"
+      ],
+      "emo": "feliz"
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": -220,
+      "y": 806,
+      "s": 1,
+      "x2": 130,
+      "m": [
+       "f1",
+       "f1.b"
+      ]
+     }
+    ]
+   }
+  ],
+  "ir": "#tema/imperativo",
+  "g": "calle"
+ },
+ {
+  "id": "gatosmuseo",
+  "t": "El museo que contrató gatos",
+  "d": "Эрмита́ж",
+  "tema": "lugar",
+  "nivel": "A1",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "En San Petersburgo hay un museo enorme, y tiene gatos trabajando.",
+    "p": 0.25
+   },
+   {
+    "k": "a2",
+    "v": "f",
+    "dice": "Эрмита́ж.",
+    "p": 0.35
+   },
+   {
+    "k": "a3",
+    "v": "e",
+    "dice": "El Hermitage.",
+    "p": 0.6
+   },
+   {
+    "k": "b1",
+    "v": "e",
+    "dice": "En mil setecientos cuarenta y cinco, el palacio estaba lleno de ratones.",
+    "p": 0.3
+   },
+   {
+    "k": "b2",
+    "v": "e",
+    "dice": "La emperatriz Isabel mandó a buscar gatos a la ciudad de Kazán. Los más grandes, y los mejores cazadores.",
+    "p": 0.3
+   },
+   {
+    "k": "b3",
+    "v": "f",
+    "dice": "Кот ло́вит мыше́й.",
+    "p": 0.3
+   },
+   {
+    "k": "b4",
+    "v": "e",
+    "dice": "El gato caza ratones.",
+    "p": 0.7
+   },
+   {
+    "k": "c1",
+    "v": "e",
+    "dice": "Los gatos siguen ahí, en los sótanos y en los patios.",
+    "p": 0.25
+   },
+   {
+    "k": "c2",
+    "v": "f",
+    "dice": "Коты́ живу́т в музе́е.",
+    "p": 0.3
+   },
+   {
+    "k": "c3",
+    "v": "e",
+    "dice": "Los gatos viven en el museo.",
+    "p": 0.4
+   },
+   {
+    "k": "c4",
+    "v": "f",
+    "dice": "Коты́ рабо́тают в музе́е.",
+    "p": 0.3
+   },
+   {
+    "k": "c5",
+    "v": "e",
+    "dice": "Los gatos trabajan en el museo.",
+    "p": 0.7
+   },
+   {
+    "k": "d1",
+    "v": "e",
+    "dice": "Te toca. El gato ya está en el museo. ¿Cuál es?",
+    "p": 2.8
+   },
+   {
+    "k": "d2",
+    "v": "f",
+    "dice": "Кот в музе́е.",
+    "p": 0.3
+   },
+   {
+    "k": "d3",
+    "v": "e",
+    "dice": "Ya está ahí, así que termina en e.",
+    "p": 0.6
+   },
+   {
+    "k": "e1",
+    "v": "e",
+    "dice": "Yo también acepto trabajo. Pero no antes de las once.",
+    "p": 1.6
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "invierno",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "Эрмита́ж",
+      "de": "a2",
+      "s": "Hermitage, en San Petersburgo",
+      "t": 76
+     },
+     {
+      "q": "obj",
+      "k": "palacio",
+      "x": 270,
+      "y": 640,
+      "s": 1.35,
+      "seco": 1
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 812,
+      "s": 0.75,
+      "emos": [
+       [
+        "a3",
+        "feliz"
+       ]
+      ],
+      "seco": 1
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "palacio",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "1745",
+      "y": 230,
+      "a": "b3",
+      "t": 120,
+      "g": 800
+     },
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 90,
+      "y": 806,
+      "s": 0.6,
+      "a": "b2+4"
+     },
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 270,
+      "y": 806,
+      "s": 0.6,
+      "a": "b2+4.2"
+     },
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 450,
+      "y": 806,
+      "s": 0.6,
+      "a": "b2+4.4"
+     },
+     {
+      "q": "obj",
+      "k": "corona",
+      "x": 270,
+      "y": 420,
+      "s": 1.5,
+      "de": "b2",
+      "a": "b3",
+      "flota": 1
+     },
+     {
+      "q": "tira",
+      "tx": "Кот ло́вит [мыше́й:v]",
+      "de": "b3",
+      "s": "el gato caza ratones",
+      "t": 76
+     },
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 150,
+      "y": 806,
+      "s": 0.6,
+      "x2": 620,
+      "m": [
+       "b3",
+       "b4.b"
+      ],
+      "de": "b3",
+      "seco": 1
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": -90,
+      "y": 806,
+      "s": 1.05,
+      "x2": 420,
+      "m": [
+       "b3",
+       "b4.b"
+      ],
+      "de": "b3",
+      "seco": 1
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "palacio",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "Коты́ [живу́т:v] в музе́[е:t]",
+      "de": "c2",
+      "a": "c4",
+      "s": "los gatos viven en el museo",
+      "t": 76
+     },
+     {
+      "q": "tira",
+      "tx": "Коты́ [рабо́тают:v] в музе́[е:t]",
+      "de": "c4",
+      "s": "los gatos trabajan en el museo",
+      "t": 76
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 110,
+      "y": 806,
+      "s": 0.9,
+      "habla": [
+       "c2"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 270,
+      "y": 806,
+      "s": 0.95,
+      "emo": "feliz"
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 430,
+      "y": 806,
+      "s": 0.85,
+      "emos": [
+       [
+        "c4",
+        "enojo"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "palacio",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "a": "d2",
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "tira",
+      "tx": "Кот в музе́[е:t]",
+      "de": "d2",
+      "s": "el gato está en el museo",
+      "t": 76
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "в музе́й",
+        "",
+        "v"
+       ],
+       [
+        "в музе́е",
+        "",
+        "t"
+       ]
+      ],
+      "ok": 1,
+      "p": "d1.b",
+      "r": "d2",
+      "y": 345
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.2,
+      "habla": [
+       "d2"
+      ]
+     }
+    ]
+   },
+   {
+    "d": "e1",
+    "f": "noche",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "11:00",
+      "y": 240,
+      "t": 110,
+      "g": 800
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 812,
+      "s": 1.45,
+      "p": "duerme"
+     }
+    ]
+   }
+  ],
+  "g": "curioso"
+ },
+ {
   "id": "gusta",
   "t": "El café me gusta a mí",
   "d": "Мне нра́вится",
@@ -600,6 +1342,948 @@
     ]
    }
   ]
+ },
+ {
+  "id": "danet",
+  "t": "¿Dijo que sí o que no?",
+  "d": "Да нет, наве́рное",
+  "tema": "presente",
+  "nivel": "A2",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "Un ruso puede decir sí, no y quizás, en una sola frase.",
+    "p": 0.3
+   },
+   {
+    "k": "a2",
+    "v": "f",
+    "dice": "Да нет, наве́рное.",
+    "p": 0.35
+   },
+   {
+    "k": "a3",
+    "v": "e",
+    "dice": "Sí, no, probablemente. ¿Entonces qué dijo?",
+    "p": 0.7
+   },
+   {
+    "k": "b1",
+    "v": "e",
+    "dice": "Dijo que no. El sí del principio no es un sí. Es como nuestro pues.",
+    "p": 0.3
+   },
+   {
+    "k": "b2",
+    "v": "f",
+    "dice": "Да нет.",
+    "p": 0.3
+   },
+   {
+    "k": "b3",
+    "v": "e",
+    "dice": "Pues no.",
+    "p": 0.5
+   },
+   {
+    "k": "b4",
+    "v": "e",
+    "dice": "Y la última palabra lo suaviza.",
+    "p": 0.25
+   },
+   {
+    "k": "b5",
+    "v": "f",
+    "dice": "Наве́рное.",
+    "p": 0.3
+   },
+   {
+    "k": "b6",
+    "v": "e",
+    "dice": "Probablemente.",
+    "p": 0.6
+   },
+   {
+    "k": "c1",
+    "v": "e",
+    "dice": "Todo junto: pues no, creo que no.",
+    "p": 0.25
+   },
+   {
+    "k": "c2",
+    "v": "f",
+    "dice": "Да нет, наве́рное.",
+    "p": 0.7
+   },
+   {
+    "k": "d1",
+    "v": "e",
+    "dice": "Te toca. Invitas al oso a nadar, y responde esto. ¿Va, o no va?",
+    "p": 0.2
+   },
+   {
+    "k": "d2",
+    "v": "m",
+    "dice": "Да нет, наве́рное.",
+    "p": 2.8
+   },
+   {
+    "k": "d3",
+    "v": "e",
+    "dice": "No va. Pero te lo dice con cariño.",
+    "p": 0.6
+   },
+   {
+    "k": "e1",
+    "v": "e",
+    "dice": "La que manda es la del medio.",
+    "p": 1.5
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "cuarto2",
+    "e": [
+     {
+      "q": "piezas",
+      "l": [
+       [
+        "Да",
+        "sí",
+        "t",
+        "a2"
+       ],
+       [
+        "нет",
+        "no",
+        "r",
+        "a2+.25"
+       ],
+       [
+        "наве́рное",
+        "quizás",
+        "v",
+        "a2+.6"
+       ]
+      ],
+      "y": 230,
+      "de": "a2",
+      "t": 56
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 390,
+      "y": 806,
+      "s": 1,
+      "habla": [
+       "a2"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 150,
+      "y": 806,
+      "s": 1.05,
+      "emos": [
+       [
+        "a3",
+        "triste"
+       ]
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "duda",
+      "x": 150,
+      "y": 500,
+      "s": 1,
+      "de": "a3"
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "liso",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "= [NO:r]",
+      "y": 250,
+      "de": "b1+.1",
+      "a": "b2",
+      "t": 130,
+      "g": 800
+     },
+     {
+      "q": "tira",
+      "tx": "[Да нет:r]",
+      "de": "b2",
+      "a": "b4",
+      "s": "pues no · qué va",
+      "t": 90
+     },
+     {
+      "q": "tira",
+      "tx": "[Наве́рное:v]",
+      "de": "b5",
+      "s": "probablemente",
+      "t": 84
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.15,
+      "habla": [
+       "b2",
+       "b5"
+      ]
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "bosque",
+    "e": [
+     {
+      "q": "piezas",
+      "l": [
+       [
+        "Да",
+        "pues",
+        "n",
+        "c1+1.1"
+       ],
+       [
+        "нет",
+        "no",
+        "x",
+        "c1+1.5"
+       ],
+       [
+        "наве́рное",
+        "creo",
+        "v",
+        "c1+1.9"
+       ]
+      ],
+      "y": 250,
+      "de": "c1+1",
+      "t": 56
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 270,
+      "y": 806,
+      "s": 1.2,
+      "habla": [
+       "c2"
+      ]
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "playa",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "a": "d2",
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "tira",
+      "tx": "Да нет, наве́рное",
+      "de": "d2",
+      "t": 76
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "va",
+        "",
+        "t"
+       ],
+       [
+        "no va",
+        "",
+        "v"
+       ]
+      ],
+      "ok": 1,
+      "p": "d2.b",
+      "r": "d3",
+      "y": 345,
+      "de": "d2"
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 140,
+      "y": 806,
+      "s": 0.95,
+      "emos": [
+       [
+        "d3",
+        "triste"
+       ]
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "oso",
+      "x": 390,
+      "y": 806,
+      "s": 1.15,
+      "habla": [
+       "d2"
+      ]
+     }
+    ]
+   },
+   {
+    "d": "e1",
+    "f": "playa",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "Да [нет:v], наве́рное",
+      "s": "manda la del medio",
+      "t": 76
+     },
+     {
+      "q": "ani",
+      "k": "oso",
+      "x": 390,
+      "y": 806,
+      "s": 1.15,
+      "saluda": 1,
+      "emo": "feliz"
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 140,
+      "y": 806,
+      "s": 0.95
+     }
+    ]
+   }
+  ],
+  "ir": "#hablar",
+  "g": "calle"
+ },
+ {
+  "id": "flores",
+  "t": "Nunca regales doce rosas",
+  "d": "три ро́зы · пять роз",
+  "tema": "genitivo",
+  "nivel": "A1",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "Nunca le regales doce rosas a una rusa.",
+    "p": 0.35
+   },
+   {
+    "k": "a2",
+    "v": "e",
+    "dice": "En Rusia, los ramos pares son para los funerales. Para una fiesta, siempre impar.",
+    "p": 0.7
+   },
+   {
+    "k": "b1",
+    "v": "f",
+    "dice": "Одна́ ро́за.",
+    "p": 0.5
+   },
+   {
+    "k": "b2",
+    "v": "f",
+    "dice": "Три ро́зы.",
+    "p": 0.5
+   },
+   {
+    "k": "b3",
+    "v": "f",
+    "dice": "Пять роз.",
+    "p": 0.5
+   },
+   {
+    "k": "b4",
+    "v": "e",
+    "dice": "Una, tres, cinco. ¿Viste? La palabra cambió cada vez.",
+    "p": 0.7
+   },
+   {
+    "k": "c1",
+    "v": "e",
+    "dice": "Con uno, normal. Con dos, tres y cuatro, un final. Y de cinco a veinte, se queda sin nada.",
+    "p": 0.7
+   },
+   {
+    "k": "d1",
+    "v": "e",
+    "dice": "Te toca. Vas a un cumpleaños. ¿Cuál ramo llevas?",
+    "p": 2.8
+   },
+   {
+    "k": "d2",
+    "v": "f",
+    "dice": "Семь роз.",
+    "p": 0.3
+   },
+   {
+    "k": "d3",
+    "v": "e",
+    "dice": "Siete, impar. El otro lleva seis.",
+    "p": 0.6
+   },
+   {
+    "k": "e1",
+    "v": "f",
+    "dice": "С днём рожде́ния!",
+    "p": 0.3
+   },
+   {
+    "k": "e2",
+    "v": "e",
+    "dice": "Feliz cumpleaños. Con flores impares.",
+    "p": 1.5
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "vino",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "12",
+      "y": 250,
+      "a": "a2+3.3",
+      "t": 150,
+      "g": 800
+     },
+     {
+      "q": "obj",
+      "k": "rosa",
+      "x": 78,
+      "y": 400,
+      "s": 0.7,
+      "a": "a2+3.3"
+     },
+     {
+      "q": "obj",
+      "k": "rosa",
+      "x": 155,
+      "y": 400,
+      "s": 0.7,
+      "a": "a2+3.3"
+     },
+     {
+      "q": "obj",
+      "k": "rosa",
+      "x": 232,
+      "y": 400,
+      "s": 0.7,
+      "a": "a2+3.3"
+     },
+     {
+      "q": "obj",
+      "k": "rosa",
+      "x": 309,
+      "y": 400,
+      "s": 0.7,
+      "a": "a2+3.3"
+     },
+     {
+      "q": "obj",
+      "k": "rosa",
+      "x": 386,
+      "y": 400,
+      "s": 0.7,
+      "a": "a2+3.3"
+     },
+     {
+      "q": "obj",
+      "k": "rosa",
+      "x": 463,
+      "y": 400,
+      "s": 0.7,
+      "a": "a2+3.3"
+     },
+     {
+      "q": "obj",
+      "k": "rosa",
+      "x": 78,
+      "y": 510,
+      "s": 0.7,
+      "a": "a2+3.3"
+     },
+     {
+      "q": "obj",
+      "k": "rosa",
+      "x": 155,
+      "y": 510,
+      "s": 0.7,
+      "a": "a2+3.3"
+     },
+     {
+      "q": "obj",
+      "k": "rosa",
+      "x": 232,
+      "y": 510,
+      "s": 0.7,
+      "a": "a2+3.3"
+     },
+     {
+      "q": "obj",
+      "k": "rosa",
+      "x": 309,
+      "y": 510,
+      "s": 0.7,
+      "a": "a2+3.3"
+     },
+     {
+      "q": "obj",
+      "k": "rosa",
+      "x": 386,
+      "y": 510,
+      "s": 0.7,
+      "a": "a2+3.3"
+     },
+     {
+      "q": "obj",
+      "k": "rosa",
+      "x": 463,
+      "y": 510,
+      "s": 0.7,
+      "a": "a2+3.3"
+     },
+     {
+      "q": "tacha",
+      "x": 270,
+      "y": 430,
+      "de": "a1+1.6",
+      "w": 330,
+      "a": "a2+3.3"
+     },
+     {
+      "q": "txt",
+      "tx": "¡impar!",
+      "y": 230,
+      "de": "a2+4",
+      "t": 96,
+      "g": 800
+     },
+     {
+      "q": "obj",
+      "k": "rosa",
+      "x": 160,
+      "y": 430,
+      "s": 1.1,
+      "de": "a2+4"
+     },
+     {
+      "q": "obj",
+      "k": "rosa",
+      "x": 270,
+      "y": 430,
+      "s": 1.1,
+      "de": "a2+4"
+     },
+     {
+      "q": "obj",
+      "k": "rosa",
+      "x": 380,
+      "y": 430,
+      "s": 1.1,
+      "de": "a2+4"
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 270,
+      "y": 806,
+      "s": 1,
+      "emo": "triste",
+      "emos": [
+       [
+        "a2+4",
+        "feliz"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "liso",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "одна́ ро́з[а:v]",
+      "de": "b1",
+      "a": "b2",
+      "s": "una rosa",
+      "t": 76
+     },
+     {
+      "q": "tira",
+      "tx": "три ро́з[ы:t]",
+      "de": "b2",
+      "a": "b3",
+      "s": "tres rosas",
+      "t": 76
+     },
+     {
+      "q": "tira",
+      "tx": "пять роз[ ·:r]",
+      "de": "b3",
+      "s": "cinco rosas",
+      "t": 76
+     },
+     {
+      "q": "obj",
+      "k": "rosa",
+      "x": 270,
+      "y": 460,
+      "s": 1.2
+     },
+     {
+      "q": "obj",
+      "k": "rosa",
+      "x": 180,
+      "y": 460,
+      "s": 1.1,
+      "de": "b2"
+     },
+     {
+      "q": "obj",
+      "k": "rosa",
+      "x": 360,
+      "y": 460,
+      "s": 1.1,
+      "de": "b2"
+     },
+     {
+      "q": "obj",
+      "k": "rosa",
+      "x": 90,
+      "y": 460,
+      "s": 1,
+      "de": "b3"
+     },
+     {
+      "q": "obj",
+      "k": "rosa",
+      "x": 450,
+      "y": 460,
+      "s": 1,
+      "de": "b3"
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 270,
+      "y": 806,
+      "s": 1,
+      "habla": [
+       "b1",
+       "b2",
+       "b3"
+      ]
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "bosque",
+    "e": [
+     {
+      "q": "carta",
+      "x": 100,
+      "y": 320,
+      "c": "v",
+      "l": [
+       [
+        "1",
+        74,
+        -30
+       ],
+       [
+        "ро́за",
+        46,
+        50
+       ]
+      ],
+      "de": "c1",
+      "w": 158,
+      "h": 210
+     },
+     {
+      "q": "carta",
+      "x": 270,
+      "y": 320,
+      "c": "t",
+      "l": [
+       [
+        "2 – 4",
+        60,
+        -30
+       ],
+       [
+        "ро́зы",
+        46,
+        50
+       ]
+      ],
+      "de": "c1+1.6",
+      "w": 158,
+      "h": 210
+     },
+     {
+      "q": "carta",
+      "x": 440,
+      "y": 320,
+      "c": "r",
+      "l": [
+       [
+        "5 – 20",
+        50,
+        -30
+       ],
+       [
+        "роз",
+        46,
+        50
+       ]
+      ],
+      "de": "c1+4.2",
+      "w": 158,
+      "h": 210
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.05
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "cuarto2",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "a": "d2",
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "tira",
+      "tx": "семь роз",
+      "de": "d2",
+      "s": "siete rosas",
+      "t": 76
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "шесть роз",
+        "6",
+        "v"
+       ],
+       [
+        "семь роз",
+        "7",
+        "t"
+       ]
+      ],
+      "ok": 1,
+      "p": "d1.b",
+      "r": "d2",
+      "y": 345,
+      "t": 38
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 160,
+      "y": 806,
+      "s": 1.05
+     },
+     {
+      "q": "obj",
+      "k": "rosa",
+      "x": 330,
+      "y": 690,
+      "s": 0.62,
+      "de": "d2",
+      "r": -0.30000000000000004
+     },
+     {
+      "q": "obj",
+      "k": "rosa",
+      "x": 358,
+      "y": 664,
+      "s": 0.62,
+      "de": "d2",
+      "r": -0.2
+     },
+     {
+      "q": "obj",
+      "k": "rosa",
+      "x": 386,
+      "y": 690,
+      "s": 0.62,
+      "de": "d2",
+      "r": -0.1
+     },
+     {
+      "q": "obj",
+      "k": "rosa",
+      "x": 414,
+      "y": 664,
+      "s": 0.62,
+      "de": "d2",
+      "r": 0.0
+     },
+     {
+      "q": "obj",
+      "k": "rosa",
+      "x": 442,
+      "y": 690,
+      "s": 0.62,
+      "de": "d2",
+      "r": 0.1
+     },
+     {
+      "q": "obj",
+      "k": "rosa",
+      "x": 470,
+      "y": 664,
+      "s": 0.62,
+      "de": "d2",
+      "r": 0.2
+     },
+     {
+      "q": "obj",
+      "k": "rosa",
+      "x": 498,
+      "y": 690,
+      "s": 0.62,
+      "de": "d2",
+      "r": 0.30000000000000004
+     }
+    ]
+   },
+   {
+    "d": "e1",
+    "f": "cuarto2",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "С днём рожде́ния!",
+      "de": "e1",
+      "s": "¡feliz cumpleaños!",
+      "t": 76
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 140,
+      "y": 806,
+      "s": 0.95,
+      "habla": [
+       "e1"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 400,
+      "y": 806,
+      "s": 1.05,
+      "emo": "feliz"
+     },
+     {
+      "q": "obj",
+      "k": "rosa",
+      "x": 214,
+      "y": 690,
+      "s": 0.62,
+      "r": -0.30000000000000004
+     },
+     {
+      "q": "obj",
+      "k": "rosa",
+      "x": 242,
+      "y": 664,
+      "s": 0.62,
+      "r": -0.2
+     },
+     {
+      "q": "obj",
+      "k": "rosa",
+      "x": 270,
+      "y": 690,
+      "s": 0.62,
+      "r": -0.1
+     },
+     {
+      "q": "obj",
+      "k": "rosa",
+      "x": 298,
+      "y": 664,
+      "s": 0.62,
+      "r": 0.0
+     },
+     {
+      "q": "obj",
+      "k": "rosa",
+      "x": 326,
+      "y": 690,
+      "s": 0.62,
+      "r": 0.1
+     },
+     {
+      "q": "obj",
+      "k": "rosa",
+      "x": 354,
+      "y": 664,
+      "s": 0.62,
+      "r": 0.2
+     },
+     {
+      "q": "obj",
+      "k": "rosa",
+      "x": 382,
+      "y": 690,
+      "s": 0.62,
+      "r": 0.30000000000000004
+     }
+    ]
+   }
+  ],
+  "g": "curioso"
  },
  {
   "id": "quince",
@@ -1188,6 +2872,692 @@
   "ir": "#numeros/c"
  },
  {
+  "id": "normal",
+  "t": "¿Cómo estás? Normal",
+  "d": "Норма́льно",
+  "tema": "gustar",
+  "nivel": "A1",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "Le preguntas a un ruso cómo está, y responde esto.",
+    "p": 0.2
+   },
+   {
+    "k": "a2",
+    "v": "m",
+    "dice": "Норма́льно.",
+    "p": 0.4
+   },
+   {
+    "k": "a3",
+    "v": "e",
+    "dice": "Normal. Y no, no está triste. Quiere decir que todo va bien.",
+    "p": 0.7
+   },
+   {
+    "k": "b1",
+    "v": "e",
+    "dice": "Es un escalón de esta escalera. Arriba:",
+    "p": 0.2
+   },
+   {
+    "k": "b2",
+    "v": "f",
+    "dice": "Отли́чно!",
+    "p": 0.2
+   },
+   {
+    "k": "b3",
+    "v": "e",
+    "dice": "Excelente.",
+    "p": 0.4
+   },
+   {
+    "k": "b4",
+    "v": "f",
+    "dice": "Хорошо́.",
+    "p": 0.2
+   },
+   {
+    "k": "b5",
+    "v": "e",
+    "dice": "Bien.",
+    "p": 0.4
+   },
+   {
+    "k": "b6",
+    "v": "f",
+    "dice": "Норма́льно.",
+    "p": 0.2
+   },
+   {
+    "k": "b7",
+    "v": "e",
+    "dice": "Todo en orden.",
+    "p": 0.4
+   },
+   {
+    "k": "b8",
+    "v": "f",
+    "dice": "Так себе́.",
+    "p": 0.2
+   },
+   {
+    "k": "b9",
+    "v": "e",
+    "dice": "Más o menos.",
+    "p": 0.7
+   },
+   {
+    "k": "c1",
+    "v": "e",
+    "dice": "La pregunta completa, entre amigos:",
+    "p": 0.2
+   },
+   {
+    "k": "c2",
+    "v": "f",
+    "dice": "Как дела́?",
+    "p": 0.3
+   },
+   {
+    "k": "c3",
+    "v": "m",
+    "dice": "Норма́льно. А у тебя́?",
+    "p": 0.3
+   },
+   {
+    "k": "c4",
+    "v": "e",
+    "dice": "Normal. ¿Y tú?",
+    "p": 0.7
+   },
+   {
+    "k": "d1",
+    "v": "e",
+    "dice": "Te toca. El gato encontró una caja gigante. ¿Cómo está?",
+    "p": 2.8
+   },
+   {
+    "k": "d2",
+    "v": "f",
+    "dice": "Отли́чно!",
+    "p": 0.3
+   },
+   {
+    "k": "d3",
+    "v": "e",
+    "dice": "Excelente. No hay nada mejor que una caja.",
+    "p": 0.6
+   },
+   {
+    "k": "e1",
+    "v": "e",
+    "dice": "Si un ruso te dice normal, alégrate. Todo va bien.",
+    "p": 1.5
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "calle",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "[Норма́льно:v]",
+      "de": "a2",
+      "s": "normal · todo bien",
+      "t": 88
+     },
+     {
+      "q": "ani",
+      "k": "oso",
+      "x": 380,
+      "y": 806,
+      "s": 1.2,
+      "habla": [
+       "a2"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 140,
+      "y": 806,
+      "s": 1,
+      "emos": [
+       [
+        "a2",
+        "triste"
+       ],
+       [
+        "a3+2",
+        "feliz"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "liso",
+    "e": [
+     {
+      "q": "carta",
+      "x": 150,
+      "y": 280,
+      "c": "t",
+      "l": [
+       [
+        "отли́чно",
+        40,
+        12
+       ]
+      ],
+      "de": "b2",
+      "w": 270,
+      "h": 80
+     },
+     {
+      "q": "carta",
+      "x": 230,
+      "y": 375,
+      "c": "#c9e88f",
+      "l": [
+       [
+        "хорошо́",
+        40,
+        12
+       ]
+      ],
+      "de": "b4",
+      "w": 270,
+      "h": 80
+     },
+     {
+      "q": "carta",
+      "x": 310,
+      "y": 470,
+      "c": "v",
+      "l": [
+       [
+        "норма́льно",
+        40,
+        12
+       ]
+      ],
+      "de": "b6",
+      "w": 270,
+      "h": 80
+     },
+     {
+      "q": "carta",
+      "x": 390,
+      "y": 565,
+      "c": "r",
+      "l": [
+       [
+        "так себе́",
+        40,
+        12
+       ]
+      ],
+      "de": "b8",
+      "w": 270,
+      "h": 80
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 110,
+      "y": 806,
+      "s": 0.95,
+      "habla": [
+       "b2",
+       "b4",
+       "b6",
+       "b8"
+      ],
+      "emos": [
+       [
+        "b2",
+        "feliz"
+       ],
+       [
+        "b6",
+        ""
+       ],
+       [
+        "b8",
+        "triste"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "parque",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "Как дела́?",
+      "de": "c2",
+      "a": "c3",
+      "s": "¿cómo te va?",
+      "t": 88
+     },
+     {
+      "q": "tira",
+      "tx": "[Норма́льно.:v] А у тебя́?",
+      "de": "c3",
+      "s": "normal. ¿y tú?",
+      "t": 76
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 140,
+      "y": 806,
+      "s": 1,
+      "habla": [
+       "c2"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 390,
+      "y": 806,
+      "s": 1.05,
+      "habla": [
+       "c3"
+      ]
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "cuarto2",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "a": "d2",
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "tira",
+      "tx": "[Отли́чно!:t]",
+      "de": "d2",
+      "s": "¡excelente!",
+      "t": 88
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "Так себе́",
+        "",
+        "r"
+       ],
+       [
+        "Отли́чно!",
+        "",
+        "t"
+       ]
+      ],
+      "ok": 1,
+      "p": "d1.b",
+      "r": "d2",
+      "y": 345
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.5,
+      "p": "caja",
+      "habla": [
+       "d2"
+      ],
+      "emos": [
+       [
+        "d2",
+        "feliz"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "d": "e1",
+    "f": "calle",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "[Норма́льно:v]",
+      "s": "todo bien",
+      "t": 88
+     },
+     {
+      "q": "ani",
+      "k": "oso",
+      "x": 380,
+      "y": 806,
+      "s": 1.2,
+      "emo": "feliz",
+      "saluda": 1
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 140,
+      "y": 806,
+      "s": 1,
+      "emo": "feliz"
+     }
+    ]
+   }
+  ],
+  "ir": "#hablar",
+  "g": "calle"
+ },
+ {
+  "id": "cohete",
+  "t": "Lo que dijo Gagarin al despegar",
+  "d": "Пое́хали!",
+  "tema": "movimiento",
+  "nivel": "A2",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "Doce de abril de mil novecientos sesenta y uno. Por primera vez, una persona va a salir al espacio.",
+    "p": 0.3
+   },
+   {
+    "k": "a2",
+    "v": "e",
+    "dice": "El cohete despega, y Yuri Gagarin dice una sola palabra.",
+    "p": 0.3
+   },
+   {
+    "k": "a3",
+    "v": "m",
+    "dice": "Пое́хали!",
+    "p": 0.4
+   },
+   {
+    "k": "a4",
+    "v": "e",
+    "dice": "¡Vámonos! Como quien sale en carro para la playa.",
+    "p": 0.7
+   },
+   {
+    "k": "b1",
+    "v": "e",
+    "dice": "Hoy lo dice todo el mundo. Al arrancar el carro, o al empezar cualquier cosa.",
+    "p": 0.3
+   },
+   {
+    "k": "b2",
+    "v": "f",
+    "dice": "Ну, пое́хали!",
+    "p": 0.3
+   },
+   {
+    "k": "b3",
+    "v": "e",
+    "dice": "Bueno, ¡vámonos!",
+    "p": 0.7
+   },
+   {
+    "k": "c1",
+    "v": "e",
+    "dice": "Pero si van a pie, cambia.",
+    "p": 0.25
+   },
+   {
+    "k": "c2",
+    "v": "f",
+    "dice": "Пошли́!",
+    "p": 0.3
+   },
+   {
+    "k": "c3",
+    "v": "e",
+    "dice": "¡Vamos! Caminando.",
+    "p": 0.7
+   },
+   {
+    "k": "d1",
+    "v": "e",
+    "dice": "Te toca. Todos subieron al autobús. ¿Qué gritas?",
+    "p": 2.8
+   },
+   {
+    "k": "d2",
+    "v": "f",
+    "dice": "Пое́хали!",
+    "p": 0.3
+   },
+   {
+    "k": "d3",
+    "v": "e",
+    "dice": "Con ruedas. O con cohete.",
+    "p": 0.6
+   },
+   {
+    "k": "e1",
+    "v": "e",
+    "dice": "Próxima misión: la luna. Dicen que hay ratones.",
+    "p": 1.6
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "espacio",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "12 · IV · 1961",
+      "y": 230,
+      "a": "a2+.4",
+      "t": 72,
+      "g": 800
+     },
+     {
+      "q": "obj",
+      "k": "cohete",
+      "x": 270,
+      "y": 620,
+      "s": 1.5,
+      "x2": 270,
+      "y2": -260,
+      "m": [
+       "a3-.5",
+       "a4+2.2"
+      ],
+      "seco": 1
+     },
+     {
+      "q": "tira",
+      "tx": "[Пое́хали!:v]",
+      "de": "a3",
+      "s": "¡vámonos!",
+      "t": 92
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 90,
+      "y": 806,
+      "s": 0.7
+     },
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 450,
+      "y": 806,
+      "s": 0.65
+     },
+     {
+      "q": "obj",
+      "k": "tierra",
+      "x": 270,
+      "y": 560,
+      "s": 1.2,
+      "de": "a4+1.9"
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "carretera",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "Ну, [пое́хали!:v]",
+      "de": "b2",
+      "s": "bueno, ¡vámonos!",
+      "t": 76
+     },
+     {
+      "q": "obj",
+      "k": "bus",
+      "x": 270,
+      "y": 772,
+      "s": 1.6,
+      "seco": 1
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "parque",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "[Пошли́!:t]",
+      "de": "c2",
+      "s": "¡vamos! (a pie)",
+      "t": 92
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": -60,
+      "y": 806,
+      "s": 1,
+      "x2": 400,
+      "m": [
+       "c1",
+       "c3.b"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": -210,
+      "y": 806,
+      "s": 1,
+      "x2": 200,
+      "m": [
+       "c1",
+       "c3.b"
+      ]
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "carretera",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "a": "d2",
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "tira",
+      "tx": "[Пое́хали!:v]",
+      "de": "d2",
+      "s": "¡vámonos!",
+      "t": 92
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "Пошли́!",
+        "a pie",
+        "t"
+       ],
+       [
+        "Пое́хали!",
+        "sobre ruedas",
+        "v"
+       ]
+      ],
+      "ok": 1,
+      "p": "d1.b",
+      "r": "d2",
+      "y": 345,
+      "t": 40
+     },
+     {
+      "q": "obj",
+      "k": "bus",
+      "x": 270,
+      "y": 772,
+      "s": 1.5,
+      "seco": 1
+     }
+    ]
+   },
+   {
+    "d": "e1",
+    "f": "espacio",
+    "e": [
+     {
+      "q": "obj",
+      "k": "cohete",
+      "x": 270,
+      "y": 600,
+      "s": 1.3,
+      "x2": 440,
+      "y2": 330,
+      "m": [
+       "e1",
+       "e1.b+1"
+      ],
+      "seco": 1
+     },
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 270,
+      "y": 806,
+      "s": 0.9,
+      "saluda": 1,
+      "emo": "feliz"
+     }
+    ]
+   }
+  ],
+  "g": "curioso"
+ },
+ {
   "id": "nohay",
   "t": "Aquí no hay gato",
   "d": "кот · нет кота́",
@@ -1634,6 +4004,662 @@
   ]
  },
  {
+  "id": "blin",
+  "t": "¡Panqueque!",
+  "d": "Блин!",
+  "tema": "instrumental",
+  "nivel": "A2",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "Se te cae el café. Y un ruso grita:",
+    "p": 0.25
+   },
+   {
+    "k": "a2",
+    "v": "m",
+    "dice": "Блин!",
+    "p": 0.35
+   },
+   {
+    "k": "a3",
+    "v": "e",
+    "dice": "¿Qué gritó? Panqueque.",
+    "p": 0.7
+   },
+   {
+    "k": "b1",
+    "v": "e",
+    "dice": "En serio. Es esa tortilla fina y redonda que se come con crema.",
+    "p": 0.3
+   },
+   {
+    "k": "b2",
+    "v": "f",
+    "dice": "Я люблю́ блины́.",
+    "p": 0.3
+   },
+   {
+    "k": "b3",
+    "v": "e",
+    "dice": "Me encantan los panqueques.",
+    "p": 0.7
+   },
+   {
+    "k": "c1",
+    "v": "e",
+    "dice": "Pero empieza igual que una grosería, y se usa en su lugar. Como nuestro: ¡miércoles!",
+    "p": 0.3
+   },
+   {
+    "k": "c2",
+    "v": "m",
+    "dice": "Блин, я забы́л ключи́!",
+    "p": 0.3
+   },
+   {
+    "k": "c3",
+    "v": "e",
+    "dice": "¡Miércoles, olvidé las llaves!",
+    "p": 0.7
+   },
+   {
+    "k": "d1",
+    "v": "e",
+    "dice": "Te toca. ¿Tiene hambre, o se está quejando?",
+    "p": 0.2
+   },
+   {
+    "k": "d2",
+    "v": "m",
+    "dice": "Блин, опя́ть дождь!",
+    "p": 2.8
+   },
+   {
+    "k": "d3",
+    "v": "e",
+    "dice": "Se queja. Dice: otra vez lluvia.",
+    "p": 0.6
+   },
+   {
+    "k": "e1",
+    "v": "e",
+    "dice": "Es suave, pero no se la digas a tu jefe. A la abuela, pídele los de verdad.",
+    "p": 1.6
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "cocina",
+    "e": [
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 200,
+      "y": 806,
+      "s": 1.15,
+      "habla": [
+       "a2"
+      ],
+      "emos": [
+       [
+        "a2",
+        "enojo"
+       ]
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "cafe",
+      "x": 390,
+      "y": 600,
+      "s": 1,
+      "a": "a2-.1",
+      "flota": 1
+     },
+     {
+      "q": "obj",
+      "k": "cafe",
+      "x": 390,
+      "y": 790,
+      "s": 1,
+      "de": "a2-.1",
+      "r": 1.7,
+      "seco": 1
+     },
+     {
+      "q": "tira",
+      "tx": "[Блин!:v]",
+      "de": "a2",
+      "t": 110
+     },
+     {
+      "q": "obj",
+      "k": "blin",
+      "x": 270,
+      "y": 470,
+      "s": 1.3,
+      "de": "a3+1"
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "cocina",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "Я люблю́ [блины́:v]",
+      "de": "b2",
+      "s": "me encantan los panqueques",
+      "t": 76
+     },
+     {
+      "q": "obj",
+      "k": "blin",
+      "x": 390,
+      "y": 700,
+      "s": 1.5
+     },
+     {
+      "q": "txt",
+      "tx": "блин",
+      "y": 230,
+      "de": "b1+.5",
+      "a": "b2",
+      "t": 100,
+      "g": 800
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 170,
+      "y": 806,
+      "s": 1.1,
+      "habla": [
+       "b2"
+      ],
+      "emos": [
+       [
+        "b2",
+        "feliz"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "calle",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "¡miércoles!",
+      "y": 230,
+      "de": "c1+4.2",
+      "a": "c2",
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "tira",
+      "tx": "[Блин:v], я забы́л ключи́!",
+      "de": "c2",
+      "s": "¡miércoles, olvidé las llaves!",
+      "t": 76
+     },
+     {
+      "q": "obj",
+      "k": "casa",
+      "x": 400,
+      "y": 680,
+      "s": 2,
+      "seco": 1
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 160,
+      "y": 806,
+      "s": 1.1,
+      "habla": [
+       "c2"
+      ],
+      "emos": [
+       [
+        "c2",
+        "triste"
+       ]
+      ],
+      "seco": 1
+     },
+     {
+      "q": "obj",
+      "k": "llave",
+      "x": 270,
+      "y": 480,
+      "s": 1.1,
+      "de": "c2+1.1",
+      "flota": 1
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "lluvia",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "a": "d2",
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "tira",
+      "tx": "[Блин:v], опя́ть дождь!",
+      "de": "d2",
+      "t": 76
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "hambre",
+        "",
+        "v"
+       ],
+       [
+        "queja",
+        "",
+        "t"
+       ]
+      ],
+      "ok": 1,
+      "p": "d2.b",
+      "r": "d3",
+      "y": 345,
+      "de": "d2"
+     },
+     {
+      "q": "ani",
+      "k": "oso",
+      "x": 270,
+      "y": 806,
+      "s": 1.2,
+      "habla": [
+       "d2"
+      ],
+      "emo": "triste"
+     }
+    ]
+   },
+   {
+    "d": "e1",
+    "f": "cocina",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Вку́сно!",
+      "y": 230,
+      "de": "e1+3.2",
+      "t": 96,
+      "g": 800
+     },
+     {
+      "q": "obj",
+      "k": "blin",
+      "x": 390,
+      "y": 700,
+      "s": 1.5
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 170,
+      "y": 806,
+      "s": 1.15,
+      "emo": "feliz"
+     }
+    ]
+   }
+  ],
+  "ir": "#hablar",
+  "g": "calle"
+ },
+ {
+  "id": "azules",
+  "t": "El color que tú no ves",
+  "d": "си́ний · голубо́й",
+  "tema": "concordancia",
+  "nivel": "A2",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "¿De qué color son estos dos? Azules, dirás. Un ruso ve dos colores distintos.",
+    "p": 0.35
+   },
+   {
+    "k": "a2",
+    "v": "f",
+    "dice": "Си́ний.",
+    "p": 0.25
+   },
+   {
+    "k": "a3",
+    "v": "e",
+    "dice": "Azul oscuro, como el mar.",
+    "p": 0.45
+   },
+   {
+    "k": "a4",
+    "v": "f",
+    "dice": "Голубо́й.",
+    "p": 0.25
+   },
+   {
+    "k": "a5",
+    "v": "e",
+    "dice": "Celeste, como el cielo.",
+    "p": 0.6
+   },
+   {
+    "k": "b1",
+    "v": "e",
+    "dice": "Para ellos no son dos tonos. Son dos colores, como para ti el rojo y el rosado. Hasta en el arcoíris van por separado.",
+    "p": 0.7
+   },
+   {
+    "k": "c1",
+    "v": "f",
+    "dice": "Си́нее мо́ре.",
+    "p": 0.3
+   },
+   {
+    "k": "c2",
+    "v": "e",
+    "dice": "Mar azul.",
+    "p": 0.45
+   },
+   {
+    "k": "c3",
+    "v": "f",
+    "dice": "Голубо́е не́бо.",
+    "p": 0.3
+   },
+   {
+    "k": "c4",
+    "v": "e",
+    "dice": "Cielo celeste.",
+    "p": 0.7
+   },
+   {
+    "k": "d1",
+    "v": "e",
+    "dice": "Te toca. Una casa del color del cielo. ¿Cuál es?",
+    "p": 2.8
+   },
+   {
+    "k": "d2",
+    "v": "f",
+    "dice": "Голубо́й дом.",
+    "p": 0.3
+   },
+   {
+    "k": "d3",
+    "v": "e",
+    "dice": "Celeste. Casa es masculino, así que termina así.",
+    "p": 0.6
+   },
+   {
+    "k": "e1",
+    "v": "e",
+    "dice": "Mis ojos son amarillos. Gracias por preguntar.",
+    "p": 1.6
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "vino",
+    "e": [
+     {
+      "q": "carta",
+      "x": 144,
+      "y": 350,
+      "c": "#2446b8",
+      "l": [
+       [
+        " ",
+        20,
+        0
+       ]
+      ],
+      "de": "a1+.1",
+      "w": 210,
+      "h": 230
+     },
+     {
+      "q": "carta",
+      "x": 396,
+      "y": 350,
+      "c": "#7cc4f2",
+      "l": [
+       [
+        " ",
+        20,
+        0
+       ]
+      ],
+      "de": "a1+.4",
+      "w": 210,
+      "h": 230
+     },
+     {
+      "q": "tira",
+      "tx": "[си́ний:b]",
+      "de": "a2",
+      "a": "a4",
+      "s": "azul oscuro",
+      "t": 76
+     },
+     {
+      "q": "tira",
+      "tx": "[голубо́й:b]",
+      "de": "a4",
+      "s": "celeste",
+      "t": 76
+     },
+     {
+      "q": "txt",
+      "tx": "си́ний",
+      "y": 380,
+      "de": "a2",
+      "t": 50,
+      "x": 144,
+      "g": 800
+     },
+     {
+      "q": "txt",
+      "tx": "голубо́й",
+      "y": 380,
+      "de": "a4",
+      "t": 44,
+      "x": 396,
+      "g": 800
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.15
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "campo",
+    "e": [
+     {
+      "q": "obj",
+      "k": "arco",
+      "x": 270,
+      "y": 520,
+      "s": 1.5,
+      "de": "b1+4.4"
+     },
+     {
+      "q": "carta",
+      "x": 144,
+      "y": 300,
+      "c": "#e0385f",
+      "l": [
+       [
+        "rojo",
+        40,
+        12
+       ]
+      ],
+      "de": "b1+2.6",
+      "a": "b1+4.4",
+      "w": 190,
+      "h": 120
+     },
+     {
+      "q": "carta",
+      "x": 396,
+      "y": 300,
+      "c": "#f4a3b7",
+      "l": [
+       [
+        "rosado",
+        40,
+        12
+       ]
+      ],
+      "de": "b1+3.2",
+      "a": "b1+4.4",
+      "w": 190,
+      "h": 120
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "playa",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "[си́нее:b] мо́ре",
+      "de": "c1",
+      "a": "c3",
+      "s": "mar azul",
+      "t": 76
+     },
+     {
+      "q": "tira",
+      "tx": "[голубо́е:b] не́бо",
+      "de": "c3",
+      "s": "cielo celeste",
+      "t": 76
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 270,
+      "y": 806,
+      "s": 1.15,
+      "habla": [
+       "c1",
+       "c3"
+      ]
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "campo",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "a": "d2",
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "tira",
+      "tx": "[голубо́й:b] дом",
+      "de": "d2",
+      "s": "casa celeste",
+      "t": 76
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "си́ний",
+        "",
+        "#5f82ee"
+       ],
+       [
+        "голубо́й",
+        "",
+        "#9ad5f8"
+       ]
+      ],
+      "ok": 1,
+      "p": "d1.b",
+      "r": "d2",
+      "y": 345,
+      "t": 40
+     },
+     {
+      "q": "obj",
+      "k": "casaceleste",
+      "x": 370,
+      "y": 690,
+      "s": 2.1
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 130,
+      "y": 806,
+      "s": 0.95
+     }
+    ]
+   },
+   {
+    "d": "e1",
+    "f": "noche",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 812,
+      "s": 1.9
+     }
+    ]
+   }
+  ],
+  "g": "curioso"
+ },
+ {
   "id": "ruedas",
   "t": "¿Patas o ruedas?",
   "d": "идти́ · е́хать",
@@ -2030,6 +5056,687 @@
     ]
    }
   ]
+ },
+ {
+  "id": "mozhno",
+  "t": "Pide lo que sea con una palabra",
+  "d": "Мо́жно?",
+  "tema": "imperativo",
+  "nivel": "A1",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "Una sola palabra para pedir casi cualquier cosa.",
+    "p": 0.25
+   },
+   {
+    "k": "a2",
+    "v": "f",
+    "dice": "Мо́жно?",
+    "p": 0.3
+   },
+   {
+    "k": "a3",
+    "v": "e",
+    "dice": "¿Puedo? ¿Se puede?",
+    "p": 0.7
+   },
+   {
+    "k": "b1",
+    "v": "e",
+    "dice": "Quieres sentarte. Señalas la silla.",
+    "p": 0.2
+   },
+   {
+    "k": "b2",
+    "v": "f",
+    "dice": "Мо́жно?",
+    "p": 0.5
+   },
+   {
+    "k": "b3",
+    "v": "e",
+    "dice": "Quieres un café.",
+    "p": 0.2
+   },
+   {
+    "k": "b4",
+    "v": "f",
+    "dice": "Мо́жно ко́фе?",
+    "p": 0.5
+   },
+   {
+    "k": "b5",
+    "v": "e",
+    "dice": "Quieres la cuenta.",
+    "p": 0.2
+   },
+   {
+    "k": "b6",
+    "v": "f",
+    "dice": "Мо́жно счёт?",
+    "p": 0.7
+   },
+   {
+    "k": "c1",
+    "v": "e",
+    "dice": "Y te contestan una de estas dos.",
+    "p": 0.25
+   },
+   {
+    "k": "c2",
+    "v": "m",
+    "dice": "Мо́жно.",
+    "p": 0.3
+   },
+   {
+    "k": "c3",
+    "v": "e",
+    "dice": "Se puede.",
+    "p": 0.4
+   },
+   {
+    "k": "c4",
+    "v": "m",
+    "dice": "Нельзя́!",
+    "p": 0.3
+   },
+   {
+    "k": "c5",
+    "v": "e",
+    "dice": "Prohibido. Esta también la verás en los carteles.",
+    "p": 0.7
+   },
+   {
+    "k": "d1",
+    "v": "e",
+    "dice": "Te toca. El gato pide pescado. ¿Le dan?",
+    "p": 0.2
+   },
+   {
+    "k": "d2",
+    "v": "f",
+    "dice": "Мо́жно ры́бу?",
+    "p": 0.3
+   },
+   {
+    "k": "d3",
+    "v": "m",
+    "dice": "Нельзя́!",
+    "p": 2.8
+   },
+   {
+    "k": "d4",
+    "v": "e",
+    "dice": "No se puede. Ese pescado tiene dueño.",
+    "p": 0.6
+   },
+   {
+    "k": "e1",
+    "v": "e",
+    "dice": "Primero la pregunta. Después, la pata.",
+    "p": 1.5
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "cuarto",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "[Мо́жно?:v]",
+      "de": "a2",
+      "s": "¿puedo? · ¿se puede?",
+      "t": 96
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.25,
+      "habla": [
+       "a2"
+      ]
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "cocina",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "[Мо́жно?:v]",
+      "de": "b2",
+      "a": "b3",
+      "s": "¿puedo?",
+      "t": 76
+     },
+     {
+      "q": "tira",
+      "tx": "[Мо́жно:v] ко́фе?",
+      "de": "b4",
+      "a": "b5",
+      "s": "¿me da un café?",
+      "t": 76
+     },
+     {
+      "q": "tira",
+      "tx": "[Мо́жно:v] счёт?",
+      "de": "b6",
+      "s": "¿me da la cuenta?",
+      "t": 76
+     },
+     {
+      "q": "obj",
+      "k": "silla",
+      "x": 400,
+      "y": 730,
+      "s": 1.3,
+      "a": "b3"
+     },
+     {
+      "q": "obj",
+      "k": "cafe",
+      "x": 400,
+      "y": 700,
+      "s": 1.25,
+      "de": "b3",
+      "a": "b5",
+      "flota": 1
+     },
+     {
+      "q": "obj",
+      "k": "cuenta",
+      "x": 400,
+      "y": 690,
+      "s": 1.3,
+      "de": "b5",
+      "flota": 1
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 170,
+      "y": 806,
+      "s": 1.1,
+      "habla": [
+       "b2",
+       "b4",
+       "b6"
+      ]
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "liso",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "[Мо́жно:t]",
+      "de": "c2",
+      "a": "c4",
+      "s": "se puede",
+      "t": 92
+     },
+     {
+      "q": "tira",
+      "tx": "[Нельзя́!:r]",
+      "de": "c4",
+      "s": "no se puede",
+      "t": 92
+     },
+     {
+      "q": "ani",
+      "k": "oso",
+      "x": 270,
+      "y": 806,
+      "s": 1.25,
+      "habla": [
+       "c2",
+       "c4"
+      ],
+      "emos": [
+       [
+        "c2",
+        "feliz"
+       ],
+       [
+        "c4",
+        "enojo"
+       ]
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "prohibido",
+      "x": 270,
+      "y": 440,
+      "s": 1.2,
+      "de": "c5"
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "cocina",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "a": "d2",
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "tira",
+      "tx": "Мо́жно ры́бу?",
+      "de": "d2",
+      "a": "d3",
+      "s": "¿puedo (comer) pescado?",
+      "t": 76
+     },
+     {
+      "q": "tira",
+      "tx": "[Нельзя́!:r]",
+      "de": "d3",
+      "t": 76
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "sí",
+        "",
+        "t"
+       ],
+       [
+        "no",
+        "",
+        "v"
+       ]
+      ],
+      "ok": 1,
+      "p": "d3.b",
+      "r": "d4",
+      "y": 345,
+      "de": "d3"
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 130,
+      "y": 806,
+      "s": 0.95,
+      "habla": [
+       "d2"
+      ],
+      "emos": [
+       [
+        "d4",
+        "triste"
+       ]
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "oso",
+      "x": 410,
+      "y": 806,
+      "s": 1.1,
+      "habla": [
+       "d3"
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "pez",
+      "x": 270,
+      "y": 580,
+      "s": 1,
+      "flota": 1
+     }
+    ]
+   },
+   {
+    "d": "e1",
+    "f": "cocina",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "[Мо́жно?:v]",
+      "s": "¿puedo?",
+      "t": 96
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 180,
+      "y": 806,
+      "s": 1.15,
+      "emo": "feliz"
+     },
+     {
+      "q": "obj",
+      "k": "pez",
+      "x": 400,
+      "y": 740,
+      "s": 1.2
+     }
+    ]
+   }
+  ],
+  "ir": "#tema/imperativo",
+  "g": "calle"
+ },
+ {
+  "id": "maletas",
+  "t": "Antes de viajar, siéntate",
+  "d": "Прися́дем на доро́жку",
+  "tema": "movimiento",
+  "nivel": "A2",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "Maletas listas, taxi abajo. Y los rusos, se sientan.",
+    "p": 0.25
+   },
+   {
+    "k": "a2",
+    "v": "f",
+    "dice": "Прися́дем на доро́жку.",
+    "p": 0.3
+   },
+   {
+    "k": "a3",
+    "v": "e",
+    "dice": "Sentémonos, para el camino.",
+    "p": 0.6
+   },
+   {
+    "k": "b1",
+    "v": "e",
+    "dice": "Es una costumbre vieja. Antes de un viaje largo, todos se sientan un momento, callados.",
+    "p": 2
+   },
+   {
+    "k": "b2",
+    "v": "e",
+    "dice": "Dicen que da suerte. Y de paso, te acuerdas de lo que falta.",
+    "p": 0.25
+   },
+   {
+    "k": "b3",
+    "v": "f",
+    "dice": "Где па́спорт?",
+    "p": 0.3
+   },
+   {
+    "k": "b4",
+    "v": "e",
+    "dice": "¿Dónde está el pasaporte?",
+    "p": 0.7
+   },
+   {
+    "k": "c1",
+    "v": "e",
+    "dice": "Y al que se va, se le dice:",
+    "p": 0.2
+   },
+   {
+    "k": "c2",
+    "v": "f",
+    "dice": "Счастли́вого пути́!",
+    "p": 0.3
+   },
+   {
+    "k": "c3",
+    "v": "e",
+    "dice": "¡Buen viaje!",
+    "p": 0.7
+   },
+   {
+    "k": "d1",
+    "v": "e",
+    "dice": "Te toca. Tu amiga sale para el aeropuerto. ¿Qué le dices?",
+    "p": 2.8
+   },
+   {
+    "k": "d2",
+    "v": "f",
+    "dice": "Счастли́вого пути́!",
+    "p": 0.3
+   },
+   {
+    "k": "d3",
+    "v": "e",
+    "dice": "Buen viaje. La otra es feliz cumpleaños.",
+    "p": 0.6
+   },
+   {
+    "k": "e1",
+    "v": "e",
+    "dice": "Un minuto sentado. En eso, soy profesional.",
+    "p": 1.6
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "cuarto",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "[Прися́дем:v] на доро́жку",
+      "de": "a2",
+      "s": "sentémonos para el camino",
+      "t": 76
+     },
+     {
+      "q": "obj",
+      "k": "maleta",
+      "x": 420,
+      "y": 750,
+      "s": 1.15,
+      "seco": 1
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": -70,
+      "y": 806,
+      "s": 1,
+      "x2": 180,
+      "m": [
+       "a1",
+       "a1.b"
+      ]
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "cuarto",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "…",
+      "y": 300,
+      "de": "b1.b-.3",
+      "a": "b2",
+      "t": 150,
+      "g": 800
+     },
+     {
+      "q": "tira",
+      "tx": "Где [па́спорт:v]?",
+      "de": "b3",
+      "s": "¿dónde está el pasaporte?",
+      "t": 76
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 110,
+      "y": 806,
+      "s": 0.9,
+      "habla": [
+       "b3"
+      ],
+      "emos": [
+       [
+        "b3",
+        "triste"
+       ]
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 265,
+      "y": 806,
+      "s": 0.9
+     },
+     {
+      "q": "obj",
+      "k": "maleta",
+      "x": 420,
+      "y": 750,
+      "s": 1.15,
+      "seco": 1
+     },
+     {
+      "q": "obj",
+      "k": "pasaporte",
+      "x": 420,
+      "y": 530,
+      "s": 1.1,
+      "de": "b4",
+      "flota": 1
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "via",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "[Счастли́вого пути́!:t]",
+      "de": "c2",
+      "s": "¡buen viaje!",
+      "t": 76
+     },
+     {
+      "q": "obj",
+      "k": "tren",
+      "x": 320,
+      "y": 772,
+      "s": 1.05,
+      "seco": 1
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "calle",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "a": "d2",
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "tira",
+      "tx": "[Счастли́вого пути́!:t]",
+      "de": "d2",
+      "s": "¡buen viaje!",
+      "t": 76
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "Счастли́вого пути́!",
+        "",
+        "t"
+       ],
+       [
+        "С днём рожде́ния!",
+        "",
+        "v"
+       ]
+      ],
+      "ok": 0,
+      "p": "d1.b",
+      "r": "d2",
+      "y": 345,
+      "t": 34
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 130,
+      "y": 806,
+      "s": 0.95,
+      "habla": [
+       "d2"
+      ],
+      "emos": [
+       [
+        "d2",
+        "feliz"
+       ]
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 310,
+      "y": 806,
+      "s": 0.95
+     },
+     {
+      "q": "obj",
+      "k": "maleta",
+      "x": 450,
+      "y": 756,
+      "s": 1
+     }
+    ]
+   },
+   {
+    "d": "e1",
+    "f": "noche",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 230,
+      "y": 812,
+      "s": 1.35,
+      "emo": "feliz"
+     },
+     {
+      "q": "obj",
+      "k": "maleta",
+      "x": 430,
+      "y": 756,
+      "s": 1.15
+     }
+    ]
+   }
+  ],
+  "g": "curioso"
  },
  {
   "id": "final",
@@ -2487,6 +6194,804 @@
   ]
  },
  {
+  "id": "privet",
+  "t": "Hola no es para todos",
+  "d": "Приве́т · Здра́вствуйте",
+  "tema": "imperativo",
+  "nivel": "A1",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "Le dices esto a tu jefe, y se hace un silencio.",
+    "p": 0.2
+   },
+   {
+    "k": "a2",
+    "v": "f",
+    "dice": "Приве́т!",
+    "p": 0.5
+   },
+   {
+    "k": "a3",
+    "v": "e",
+    "dice": "Es hola, pero de amigos.",
+    "p": 0.6
+   },
+   {
+    "k": "b1",
+    "v": "e",
+    "dice": "Con jefes, desconocidos y abuelas ajenas, se usa la larga.",
+    "p": 0.25
+   },
+   {
+    "k": "b2",
+    "v": "f",
+    "dice": "Здра́вствуйте!",
+    "p": 0.35
+   },
+   {
+    "k": "b3",
+    "v": "e",
+    "dice": "Parece imposible, pero hay truco: esta letra no suena.",
+    "p": 0.4
+   },
+   {
+    "k": "b4",
+    "v": "f",
+    "dice": "Здра́вствуйте!",
+    "p": 0.7
+   },
+   {
+    "k": "c1",
+    "v": "e",
+    "dice": "Al irte pasa lo mismo. Con amigos:",
+    "p": 0.2
+   },
+   {
+    "k": "c2",
+    "v": "f",
+    "dice": "Пока́!",
+    "p": 0.45
+   },
+   {
+    "k": "c3",
+    "v": "e",
+    "dice": "Y con los demás:",
+    "p": 0.2
+   },
+   {
+    "k": "c4",
+    "v": "f",
+    "dice": "До свида́ния!",
+    "p": 0.7
+   },
+   {
+    "k": "d1",
+    "v": "e",
+    "dice": "Te toca. Entras a una farmacia. ¿Qué dices?",
+    "p": 2.8
+   },
+   {
+    "k": "d2",
+    "v": "f",
+    "dice": "Здра́вствуйте!",
+    "p": 0.3
+   },
+   {
+    "k": "d3",
+    "v": "e",
+    "dice": "Muy bien. La farmacéutica no es tu prima.",
+    "p": 0.6
+   },
+   {
+    "k": "e1",
+    "v": "e",
+    "dice": "¿Dudas? Usa la larga. Nadie se ofende por un poco de respeto.",
+    "p": 1.6
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "cuarto2",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "[Приве́т!:v]",
+      "de": "a2",
+      "s": "¡hola! (a un amigo)",
+      "t": 92
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 140,
+      "y": 806,
+      "s": 0.95,
+      "habla": [
+       "a2"
+      ],
+      "saluda": 1
+     },
+     {
+      "q": "ani",
+      "k": "oso",
+      "x": 390,
+      "y": 806,
+      "s": 1.25,
+      "emo": "",
+      "emos": [
+       [
+        "a2.b",
+        "enojo"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "liso",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "[Здра́вствуйте!:t]",
+      "de": "b2",
+      "a": "b3",
+      "s": "hola (con respeto)",
+      "t": 76
+     },
+     {
+      "q": "piezas",
+      "l": [
+       [
+        "здра́",
+        "",
+        "n"
+       ],
+       [
+        "в",
+        "muda",
+        "x"
+       ],
+       [
+        "ствуйте",
+        "",
+        "n"
+       ]
+      ],
+      "y": 260,
+      "de": "b3",
+      "t": 58,
+      "sep": 4
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.15,
+      "habla": [
+       "b2",
+       "b4"
+      ]
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "calle",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "[Пока́!:v]",
+      "de": "c2",
+      "a": "c3",
+      "s": "chao",
+      "t": 92
+     },
+     {
+      "q": "tira",
+      "tx": "[До свида́ния!:t]",
+      "de": "c4",
+      "s": "hasta luego (con respeto)",
+      "t": 76
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 390,
+      "y": 806,
+      "s": 1,
+      "a": "c3"
+     },
+     {
+      "q": "ani",
+      "k": "oso",
+      "x": 390,
+      "y": 806,
+      "s": 1.2,
+      "de": "c3"
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 140,
+      "y": 806,
+      "s": 1,
+      "habla": [
+       "c2",
+       "c4"
+      ],
+      "saluda": 1
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "cuarto2",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "a": "d2",
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "tira",
+      "tx": "[Здра́вствуйте!:t]",
+      "de": "d2",
+      "t": 76
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "Приве́т!",
+        "",
+        "v"
+       ],
+       [
+        "Здра́вствуйте!",
+        "",
+        "t"
+       ]
+      ],
+      "ok": 1,
+      "p": "d1.b",
+      "r": "d2",
+      "y": 345,
+      "t": 40
+     },
+     {
+      "q": "obj",
+      "k": "cruz",
+      "x": 440,
+      "y": 560,
+      "s": 0.9
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 140,
+      "y": 806,
+      "s": 1,
+      "habla": [
+       "d2"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 390,
+      "y": 806,
+      "s": 1,
+      "emos": [
+       [
+        "d2",
+        "feliz"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "d": "e1",
+    "f": "noche",
+    "e": [
+     {
+      "q": "carta",
+      "x": 144,
+      "y": 310,
+      "c": "v",
+      "l": [
+       [
+        "Приве́т",
+        44,
+        -6
+       ],
+       [
+        "amigos",
+        30,
+        46
+       ]
+      ],
+      "de": "e1",
+      "w": 236,
+      "h": 200,
+      "r": -0.03
+     },
+     {
+      "q": "carta",
+      "x": 396,
+      "y": 310,
+      "c": "t",
+      "l": [
+       [
+        "Здра́вствуйте",
+        30,
+        -6
+       ],
+       [
+        "los demás",
+        30,
+        46
+       ]
+      ],
+      "de": "e1+.6",
+      "w": 236,
+      "h": 200,
+      "r": 0.03
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.15,
+      "emo": "feliz"
+     }
+    ]
+   }
+  ],
+  "ir": "#hablar",
+  "g": "calle"
+ },
+ {
+  "id": "semana",
+  "t": "La semana está numerada",
+  "d": "вто́рник, четве́рг…",
+  "tema": "genitivo",
+  "nivel": "A1",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "Los días en ruso llevan un número escondido. Y nadie te lo avisa.",
+    "p": 0.35
+   },
+   {
+    "k": "a2",
+    "v": "f",
+    "dice": "Вто́рник.",
+    "p": 0.2
+   },
+   {
+    "k": "a3",
+    "v": "e",
+    "dice": "Martes. Viene de segundo.",
+    "p": 0.5
+   },
+   {
+    "k": "a4",
+    "v": "f",
+    "dice": "Четве́рг.",
+    "p": 0.2
+   },
+   {
+    "k": "a5",
+    "v": "e",
+    "dice": "Jueves. De cuarto.",
+    "p": 0.5
+   },
+   {
+    "k": "a6",
+    "v": "f",
+    "dice": "Пя́тница.",
+    "p": 0.2
+   },
+   {
+    "k": "a7",
+    "v": "e",
+    "dice": "Viernes. De quinto.",
+    "p": 0.7
+   },
+   {
+    "k": "b1",
+    "v": "e",
+    "dice": "En el medio está el medio.",
+    "p": 0.2
+   },
+   {
+    "k": "b2",
+    "v": "f",
+    "dice": "Среда́.",
+    "p": 0.25
+   },
+   {
+    "k": "b3",
+    "v": "e",
+    "dice": "Miércoles.",
+    "p": 0.6
+   },
+   {
+    "k": "b4",
+    "v": "e",
+    "dice": "Y la semana arranca el lunes.",
+    "p": 0.2
+   },
+   {
+    "k": "b5",
+    "v": "f",
+    "dice": "Понеде́льник.",
+    "p": 0.7
+   },
+   {
+    "k": "c1",
+    "v": "e",
+    "dice": "El sábado casi suena a sábado.",
+    "p": 0.2
+   },
+   {
+    "k": "c2",
+    "v": "f",
+    "dice": "Суббо́та.",
+    "p": 0.5
+   },
+   {
+    "k": "c3",
+    "v": "e",
+    "dice": "Y el domingo se llama como la resurrección.",
+    "p": 0.2
+   },
+   {
+    "k": "c4",
+    "v": "f",
+    "dice": "Воскресе́нье.",
+    "p": 0.7
+   },
+   {
+    "k": "d1",
+    "v": "e",
+    "dice": "Te toca. ¿Qué día es?",
+    "p": 0.2
+   },
+   {
+    "k": "d2",
+    "v": "f",
+    "dice": "Четве́рг.",
+    "p": 2.8
+   },
+   {
+    "k": "d3",
+    "v": "e",
+    "dice": "El cuarto: jueves.",
+    "p": 0.6
+   },
+   {
+    "k": "e1",
+    "v": "e",
+    "dice": "Segundo, medio, cuarto, quinto. Y después, siesta.",
+    "p": 1.6
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "vino",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "1 2 3 4 5 6 7",
+      "y": 240,
+      "a": "a2",
+      "t": 70,
+      "g": 800
+     },
+     {
+      "q": "tira",
+      "tx": "[вто́р:v]ник",
+      "de": "a2",
+      "a": "a4",
+      "s": "martes",
+      "t": 76
+     },
+     {
+      "q": "tira",
+      "tx": "[четве́р:v]г",
+      "de": "a4",
+      "a": "a6",
+      "s": "jueves",
+      "t": 76
+     },
+     {
+      "q": "tira",
+      "tx": "[пя́т:v]ница",
+      "de": "a6",
+      "s": "viernes",
+      "t": 76
+     },
+     {
+      "q": "carta",
+      "x": 100,
+      "y": 390,
+      "c": "v",
+      "l": [
+       [
+        "2",
+        90,
+        -10
+       ],
+       [
+        "вто́р-",
+        34,
+        56
+       ]
+      ],
+      "de": "a3",
+      "w": 158,
+      "h": 200
+     },
+     {
+      "q": "carta",
+      "x": 270,
+      "y": 390,
+      "c": "t",
+      "l": [
+       [
+        "4",
+        90,
+        -10
+       ],
+       [
+        "четве́р-",
+        34,
+        56
+       ]
+      ],
+      "de": "a5",
+      "w": 158,
+      "h": 200
+     },
+     {
+      "q": "carta",
+      "x": 440,
+      "y": 390,
+      "c": "r",
+      "l": [
+       [
+        "5",
+        90,
+        -10
+       ],
+       [
+        "пят-",
+        34,
+        56
+       ]
+      ],
+      "de": "a7",
+      "w": 158,
+      "h": 200
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.05
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "bosque",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "[сред:v]а́",
+      "de": "b2",
+      "a": "b4",
+      "s": "miércoles: el medio",
+      "t": 76
+     },
+     {
+      "q": "tira",
+      "tx": "понеде́льник",
+      "de": "b5",
+      "s": "lunes",
+      "t": 76
+     },
+     {
+      "q": "piezas",
+      "l": [
+       [
+        "пн",
+        "1",
+        "n"
+       ],
+       [
+        "вт",
+        "2",
+        "n"
+       ],
+       [
+        "ср",
+        "3",
+        "v"
+       ],
+       [
+        "чт",
+        "4",
+        "n"
+       ],
+       [
+        "пт",
+        "5",
+        "n"
+       ],
+       [
+        "сб",
+        "6",
+        "n"
+       ],
+       [
+        "вс",
+        "7",
+        "n"
+       ]
+      ],
+      "y": 400,
+      "t": 44,
+      "sep": 6
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.05,
+      "habla": [
+       "b2",
+       "b5"
+      ]
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "noche",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "суббо́та",
+      "de": "c2",
+      "a": "c3",
+      "s": "sábado",
+      "t": 76
+     },
+     {
+      "q": "tira",
+      "tx": "воскресе́нье",
+      "de": "c4",
+      "s": "domingo",
+      "t": 76
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 400,
+      "y": 806,
+      "s": 0.95,
+      "p": "duerme"
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 140,
+      "y": 806,
+      "s": 0.95,
+      "habla": [
+       "c2",
+       "c4"
+      ]
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "liso",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "a": "d2",
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "tira",
+      "tx": "[четве́р:v]г",
+      "de": "d3",
+      "s": "jueves: el cuarto",
+      "t": 76
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "martes",
+        "2",
+        "b"
+       ],
+       [
+        "jueves",
+        "4",
+        "v"
+       ],
+       [
+        "viernes",
+        "5",
+        "t"
+       ]
+      ],
+      "ok": 1,
+      "p": "d2.b",
+      "r": "d3",
+      "y": 345,
+      "de": "d2",
+      "t": 34
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.15
+     }
+    ]
+   },
+   {
+    "d": "e1",
+    "f": "noche",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Zzz",
+      "y": 230,
+      "de": "e1+3",
+      "t": 110,
+      "g": 800
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 812,
+      "s": 1.45,
+      "p": "duerme"
+     }
+    ]
+   }
+  ],
+  "ir": "#numeros",
+  "g": "curioso"
+ },
+ {
   "id": "pasado",
   "t": "El pasado más fácil",
   "d": "спал · спала́",
@@ -2928,6 +7433,751 @@
   ]
  },
  {
+  "id": "nichego",
+  "t": "Nada, no pasa nada, nada mal",
+  "d": "Ничего́",
+  "tema": "genitivo",
+  "nivel": "A2",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "Esta palabra se escribe de una forma, y se dice de otra.",
+    "p": 0.25
+   },
+   {
+    "k": "a2",
+    "v": "f",
+    "dice": "Ничего́.",
+    "p": 0.35
+   },
+   {
+    "k": "a3",
+    "v": "e",
+    "dice": "Esta letra casi siempre suena a ge. Aquí, suena a uve, como en vino ruso.",
+    "p": 0.7
+   },
+   {
+    "k": "b1",
+    "v": "e",
+    "dice": "Quiere decir: nada.",
+    "p": 0.2
+   },
+   {
+    "k": "b2",
+    "v": "f",
+    "dice": "Я ничего́ не зна́ю.",
+    "p": 0.3
+   },
+   {
+    "k": "b3",
+    "v": "e",
+    "dice": "No sé nada. Con doble negación, igual que en español.",
+    "p": 0.7
+   },
+   {
+    "k": "c1",
+    "v": "e",
+    "dice": "Pero si alguien te pisa y se disculpa:",
+    "p": 0.2
+   },
+   {
+    "k": "c2",
+    "v": "m",
+    "dice": "Извини́те!",
+    "p": 0.25
+   },
+   {
+    "k": "c3",
+    "v": "f",
+    "dice": "Ничего́.",
+    "p": 0.3
+   },
+   {
+    "k": "c4",
+    "v": "e",
+    "dice": "No pasa nada.",
+    "p": 0.6
+   },
+   {
+    "k": "c5",
+    "v": "e",
+    "dice": "Y si preguntas qué tal la película:",
+    "p": 0.2
+   },
+   {
+    "k": "c6",
+    "v": "f",
+    "dice": "Ничего́!",
+    "p": 0.3
+   },
+   {
+    "k": "c7",
+    "v": "e",
+    "dice": "Nada mal.",
+    "p": 0.7
+   },
+   {
+    "k": "d1",
+    "v": "e",
+    "dice": "Te toca. Rompes una taza, y tu amiga te dice esto. ¿Qué es?",
+    "p": 0.2
+   },
+   {
+    "k": "d2",
+    "v": "f",
+    "dice": "Ничего́!",
+    "p": 2.8
+   },
+   {
+    "k": "d3",
+    "v": "e",
+    "dice": "No pasa nada. Por esta vez.",
+    "p": 0.6
+   },
+   {
+    "k": "e1",
+    "v": "e",
+    "dice": "Tres frases, por el precio de nada.",
+    "p": 1.5
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "vino",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "ниче[г:v]о́",
+      "de": "a2",
+      "t": 96
+     },
+     {
+      "q": "txt",
+      "tx": "[г:v]  →  [в:t]",
+      "y": 390,
+      "de": "a3+2.6",
+      "t": 110
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.15,
+      "habla": [
+       "a2"
+      ]
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "liso",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "Я [ничего́:v] не зна́ю",
+      "de": "b2",
+      "s": "no sé nada",
+      "t": 76
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.25,
+      "habla": [
+       "b2"
+      ],
+      "emos": [
+       [
+        "b2",
+        "triste"
+       ]
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "duda",
+      "x": 130,
+      "y": 560,
+      "s": 0.8,
+      "de": "b2"
+     },
+     {
+      "q": "obj",
+      "k": "duda",
+      "x": 410,
+      "y": 560,
+      "s": 0.8,
+      "de": "b2+.4"
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "calle",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "Извини́те!",
+      "de": "c2",
+      "a": "c3",
+      "s": "¡disculpe!",
+      "t": 76
+     },
+     {
+      "q": "tira",
+      "tx": "[Ничего́:v]",
+      "de": "c3",
+      "s": "no pasa nada",
+      "t": 90
+     },
+     {
+      "q": "ani",
+      "k": "oso",
+      "x": 370,
+      "y": 806,
+      "s": 1.2,
+      "habla": [
+       "c2"
+      ],
+      "emo": "triste",
+      "emos": [
+       [
+        "c4",
+        "feliz"
+       ]
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 150,
+      "y": 806,
+      "s": 0.95,
+      "habla": [
+       "c3"
+      ],
+      "emos": [
+       [
+        "c1",
+        "enojo"
+       ],
+       [
+        "c3",
+        "feliz"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "d": "c5",
+    "f": "cuarto2",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "[Ничего́!:t]",
+      "de": "c6",
+      "s": "nada mal",
+      "t": 90
+     },
+     {
+      "q": "obj",
+      "k": "tele",
+      "x": 270,
+      "y": 480,
+      "s": 1.25,
+      "seco": 1
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 160,
+      "y": 806,
+      "s": 0.95,
+      "habla": [
+       "c6"
+      ],
+      "emos": [
+       [
+        "c6",
+        "feliz"
+       ]
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 390,
+      "y": 806,
+      "s": 0.95
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "cocina",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "a": "d2",
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "tira",
+      "tx": "[Ничего́!:v]",
+      "de": "d2",
+      "t": 76
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "no sé nada",
+        "",
+        "t"
+       ],
+       [
+        "no pasa nada",
+        "",
+        "v"
+       ]
+      ],
+      "ok": 1,
+      "p": "d2.b",
+      "r": "d3",
+      "y": 345,
+      "de": "d2",
+      "t": 36
+     },
+     {
+      "q": "obj",
+      "k": "cafe",
+      "x": 270,
+      "y": 790,
+      "s": 0.9,
+      "r": 1.7,
+      "seco": 1
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 130,
+      "y": 806,
+      "s": 0.95,
+      "emo": "triste",
+      "emos": [
+       [
+        "d3",
+        "feliz"
+       ]
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 410,
+      "y": 806,
+      "s": 1,
+      "habla": [
+       "d2"
+      ]
+     }
+    ]
+   },
+   {
+    "d": "e1",
+    "f": "noche",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "[Ничего́:v]",
+      "s": "nada · no pasa nada · nada mal",
+      "t": 92
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.25,
+      "emo": "feliz"
+     }
+    ]
+   }
+  ],
+  "ir": "#hablar",
+  "g": "calle"
+ },
+ {
+  "id": "pantuflas",
+  "t": "Deja los zapatos en la puerta",
+  "d": "та́почки",
+  "tema": "imperativo",
+  "nivel": "A2",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "Entras a una casa rusa, y todos te miran los pies.",
+    "p": 0.3
+   },
+   {
+    "k": "a2",
+    "v": "e",
+    "dice": "Los zapatos se quedan en la puerta.",
+    "p": 0.25
+   },
+   {
+    "k": "a3",
+    "v": "f",
+    "dice": "Сними́те, пожа́луйста, о́бувь.",
+    "p": 0.3
+   },
+   {
+    "k": "a4",
+    "v": "e",
+    "dice": "Quítese los zapatos, por favor.",
+    "p": 0.7
+   },
+   {
+    "k": "b1",
+    "v": "e",
+    "dice": "Y a cambio te prestan esto.",
+    "p": 0.2
+   },
+   {
+    "k": "b2",
+    "v": "f",
+    "dice": "Та́почки!",
+    "p": 0.3
+   },
+   {
+    "k": "b3",
+    "v": "e",
+    "dice": "Pantuflas. Muchas casas tienen varias, solo para las visitas.",
+    "p": 0.3
+   },
+   {
+    "k": "b4",
+    "v": "f",
+    "dice": "Вот ва́ши та́почки.",
+    "p": 0.3
+   },
+   {
+    "k": "b5",
+    "v": "e",
+    "dice": "Aquí están sus pantuflas.",
+    "p": 0.7
+   },
+   {
+    "k": "c1",
+    "v": "e",
+    "dice": "Dos palabras para la puerta.",
+    "p": 0.2
+   },
+   {
+    "k": "c2",
+    "v": "f",
+    "dice": "Сними́те.",
+    "p": 0.2
+   },
+   {
+    "k": "c3",
+    "v": "e",
+    "dice": "Quítese.",
+    "p": 0.45
+   },
+   {
+    "k": "c4",
+    "v": "f",
+    "dice": "Наде́ньте.",
+    "p": 0.2
+   },
+   {
+    "k": "c5",
+    "v": "e",
+    "dice": "Póngase.",
+    "p": 0.7
+   },
+   {
+    "k": "d1",
+    "v": "e",
+    "dice": "Te toca. ¿Te las pones, o te las quitas?",
+    "p": 0.2
+   },
+   {
+    "k": "d2",
+    "v": "f",
+    "dice": "Наде́ньте та́почки!",
+    "p": 2.8
+   },
+   {
+    "k": "d3",
+    "v": "e",
+    "dice": "Te las pones. El piso está frío.",
+    "p": 0.6
+   },
+   {
+    "k": "e1",
+    "v": "e",
+    "dice": "Yo las traigo puestas de nacimiento.",
+    "p": 1.6
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "cuarto2",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "[Сними́те:v] о́бувь",
+      "de": "a3",
+      "s": "quítese los zapatos",
+      "t": 76
+     },
+     {
+      "q": "ani",
+      "k": "oso",
+      "x": 390,
+      "y": 806,
+      "s": 1.2,
+      "habla": [
+       "a3"
+      ],
+      "seco": 1
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 130,
+      "y": 806,
+      "s": 0.95
+     },
+     {
+      "q": "obj",
+      "k": "botas",
+      "x": 250,
+      "y": 780,
+      "s": 0.95,
+      "seco": 1
+     },
+     {
+      "q": "tacha",
+      "x": 250,
+      "y": 780,
+      "de": "a2+.8",
+      "w": 110
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "cuarto2",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "[та́почки:t]",
+      "de": "b2",
+      "a": "b4",
+      "s": "pantuflas",
+      "t": 92
+     },
+     {
+      "q": "tira",
+      "tx": "Вот ва́ши [та́почки:t]",
+      "de": "b4",
+      "s": "aquí están sus pantuflas",
+      "t": 76
+     },
+     {
+      "q": "obj",
+      "k": "pantuflas",
+      "x": 270,
+      "y": 470,
+      "s": 1.8,
+      "de": "b2",
+      "flota": 1
+     },
+     {
+      "q": "ani",
+      "k": "oso",
+      "x": 390,
+      "y": 806,
+      "s": 1.2,
+      "habla": [
+       "b2",
+       "b4"
+      ],
+      "emo": "feliz",
+      "seco": 1
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 130,
+      "y": 806,
+      "s": 0.95,
+      "seco": 1
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "liso",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "[Сними́те:v]",
+      "de": "c2",
+      "a": "c4",
+      "s": "quítese",
+      "t": 90
+     },
+     {
+      "q": "tira",
+      "tx": "[Наде́ньте:t]",
+      "de": "c4",
+      "s": "póngase",
+      "t": 90
+     },
+     {
+      "q": "obj",
+      "k": "botas",
+      "x": 150,
+      "y": 450,
+      "s": 1.5,
+      "de": "c2"
+     },
+     {
+      "q": "tacha",
+      "x": 150,
+      "y": 450,
+      "de": "c2+.5",
+      "w": 150
+     },
+     {
+      "q": "obj",
+      "k": "pantuflas",
+      "x": 390,
+      "y": 450,
+      "s": 1.5,
+      "de": "c4"
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 270,
+      "y": 806,
+      "s": 1.05,
+      "habla": [
+       "c2",
+       "c4"
+      ]
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "cuarto2",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "a": "d2",
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "tira",
+      "tx": "[Наде́ньте:t] та́почки!",
+      "de": "d2",
+      "t": 76
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "me las pongo",
+        "",
+        "t"
+       ],
+       [
+        "me las quito",
+        "",
+        "v"
+       ]
+      ],
+      "ok": 0,
+      "p": "d2.b",
+      "r": "d3",
+      "y": 345,
+      "de": "d2",
+      "t": 32
+     },
+     {
+      "q": "ani",
+      "k": "oso",
+      "x": 400,
+      "y": 806,
+      "s": 1.15,
+      "habla": [
+       "d2"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 140,
+      "y": 806,
+      "s": 0.95
+     },
+     {
+      "q": "obj",
+      "k": "pantuflas",
+      "x": 262,
+      "y": 786,
+      "s": 0.8,
+      "seco": 1
+     }
+    ]
+   },
+   {
+    "d": "e1",
+    "f": "cuarto2",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.5,
+      "emo": "feliz"
+     },
+     {
+      "q": "txt",
+      "tx": "Та́почки",
+      "y": 230,
+      "t": 92,
+      "g": 800
+     }
+    ]
+   }
+  ],
+  "ir": "#tema/imperativo",
+  "g": "curioso"
+ },
+ {
   "id": "tengo",
   "t": "En ruso no tienes nada",
   "d": "У меня́ есть",
@@ -3333,6 +8583,669 @@
     ]
    }
   ]
+ },
+ {
+  "id": "koroche",
+  "t": "Lo que no sale en los libros",
+  "d": "ну, коро́че, ти́па",
+  "tema": "presente",
+  "nivel": "A2",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "Nadie habla como en los libros. Los rusos también se llenan de muletillas.",
+    "p": 0.6
+   },
+   {
+    "k": "b1",
+    "v": "f",
+    "dice": "Ну…",
+    "p": 0.2
+   },
+   {
+    "k": "b2",
+    "v": "e",
+    "dice": "Bueno, pues.",
+    "p": 0.45
+   },
+   {
+    "k": "b3",
+    "v": "f",
+    "dice": "Коро́че…",
+    "p": 0.2
+   },
+   {
+    "k": "b4",
+    "v": "e",
+    "dice": "En resumen. Aunque después no resuma nada.",
+    "p": 0.45
+   },
+   {
+    "k": "b5",
+    "v": "f",
+    "dice": "Ти́па…",
+    "p": 0.2
+   },
+   {
+    "k": "b6",
+    "v": "e",
+    "dice": "Tipo, como que.",
+    "p": 0.45
+   },
+   {
+    "k": "b7",
+    "v": "f",
+    "dice": "Вот.",
+    "p": 0.2
+   },
+   {
+    "k": "b8",
+    "v": "e",
+    "dice": "Eso. Ya está.",
+    "p": 0.7
+   },
+   {
+    "k": "c1",
+    "v": "e",
+    "dice": "Escúchalas todas juntas.",
+    "p": 0.25
+   },
+   {
+    "k": "c2",
+    "v": "m",
+    "dice": "Ну, коро́че, я ти́па уста́л. Вот.",
+    "p": 0.4
+   },
+   {
+    "k": "c3",
+    "v": "e",
+    "dice": "Quítalas, y queda la frase de verdad.",
+    "p": 0.25
+   },
+   {
+    "k": "c4",
+    "v": "m",
+    "dice": "Я уста́л.",
+    "p": 0.3
+   },
+   {
+    "k": "c5",
+    "v": "e",
+    "dice": "Estoy cansado.",
+    "p": 0.7
+   },
+   {
+    "k": "d1",
+    "v": "e",
+    "dice": "Te toca. ¿Qué te está diciendo ella?",
+    "p": 0.2
+   },
+   {
+    "k": "d2",
+    "v": "f",
+    "dice": "Ну, коро́че, я ти́па до́ма.",
+    "p": 2.8
+   },
+   {
+    "k": "d3",
+    "v": "e",
+    "dice": "Que está en casa. Lo demás es relleno.",
+    "p": 0.6
+   },
+   {
+    "k": "e1",
+    "v": "e",
+    "dice": "Cuando las oigas, no las traduzcas. Respira.",
+    "p": 1.6
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "cuarto",
+    "e": [
+     {
+      "q": "obj",
+      "k": "libro",
+      "x": 270,
+      "y": 470,
+      "s": 1.3,
+      "flota": 1
+     },
+     {
+      "q": "tacha",
+      "x": 270,
+      "y": 470,
+      "de": "a1+1.2",
+      "w": 150
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.1
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "liso",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "[Ну…:v]",
+      "de": "b1",
+      "a": "b3",
+      "s": "bueno, pues…",
+      "t": 92
+     },
+     {
+      "q": "tira",
+      "tx": "[Коро́че…:v]",
+      "de": "b3",
+      "a": "b5",
+      "s": "en resumen…",
+      "t": 92
+     },
+     {
+      "q": "tira",
+      "tx": "[Ти́па…:v]",
+      "de": "b5",
+      "a": "b7",
+      "s": "tipo, como que…",
+      "t": 92
+     },
+     {
+      "q": "tira",
+      "tx": "[Вот.:v]",
+      "de": "b7",
+      "s": "eso, ya está",
+      "t": 92
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 270,
+      "y": 806,
+      "s": 1.25,
+      "habla": [
+       "b1",
+       "b3",
+       "b5",
+       "b7"
+      ]
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "cuarto2",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "[Ну, коро́че,:g] я [ти́па:g] уста́л. [Вот.:g]",
+      "de": "c2",
+      "a": "c4",
+      "t": 76
+     },
+     {
+      "q": "tira",
+      "tx": "Я [уста́л:v]",
+      "de": "c4",
+      "s": "estoy cansado",
+      "t": 90
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 270,
+      "y": 806,
+      "s": 1.2,
+      "habla": [
+       "c2",
+       "c4"
+      ],
+      "a": "c5"
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 270,
+      "y": 806,
+      "s": 1.3,
+      "p": "duerme",
+      "de": "c5"
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "bosque",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "a": "d2",
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "tira",
+      "tx": "Ну, коро́че, я ти́па до́ма",
+      "de": "d2",
+      "a": "d3",
+      "t": 76
+     },
+     {
+      "q": "tira",
+      "tx": "[Ну, коро́че,:g] я [ти́па:g] до́ма",
+      "de": "d3",
+      "t": 76
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "está en casa",
+        "",
+        "v"
+       ],
+       [
+        "está cansada",
+        "",
+        "t"
+       ]
+      ],
+      "ok": 0,
+      "p": "d2.b",
+      "r": "d3",
+      "y": 345,
+      "de": "d2",
+      "t": 34
+     },
+     {
+      "q": "obj",
+      "k": "telefono",
+      "x": 430,
+      "y": 700,
+      "s": 1.2
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 190,
+      "y": 806,
+      "s": 1.15,
+      "habla": [
+       "d2"
+      ]
+     }
+    ]
+   },
+   {
+    "d": "e1",
+    "f": "parque",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.25,
+      "emo": "feliz"
+     }
+    ]
+   }
+  ],
+  "ir": "#hablar",
+  "g": "calle"
+ },
+ {
+  "id": "sonidos",
+  "t": "Los animales hablan ruso",
+  "d": "гав, ква, мя́у",
+  "tema": "presente",
+  "nivel": "A1",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "Los animales en Rusia también hablan ruso. El perro:",
+    "p": 0.2
+   },
+   {
+    "k": "a2",
+    "v": "m",
+    "dice": "Гав-гав!",
+    "p": 0.6
+   },
+   {
+    "k": "a3",
+    "v": "e",
+    "dice": "La rana:",
+    "p": 0.2
+   },
+   {
+    "k": "a4",
+    "v": "f",
+    "dice": "Ква-ква!",
+    "p": 0.6
+   },
+   {
+    "k": "a5",
+    "v": "e",
+    "dice": "El gallo:",
+    "p": 0.2
+   },
+   {
+    "k": "a6",
+    "v": "f",
+    "dice": "Кукареку́!",
+    "p": 0.6
+   },
+   {
+    "k": "a7",
+    "v": "e",
+    "dice": "El ratón:",
+    "p": 0.2
+   },
+   {
+    "k": "a8",
+    "v": "f",
+    "dice": "Пи-пи-пи!",
+    "p": 0.7
+   },
+   {
+    "k": "b1",
+    "v": "e",
+    "dice": "Y yo, por suerte, casi igual.",
+    "p": 0.2
+   },
+   {
+    "k": "b2",
+    "v": "f",
+    "dice": "Мя́у!",
+    "p": 0.7
+   },
+   {
+    "k": "c1",
+    "v": "f",
+    "dice": "Соба́ка ла́ет.",
+    "p": 0.25
+   },
+   {
+    "k": "c2",
+    "v": "e",
+    "dice": "El perro ladra.",
+    "p": 0.45
+   },
+   {
+    "k": "c3",
+    "v": "f",
+    "dice": "Кот мяу́кает.",
+    "p": 0.25
+   },
+   {
+    "k": "c4",
+    "v": "e",
+    "dice": "El gato maúlla.",
+    "p": 0.7
+   },
+   {
+    "k": "d1",
+    "v": "e",
+    "dice": "Te toca. ¿Quién es?",
+    "p": 0.2
+   },
+   {
+    "k": "d2",
+    "v": "f",
+    "dice": "Кукареку́!",
+    "p": 2.8
+   },
+   {
+    "k": "d3",
+    "v": "e",
+    "dice": "El gallo. Seguro que son las cinco de la mañana.",
+    "p": 0.6
+   },
+   {
+    "k": "e1",
+    "v": "e",
+    "dice": "Lo mío se entiende en cualquier idioma.",
+    "p": 1.6
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "campo",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "[Гав-гав!:v]",
+      "de": "a2",
+      "a": "a3",
+      "s": "guau, guau",
+      "t": 88
+     },
+     {
+      "q": "tira",
+      "tx": "[Ква-ква!:v]",
+      "de": "a4",
+      "a": "a5",
+      "s": "croac, croac",
+      "t": 88
+     },
+     {
+      "q": "tira",
+      "tx": "[Кукареку́!:v]",
+      "de": "a6",
+      "a": "a7",
+      "s": "quiquiriquí",
+      "t": 88
+     },
+     {
+      "q": "tira",
+      "tx": "[Пи-пи-пи!:v]",
+      "de": "a8",
+      "s": "iii, iii",
+      "t": 88
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 270,
+      "y": 806,
+      "s": 1.35,
+      "a": "a3",
+      "habla": [
+       "a2"
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "rana",
+      "x": 270,
+      "y": 730,
+      "s": 1.9,
+      "de": "a3",
+      "a": "a5"
+     },
+     {
+      "q": "obj",
+      "k": "gallo",
+      "x": 270,
+      "y": 700,
+      "s": 1.7,
+      "de": "a5",
+      "a": "a7"
+     },
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 270,
+      "y": 806,
+      "s": 1.3,
+      "de": "a7",
+      "habla": [
+       "a8"
+      ]
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "cuarto",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "[Мя́у!:v]",
+      "de": "b2",
+      "s": "miau",
+      "t": 100
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.45,
+      "habla": [
+       "b2"
+      ]
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "parque",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "Соба́ка [ла́ет:v]",
+      "de": "c1",
+      "a": "c3",
+      "s": "el perro ladra",
+      "t": 76
+     },
+     {
+      "q": "tira",
+      "tx": "Кот [мяу́кает:v]",
+      "de": "c3",
+      "s": "el gato maúlla",
+      "t": 76
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 390,
+      "y": 806,
+      "s": 1.1,
+      "habla": [
+       "c1"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 150,
+      "y": 806,
+      "s": 1.05,
+      "habla": [
+       "c3"
+      ]
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "campo",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "a": "d2",
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "tira",
+      "tx": "Кукареку́!",
+      "de": "d2",
+      "t": 88
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "rana",
+        "",
+        "t"
+       ],
+       [
+        "gallo",
+        "",
+        "v"
+       ],
+       [
+        "ratón",
+        "",
+        "b"
+       ]
+      ],
+      "ok": 1,
+      "p": "d2.b",
+      "r": "d3",
+      "y": 345,
+      "de": "d2",
+      "t": 38
+     },
+     {
+      "q": "obj",
+      "k": "gallo",
+      "x": 270,
+      "y": 700,
+      "s": 1.6,
+      "de": "d3"
+     },
+     {
+      "q": "obj",
+      "k": "duda",
+      "x": 270,
+      "y": 690,
+      "s": 1.3,
+      "a": "d3"
+     }
+    ]
+   },
+   {
+    "d": "e1",
+    "f": "noche",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.5,
+      "emo": "feliz"
+     },
+     {
+      "q": "txt",
+      "tx": "Мя́у",
+      "y": 230,
+      "t": 100,
+      "g": 800
+     }
+    ]
+   }
+  ],
+  "g": "curioso"
  },
  {
   "id": "sobrediez",
@@ -3841,6 +9754,304 @@
    }
   ],
   "ir": "#numeros/b"
+ },
+ {
+  "id": "perdon",
+  "t": "¿Cómo llamo a esa persona?",
+  "d": "Извини́те!",
+  "tema": "imperativo",
+  "nivel": "A2",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "En la calle, los rusos casi no usan señor ni señora. ¿Entonces cómo llamas a alguien?",
+    "p": 0.35
+   },
+   {
+    "k": "a2",
+    "v": "f",
+    "dice": "Де́вушка!",
+    "p": 0.25
+   },
+   {
+    "k": "a3",
+    "v": "e",
+    "dice": "Muchacha. Vale para casi cualquier mujer que no sea mayor.",
+    "p": 0.5
+   },
+   {
+    "k": "a4",
+    "v": "f",
+    "dice": "Молодо́й челове́к!",
+    "p": 0.25
+   },
+   {
+    "k": "a5",
+    "v": "e",
+    "dice": "Joven. Igual que en español.",
+    "p": 0.7
+   },
+   {
+    "k": "b1",
+    "v": "e",
+    "dice": "Si no te quieres arriesgar, empieza así.",
+    "p": 0.2
+   },
+   {
+    "k": "b2",
+    "v": "f",
+    "dice": "Извини́те!",
+    "p": 0.25
+   },
+   {
+    "k": "b3",
+    "v": "e",
+    "dice": "Disculpe. Vale para todo el mundo.",
+    "p": 0.4
+   },
+   {
+    "k": "b4",
+    "v": "f",
+    "dice": "Извини́те, где метро́?",
+    "p": 0.3
+   },
+   {
+    "k": "b5",
+    "v": "e",
+    "dice": "Disculpe, ¿dónde está el metro?",
+    "p": 0.7
+   },
+   {
+    "k": "d1",
+    "v": "e",
+    "dice": "Te toca. Está de espaldas, y no sabes quién es. ¿Con cuál empiezas?",
+    "p": 2.8
+   },
+   {
+    "k": "d2",
+    "v": "f",
+    "dice": "Извини́те!",
+    "p": 0.3
+   },
+   {
+    "k": "d3",
+    "v": "e",
+    "dice": "La segura. Resultó ser un oso.",
+    "p": 0.6
+   },
+   {
+    "k": "e1",
+    "v": "e",
+    "dice": "Y después, la pregunta más útil del mundo.",
+    "p": 0.2
+   },
+   {
+    "k": "e2",
+    "v": "f",
+    "dice": "Где туале́т?",
+    "p": 0.3
+   },
+   {
+    "k": "e3",
+    "v": "e",
+    "dice": "¿Dónde está el baño?",
+    "p": 1.6
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "calle",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "[Де́вушка!:v]",
+      "de": "a2",
+      "a": "a4",
+      "s": "¡muchacha!",
+      "t": 88
+     },
+     {
+      "q": "tira",
+      "tx": "[Молодо́й челове́к!:t]",
+      "de": "a4",
+      "s": "¡joven!",
+      "t": 76
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 400,
+      "y": 806,
+      "s": 1,
+      "a": "a4"
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 400,
+      "y": 806,
+      "s": 1.05,
+      "de": "a4"
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 140,
+      "y": 806,
+      "s": 1,
+      "habla": [
+       "a2",
+       "a4"
+      ],
+      "saluda": 1
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "calle",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "[Извини́те!:v]",
+      "de": "b2",
+      "a": "b4",
+      "s": "¡disculpe!",
+      "t": 88
+     },
+     {
+      "q": "tira",
+      "tx": "[Извини́те:v], где метро́?",
+      "de": "b4",
+      "s": "disculpe, ¿dónde está el metro?",
+      "t": 76
+     },
+     {
+      "q": "obj",
+      "k": "metro",
+      "x": 410,
+      "y": 640,
+      "s": 1.3,
+      "de": "b4+1",
+      "seco": 0
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 170,
+      "y": 806,
+      "s": 1.1,
+      "habla": [
+       "b2",
+       "b4"
+      ]
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "parque",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "a": "d2",
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "tira",
+      "tx": "[Извини́те!:v]",
+      "de": "d2",
+      "s": "¡disculpe!",
+      "t": 88
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "Де́вушка!",
+        "",
+        "t"
+       ],
+       [
+        "Извини́те!",
+        "",
+        "v"
+       ]
+      ],
+      "ok": 1,
+      "p": "d1.b",
+      "r": "d2",
+      "y": 345,
+      "t": 38
+     },
+     {
+      "q": "obj",
+      "k": "espalda",
+      "x": 390,
+      "y": 806,
+      "s": 1.25,
+      "a": "d3",
+      "seco": 1
+     },
+     {
+      "q": "ani",
+      "k": "oso",
+      "x": 390,
+      "y": 806,
+      "s": 1.25,
+      "de": "d3",
+      "seco": 1,
+      "emo": "feliz"
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 130,
+      "y": 806,
+      "s": 0.95,
+      "habla": [
+       "d2"
+      ]
+     }
+    ]
+   },
+   {
+    "d": "e1",
+    "f": "calle",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "Где [туале́т:v]?",
+      "de": "e2",
+      "s": "¿dónde está el baño?",
+      "t": 84
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.25,
+      "habla": [
+       "e2"
+      ],
+      "emos": [
+       [
+        "e2",
+        "triste"
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "ir": "#hablar",
+  "g": "calle"
  },
  {
   "id": "ser",
