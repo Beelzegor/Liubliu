@@ -19,7 +19,7 @@ pelea("golpes","Golpe, bloqueo, agarre","уда́р · блок · бросо́�
 ("d1","e","Te toca. Tu rival bloquea, y bloquea, y bloquea. ¿Qué usas?",2.8),("d2","f","Бросо'к!",.3),("d3","e","Un agarre. Contra eso, el bloqueo no sirve.",.6),
 ("e1","e","Yo uso el empujón de vaso. No hay defensa.",1.6)],[
 E("a1","arena",hud(1,1,1,.55,["a2","a7"]),T("[Уда'р!:r]","a2","a4",s="golpe",t=100),T("[Блок!:b]","a4","a6",s="bloqueo",t=100),T("[Бросо'к!:v]","a6",s="agarre, lanzamiento",t=92),ani("gato",150,s=1.1,emos=[["a2","enojo"]]),ani("oso",390,s=1.15),obj("guante",270,610,1.1,"a2","a4"),obj("escudo",300,620,1.1,"a4","a6")),
-E("b1","liso",carta(270,260,"b",[["блок",44,14]],"b1",w=190,h=90),carta(130,450,"r",[["уда'р",44,14]],"b1+.4",w=190,h=90),carta(410,450,"v",[["бросо'к",42,14]],"b1+1.6",w=200,h=90),ani("gata",270,s=1),T("[Ко'мбо!:v]","b3",t=100)),
+E("b1","liso",carta(270,260,"b",[["блок",44,14]],"b1",w=190,h=90,a="b3"),carta(130,450,"r",[["уда'р",44,14]],"b1+.4",w=190,h=90,a="b3"),carta(410,450,"v",[["бросо'к",42,14]],"b1+1.6",w=200,h=90,a="b3"),obj("guante",130,440,1.1,"b3"),obj("guante",270,440,1.1,"b3+.2"),obj("guante",410,440,1.1,"b3+.4"),ani("gata",270,s=1),T("[Ко'мбо!:v]","b3",t=100)),
 E("d1","arena",TT("d2"),T("[Бросо'к!:v]","d2",s="agarre",t=92),reto([["Уда'р!","","r"],["Бросо'к!","","v"]],1,"d1.b","d2",y=345),ani("gato",150,s=1.1,emos=[["d2","feliz"]]),ani("oso",390,s=1.15),obj("escudo",300,640,1.1,a="d2")),
 E("e1","cocina",ani("gato",170,s=1.2,mira=1),mueve("leche",330,640,430,790,["e1.b-.2","e1.b+.4"],1,seco=1))],ir="#palabras")
 
@@ -29,10 +29,10 @@ pelea("palanca","La receta del golpe especial","вниз, вперёд, уда́
 ("c1","e","Ojo. Esto es hacia dónde te mueves. Si algo ya está ahí, la palabra cambia.",.25),("c2","f","Вперёд. Впереди'.",.4),("c3","e","Hacia adelante. Enfrente.",.7),
 ("d1","e","Te toca. ¿Hacia dónde va la palanca?",.2),("d2","m","Наза'д, наза'д, уда'р!",2.8),("d3","e","Atrás, atrás, golpe.",.6),
 ("e1","e","Adelante, adelante, siesta. Mi técnica secreta.",1.6)],[
-E("a1","arena",T("вниз, вперёд, [уда'р!:r]","a2",s="abajo, adelante, golpe"),piezas([["↓","","u","a2"],["→","","u","a2+.5"],["✊","","x","a2+1.1"]],400,"a2",t=70),ani("perro",270,s=1.15,habla=["a2"])),
-E("b1","liso",T("[вверх:v]","b1","b3",s="(hacia) arriba",t=96),T("[вниз:v]","b3","b5",s="(hacia) abajo",t=96),T("[вперёд:v]","b5","b7",s="(hacia) adelante",t=96),T("[наза'д:v]","b7",s="(hacia) atrás",t=96),txt("↑",480,"b1","b3",t=170,g=800),txt("↓",480,"b3","b5",t=170,g=800),txt("→",480,"b5","b7",t=170,g=800),txt("←",480,"b7",t=170,g=800),ani("gata",270,s=1,habla=["b1","b3","b5","b7"])),
-E("c1","bosque",T("вперёд [→:v]   ·   впереди' [●:t]","c2",s="hacia adelante  ·  enfrente"),ani("gato",60,s=1,x2=230,m=["c1","c1.b"]),obj("casa",430,700,1.5,"c2+.8")),
-E("d1","arena",TT("d2"),T("наза'д, наза'д, уда'р!","d2"),reto([["atrás","←","v"],["abajo","↓","t"]],0,"d2.b","d3",y=345,de="d2",t=36),ani("perro",270,s=1.15,habla=["d2"])),
+E("a1","arena",T("вниз, вперёд, [уда'р!:r]","a2",s="abajo, adelante, golpe"),obj("faba",130,440,.9,"a2"),obj("fder",270,440,.9,"a2+.5"),obj("guante",410,440,1,"a2+1.1"),ani("perro",270,s=1.15,habla=["a2"])),
+E("b1","liso",T("[вверх:v]","b1","b3",s="(hacia) arriba",t=96),T("[вниз:v]","b3","b5",s="(hacia) abajo",t=96),T("[вперёд:v]","b5","b7",s="(hacia) adelante",t=96),T("[наза'д:v]","b7",s="(hacia) atrás",t=96),obj("farr",270,460,1.5,"b1","b3"),obj("faba",270,460,1.5,"b3","b5"),obj("fder",270,460,1.5,"b5","b7"),obj("fizq",270,460,1.5,"b7"),ani("gata",270,s=1,habla=["b1","b3","b5","b7"])),
+E("c1","bosque",T("[вперёд:v]  ·  [впереди':t]","c2",s="hacia adelante  ·  enfrente"),ani("gato",60,s=1,x2=230,m=["c1","c1.b"]),obj("casa",430,700,1.5,"c2+.8")),
+E("d1","arena",TT("d2"),T("наза'д, наза'д, уда'р!","d2"),reto([["atrás","","v"],["abajo","","t"]],0,"d2.b","d3",y=345,de="d2",t=36),ani("perro",270,s=1.15,habla=["d2"])),
 E("e1","arena",ani("gato",270,812,1.5,p="duerme"))])
 
 pelea("basta","¡Ya deja de saltar!","Хва́тит пры́гать!","presente","A2",[

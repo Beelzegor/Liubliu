@@ -305,3 +305,4 @@ body.tel #main{padding:0;max-width:none}
 .cts{display:grid;align-items:start;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:18px 14px}.cts button{border:0;background:none;padding:0;text-align:left;display:block}.cts canvas{width:100%;display:block;border-radius:6px;background:#182a40}.cts b{display:block;margin-top:8px;line-height:1.25}.cts span{font-size:14px;color:var(--suave)}
 .vol{position:fixed;z-index:11;top:10px;left:10px;border:0;border-radius:20px;background:#0d1a24b8;color:#fff;padding:9px 15px;font-size:15px}
 .ctg{margin:34px 0 14px}
+.ctn{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}.ctn button{border:2px solid #b9cbcf;background:none;color:inherit;border-radius:6px;padding:9px 13px;font:inherit;font-weight:600;font-size:16px;min-height:44px}.ctg{scroll-margin-top:14px}
