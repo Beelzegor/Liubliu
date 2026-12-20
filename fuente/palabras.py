@@ -243,12 +243,15 @@ V='''день|día|Э'то был хоро'ший [день].|Fue un buen día.
 та'йна|secreto|Э'то больша'я [та'йна].|Es un gran secreto.'''
 PAL=[]
 from palabras2 import V2
-for i,l in enumerate((V+'\n'+V2).split('\n')):
+from palabras3 import V3
+# útiles para la historia, pero fuera del nivel básico: se repasan y no cuentan para medir A2
+EXTRA={"подва'л","та'йна","мая'к","луна'","шум","гря'зный","стра'нный"}
+for i,l in enumerate((V+'\n'+V2+'\n'+V3).split('\n')):
     ru,es,ej,tr=l.split('|')
     if ru=='возраст': ru="во'зраст"
     if ru=='чтобы': ru="что'бы"
     if ru=="пока'зывать": ru="пока'зывать"
     ej=ej.replace("е'зжу'","е'зжу")
     m=re.search(r'\[(.+?)\]',ej); assert m,l
-    PAL.append({"id":f"p{i+1}","ru":ru,"es":es,"frase":ej.replace('[','').replace(']',''),"hueco":m.group(1),"fes":tr,"v":"mf"[i%2]})
+    PAL.append({"id":f"p{i+1}","ru":ru,"es":es,"frase":ej.replace('[','').replace(']',''),"hueco":m.group(1),"fes":tr,"v":"mf"[i%2],**({"x":1} if ru in EXTRA else {})})
 assert len({p['ru'] for p in PAL})==len(PAL)

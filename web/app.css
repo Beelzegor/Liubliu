@@ -306,3 +306,8 @@ body.tel #main{padding:0;max-width:none}
 .vol{position:fixed;z-index:11;top:10px;left:10px;border:0;border-radius:20px;background:#0d1a24b8;color:#fff;padding:9px 15px;font-size:15px}
 .ctg{margin:34px 0 14px}
 .ctn{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}.ctn button{border:2px solid #b9cbcf;background:none;color:inherit;border-radius:6px;padding:9px 13px;font:inherit;font-weight:600;font-size:16px;min-height:44px}.ctg{scroll-margin-top:14px}
+
+/* mazo y vocabulario */
+.mazo{min-height:330px}.notas{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:10px}.notas .btn{display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 6px}.notas span{font-size:14px;font-weight:400;opacity:.8}
+@media(max-width:560px){.notas{grid-template-columns:1fr 1fr}}
+.barv{display:flex;height:14px;background:var(--linea);border-radius:3px;overflow:hidden;margin:14px 0 8px}.barv i{background:var(--pintura)}.barv i+i{background:#f6b73c}.leyv{display:flex;gap:6px 20px;flex-wrap:wrap}

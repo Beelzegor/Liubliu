@@ -6,22 +6,35 @@ const DIA=864e5,ESP=[0,1,3,7,16,35,80];
 const mazoP=()=>{const l=[...D.palabras],h=new Set(l.map(p=>sinAc(p.ru).toLowerCase()));
   const mias=S.guardados.filter(g=>g.tipo==="palabra"&&!h.has(g.id)&&g.datos).map(g=>({id:"g:"+g.id,ru:g.datos.ru,es:g.datos.es,v:"f"}));return [...mias,...l]};
 const est=p=>S.repaso[p.id];
-function anotaP(p,ok){const a=est(p),t=Date.now();let e;if(!a)e=0;else if(ok)e=Math.min(a.e+1,6);else e=Math.max(0,a.e-2);
-  const r={e,t:t+(e?ESP[e]*DIA*(.9+Math.random()*.2):6e5),u:t,n:a?a.n||t:t};S.repaso[p.id]=r;manda("/api/repaso",{id:p.id,...r})}
+/* memoria de cada palabra, con las fórmulas de FSRS 4.5 (las que usa Anki): s = días que aguanta con un 90 % de recuerdo, d = dificultad de 1 a 10 */
+const W=[.4872,1.4003,3.7145,13.8206,5.1618,1.2298,.8975,.031,1.6474,.1367,1.0461,2.1072,.0793,.3246,1.587,.2272,2.8755],lim=(x,a,b)=>Math.max(a,Math.min(b,x));
+const fuerza=a=>a.s??[.4,1,3,7,16,35,80][a.e],recuerda=(a,t=Date.now())=>a?1/Math.sqrt(1+19/81*Math.max(0,t-a.u)/DIA/fuerza(a)):0;
+/* g: 0 recién vista, 1 no la sabía, 2 costó, 3 la sabía, 4 facilísima */
+function memoria(a,g,t=Date.now()){
+  if(!a)return g?{s:W[g-1],d:lim(W[4]-(g-3)*W[5],1,10)}:{s:.4,d:W[4]};
+  const s=fuerza(a),r=recuerda(a,t),d0=a.d??W[4],d=lim(W[7]*W[4]+(1-W[7])*(d0-W[6]*(g-3)),1,10);
+  if(g<2)return {s:lim(W[11]*d0**-W[12]*((s+1)**W[13]-1)*Math.exp(W[14]*(1-r)),.2,s),d};
+  const n=s*(1+Math.exp(W[8])*(11-d0)*s**-W[9]*(Math.exp(W[10]*(1-r))-1)*(g===2?W[15]:g===4?W[16]:1));
+  return {s:lim(s<1?Math.max(n,W[g-1]):n,.2,1500),d}}
+const espera=(m,g)=>g<2?6e5:Math.max(.5,m.s)*DIA;
+function anotaP(p,g,antes){if(typeof g==="boolean")g=g?3:1;const a=antes===undefined?est(p):antes,t=Date.now(),m=memoria(a,g,t),e=g<2&&!a?0:ESP.filter((x,i)=>i&&m.s>=x).length;
+  const r={e,t:t+espera(m,g)*(.95+Math.random()*.1),u:t,n:a?a.n||t:t,s:+m.s.toFixed(3),d:+m.d.toFixed(3)};S.repaso[p.id]=r;manda("/api/repaso",{id:p.id,...r})}
+/* vocabulario del nivel: lo que hoy recordarías, lo firme (aguanta tres semanas o más) y lo que no has visto */
+function vocabulario(){const l=D.palabras.filter(p=>!p.x),v=l.map(est).filter(Boolean);return {total:l.length,hoy:Math.round(v.filter(a=>fuerza(a)>=1).reduce((n,a)=>n+recuerda(a),0)),firmes:v.filter(a=>fuerza(a)>=21).length,camino:v.filter(a=>fuerza(a)<21).length,nuevas:l.length-v.length}}
 let paso=0;
 function eligeP(fuera=[],soloVistas=false){
   const l=mazoP().filter(p=>!fuera.includes(p.id)),ya=Date.now();
   const toca=l.filter(p=>est(p)&&est(p).t<=ya).sort((a,b)=>est(a).t-est(b).t),nuevas=soloVistas?[]:l.filter(p=>!est(p));paso++;
   if(toca.length&&(toca.length>40||!nuevas.length||paso%3))return toca[Math.random()*Math.min(5,toca.length)|0];
   return nuevas[0]||toca[0]||null}
-const nuevasHoy=()=>{const d=new Date().toDateString();return Object.values(S.repaso).filter(r=>new Date(r.n).toDateString()===d).length};
+const nuevasHoy=()=>{const d=new Date().toDateString();return Object.values(S.repaso).filter(r=>fuerza(r)<3&&new Date(r.n).toDateString()===d).length};
 const otras=(p,k)=>{const v=sinAc(p[k]||"").toLowerCase();const s=new Set([v]),r=[];for(const x of azar(D.palabras)){const y=sinAc(x[k]).toLowerCase();if(!s.has(y)&&(k!=="es"||!x.es.split(/[;,(]/)[0].includes(p.es.split(/[;,(]/)[0].trim()))){s.add(y);r.push(x[k])}if(r.length===3)break}return r};
 const pieP=p=>(p.frase?`<div class="lin" style="margin-top:14px">${son(p.frase,p.v)}<div>${ru(p.frase)}<div class="es">${h(p.fes)}</div></div></div>`:"");
 /* pinta una palabra en el; al(ok) cuando termina */
 function unaP(el,p,al){
   const a=est(p);let x="";
   if(!a){el.innerHTML=`<p class="es">Palabra nueva</p><div class="grp">${ru(p.ru)}</div><div class="fila" style="margin:6px 0 10px">${son(p.ru,p.v,0)}<b style="font-size:20px">${h(p.es)}</b></div>${pieP(p)}<div class="acc"><button class="btn">Vista</button></div>`;
-    $(".acc .btn",el).onclick=e=>{e.target.parentNode.remove();anotaP(p,true);al(true)};return}
+    $(".acc .btn",el).onclick=e=>{e.target.parentNode.remove();anotaP(p,0);al(true)};return}
   const tipo=a.e<2?(Math.random()<.5?"oye":"lee"):a.e===2&&p.frase?"hueco":a.e<5?"elige":"escribe";
   const fin=ok=>{anotaP(p,ok);const d=$(".exp",el);if(d)d.insertAdjacentHTML("beforeend",pieP(p));al(ok)};
   if(tipo==="oye"||tipo==="lee"){el.innerHTML=(tipo==="oye"?`<p class="es" style="margin-bottom:12px">¿Qué palabra oyes?</p><div class="aud" style="display:flex;gap:10px">${son(p.ru,p.v,0)}${lento(p.ru,p.v)}</div>`:`<div class="grp">${ru(p.ru)}</div>`)+`<div class="ej"></div>`;
@@ -30,7 +43,37 @@ function unaP(el,p,al){
   if(tipo==="hueco"){const i=p.frase.indexOf(p.hueco);el.innerHTML=`<p class="es" style="margin-bottom:8px">${h(p.fes)}</p><p class="preg" lang="ru">${ver(p.frase.slice(0,i))}<span class="raya">&nbsp;</span>${ver(p.frase.slice(i+p.hueco.length))}</p><div class="ej"></div>`;opciones($(".ej",el),[p.hueco,...otras(p,"hueco")],p.es,fin,"");return}
   if(tipo==="elige"){el.innerHTML=`<p class="preg">${h(p.es)}</p><div class="ej"></div>`;opciones($(".ej",el),[p.ru,...otras(p,"ru")],"",fin,p.ru);return}
   el.innerHTML=`<p class="es">Escríbela en ruso</p><p class="preg">${h(p.es)}</p>${p.fes?`<p class="es">${h(p.fes)}</p>`:""}<div class="ej"></div>`;escribir($(".ej",el),{ok:[p.ru,...(p.hueco?[p.hueco]:[])],ru:p.ru,exp:p.es},fin)}
-function palabras(){
+const plazo=ms=>{const d=ms/DIA;return d<.4?"en un rato":d<1.5?"mañana":d<14?Math.round(d)+" días":d<60?Math.round(d/7)+" semanas":d<365?Math.round(d/30)+" meses":"más de un año"};
+/* el mazo: ves la palabra, piensas, la destapas y dices cómo te fue */
+function mazo(){
+  const rec=[];let previa=null,avisado=false;
+  M.innerHTML=`<div class="barra"><button class="btn sec" data-ir="#mio">Basta por ahora</button><button class="btn sec" id="co" hidden>Corregir la anterior</button></div><div class="hoja mazo" id="hj"></div>`;M.onclick=irA;const H=$("#hj"),co=$("#co");
+  const teclas=e=>{if(e.target.closest("input,textarea,select")||e.ctrlKey||e.metaKey)return;const v=$("#ver",H);if(v&&(e.key===" "||e.key==="Enter")){e.preventDefault();v.click()}else if(!v&&/^[1-4]$/.test(e.key)){const b=$(`[data-n="${e.key}"]`,H);if(b)b.click()}};
+  document.addEventListener("keydown",teclas);limpiar.push(()=>document.removeEventListener("keydown",teclas));
+  const carta=(p,antes)=>{const a=antes===undefined?est(p)||null:antes,alreves=a&&fuerza(a)>=7&&Math.random()<.5;co.hidden=!previa;
+    H.innerHTML=`<p class="es">${alreves?"¿Cómo se dice en ruso?":"¿Qué significa?"}</p>${alreves?`<p class="grp">${h(p.es)}</p>`:`<div class="grp">${ru(p.ru)}</div><div class="fila">${son(p.ru,p.v,0)}${lento(p.ru,p.v)}</div>`}<div class="acc"><button class="btn" id="ver">Destapar</button></div>`;
+    H.querySelectorAll(".w").forEach(w=>w.classList.remove("w"));if(!alreves)decir(p.ru,p.v);
+    $("#ver",H).onclick=()=>{parar();H.innerHTML=`<div class="grp">${ru(p.ru)}</div><div class="fila" style="margin:6px 0 10px">${son(p.ru,p.v,0)}<b style="font-size:20px">${h(p.es)}</b></div>${pieP(p)}<p class="es" style="margin-top:22px">¿Cómo te fue?</p><div class="notas">${["No la sabía","Me costó","La sabía","Facilísima"].map((x,i)=>`<button class="btn sec" data-n="${i+1}"><b>${x}</b><span>${plazo(espera(memoria(a,i+1),i+1))}</span></button>`).join("")}</div>`;
+      if(alreves)decir(p.ru,p.v);H.querySelectorAll("[data-n]").forEach(b=>b.onclick=()=>{anotaP(p,+b.dataset.n,a);previa=[p,a];va()})}};
+  co.onclick=()=>{const [p,a]=previa;previa=null;carta(p,a)};
+  const va=()=>{parar();const tope=!avisado&&nuevasHoy()>=20,p=eligeP(rec.slice(-6),tope);scrollTo(0,0);
+    if(!p&&tope){avisado=true;co.hidden=!previa;H.innerHTML=`<h2>Ya viste bastantes palabras nuevas hoy</h2><p style="margin-top:10px">Se recuerdan mejor si las dejas reposar. Si quieres seguir, sigue: no pasa nada.</p><div class="acc"><button class="btn" id="si">Seguir un rato</button><button class="btn sec" data-ir="#mio">Dejarlo aquí</button></div>`;$("#si").onclick=va;return}
+    if(!p){co.hidden=!previa;H.innerHTML=`<h2>No hay nada que repasar</h2><p style="margin-top:10px">Cada palabra volverá sola cuando esté a punto de olvidarse.</p>`;return}
+    rec.push(p.id);carta(p)};va()}
+/* medirse: 40 palabras al azar de la lista; con eso se estima el resto, con su margen */
+function medir(){
+  const N=40,ps=azar(D.palabras.filter(p=>!p.x)).slice(0,N),tot=D.palabras.filter(p=>!p.x).length,mal=[];let i=0,bien=0,error=0;
+  M.innerHTML=`<div class="barra"><button class="btn sec" data-ir="#mio">Salir</button></div><div class="hoja" id="hj"></div>`;M.onclick=irA;const H=$("#hj");
+  const va=()=>{parar();if(i===N)return fin();const p=ps[i++],ops=azar([p.es,...otras(p,"es")]);H.innerHTML=`<p class="es">¿Qué significa?</p><div class="grp">${ru(p.ru)}</div><div class="fila" style="margin-bottom:14px">${son(p.ru,p.v,0)}</div><div class="ops">${ops.map((o,k)=>`<button class="op" data-k="${k}">${h(o)}</button>`).join("")}</div><div class="acc"><button class="btn sec" data-k="-1">No la sé</button></div>`;
+    H.querySelectorAll(".w").forEach(w=>w.classList.remove("w"));H.querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>{const k=+b.dataset.k,ok=k>=0&&ops[k]===p.es;if(ok)bien++;else{mal.push(p);if(k>=0)error++}anotaP(p,ok?3:est(p)?1:0);va()})};
+  const fin=()=>{/* se descuenta lo que se acierta adivinando, y el margen es el de Wilson al 90 % */
+    const p=Math.max(0,(bien-error/3)/N),z=1.645,c=(p+z*z/2/N)/(1+z*z/N),m=z*Math.sqrt(p*(1-p)/N+z*z/4/N/N)/(1+z*z/N),r={t:Date.now(),lo:Math.max(0,c-m),hi:Math.min(1,c+m),n:N,tot};S.medidas=[r,...(S.medidas||[])];manda("/api/medida",r);senalAhora();
+    H.innerHTML=`<h1>Reconoces entre ${Math.round(r.lo*100)} y ${Math.round(r.hi*100)} de cada 100</h1><p style="margin-top:12px">De las ${tot} palabras de la lista, serían entre ${Math.round(r.lo*tot)} y ${Math.round(r.hi*tot)}. Es una estimación con ${N} palabras al azar.</p><p style="margin-top:10px">Reconocer una palabra es más fácil que decirla. Para lo segundo está el mazo.</p>${mal.length?`<details open><summary>Las que no salieron</summary>${mal.map(p=>`<div class="pal">${son(p.ru,p.v)}<div><b lang="ru">${ver(p.ru)}</b> <span class="es">${h(p.es)}</span></div></div>`).join("")}</details>`:""}<div class="acc"><button class="btn" data-ir="#palabras/mazo">Abrir el mazo</button><button class="btn sec" data-ir="#mio">Volver a Mi ruso</button></div>`;scrollTo(0,0)};
+  H.innerHTML=`<h1>¿Cuántas palabras sabes ya?</h1><p style="margin-top:12px">Cuarenta palabras al azar, unos cuatro minutos. Si no sabes una, toca «No la sé»: adivinar solo ensucia el resultado.</p><div class="acc"><button class="btn" id="em">Empezar</button></div>`;$("#em").onclick=va}
+function panelV(){const v=vocabulario(),m=(S.medidas||[])[0],q=n=>(100*n/v.total).toFixed(1)+"%";
+  return `<section class="bloq"><h2>Tu vocabulario A2</h2>${v.total-v.nuevas?`<p><b style="font:800 44px/1.1 Sofia">${v.hoy}</b></p><p class="es">palabras que hoy recordarías, de las ${v.total} de la lista.</p><div class="barv" role="img" aria-label="${v.firmes} firmes, ${v.camino} en camino, ${v.nuevas} sin ver"><i style="width:${q(v.firmes)}"></i><i style="width:${q(v.camino)}"></i></div><p class="leyv"><span>Firmes: ${v.firmes}</span><span>En camino: ${v.camino}</span><span>Sin ver: ${v.nuevas}</span></p>`:`<p>Son ${v.total} palabras. Empieza por medirte, así el mazo no te hace perder tiempo con lo que ya sabes.</p>`}${m?`<p style="margin-top:10px">Última medición, ${new Date(m.t).toLocaleDateString("es",{day:"numeric",month:"long"})}: reconoces entre ${Math.round(m.lo*100)} y ${Math.round(m.hi*100)} de cada 100.</p>`:""}<div class="acc" style="margin-top:14px"><button class="btn" data-ir="#palabras/mazo">Abrir el mazo</button><button class="btn sec" data-ir="#palabras/medir">${m?"Medirme otra vez":"Medir cuántas sé"}</button><button class="btn sec" data-ir="#palabras">Practicar con ejercicios</button></div><details><summary>De dónde sale la lista</summary><p>Nos guiamos por el nivel básico (A2) de los exámenes de ruso para extranjeros: Н. П. Андрюшина, Т. В. Козлова, «Лексический минимум по русскому языку как иностранному. Базовый уровень», Златоуст. Pide unas 1300 palabras, así que esta lista todavía está incompleta. Las traducciones y las frases son nuestras. «Firme» quiere decir que debería aguantarte tres semanas o más sin repasarla.</p></details></section>`}
+function palabras(q){
+  if(q==="mazo")return mazo();if(q==="medir")return medir();
   const rec=[];let n=0,avisado=false;
   M.innerHTML=`<div class="barra"><button class="btn sec" data-ir="#camino">Basta por ahora</button></div><div class="hoja" id="hj"></div>`;M.onclick=irA;const H=$("#hj");
   const va=()=>{parar();n++;const tope=!avisado&&nuevasHoy()>=20,p=eligeP(rec.slice(-4),tope);
@@ -128,5 +171,5 @@ const TAREA={id:"sim-escrito",t:"Escribe a un amigo",pide:"Invítalo a pasar el 
 async function senalAhora(){try{S.senal=(await api("/api/senal")).estado}catch(e){}}
 
 /* ---------- enlaces en Camino ---------- */
-const extras=()=>`<div class="ext"><h3>También</h3><button data-ir="#palabras"><b>Palabras</b><span>Unos minutos. Vuelven justo antes de que las olvides.</span></button><button data-ir="#gramatica"><b>Gramática</b><span>En porciones de uno o dos minutos. También en PDF.</span></button><button data-ir="#cortos"><b>Cortos</b><span>Nuestros videos: una idea cada uno, con Tetera y compañía.</span></button><button data-ir="#numeros"><b>Números</b><span>Del 0 al 1000 con tres trucos, sin memorizarlos uno a uno.</span></button><button data-ir="#pronunciar"><b>Pronunciación</b><span>Los sonidos que más cuestan desde el español.</span></button><details><summary>Practicar un tema suelto</summary>${Object.entries(TEMAS).map(([k,t])=>`<button data-ir="#tema/${k}"><b>${t}</b></button>`).join("")}</details></div>`;
-return {palabras,enFeed,juego,sabidas,pronuncia,gramatica,tema,simulacro,extras,senalAhora}})();
+const extras=()=>`<div class="ext"><h3>También</h3><button data-ir="#palabras/mazo"><b>Mazo de palabras</b><span>Nuestro propio Anki. Vuelven justo antes de que las olvides.</span></button><button data-ir="#gramatica"><b>Gramática</b><span>En porciones de uno o dos minutos. También en PDF.</span></button><button data-ir="#cortos"><b>Cortos</b><span>Nuestros videos: una idea cada uno, con Tetera y compañía.</span></button><button data-ir="#numeros"><b>Números</b><span>Del 0 al 1000 con tres trucos, sin memorizarlos uno a uno.</span></button><button data-ir="#pronunciar"><b>Pronunciación</b><span>Los sonidos que más cuestan desde el español.</span></button><details><summary>Practicar un tema suelto</summary>${Object.entries(TEMAS).map(([k,t])=>`<button data-ir="#tema/${k}"><b>${t}</b></button>`).join("")}</details></div>`;
+return {palabras,panelV,vocabulario,memoria,enFeed,juego,sabidas,pronuncia,gramatica,tema,simulacro,extras,senalAhora}})();
