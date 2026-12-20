@@ -9,6 +9,7 @@ limpia=lambda s:re.sub(r"\[([^\]]+):[a-z]\]",r"\1",s)
 def B(f,p,*l,**o): return dict(tp="b",f=f,p=p,l=l,**o)
 def R(f,p,preg,ops,ok,ru,exp,oir=0,**o): return dict(tp="r",f=f,p=p,preg=preg,ops=ops,ok=ok,ru=ru,exp=exp,oir=oir,**o)
 def F(f,p,tx,**o): return dict(tp="f",f=f,p=p,tx=tx,**o)
+zz=lambda k,x=270,s=1.3,**o:ani(k,x,812,s,p="duerme",**o)
 VOZ={"gato":"f","gata":"f","raton":"f","perro":"m","oso":"m"}; TAM={"oso":1.1,"raton":.95}
 def gente(ps,hay,L):
     """Coloca a los personajes y hace hablar al que tiene la voz de cada línea."""
@@ -47,14 +48,15 @@ def lec(g,id,t,d,tema,niv,*bl,ir=None):
         elif b["p"]: els=gente(b["p"],hay,hab)+els
         if b.get("hay"): els.append(obj(b["hay"],410,b.get("hy",720),b.get("os",1.3)))
         for x in b.get("mas",[]):  # adornos con la clave relativa "@2"
-            els.append({a:(v.replace("@",q) if isinstance(v,str) else v) for a,v in x.items()})
+            rel=lambda v:v.replace("@",q) if isinstance(v,str) else [rel(y) for y in v] if isinstance(v,(list,tuple)) else v
+            els.insert(0,{a:rel(v) for a,v in x.items()})
         S.append(E(f"{q}1",b["f"],*els))
     corto(id,t,d,tema,niv,L,S,ir=ir)
     if g: CORTOS7[-1]["g"]=g
 
 # ============================================================ gramática
 lec("","veoalgato","Veo la mesa, veo al gato","ви́жу стол · ви́жу кота́","acusativo","A2",
-B("cuarto2","gata",("f","Я ви'жу стол","Veo la mesa."),("f","Я ви'жу кот[а':v]","Veo al gato.")),
+B("cuarto2","",("f","Я ви'жу стол","Veo la mesa."),("f","Я ви'жу кот[а':v]","Veo al gato."),mas=[ani("gata",130,s=1.05,habla=["@1","@3"]),obj("mesa",390,740,1.5),ani("gato",390,y=694,s=.95,de="@3")]),
 B("liso","gato","¿Notaste el: al? En español, lo vivo lleva algo extra. En ruso, también: lleva una a.",("m","Я зна'ю Ива'н[а:v]","Conozco a Iván."),("m","Я зна'ю дом","Conozco la casa. No respira, no cambia.")),
 R("parque","perro oso","¿Cómo dices: veo al oso?",["медве'дь","медве'дя"],1,"Я ви'жу медве'д[я:v]!","Está vivo, así que cambia. Y si lo ves, corre.",v="m"),
 F("noche","gato:feliz","Si respira, cambia. Si es una mesa, ahí se queda."))
@@ -66,7 +68,7 @@ R("cuarto","gata","¿Cómo dices: le escribo a mi hermano?",["бра'та","бр
 F("cocina","gato:feliz","Ya sabes lo importante: dale pescado al gato."))
 
 lec("","edad","¿Cuántos años tienes?","год · го́да · лет","genitivo","A1",
-B("fiesta","gata",("f","Ско'лько тебе' лет?","¿Cuántos años tienes? Palabra por palabra: cuántos años a ti."),("m","Мне два'дцать лет","Tengo veinte años. O sea: a mí, veinte años.")),
+B("fiesta","gata",hay="pastel",hy=735,*[("f","Ско'лько тебе' лет?","¿Cuántos años tienes? Palabra por palabra: cuántos años a ti."),("m","Мне два'дцать лет","Tengo veinte años. O sea: a mí, veinte años.")]),
 B("liso","gato","La palabra año cambia según el número.",("f","Оди'н [год:v]","Un año."),("f","Два [го'да:t]","Dos años. También con tres y con cuatro."),("f","Пять [лет:r]","Cinco años. Y de ahí hasta veinte.")),
 R("fiesta","perro","¿Cómo dices: tres años?",["три го'да","три лет"],0,"Три [го'да:t]","Tres va con dos y con cuatro.",v="m"),
 F("noche","gato","¿Yo? Los que digas. Pero con pastel."))
@@ -90,19 +92,19 @@ R("setup","gata","Ella tiene que trabajar. ¿Qué dice?",["Я до'лжен","Я
 F("noche","duerme","A mí solo me toca dormir. Es una gran responsabilidad."))
 
 lec("","entrarsalir","Entró, salió, entró, salió","вошёл · вы́шел","prefijos","B1",
-B("cuarto","gata",("f","Кот [во:v]шёл в дом","El gato entró a la casa.","puerta"),("f","Кот [вы':r]шел из до'ма","El gato salió de la casa.","puerta")),
+B("calle","",("f","Кот [во:v]шёл в дом","El gato entró a la casa."),("f","Кот [вы':r]шел из до'ма","El gato salió de la casa."),mas=[obj("casa",400,690,2.3,seco=1),ani("gato",-60,s=.8,x2=400,m=["@1","@2"],a="@2+.2",seco=1),ani("gato",400,s=.8,x2=-80,m=["@3","@4.b"],de="@3",seco=1)]),
 B("liso","perro","Una pieza mete y la otra saca. Las mismas que ves en los letreros.",("m","[В:v]ход","Entrada.","fder"),("m","[Вы':r]ход","Salida.","fizq")),
 R("vagon","gata","Suena la alarma de incendio. ¿Qué letrero buscas?",["Вход","Вы'ход"],1,"[Вы':r]ход","Salida. Rápido, y sin correr.",t=48),
 F("cuarto","gato","Entro. Salgo. Entro. ¿Por qué cerraste la puerta?",hay="puerta",hy=680))
 
 lec("","voysiempre","Voy ahora, voy siempre","иду́ · хожу́","movimiento","A2",
-B("calle","gata",("f","Я [иду':v] в шко'лу","Voy a la escuela. Ahora mismo, voy de camino."),("f","Я [хожу':t] в шко'лу","Voy a la escuela. Todos los días, ida y vuelta.")),
+B("calle","",mas=[ani("gata",-70,s=1.05,x2=620,m=["@1","@2.b"],mochila=1,a="@3"),ani("gata",-70,s=1.05,x2=300,m=["@3","@4"],mochila=1,de="@3",a="@4+.6",seco=1),ani("gata",300,s=1.05,x2=-90,m=["@4+.6","@4.b"],mochila=1,de="@4+.6",seco=1)],*[("f","Я [иду':v] в шко'лу","Voy a la escuela. Ahora mismo, voy de camino."),("f","Я [хожу':t] в шко'лу","Voy a la escuela. Todos los días, ida y vuelta.")]),
 B("parque","perro","Si puedes añadir: cada día, usa la segunda.",("m","Ка'ждый день я [хожу':t] в парк","Todos los días voy al parque."),("m","Куда' ты [идёшь:v]?","¿A dónde vas? Ahora.")),
 R("calle","gata","Cada sábado vas a la tienda. ¿Cuál usas?",["иду'","хожу'"],1,"Я [хожу':t] в магази'н","Cada sábado: es costumbre.",t=48),
 F("cocina","gato","Todos los días voy al plato. Cada hora, en realidad.",hay="plato",hy=780))
 
 lec("","elque","El gato que duerme","кото́рый","cual","B1",
-B("noche","gata",("f","Кот, [кото'рый:v] спит","El gato que duerme."),("f","Ко'шка, [кото'рая:t] спит","La gata que duerme."),("f","Лю'ди, [кото'рые:r] спят","La gente que duerme.")),
+B("noche","",mas=[zz("gato",a="@3"),zz("gata",de="@3",a="@5"),zz("perro",140,.9,de="@5"),zz("oso",400,.95,de="@5")],*[("f","Кот, [кото'рый:v] спит","El gato que duerme."),("f","Ко'шка, [кото'рая:t] спит","La gata que duerme."),("f","Лю'ди, [кото'рые:r] спят","La gente que duerme.")]),
 B("liso","gato","En español, un solo: que. En ruso, mira a quién se refiere, y se viste igual: él, ella, o varios. Y siempre lleva una coma delante.",("m","Друг, [кото'рый:v] живёт в Москве'","El amigo que vive en Moscú.")),
 R("fiesta","gata","La muchacha que canta. ¿Cuál es?",["кото'рый","кото'рая"],1,"Де'вушка, [кото'рая:t] поёт","Es ella. Con a, como siempre."),
 F("noche","duerme","El gato que no contesta. Ese soy yo."))
@@ -115,12 +117,12 @@ F("cuarto","gato","¿Por qué tiré el vaso? Porque estaba ahí."))
 
 lec("","silueve","Si llueve, si yo fuera gato","е́сли · е́сли бы","condicion","B1",
 B("lluvia","gata",("f","[Е'сли:v] бу'дет дождь, я бу'ду до'ма","Si llueve, me quedo en casa. En ruso, las dos partes van en futuro.")),
-B("noche","perro","¿Y lo imaginario? Añade dos letras, y pon todo en pasado.",("m","[Е'сли бы:r] я был кото'м, я бы спал","Si yo fuera gato, dormiría.")),
+B("noche","",mas=[ani("perro",130,s=1.05,habla=["@2"]),zz("gato",390,.95,de="@2")],*["¿Y lo imaginario? Añade dos letras, y pon todo en pasado.",("m","[Е'сли бы:r] я был кото'м, я бы спал","Si yo fuera gato, dormiría.")]),
 R("calle","perro","Si yo fuera rico. Pero no lo eres. ¿Cuál usas?",["е'сли","е'сли бы"],1,"[Е'сли бы:r] я был бога'т…","Es un sueño: con las dos letras.",v="m",t=44),
 F("noche","duerme","Si yo fuera humano, también dormiría."))
 
 lec("","supropio","Su pescado, ¿de quién?","свой","concordancia","B1",
-B("cocina","gata",("f","Кот ест [свою':v] ры'бу","El gato come su pescado. El suyo propio.","pez"),("f","Кот ест [его':r] ры'бу","El gato come su pescado. El de otro. Problemas.","espina")),
+B("cocina","gato",("f","Кот ест [свою':v] ры'бу","El gato come su pescado. El suyo propio.","pez"),("f","Кот ест [его':r] ры'бу","El gato come su pescado. El de otro. Problemas.","espina")),
 B("liso","gato","En español no se sabe de quién es. El ruso tiene una palabra solo para lo propio.",("f","Я люблю' [свой:v] дом","Me gusta mi casa."),("m","Он лю'бит [свою':v] рабо'ту","A él le gusta su trabajo. El propio.")),
 R("parque","gata perro","Ella quiere a su hermano, el de ella. ¿Cuál es?",["своего'","его'"],0,"Она' лю'бит [своего':v] бра'та","Lo propio, con la palabra de lo propio."),
 F("cocina","gato:feliz","Todo pescado es mi pescado. Problema resuelto."))
@@ -138,7 +140,7 @@ R("parque","gata","Quiero que leas. ¿Cómo termina la frase?",["ты чита'�
 F("cocina","gato","Quiero que abras esa lata. Ahora."))
 
 lec("","plurales","Gatos, libros, ventanas","коты́ · кни́ги · о́кна","concordancia","A1",
-B("liso","gata","El plural ruso no lleva ese.",("f","Кот — кот[ы':v]","Gato, gatos."),("f","Кни'га — кни'г[и:v]","Libro, libros.","libro"),("f","Окно' — о'кн[а:t]","Ventana, ventanas. Los neutros acaban en a.","ventana")),
+B("liso","gata",mas=[ani("gato",330+i*75,812,.5,de="@2+%.1f"%(.3+i*.4),a="@4") for i in range(3)],*["El plural ruso no lleva ese.",("f","Кот — кот[ы':v]","Gato, gatos."),("f","Кни'га — кни'г[и:v]","Libro, libros.","libro"),("f","Окно' — о'кн[а:t]","Ventana, ventanas. Los neutros acaban en a.","ventana")]),
 B("parque","perro gata","Y dos rebeldes que vas a usar a diario.",("m","Челове'к — [лю'ди:r]","Persona, gente."),("f","Ребёнок — [де'ти:r]","Niño, niños.")),
 R("cuarto","gata","¿Cuál quiere decir ventanas?",["о'кны","о'кна"],1,"О'кн[а:t]","Neutro: en plural, con a.",t=48),
 F("noche","gato","Un gato es ternura. Siete gatos, una reunión."))
@@ -156,9 +158,9 @@ R("cuarto2","gata","Nadie lo sabe. ¿Cuál es nadie?",["никто'","ничег
 F("cocina","gato","¿Quién se comió el queso? Nadie nunca sabe nada."))
 
 lec("","quehora","¿Qué hora es?","три часа́ · пять часо́в","numeros","A2",
-B("calle","gata perro",("f","Ско'лько вре'мени?","¿Qué hora es?"),("m","Три [часа':t]","Las tres."),("m","Пять [часо'в:v]","Las cinco.")),
-B("liso","gato","Dos, tres y cuatro, un final. De cinco en adelante, otro. Es la misma regla de las rosas y los años. Y para una cita:",("f","[В:v] три часа'","A las tres."),("f","[В:v] час","A la una. Sin el uno.")),
-R("cuarto","gata","Quedaron a las siete. ¿Cuál es?",["семь часа'","семь часо'в"],1,"В семь [часо'в:v]","Siete pasa de cuatro.",t=36),
+B("calle","gata perro",("f","Ско'лько вре'мени?","¿Qué hora es?"),("m","Три [часа':t]","Las tres.","reloj3"),("m","Пять [часо'в:v]","Las cinco.","reloj5")),
+B("liso","gato","Dos, tres y cuatro, un final. De cinco en adelante, otro. Es la misma regla de las rosas y los años. Y para una cita:",("f","[В:v] три часа'","A las tres.","reloj3"),("f","[В:v] час","A la una. Sin el uno.","reloj1")),
+R("cuarto","gata","Quedaron a las siete. ¿Cuál es?",["семь часа'","семь часо'в"],1,"В семь [часо'в:v]","Siete pasa de cuatro.",hay="reloj7",t=36),
 F("noche","gato","Es la hora de la cena. Siempre es la hora de la cena."),ir="#numeros")
 
 lec("","frecuencia","Siempre, a veces, nunca","всегда́ · иногда́ · никогда́","presente","A2",
@@ -192,7 +194,7 @@ R("calle","perro:triste","Te duele una muela. ¿Qué dices?",["боли'т жи�
 F("cocina","gato:triste","Me duele el plato. Está vacío.",hay="plato",hy=780))
 
 lec("vida","emergencia","Palabras que ojalá no uses","Помоги́те! 112","imperativo","A2",
-B("calle","gata",("f","[Помоги'те!:r]","¡Ayuda!"),("f","[Вы'зовите:v] ско'рую!","¡Llame a una ambulancia!","telefono"),("f","[Вы'зовите:v] поли'цию!","¡Llame a la policía!","telefono")),
+B("calle","gata:triste",("f","[Помоги'те!:r]","¡Ayuda!"),("f","[Вы'зовите:v] ско'рую!","¡Llame a una ambulancia!","telefono"),("f","[Вы'зовите:v] поли'цию!","¡Llame a la policía!","telefono")),
 B("liso","oso","Y el número de emergencias en Rusia:",("m","Сто [двена'дцать:v]","Ciento doce. Funciona como el nueve once.")),
 R("parque","gata","Alguien se desmayó en la calle. ¿A quién llamas?",["ско'рую","поли'цию"],0,"Вы'зовите [ско'рую:v]!","Ambulancia. Literalmente: la rápida."),
 F("noche","gato:feliz","Apréndelas hoy, para no buscarlas ese día."))
@@ -216,14 +218,16 @@ R("calle","gata perro","Te gustó el plan. ¿Qué contestas?",["Договори
 F("noche","gato","Mañana a las cinco no puedo. Tengo siesta de cuatro a nueve."))
 
 lec("vida","clima","La lluvia camina","идёт дождь","presente","A1",
-B("invierno","oso",("m","Сего'дня [хо'лодно:b]","Hoy hace frío."),("m","Сего'дня [жа'рко:r]","Hoy hace calor. Para un oso."),("m","Сего'дня [тепло':v]","Hoy está agradable. Tibio.")),
-B("lluvia","gata","En ruso, la lluvia no llueve. Camina.",("f","[Идёт:v] дождь","Está lloviendo."),("f","[Идёт:v] снег","Está nevando. La nieve también camina.")),
+B("invierno","oso",("m","Сего'дня [хо'лодно:b]","Hoy hace frío.")),
+B("playa","oso",("m","Сего'дня [жа'рко:r]","Hoy hace calor. Para un oso."),("m","Сего'дня [тепло':v]","Hoy está agradable. Tibio.")),
+B("lluvia","gata","En ruso, la lluvia no llueve. Camina.",("f","[Идёт:v] дождь","Está lloviendo.")),
+B("invierno","gata",("f","[Идёт:v] снег","Está nevando. La nieve también camina.")),
 R("invierno","gata","¿Qué está cayendo?",["lluvia","nieve"],1,"Идёт снег","Nieve. Ponte las botas.",oir="f"),
 F("cuarto","gato","Llueva o camine, yo lo veo por la ventana."))
 
 lec("vida","mesiento","¿Cómo te sientes?","Мне гру́стно","gustar","A2",
-B("parque","gata",("f","Мне [ве'село:v]!","¡Me estoy divirtiendo!"),("f","Мне [гру'стно:b]","Estoy triste."),("f","Мне [стра'шно:r]","Tengo miedo."),("f","Мне [ску'чно:g]","Me aburro.")),
-B("liso","gato","La fórmula es siempre la misma: a mí, y la sensación. Sirve para el frío, el calor y el corazón.",("f","[Тебе':v] гру'стно?","¿Estás triste?")),
+B("parque","",mas=[ani("gata",270,s=1.25,habla=["@1","@3","@5","@7"],emos=[["@1","feliz"],["@3","triste"],["@5","triste"],["@7",""]])],*[("f","Мне [ве'село:v]!","¡Me estoy divirtiendo!"),("f","Мне [гру'стно:b]","Estoy triste."),("f","Мне [стра'шно:r]","Tengo miedo."),("f","Мне [ску'чно:g]","Me aburro.")]),
+B("liso","gato:triste","La fórmula es siempre la misma: a mí, y la sensación. Sirve para el frío, el calor y el corazón.",("f","[Тебе':v] гру'стно?","¿Estás triste?")),
 R("cueva","perro:triste","Hay un ruido en la cueva. ¿Qué dices?",["Мне стра'шно","Мне ску'чно"],0,"Мне [стра'шно!:r]","Tengo miedo. Aburrido no estás.",v="m",t=34),
 F("cuarto","gato","Me aburro. Voy a tirar algo de la mesa."))
 
@@ -234,7 +238,7 @@ R("cocina","gata","Ella está de acuerdo. ¿Qué dice?",["согла'сен","с
 F("noche","gato","En mi opinión, los gatos deberían votar."))
 
 lec("vida","contardia","Cuenta tu día","снача́ла · пото́м · в конце́","tiempo","A2",
-B("cocina","gato",("f","[Снача'ла:v] я ем","Primero, como.","pez"),("f","[Пото'м:v] я сплю","Después, duermo."),("f","[В конце':v] я ем ещё раз","Al final, como otra vez.","pez")),
+B("cocina","",mas=[ani("gato",160,s=1.15,habla=["@1"],a="@3"),zz("gato",200,1.15,de="@3",a="@5"),ani("gato",160,s=1.15,habla=["@5"],de="@5",emo="feliz")],*[("f","[Снача'ла:v] я ем","Primero, como.","pez"),("f","[Пото'м:v] я сплю","Después, duermo."),("f","[В конце':v] я ем ещё раз","Al final, como otra vez.","pez")]),
 B("liso","gata","Con tres palabras, cualquier lista de verbos se vuelve una historia. Y para el momento del día:",("f","[У'тром:t], [днём:v], [ве'чером:r]","Por la mañana, de día, por la noche temprano.")),
 R("calle","perro","Primero trabajo, y después descanso. ¿Cómo dices: y después?",["снача'ла","пото'м"],1,"Я рабо'таю, а [пото'м:v] отдыха'ю","Después. La otra es: primero.",v="m"),
 F("noche","duerme","Mi día completo, contado en tres palabras."))
@@ -278,7 +282,7 @@ R("bosque","gata","¿Cómo será: situación?",["ситуа'ция","ситуа�
 F("noche","gato:feliz","Hasta estación funciona. La del metro, no la de las flores."),ir="#palabras")
 
 lec("truco","hod","Una raíz, cinco palabras","ход","prefijos","B1",
-B("liso","gato","Esta raíz quiere decir: ir, paso. Ponle cabezas.",("f","[В:v]ход","Entrada. Ir hacia dentro."),("f","[Вы':v]ход","Salida. Ir hacia fuera."),("f","[Пере:v]хо'д","Cruce. Ir al otro lado."),("f","[По:v]хо'д","Excursión. Irse por ahí.")),
+B("liso","gato","Esta raíz quiere decir: ir, paso. Ponle cabezas.",("f","[В:v]ход","Entrada. Ir hacia dentro.","fder"),("f","[Вы':v]ход","Salida. Ir hacia fuera.","fizq"),("f","[Пере:v]хо'д","Cruce. Ir al otro lado.","puente"),("f","[По:v]хо'д","Excursión. Irse por ahí.","montana")),
 B("vagon","gata","En el metro la vas a ver en todas partes.",("f","Перехо'д на другу'ю ли'нию","Cambio a otra línea.")),
 R("calle","perro","Lees esto junto a la calle. ¿Qué es?",["un cruce","una salida"],0,"Перехо'д","Por aquí se cruza.",oir="m"),
 F("noche","gato","Aprende la raíz, y las demás vienen solas. Como los gatos al atún."),ir="#palabras")
@@ -290,7 +294,7 @@ R("cuarto2","gata","Ella escribe novelas. ¿Qué es?",["чита'тель","пи
 F("cuarto","gato","¿Y el que duerme? Esa profesión la inventé yo."),ir="#palabras")
 
 lec("truco","chiquito","Gatito, casita, tecito","ко́тик · до́мик · чаёк","concordancia","A2",
-B("cuarto","gata","Los rusos achican las cosas con cariño. Igual que tú.",("f","Кот — ко'т[ик:v]","Gato, gatito."),("f","Дом — до'м[ик:v]","Casa, casita.","casa"),("f","Чай — ча[ёк:v]","Té, tecito.","te")),
+B("cuarto","gata",mas=[ani("gato",400,812,.5,de="@2",a="@4")],*["Los rusos achican las cosas con cariño. Igual que tú.",("f","Кот — ко'т[ик:v]","Gato, gatito."),("f","Дом — до'м[ик:v]","Casa, casita.","casa"),("f","Чай — ча[ёк:v]","Té, tecito.","te")]),
 B("calle","perro","Y no siempre es porque sea chiquito.",("m","Мину'т[очку:v]!","¡Un minutito! Que pueden ser veinte.")),
 R("bosque","gata","¿Cómo le dices a una casa pequeña y linda?",["до'мик","дома'"],0,"До'м[ик:v]","Casita. La otra es: casas.",t=48),
 F("noche","gato:feliz","Gatito está bien. Pero solo si hay comida."),ir="#palabras")
