@@ -183,6 +183,319 @@
   ]
  },
  {
+  "id": "go",
+  "t": "Dos letras y ya estás jugando",
+  "d": "Го!",
+  "tema": "imperativo",
+  "nivel": "A1",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "Te llega un mensaje de dos letras.",
+    "p": 0.2
+   },
+   {
+    "k": "a2",
+    "v": "m",
+    "dice": "Го!",
+    "p": 0.35
+   },
+   {
+    "k": "a3",
+    "v": "e",
+    "dice": "Viene del inglés, y quiere decir: ¡dale, vamos!",
+    "p": 0.7
+   },
+   {
+    "k": "b1",
+    "v": "e",
+    "dice": "Sirve solo, o con algo detrás.",
+    "p": 0.2
+   },
+   {
+    "k": "b2",
+    "v": "m",
+    "dice": "Го игра́ть!",
+    "p": 0.3
+   },
+   {
+    "k": "b3",
+    "v": "e",
+    "dice": "¡Vamos a jugar!",
+    "p": 0.45
+   },
+   {
+    "k": "b4",
+    "v": "m",
+    "dice": "Го в ка́тку?",
+    "p": 0.3
+   },
+   {
+    "k": "b5",
+    "v": "e",
+    "dice": "¿Echamos una partida?",
+    "p": 0.7
+   },
+   {
+    "k": "c1",
+    "v": "e",
+    "dice": "Esa palabra, partida, la vas a oír mil veces.",
+    "p": 0.2
+   },
+   {
+    "k": "c2",
+    "v": "f",
+    "dice": "Ка́тка.",
+    "p": 0.35
+   },
+   {
+    "k": "c3",
+    "v": "e",
+    "dice": "Un partido, una ronda completa.",
+    "p": 0.7
+   },
+   {
+    "k": "d1",
+    "v": "e",
+    "dice": "Te toca. Quieres jugar ya. ¿Qué escribes?",
+    "p": 2.8
+   },
+   {
+    "k": "d2",
+    "v": "m",
+    "dice": "Го!",
+    "p": 0.3
+   },
+   {
+    "k": "d3",
+    "v": "e",
+    "dice": "Dos letras. La otra es para despedirse.",
+    "p": 0.6
+   },
+   {
+    "k": "e1",
+    "v": "e",
+    "dice": "Es de jugar con amigos. A tu jefe, no le escribas esto.",
+    "p": 1.6
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "setup",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "[Го!:v]",
+      "de": "a2",
+      "s": "¡dale! ¡vamos!",
+      "t": 110
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 160,
+      "y": 806,
+      "s": 1.05,
+      "cascos": 1
+     },
+     {
+      "q": "obj",
+      "k": "telefono",
+      "x": 400,
+      "y": 560,
+      "s": 1.3,
+      "flota": 1
+     },
+     {
+      "q": "obj",
+      "k": "monitor",
+      "x": 400,
+      "y": 740,
+      "s": 1.2,
+      "seco": 1
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "pixel",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "[Го:v] игра́ть!",
+      "de": "b2",
+      "a": "b4",
+      "s": "¡vamos a jugar!",
+      "t": 76
+     },
+     {
+      "q": "tira",
+      "tx": "[Го:v] в ка́тку?",
+      "de": "b4",
+      "s": "¿echamos una partida?",
+      "t": 76
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 150,
+      "y": 806,
+      "s": 1.05,
+      "cascos": 1,
+      "habla": [
+       "b2",
+       "b4"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 390,
+      "y": 806,
+      "s": 1.05,
+      "cascos": 1,
+      "emos": [
+       [
+        "b4",
+        "feliz"
+       ]
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "mando",
+      "x": 270,
+      "y": 560,
+      "s": 1.1,
+      "flota": 1
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "setup",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "[ка́тка:t]",
+      "de": "c2",
+      "s": "partida",
+      "t": 96
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 160,
+      "y": 806,
+      "s": 1.05,
+      "cascos": 1,
+      "habla": [
+       "c2"
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "monitor",
+      "x": 400,
+      "y": 740,
+      "s": 1.2,
+      "seco": 1
+     },
+     {
+      "q": "obj",
+      "k": "mando",
+      "x": 270,
+      "y": 540,
+      "s": 1,
+      "de": "c2",
+      "flota": 1
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "pixel",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "a": "d2",
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "tira",
+      "tx": "[Го!:v]",
+      "de": "d2",
+      "s": "¡dale!",
+      "t": 110
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "Пока́!",
+        "",
+        "t"
+       ],
+       [
+        "Го!",
+        "",
+        "v"
+       ]
+      ],
+      "ok": 1,
+      "p": "d1.b",
+      "r": "d2",
+      "y": 345
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.2,
+      "cascos": 1,
+      "emos": [
+       [
+        "d2",
+        "feliz"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "d": "e1",
+    "f": "setup",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 160,
+      "y": 806,
+      "s": 1.1,
+      "cascos": 1,
+      "emo": "feliz"
+     },
+     {
+      "q": "obj",
+      "k": "monitor",
+      "x": 400,
+      "y": 740,
+      "s": 1.2,
+      "seco": 1
+     }
+    ]
+   }
+  ],
+  "ir": "#tema/imperativo",
+  "g": "gamer"
+ },
+ {
   "id": "kruto",
   "t": "Reacciona como un ruso",
   "d": "Кру́то! Класс! Жесть!",
@@ -1270,6 +1583,434 @@
   ]
  },
  {
+  "id": "verbogamer",
+  "t": "La fábrica de verbos gamer",
+  "d": "хи́лить, кра́фтить, лу́тать",
+  "tema": "presente",
+  "nivel": "A2",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "¿Sabes inglés de videojuegos? Entonces ya sabes verbos rusos.",
+    "p": 0.35
+   },
+   {
+    "k": "a2",
+    "v": "e",
+    "dice": "Toma curar, en inglés. Ponle un final ruso.",
+    "p": 0.3
+   },
+   {
+    "k": "a3",
+    "v": "f",
+    "dice": "Хи́лить.",
+    "p": 0.35
+   },
+   {
+    "k": "a4",
+    "v": "e",
+    "dice": "Curar a alguien del equipo.",
+    "p": 0.7
+   },
+   {
+    "k": "b1",
+    "v": "e",
+    "dice": "Y así, todos.",
+    "p": 0.2
+   },
+   {
+    "k": "b2",
+    "v": "f",
+    "dice": "Кра́фтить.",
+    "p": 0.25
+   },
+   {
+    "k": "b3",
+    "v": "e",
+    "dice": "Fabricar cosas.",
+    "p": 0.4
+   },
+   {
+    "k": "b4",
+    "v": "f",
+    "dice": "Фа́рмить.",
+    "p": 0.25
+   },
+   {
+    "k": "b5",
+    "v": "e",
+    "dice": "Repetir y repetir, para juntar recursos.",
+    "p": 0.4
+   },
+   {
+    "k": "b6",
+    "v": "f",
+    "dice": "Лу́тать.",
+    "p": 0.25
+   },
+   {
+    "k": "b7",
+    "v": "e",
+    "dice": "Recoger el botín.",
+    "p": 0.7
+   },
+   {
+    "k": "c1",
+    "v": "e",
+    "dice": "Y se conjugan como cualquier verbo ruso.",
+    "p": 0.2
+   },
+   {
+    "k": "c2",
+    "v": "f",
+    "dice": "Я хи́лю. Ты хи́лишь. Он хи́лит.",
+    "p": 0.4
+   },
+   {
+    "k": "c3",
+    "v": "e",
+    "dice": "Yo curo, tú curas, él cura.",
+    "p": 0.7
+   },
+   {
+    "k": "d1",
+    "v": "e",
+    "dice": "Te toca. Abriste un cofre lleno de cosas. ¿Qué estás haciendo?",
+    "p": 2.8
+   },
+   {
+    "k": "d2",
+    "v": "m",
+    "dice": "Я лу́таю!",
+    "p": 0.3
+   },
+   {
+    "k": "d3",
+    "v": "e",
+    "dice": "Recojo el botín.",
+    "p": 0.6
+   },
+   {
+    "k": "e1",
+    "v": "e",
+    "dice": "Yo farmeo siestas desde que nací.",
+    "p": 1.6
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "pixel",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "heal",
+      "y": 230,
+      "de": "a2+.3",
+      "a": "a3",
+      "t": 110,
+      "g": 800
+     },
+     {
+      "q": "tira",
+      "tx": "[хил:v][ить:t]",
+      "de": "a3",
+      "s": "curar",
+      "t": 100
+     },
+     {
+      "q": "vida",
+      "y": 390,
+      "v": 0.2,
+      "de": "a3",
+      "v2": 0.95,
+      "m": [
+       "a3",
+       "a4.b"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 400,
+      "y": 806,
+      "s": 1.05,
+      "cascos": 1,
+      "habla": [
+       "a3"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 150,
+      "y": 806,
+      "s": 1.05,
+      "cascos": 1,
+      "emo": "triste",
+      "emos": [
+       [
+        "a4",
+        "feliz"
+       ]
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "pocion",
+      "x": 270,
+      "y": 560,
+      "s": 1.1,
+      "de": "a2"
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "cueva",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "[крафт:v][ить:t]",
+      "de": "b2",
+      "a": "b4",
+      "s": "fabricar",
+      "t": 90
+     },
+     {
+      "q": "tira",
+      "tx": "[фарм:v][ить:t]",
+      "de": "b4",
+      "a": "b6",
+      "s": "juntar recursos",
+      "t": 90
+     },
+     {
+      "q": "tira",
+      "tx": "[лут:v][ать:t]",
+      "de": "b6",
+      "s": "recoger el botín",
+      "t": 90
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 150,
+      "y": 806,
+      "s": 1.05,
+      "cascos": 1,
+      "habla": [
+       "b2",
+       "b4",
+       "b6"
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "espada",
+      "x": 400,
+      "y": 640,
+      "s": 1.5,
+      "de": "b2",
+      "a": "b4"
+     },
+     {
+      "q": "obj",
+      "k": "gema",
+      "x": 330,
+      "y": 760,
+      "s": 0.8,
+      "de": "b4+0.00",
+      "a": "b6"
+     },
+     {
+      "q": "obj",
+      "k": "gema",
+      "x": 392,
+      "y": 760,
+      "s": 0.8,
+      "de": "b4+0.28",
+      "a": "b6"
+     },
+     {
+      "q": "obj",
+      "k": "gema",
+      "x": 454,
+      "y": 760,
+      "s": 0.8,
+      "de": "b4+0.56",
+      "a": "b6"
+     },
+     {
+      "q": "obj",
+      "k": "gema",
+      "x": 330,
+      "y": 696,
+      "s": 0.8,
+      "de": "b4+0.84",
+      "a": "b6"
+     },
+     {
+      "q": "obj",
+      "k": "gema",
+      "x": 392,
+      "y": 696,
+      "s": 0.8,
+      "de": "b4+1.12",
+      "a": "b6"
+     },
+     {
+      "q": "obj",
+      "k": "gema",
+      "x": 454,
+      "y": 696,
+      "s": 0.8,
+      "de": "b4+1.40",
+      "a": "b6"
+     },
+     {
+      "q": "obj",
+      "k": "cofre",
+      "x": 400,
+      "y": 730,
+      "s": 1.4,
+      "de": "b6"
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "liso",
+    "e": [
+     {
+      "q": "carta",
+      "x": 270,
+      "y": 330,
+      "c": "t",
+      "l": [
+       [
+        "я хи́лю",
+        44,
+        -58
+       ],
+       [
+        "ты хи́лишь",
+        44,
+        2
+       ],
+       [
+        "он хи́лит",
+        44,
+        62
+       ]
+      ],
+      "de": "c2",
+      "w": 330,
+      "h": 220
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 270,
+      "y": 806,
+      "s": 1.1,
+      "cascos": 1,
+      "habla": [
+       "c2"
+      ]
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "cueva",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "a": "d2",
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "tira",
+      "tx": "Я [лу́таю!:v]",
+      "de": "d2",
+      "s": "¡recojo el botín!",
+      "t": 88
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "лу́таю",
+        "",
+        "v"
+       ],
+       [
+        "хи́лю",
+        "",
+        "t"
+       ]
+      ],
+      "ok": 0,
+      "p": "d1.b",
+      "r": "d2",
+      "y": 345
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 150,
+      "y": 806,
+      "s": 1.05,
+      "cascos": 1,
+      "habla": [
+       "d2"
+      ],
+      "emos": [
+       [
+        "d2.b",
+        "feliz"
+       ]
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "cofre",
+      "x": 400,
+      "y": 730,
+      "s": 1.4
+     }
+    ]
+   },
+   {
+    "d": "e1",
+    "f": "noche",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 812,
+      "s": 1.45,
+      "p": "duerme"
+     },
+     {
+      "q": "txt",
+      "tx": "+1 Zzz",
+      "y": 230,
+      "t": 100,
+      "g": 800
+     }
+    ]
+   }
+  ],
+  "g": "gamer"
+ },
+ {
   "id": "silencio",
   "t": "La letra que pide silencio",
   "d": "что · коне́чно",
@@ -2300,6 +3041,310 @@
     ]
    }
   ]
+ },
+ {
+  "id": "izi",
+  "t": "Fácil, y con educación",
+  "d": "и́зи · ГГ",
+  "tema": "comparar",
+  "nivel": "A1",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "Ganaste sin sudar. ¿Qué dices?",
+    "p": 0.2
+   },
+   {
+    "k": "a2",
+    "v": "m",
+    "dice": "И́зи!",
+    "p": 0.35
+   },
+   {
+    "k": "a3",
+    "v": "e",
+    "dice": "¡Fácil! Inglés, con sombrero ruso.",
+    "p": 0.7
+   },
+   {
+    "k": "b1",
+    "v": "e",
+    "dice": "La palabra de los libros es esta.",
+    "p": 0.2
+   },
+   {
+    "k": "b2",
+    "v": "f",
+    "dice": "Легко́.",
+    "p": 0.35
+   },
+   {
+    "k": "b3",
+    "v": "e",
+    "dice": "Fácil. Y lo contrario:",
+    "p": 0.2
+   },
+   {
+    "k": "b4",
+    "v": "f",
+    "dice": "Сло́жно.",
+    "p": 0.35
+   },
+   {
+    "k": "b5",
+    "v": "e",
+    "dice": "Difícil.",
+    "p": 0.7
+   },
+   {
+    "k": "c1",
+    "v": "e",
+    "dice": "Al terminar la partida, el saludo del que sabe jugar.",
+    "p": 0.2
+   },
+   {
+    "k": "c2",
+    "v": "m",
+    "dice": "Гэ-гэ́!",
+    "p": 0.35
+   },
+   {
+    "k": "c3",
+    "v": "e",
+    "dice": "Buena partida. Se escribe con dos letras, iguales.",
+    "p": 0.7
+   },
+   {
+    "k": "d1",
+    "v": "e",
+    "dice": "Te toca. Perdiste, pero fue una partida hermosa. ¿Qué escribes?",
+    "p": 2.8
+   },
+   {
+    "k": "d2",
+    "v": "m",
+    "dice": "Гэ-гэ́!",
+    "p": 0.3
+   },
+   {
+    "k": "d3",
+    "v": "e",
+    "dice": "Buena partida. Decir fácil después de perder, no queda bien.",
+    "p": 0.6
+   },
+   {
+    "k": "e1",
+    "v": "e",
+    "dice": "Ganar es fácil. Ganar con clase, es de gato.",
+    "p": 1.6
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "pixel",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "[И́зи!:v]",
+      "de": "a2",
+      "s": "¡fácil!",
+      "t": 110
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 270,
+      "y": 806,
+      "s": 1.2,
+      "cascos": 1,
+      "habla": [
+       "a2"
+      ],
+      "emo": "feliz"
+     },
+     {
+      "q": "obj",
+      "k": "trofeo",
+      "x": 420,
+      "y": 740,
+      "s": 1
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "liso",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "[легко́:t]",
+      "de": "b2",
+      "a": "b4",
+      "s": "fácil",
+      "t": 96
+     },
+     {
+      "q": "tira",
+      "tx": "[сло́жно:r]",
+      "de": "b4",
+      "s": "difícil",
+      "t": 92
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 270,
+      "y": 806,
+      "s": 1.15,
+      "cascos": 1,
+      "habla": [
+       "b2",
+       "b4"
+      ],
+      "emos": [
+       [
+        "b2",
+        "feliz"
+       ],
+       [
+        "b4",
+        "triste"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "setup",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "[ГГ:v]",
+      "de": "c2",
+      "s": "buena partida · se lee: гэ-гэ",
+      "t": 120
+     },
+     {
+      "q": "ani",
+      "k": "oso",
+      "x": 150,
+      "y": 806,
+      "s": 1.1,
+      "cascos": 1,
+      "habla": [
+       "c2"
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "monitor",
+      "x": 400,
+      "y": 740,
+      "s": 1.2,
+      "seco": 1
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "pixel",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "a": "d2",
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "tira",
+      "tx": "[ГГ!:v]",
+      "de": "d2",
+      "s": "¡buena partida!",
+      "t": 110
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "и́зи",
+        "",
+        "t"
+       ],
+       [
+        "ГГ",
+        "",
+        "v"
+       ]
+      ],
+      "ok": 1,
+      "p": "d1.b",
+      "r": "d2",
+      "y": 345
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 150,
+      "y": 806,
+      "s": 1.05,
+      "cascos": 1,
+      "emo": "triste",
+      "emos": [
+       [
+        "d2",
+        "feliz"
+       ]
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 390,
+      "y": 806,
+      "s": 1.05,
+      "cascos": 1,
+      "emo": "feliz"
+     },
+     {
+      "q": "obj",
+      "k": "trofeo",
+      "x": 270,
+      "y": 600,
+      "s": 0.8,
+      "flota": 1
+     }
+    ]
+   },
+   {
+    "d": "e1",
+    "f": "noche",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 230,
+      "y": 806,
+      "s": 1.3,
+      "cascos": 1,
+      "emo": "feliz"
+     },
+     {
+      "q": "obj",
+      "k": "trofeo",
+      "x": 430,
+      "y": 750,
+      "s": 1.1
+     }
+    ]
+   }
+  ],
+  "ir": "#hablar",
+  "g": "gamer"
  },
  {
   "id": "denada",
@@ -3475,6 +4520,296 @@
   "ir": "#numeros"
  },
  {
+  "id": "rata",
+  "t": "La rata del rincón",
+  "d": "кры́са · в углу́",
+  "tema": "lugar",
+  "nivel": "A2",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "Llevas dos minutos buscando al último enemigo. Está agachado en una esquina.",
+    "p": 0.25
+   },
+   {
+    "k": "a2",
+    "v": "f",
+    "dice": "Кры́са!",
+    "p": 0.35
+   },
+   {
+    "k": "a3",
+    "v": "e",
+    "dice": "¡Rata! Así se le grita al que se esconde y espera.",
+    "p": 0.7
+   },
+   {
+    "k": "b1",
+    "v": "e",
+    "dice": "¿Dónde está la rata?",
+    "p": 0.2
+   },
+   {
+    "k": "b2",
+    "v": "f",
+    "dice": "Он сиди́т в углу́.",
+    "p": 0.35
+   },
+   {
+    "k": "b3",
+    "v": "e",
+    "dice": "Está sentado en el rincón.",
+    "p": 0.5
+   },
+   {
+    "k": "b4",
+    "v": "e",
+    "dice": "Ojo. Rincón tiene un final especial, con la fuerza atrás.",
+    "p": 0.2
+   },
+   {
+    "k": "b5",
+    "v": "f",
+    "dice": "У́гол. В углу́.",
+    "p": 0.7
+   },
+   {
+    "k": "c1",
+    "v": "e",
+    "dice": "Pasa lo mismo con bosque.",
+    "p": 0.2
+   },
+   {
+    "k": "c2",
+    "v": "f",
+    "dice": "Лес. В лесу́.",
+    "p": 0.5
+   },
+   {
+    "k": "c3",
+    "v": "e",
+    "dice": "En el bosque.",
+    "p": 0.7
+   },
+   {
+    "k": "d1",
+    "v": "e",
+    "dice": "Te toca. ¿Dónde está el enemigo?",
+    "p": 0.2
+   },
+   {
+    "k": "d2",
+    "v": "m",
+    "dice": "Он в углу́!",
+    "p": 2.8
+   },
+   {
+    "k": "d3",
+    "v": "e",
+    "dice": "En el rincón. Como siempre.",
+    "p": 0.6
+   },
+   {
+    "k": "e1",
+    "v": "e",
+    "dice": "Yo lo llamo cazar con paciencia.",
+    "p": 1.6
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "cueva",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "[Кры́са!:r]",
+      "de": "a2",
+      "s": "¡rata! (el que se esconde)",
+      "t": 100
+     },
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 440,
+      "y": 806,
+      "s": 0.75,
+      "cascos": 1
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": -70,
+      "y": 806,
+      "s": 1,
+      "cascos": 1,
+      "x2": 200,
+      "m": [
+       "a1",
+       "a1.b"
+      ],
+      "emos": [
+       [
+        "a2",
+        "enojo"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "cueva",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "Он сиди́т в [углу́:v]",
+      "de": "b2",
+      "a": "b5",
+      "s": "está sentado en el rincón",
+      "t": 76
+     },
+     {
+      "q": "tira",
+      "tx": "у́гол  →  в угл[у́:v]",
+      "de": "b5",
+      "s": "rincón → en el rincón",
+      "t": 76
+     },
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 440,
+      "y": 806,
+      "s": 0.8,
+      "cascos": 1,
+      "emo": "feliz"
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 140,
+      "y": 806,
+      "s": 1.05,
+      "cascos": 1,
+      "habla": [
+       "b2",
+       "b5"
+      ]
+     },
+     {
+      "q": "flecha",
+      "x1": 200,
+      "y1": 560,
+      "x2": 420,
+      "y2": 620,
+      "alto": 50,
+      "c": "v",
+      "de": "b2+.4",
+      "a": "b5"
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "parque",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "лес  →  в лес[у́:v]",
+      "de": "c2",
+      "s": "bosque → en el bosque",
+      "t": 76
+     },
+     {
+      "q": "ani",
+      "k": "oso",
+      "x": 270,
+      "y": 806,
+      "s": 1.2
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "pixel",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "a": "d2",
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "tira",
+      "tx": "Он в углу́!",
+      "de": "d2",
+      "t": 88
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "en el bosque",
+        "",
+        "t"
+       ],
+       [
+        "en el rincón",
+        "",
+        "v"
+       ]
+      ],
+      "ok": 1,
+      "p": "d2.b",
+      "r": "d3",
+      "y": 345,
+      "de": "d2",
+      "t": 34
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 140,
+      "y": 806,
+      "s": 1.05,
+      "cascos": 1,
+      "habla": [
+       "d2"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 440,
+      "y": 806,
+      "s": 0.8,
+      "cascos": 1
+     }
+    ]
+   },
+   {
+    "d": "e1",
+    "f": "cuarto",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.45,
+      "p": "caja",
+      "mira": 1
+     }
+    ]
+   }
+  ],
+  "g": "gamer"
+ },
+ {
   "id": "despacio",
   "t": "Cuando no entiendes nada",
   "d": "Поме́дленнее!",
@@ -4509,6 +5844,314 @@
     ]
    }
   ]
+ },
+ {
+  "id": "cangrejo",
+  "t": "¿Por qué me dicen cangrejo?",
+  "d": "рак · нуб",
+  "tema": "concordancia",
+  "nivel": "A2",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "Fallas tres tiros seguidos, y alguien te dice cangrejo.",
+    "p": 0.25
+   },
+   {
+    "k": "a2",
+    "v": "m",
+    "dice": "Ты рак!",
+    "p": 0.35
+   },
+   {
+    "k": "a3",
+    "v": "e",
+    "dice": "En los juegos, es el que juega fatal. Hoy suena a veterano, de partidas antiguas.",
+    "p": 0.7
+   },
+   {
+    "k": "b1",
+    "v": "e",
+    "dice": "El más común viene del inglés.",
+    "p": 0.2
+   },
+   {
+    "k": "b2",
+    "v": "f",
+    "dice": "Нуб.",
+    "p": 0.35
+   },
+   {
+    "k": "b3",
+    "v": "e",
+    "dice": "Novato. Y la palabra normal, sin burla:",
+    "p": 0.2
+   },
+   {
+    "k": "b4",
+    "v": "f",
+    "dice": "Новичо́к.",
+    "p": 0.35
+   },
+   {
+    "k": "b5",
+    "v": "e",
+    "dice": "Principiante. Viene de nuevo.",
+    "p": 0.7
+   },
+   {
+    "k": "c1",
+    "v": "e",
+    "dice": "¿Y tú qué contestas? Con dignidad:",
+    "p": 0.2
+   },
+   {
+    "k": "c2",
+    "v": "f",
+    "dice": "Я ещё учу́сь!",
+    "p": 0.35
+   },
+   {
+    "k": "c3",
+    "v": "e",
+    "dice": "¡Todavía estoy aprendiendo!",
+    "p": 0.7
+   },
+   {
+    "k": "d1",
+    "v": "e",
+    "dice": "Te toca. ¿Cuál es la palabra sin burla?",
+    "p": 2.8
+   },
+   {
+    "k": "d2",
+    "v": "f",
+    "dice": "Новичо́к.",
+    "p": 0.3
+   },
+   {
+    "k": "d3",
+    "v": "e",
+    "dice": "Principiante. Todos empezamos ahí.",
+    "p": 0.6
+   },
+   {
+    "k": "e1",
+    "v": "e",
+    "dice": "Hasta el mejor jugador fue, un día, un cangrejo.",
+    "p": 1.6
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "pixel",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "Ты [рак!:r]",
+      "de": "a2",
+      "s": "¡eres un cangrejo! (juegas fatal)",
+      "t": 100
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 150,
+      "y": 806,
+      "s": 1.05,
+      "cascos": 1,
+      "habla": [
+       "a2"
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "cangrejo",
+      "x": 400,
+      "y": 745,
+      "s": 1.3,
+      "de": "a1+2"
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 400,
+      "y": 806,
+      "s": 1,
+      "cascos": 1,
+      "a": "a1+2"
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "liso",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "[нуб:r]",
+      "de": "b2",
+      "a": "b4",
+      "s": "novato (con burla)",
+      "t": 100
+     },
+     {
+      "q": "tira",
+      "tx": "[нов:v]ичо́к",
+      "de": "b4",
+      "s": "principiante",
+      "t": 90
+     },
+     {
+      "q": "piezas",
+      "l": [
+       [
+        "но́вый",
+        "nuevo",
+        "v",
+        "b5"
+       ],
+       [
+        "→",
+        "",
+        "n"
+       ],
+       [
+        "новичо́к",
+        "principiante",
+        "n",
+        "b5+.8"
+       ]
+      ],
+      "y": 420,
+      "de": "b5",
+      "t": 40
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 270,
+      "y": 806,
+      "s": 1.05,
+      "cascos": 1,
+      "habla": [
+       "b2",
+       "b4"
+      ]
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "setup",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "Я ещё [учу́сь!:v]",
+      "de": "c2",
+      "s": "¡todavía estoy aprendiendo!",
+      "t": 76
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 160,
+      "y": 806,
+      "s": 1.1,
+      "cascos": 1,
+      "habla": [
+       "c2"
+      ],
+      "emos": [
+       [
+        "c3",
+        "feliz"
+       ]
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "monitor",
+      "x": 400,
+      "y": 740,
+      "s": 1.2,
+      "seco": 1
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "pixel",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "a": "d2",
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "tira",
+      "tx": "[новичо́к:v]",
+      "de": "d2",
+      "s": "principiante",
+      "t": 90
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "нуб",
+        "",
+        "r"
+       ],
+       [
+        "новичо́к",
+        "",
+        "v"
+       ]
+      ],
+      "ok": 1,
+      "p": "d1.b",
+      "r": "d2",
+      "y": 345,
+      "t": 38
+     },
+     {
+      "q": "obj",
+      "k": "cangrejo",
+      "x": 270,
+      "y": 735,
+      "s": 1.5
+     }
+    ]
+   },
+   {
+    "d": "e1",
+    "f": "pixel",
+    "e": [
+     {
+      "q": "obj",
+      "k": "cangrejo",
+      "x": 190,
+      "y": 745,
+      "s": 1.2
+     },
+     {
+      "q": "obj",
+      "k": "trofeo",
+      "x": 390,
+      "y": 740,
+      "s": 1.2
+     }
+    ]
+   }
+  ],
+  "ir": "#tema/reflexivos",
+  "g": "gamer"
  },
  {
   "id": "precio",
@@ -5611,6 +7254,391 @@
   ]
  },
  {
+  "id": "carga",
+  "t": "El que carga con todo",
+  "d": "Тащи́!",
+  "tema": "presente",
+  "nivel": "B1",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "Quedas tú solo contra cinco. Todo el equipo te grita:",
+    "p": 0.2
+   },
+   {
+    "k": "a2",
+    "v": "m",
+    "dice": "Тащи́!",
+    "p": 0.35
+   },
+   {
+    "k": "a3",
+    "v": "e",
+    "dice": "¡Arrastra! O sea: carga con el equipo.",
+    "p": 0.7
+   },
+   {
+    "k": "b1",
+    "v": "e",
+    "dice": "El verbo de siempre es arrastrar. Una maleta, por ejemplo.",
+    "p": 0.2
+   },
+   {
+    "k": "b2",
+    "v": "f",
+    "dice": "Он та́щит чемода́н.",
+    "p": 0.35
+   },
+   {
+    "k": "b3",
+    "v": "e",
+    "dice": "Arrastra una maleta.",
+    "p": 0.5
+   },
+   {
+    "k": "b4",
+    "v": "e",
+    "dice": "Y en la partida:",
+    "p": 0.2
+   },
+   {
+    "k": "b5",
+    "v": "f",
+    "dice": "Он та́щит!",
+    "p": 0.35
+   },
+   {
+    "k": "b6",
+    "v": "e",
+    "dice": "¡Está cargando con todos!",
+    "p": 0.7
+   },
+   {
+    "k": "c1",
+    "v": "e",
+    "dice": "La fuerza salta. En yo, va al final. En los demás, al principio.",
+    "p": 0.25
+   },
+   {
+    "k": "c2",
+    "v": "f",
+    "dice": "Я тащу́. Ты та́щишь. Он та́щит.",
+    "p": 0.7
+   },
+   {
+    "k": "d1",
+    "v": "e",
+    "dice": "Te toca. Eres el héroe. ¿Cómo dices: yo cargo?",
+    "p": 2.8
+   },
+   {
+    "k": "d2",
+    "v": "m",
+    "dice": "Я тащу́!",
+    "p": 0.3
+   },
+   {
+    "k": "d3",
+    "v": "e",
+    "dice": "Fuerza al final. Como los héroes.",
+    "p": 0.6
+   },
+   {
+    "k": "e1",
+    "v": "e",
+    "dice": "A mí me cargan. Literalmente. Del sofá a la cama.",
+    "p": 1.6
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "pixel",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "[Тащи́!:v]",
+      "de": "a2",
+      "s": "¡carga con el equipo!",
+      "t": 110
+     },
+     {
+      "q": "vida",
+      "y": 300,
+      "v": 0.15,
+      "de": "a1",
+      "a": "a2"
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 140,
+      "y": 806,
+      "s": 1.15,
+      "cascos": 1,
+      "emos": [
+       [
+        "a2",
+        "enojo"
+       ]
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "fantasma",
+      "x": 300,
+      "y": 640,
+      "s": 0.75,
+      "de": "a1+0.3",
+      "flota": 1
+     },
+     {
+      "q": "obj",
+      "k": "fantasma",
+      "x": 385,
+      "y": 640,
+      "s": 0.75,
+      "de": "a1+0.5",
+      "flota": 1
+     },
+     {
+      "q": "obj",
+      "k": "fantasma",
+      "x": 470,
+      "y": 640,
+      "s": 0.75,
+      "de": "a1+0.7",
+      "flota": 1
+     },
+     {
+      "q": "obj",
+      "k": "fantasma",
+      "x": 300,
+      "y": 735,
+      "s": 0.75,
+      "de": "a1+0.9",
+      "flota": 1
+     },
+     {
+      "q": "obj",
+      "k": "fantasma",
+      "x": 385,
+      "y": 735,
+      "s": 0.75,
+      "de": "a1+1.1",
+      "flota": 1
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "calle",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "Он [та́щит:v] чемода́н",
+      "de": "b2",
+      "s": "arrastra una maleta",
+      "t": 76
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": -60,
+      "y": 806,
+      "s": 1.1,
+      "x2": 330,
+      "m": [
+       "b1",
+       "b3.b"
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "maleta",
+      "x": -210,
+      "y": 756,
+      "x2": 180,
+      "y2": 756,
+      "m": [
+       "b1",
+       "b3.b"
+      ],
+      "s": 1,
+      "seco": 1
+     }
+    ]
+   },
+   {
+    "d": "b4",
+    "f": "pixel",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "Он [та́щит!:v]",
+      "de": "b5",
+      "s": "¡carga con todos!",
+      "t": 90
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 390,
+      "y": 806,
+      "s": 1.2,
+      "cascos": 1,
+      "emo": "enojo"
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 80,
+      "y": 806,
+      "s": 0.75,
+      "cascos": 1
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 215,
+      "y": 806,
+      "s": 0.75,
+      "cascos": 1,
+      "p": "sienta"
+     },
+     {
+      "q": "obj",
+      "k": "trofeo",
+      "x": 390,
+      "y": 520,
+      "s": 0.8,
+      "de": "b6"
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "liso",
+    "e": [
+     {
+      "q": "carta",
+      "x": 270,
+      "y": 340,
+      "c": "v",
+      "l": [
+       [
+        "я тащу́",
+        44,
+        -58
+       ],
+       [
+        "ты та́щишь",
+        44,
+        2
+       ],
+       [
+        "он та́щит",
+        44,
+        62
+       ]
+      ],
+      "de": "c2",
+      "w": 330,
+      "h": 220
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 270,
+      "y": 806,
+      "s": 1.1,
+      "cascos": 1,
+      "habla": [
+       "c2"
+      ]
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "pixel",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "a": "d2",
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "tira",
+      "tx": "Я [тащу́!:v]",
+      "de": "d2",
+      "s": "¡yo cargo!",
+      "t": 96
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "та́щу",
+        "",
+        "t"
+       ],
+       [
+        "тащу́",
+        "",
+        "v"
+       ]
+      ],
+      "ok": 1,
+      "p": "d1.b",
+      "r": "d2",
+      "y": 345
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.25,
+      "cascos": 1,
+      "habla": [
+       "d2"
+      ],
+      "emos": [
+       [
+        "d1",
+        "enojo"
+       ],
+       [
+        "d2.b",
+        "feliz"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "d": "e1",
+    "f": "cuarto2",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 812,
+      "s": 1.45,
+      "p": "duerme"
+     }
+    ]
+   }
+  ],
+  "g": "gamer"
+ },
+ {
   "id": "oye",
   "t": "Cómo empieza un buen chisme",
   "d": "Слу́шай! Представля́ешь?",
@@ -6657,6 +8685,431 @@
     ]
    }
   ]
+ },
+ {
+  "id": "detras",
+  "t": "¡Detrás de ti!",
+  "d": "сза́ди, сле́ва, спра́ва",
+  "tema": "lugar",
+  "nivel": "A1",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "Esta palabra te salva la vida. En el juego, y en la calle.",
+    "p": 0.25
+   },
+   {
+    "k": "a2",
+    "v": "f",
+    "dice": "Сза́ди!",
+    "p": 0.4
+   },
+   {
+    "k": "a3",
+    "v": "e",
+    "dice": "¡Detrás!",
+    "p": 0.7
+   },
+   {
+    "k": "b1",
+    "v": "e",
+    "dice": "Las otras tres:",
+    "p": 0.2
+   },
+   {
+    "k": "b2",
+    "v": "f",
+    "dice": "Сле́ва!",
+    "p": 0.3
+   },
+   {
+    "k": "b3",
+    "v": "e",
+    "dice": "¡A la izquierda!",
+    "p": 0.45
+   },
+   {
+    "k": "b4",
+    "v": "f",
+    "dice": "Спра́ва!",
+    "p": 0.3
+   },
+   {
+    "k": "b5",
+    "v": "e",
+    "dice": "¡A la derecha!",
+    "p": 0.45
+   },
+   {
+    "k": "b6",
+    "v": "f",
+    "dice": "Впереди́!",
+    "p": 0.3
+   },
+   {
+    "k": "b7",
+    "v": "e",
+    "dice": "¡Adelante, enfrente!",
+    "p": 0.7
+   },
+   {
+    "k": "c1",
+    "v": "e",
+    "dice": "Y para avisar de cualquier peligro:",
+    "p": 0.2
+   },
+   {
+    "k": "c2",
+    "v": "m",
+    "dice": "Осторо́жно!",
+    "p": 0.35
+   },
+   {
+    "k": "c3",
+    "v": "e",
+    "dice": "¡Cuidado!",
+    "p": 0.7
+   },
+   {
+    "k": "d1",
+    "v": "e",
+    "dice": "Te toca. ¿De dónde viene?",
+    "p": 0.2
+   },
+   {
+    "k": "d2",
+    "v": "m",
+    "dice": "Спра́ва!",
+    "p": 2.5
+   },
+   {
+    "k": "d3",
+    "v": "e",
+    "dice": "De la derecha.",
+    "p": 0.5
+   },
+   {
+    "k": "d4",
+    "v": "e",
+    "dice": "¿Y ahora?",
+    "p": 0.2
+   },
+   {
+    "k": "d5",
+    "v": "m",
+    "dice": "Сза́ди!",
+    "p": 2.5
+   },
+   {
+    "k": "d6",
+    "v": "e",
+    "dice": "Detrás. Demasiado tarde.",
+    "p": 0.6
+   },
+   {
+    "k": "e1",
+    "v": "e",
+    "dice": "Nadie sorprende a un gato. Bueno, casi nadie.",
+    "p": 1.6
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "cueva",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "[Сза́ди!:r]",
+      "de": "a2",
+      "s": "¡detrás!",
+      "t": 104
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 330,
+      "y": 806,
+      "s": 1.2,
+      "cascos": 1,
+      "mira": 1,
+      "emos": [
+       [
+        "a3",
+        "triste"
+       ]
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "fantasma",
+      "x": 110,
+      "y": 640,
+      "s": 1.1,
+      "de": "a1+1.5",
+      "flota": 1
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "pixel",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "[Сле́ва!:v]",
+      "de": "b2",
+      "a": "b4",
+      "s": "¡a la izquierda!",
+      "t": 96
+     },
+     {
+      "q": "tira",
+      "tx": "[Спра́ва!:t]",
+      "de": "b4",
+      "a": "b6",
+      "s": "¡a la derecha!",
+      "t": 96
+     },
+     {
+      "q": "tira",
+      "tx": "[Впереди́!:b]",
+      "de": "b6",
+      "s": "¡enfrente!",
+      "t": 92
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 270,
+      "y": 806,
+      "s": 1.1,
+      "cascos": 1,
+      "habla": [
+       "b2",
+       "b4",
+       "b6"
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "fantasma",
+      "x": 75,
+      "y": 620,
+      "s": 1,
+      "de": "b2",
+      "a": "b4",
+      "flota": 1
+     },
+     {
+      "q": "obj",
+      "k": "fantasma",
+      "x": 465,
+      "y": 620,
+      "s": 1,
+      "de": "b4",
+      "a": "b6",
+      "flota": 1
+     },
+     {
+      "q": "obj",
+      "k": "fantasma",
+      "x": 270,
+      "y": 470,
+      "s": 1,
+      "de": "b6",
+      "flota": 1
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "cueva",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "[Осторо́жно!:r]",
+      "de": "c2",
+      "s": "¡cuidado!",
+      "t": 76
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 270,
+      "y": 806,
+      "s": 1.2,
+      "cascos": 1,
+      "habla": [
+       "c2"
+      ],
+      "emo": "triste"
+     },
+     {
+      "q": "obj",
+      "k": "fuego",
+      "x": 90,
+      "y": 730,
+      "s": 1.2
+     },
+     {
+      "q": "obj",
+      "k": "fuego",
+      "x": 450,
+      "y": 730,
+      "s": 1.2
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "pixel",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "a": "d2",
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "tira",
+      "tx": "Спра́ва!",
+      "de": "d2",
+      "t": 92
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "izquierda",
+        "←",
+        "v"
+       ],
+       [
+        "derecha",
+        "→",
+        "t"
+       ]
+      ],
+      "ok": 1,
+      "p": "d2.b",
+      "r": "d3",
+      "y": 345,
+      "de": "d2",
+      "t": 36
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.1,
+      "cascos": 1
+     },
+     {
+      "q": "obj",
+      "k": "fantasma",
+      "x": 465,
+      "y": 640,
+      "s": 1,
+      "de": "d3",
+      "flota": 1
+     }
+    ]
+   },
+   {
+    "d": "d4",
+    "f": "cueva",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Otra más",
+      "y": 190,
+      "a": "d5",
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "tira",
+      "tx": "Сза́ди!",
+      "de": "d5",
+      "t": 92
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "enfrente",
+        "",
+        "b"
+       ],
+       [
+        "detrás",
+        "",
+        "r"
+       ]
+      ],
+      "ok": 1,
+      "p": "d5.b",
+      "r": "d6",
+      "y": 345,
+      "de": "d5",
+      "t": 36
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 320,
+      "y": 806,
+      "s": 1.1,
+      "cascos": 1,
+      "emos": [
+       [
+        "d6",
+        "triste"
+       ]
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "fantasma",
+      "x": 110,
+      "y": 650,
+      "s": 1.1,
+      "de": "d6",
+      "flota": 1
+     }
+    ]
+   },
+   {
+    "d": "e1",
+    "f": "noche",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 330,
+      "y": 806,
+      "s": 1.2,
+      "cascos": 1,
+      "emo": "feliz"
+     },
+     {
+      "q": "obj",
+      "k": "fantasma",
+      "x": 110,
+      "y": 640,
+      "s": 1,
+      "de": "e1+1.8",
+      "flota": 1
+     }
+    ]
+   }
+  ],
+  "g": "gamer"
  },
  {
   "id": "comosedice",
@@ -7802,6 +10255,386 @@
    }
   ],
   "ir": "#numeros/c"
+ },
+ {
+  "id": "ayuda",
+  "t": "Órdenes para tu equipo",
+  "d": "Прикро́й! Жди!",
+  "tema": "imperativo",
+  "nivel": "A2",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "Sin equipo no hay victoria. Aprende a pedir.",
+    "p": 0.25
+   },
+   {
+    "k": "a2",
+    "v": "f",
+    "dice": "Помоги́!",
+    "p": 0.35
+   },
+   {
+    "k": "a3",
+    "v": "e",
+    "dice": "¡Ayúdame!",
+    "p": 0.7
+   },
+   {
+    "k": "b1",
+    "v": "f",
+    "dice": "Прикро́й меня́!",
+    "p": 0.3
+   },
+   {
+    "k": "b2",
+    "v": "e",
+    "dice": "¡Cúbreme!",
+    "p": 0.5
+   },
+   {
+    "k": "b3",
+    "v": "f",
+    "dice": "Жди!",
+    "p": 0.3
+   },
+   {
+    "k": "b4",
+    "v": "e",
+    "dice": "¡Espera!",
+    "p": 0.5
+   },
+   {
+    "k": "b5",
+    "v": "f",
+    "dice": "Бежи́м!",
+    "p": 0.3
+   },
+   {
+    "k": "b6",
+    "v": "e",
+    "dice": "¡Corramos!",
+    "p": 0.7
+   },
+   {
+    "k": "c1",
+    "v": "e",
+    "dice": "Si es a todo el grupo, pégale te al final.",
+    "p": 0.25
+   },
+   {
+    "k": "c2",
+    "v": "f",
+    "dice": "Помоги́те!",
+    "p": 0.35
+   },
+   {
+    "k": "c3",
+    "v": "e",
+    "dice": "¡Ayúdenme! Esta también sirve en una emergencia de verdad.",
+    "p": 0.7
+   },
+   {
+    "k": "d1",
+    "v": "e",
+    "dice": "Te toca. Tu compañero quiere entrar solo. ¿Cómo lo frenas?",
+    "p": 2.8
+   },
+   {
+    "k": "d2",
+    "v": "f",
+    "dice": "Жди!",
+    "p": 0.3
+   },
+   {
+    "k": "d3",
+    "v": "e",
+    "dice": "¡Espera! La otra es: corramos.",
+    "p": 0.6
+   },
+   {
+    "k": "e1",
+    "v": "e",
+    "dice": "Pedir ayuda no es perder. Es cooperativo.",
+    "p": 1.6
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "cueva",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "[Помоги́!:v]",
+      "de": "a2",
+      "s": "¡ayúdame!",
+      "t": 96
+     },
+     {
+      "q": "vida",
+      "y": 330,
+      "v": 0.7,
+      "de": "a1",
+      "v2": 0.15,
+      "m": [
+       "a1",
+       "a2.b"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 270,
+      "y": 806,
+      "s": 1.2,
+      "cascos": 1,
+      "habla": [
+       "a2"
+      ],
+      "emos": [
+       [
+        "a2",
+        "triste"
+       ]
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "fantasma",
+      "x": 90,
+      "y": 630,
+      "s": 0.9,
+      "de": "a1+.8",
+      "flota": 1
+     },
+     {
+      "q": "obj",
+      "k": "fantasma",
+      "x": 450,
+      "y": 630,
+      "s": 0.9,
+      "de": "a1+1.2",
+      "flota": 1
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "pixel",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "[Прикро́й:v] меня́!",
+      "de": "b1",
+      "a": "b3",
+      "s": "¡cúbreme!",
+      "t": 76
+     },
+     {
+      "q": "tira",
+      "tx": "[Жди!:r]",
+      "de": "b3",
+      "a": "b5",
+      "s": "¡espera!",
+      "t": 104
+     },
+     {
+      "q": "tira",
+      "tx": "[Бежи́м!:t]",
+      "de": "b5",
+      "s": "¡corramos!",
+      "t": 96
+     },
+     {
+      "q": "obj",
+      "k": "escudo",
+      "x": 400,
+      "y": 560,
+      "s": 1.2,
+      "de": "b1",
+      "a": "b3"
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 150,
+      "y": 806,
+      "s": 1.05,
+      "cascos": 1,
+      "a": "b5",
+      "habla": [
+       "b1",
+       "b3"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 400,
+      "y": 806,
+      "s": 1.05,
+      "cascos": 1,
+      "a": "b5"
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 150,
+      "y": 806,
+      "s": 1.05,
+      "cascos": 1,
+      "x2": 640,
+      "m": [
+       "b5",
+       "b6.b"
+      ],
+      "de": "b5",
+      "seco": 1
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 400,
+      "y": 806,
+      "s": 1.05,
+      "cascos": 1,
+      "x2": 880,
+      "m": [
+       "b5",
+       "b6.b"
+      ],
+      "de": "b5",
+      "seco": 1
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "liso",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "помоги́[те!:v]",
+      "de": "c2",
+      "s": "¡ayúdenme! · ¡ayúdeme!",
+      "t": 92
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 270,
+      "y": 806,
+      "s": 1.2,
+      "cascos": 1,
+      "habla": [
+       "c2"
+      ]
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "cueva",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "a": "d2",
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "tira",
+      "tx": "[Жди!:r]",
+      "de": "d2",
+      "s": "¡espera!",
+      "t": 104
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "Бежи́м!",
+        "",
+        "t"
+       ],
+       [
+        "Жди!",
+        "",
+        "r"
+       ]
+      ],
+      "ok": 1,
+      "p": "d1.b",
+      "r": "d2",
+      "y": 345
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 130,
+      "y": 806,
+      "s": 1.05,
+      "cascos": 1,
+      "habla": [
+       "d2"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 330,
+      "y": 806,
+      "s": 1.05,
+      "cascos": 1
+     },
+     {
+      "q": "obj",
+      "k": "fuego",
+      "x": 470,
+      "y": 740,
+      "s": 1.1
+     }
+    ]
+   },
+   {
+    "d": "e1",
+    "f": "pixel",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 110,
+      "y": 806,
+      "s": 0.9,
+      "cascos": 1,
+      "emo": "feliz"
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 270,
+      "y": 806,
+      "s": 0.95,
+      "cascos": 1,
+      "emo": "feliz"
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 430,
+      "y": 806,
+      "s": 0.95,
+      "cascos": 1,
+      "emo": "feliz"
+     }
+    ]
+   }
+  ],
+  "g": "gamer"
  },
  {
   "id": "suerte",
@@ -8957,6 +11790,344 @@
   ]
  },
  {
+  "id": "excusas",
+  "t": "Excusas para cuando pierdes",
+  "d": "У меня́ лага́ет!",
+  "tema": "gustar",
+  "nivel": "A2",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "Perdiste. Pero no fue culpa tuya. Nunca es culpa tuya.",
+    "p": 0.25
+   },
+   {
+    "k": "a2",
+    "v": "m",
+    "dice": "У меня́ лага́ет!",
+    "p": 0.35
+   },
+   {
+    "k": "a3",
+    "v": "e",
+    "dice": "¡Tengo lag! Se me traba.",
+    "p": 0.7
+   },
+   {
+    "k": "b1",
+    "v": "e",
+    "dice": "Otra clásica.",
+    "p": 0.2
+   },
+   {
+    "k": "b2",
+    "v": "f",
+    "dice": "У меня́ мы́шка слома́лась!",
+    "p": 0.35
+   },
+   {
+    "k": "b3",
+    "v": "e",
+    "dice": "¡Se me rompió el ratón! La misma palabra para el de la mesa, y el del queso.",
+    "p": 0.7
+   },
+   {
+    "k": "c1",
+    "v": "e",
+    "dice": "Y la definitiva.",
+    "p": 0.2
+   },
+   {
+    "k": "c2",
+    "v": "m",
+    "dice": "Он чи́тер!",
+    "p": 0.35
+   },
+   {
+    "k": "c3",
+    "v": "e",
+    "dice": "¡Es un tramposo!",
+    "p": 0.5
+   },
+   {
+    "k": "c4",
+    "v": "e",
+    "dice": "Fíjate en el truco: en mí pasa algo. No lo hice yo.",
+    "p": 0.25
+   },
+   {
+    "k": "c5",
+    "v": "f",
+    "dice": "У меня́…",
+    "p": 0.7
+   },
+   {
+    "k": "d1",
+    "v": "e",
+    "dice": "Te toca. La pantalla se congela. ¿Qué gritas?",
+    "p": 2.8
+   },
+   {
+    "k": "d2",
+    "v": "m",
+    "dice": "У меня́ лага́ет!",
+    "p": 0.3
+   },
+   {
+    "k": "d3",
+    "v": "e",
+    "dice": "Se me traba. Y quizás hasta es verdad.",
+    "p": 0.6
+   },
+   {
+    "k": "e1",
+    "v": "e",
+    "dice": "A mí no se me rompió el ratón. Se me escapó.",
+    "p": 1.7
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "setup",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "У меня́ [лага́ет!:v]",
+      "de": "a2",
+      "s": "¡se me traba! ¡tengo lag!",
+      "t": 76
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 160,
+      "y": 806,
+      "s": 1.1,
+      "cascos": 1,
+      "emo": "triste",
+      "habla": [
+       "a2"
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "monitor",
+      "x": 400,
+      "y": 740,
+      "s": 1.2,
+      "seco": 1
+     },
+     {
+      "q": "txt",
+      "tx": "DERROTA",
+      "y": 230,
+      "a": "a2",
+      "t": 88,
+      "g": 800
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "setup",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "У меня́ [мы́шка:v] слома́лась!",
+      "de": "b2",
+      "s": "¡se me rompió el ratón!",
+      "t": 76
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 140,
+      "y": 806,
+      "s": 1.05,
+      "cascos": 1,
+      "habla": [
+       "b2"
+      ],
+      "emos": [
+       [
+        "b2",
+        "triste"
+       ]
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "raton",
+      "x": 300,
+      "y": 770,
+      "s": 1.1,
+      "de": "b2"
+     },
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 440,
+      "y": 806,
+      "s": 0.85,
+      "de": "b3+2.2"
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "pixel",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "Он [чи́тер!:r]",
+      "de": "c2",
+      "a": "c5",
+      "s": "¡es un tramposo!",
+      "t": 96
+     },
+     {
+      "q": "tira",
+      "tx": "[У меня́:v]…",
+      "de": "c5",
+      "s": "en mí, a mí me pasa…",
+      "t": 96
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 140,
+      "y": 806,
+      "s": 1.05,
+      "cascos": 1,
+      "habla": [
+       "c2"
+      ],
+      "emos": [
+       [
+        "c2",
+        "enojo"
+       ]
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "oso",
+      "x": 400,
+      "y": 806,
+      "s": 1.2,
+      "cascos": 1,
+      "emo": "feliz"
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "setup",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "a": "d2",
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "tira",
+      "tx": "У меня́ [лага́ет!:v]",
+      "de": "d2",
+      "s": "¡se me traba!",
+      "t": 76
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "Он чи́тер!",
+        "",
+        "r"
+       ],
+       [
+        "Лага́ет!",
+        "",
+        "v"
+       ]
+      ],
+      "ok": 1,
+      "p": "d1.b",
+      "r": "d2",
+      "y": 345,
+      "t": 38
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 160,
+      "y": 806,
+      "s": 1.1,
+      "cascos": 1,
+      "habla": [
+       "d2"
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "monitor",
+      "x": 400,
+      "y": 740,
+      "s": 1.2,
+      "seco": 1
+     }
+    ]
+   },
+   {
+    "d": "e1",
+    "f": "noche",
+    "e": [
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 90,
+      "y": 812,
+      "s": 0.8,
+      "x2": 640,
+      "m": [
+       "e1+1.5",
+       "e1.b+1"
+      ],
+      "seco": 1
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.25,
+      "mira": 1,
+      "a": "e1.b+.4"
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": -60,
+      "y": 806,
+      "s": 1.1,
+      "x2": 400,
+      "m": [
+       "e1.b+.4",
+       "e1.b+2"
+      ],
+      "de": "e1.b+.4",
+      "seco": 1
+     }
+    ]
+   }
+  ],
+  "g": "gamer"
+ },
+ {
   "id": "enserio",
   "t": "¿En serio?",
   "d": "Серьёзно? Не мо́жет быть!",
@@ -9986,6 +13157,328 @@
     ]
    }
   ]
+ },
+ {
+  "id": "imba",
+  "t": "De injusto a genial",
+  "d": "и́мба",
+  "tema": "concordancia",
+  "nivel": "A2",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "Un arma demasiado fuerte. Nadie puede contra ella.",
+    "p": 0.2
+   },
+   {
+    "k": "a2",
+    "v": "m",
+    "dice": "Э́то и́мба!",
+    "p": 0.35
+   },
+   {
+    "k": "a3",
+    "v": "e",
+    "dice": "Viene de desequilibrado, en inglés. Es lo que está roto, de tan bueno.",
+    "p": 0.7
+   },
+   {
+    "k": "b1",
+    "v": "e",
+    "dice": "Pero se escapó de los juegos. Hoy, cualquier cosa genial lo es.",
+    "p": 0.2
+   },
+   {
+    "k": "b2",
+    "v": "f",
+    "dice": "Э́тот борщ — и́мба!",
+    "p": 0.35
+   },
+   {
+    "k": "b3",
+    "v": "e",
+    "dice": "Esta sopa es una locura.",
+    "p": 0.5
+   },
+   {
+    "k": "b4",
+    "v": "f",
+    "dice": "Э́та пе́сня — и́мба!",
+    "p": 0.35
+   },
+   {
+    "k": "b5",
+    "v": "e",
+    "dice": "Esta canción es una locura.",
+    "p": 0.7
+   },
+   {
+    "k": "c1",
+    "v": "e",
+    "dice": "¿Viste el cambio? Con sopa, masculino. Con canción, femenino.",
+    "p": 0.25
+   },
+   {
+    "k": "c2",
+    "v": "f",
+    "dice": "Э́тот. Э́та.",
+    "p": 0.7
+   },
+   {
+    "k": "d1",
+    "v": "e",
+    "dice": "Te toca. Este pescado es una locura. Pescado es femenino.",
+    "p": 2.8
+   },
+   {
+    "k": "d2",
+    "v": "f",
+    "dice": "Э́та ры́ба — и́мба!",
+    "p": 0.3
+   },
+   {
+    "k": "d3",
+    "v": "e",
+    "dice": "Femenino. Y delicioso.",
+    "p": 0.6
+   },
+   {
+    "k": "e1",
+    "v": "e",
+    "dice": "El gato siempre estuvo roto. Nueve vidas, y sin parche.",
+    "p": 1.6
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "cueva",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "Э́то [и́мба!:v]",
+      "de": "a2",
+      "s": "¡está roto! (demasiado fuerte)",
+      "t": 92
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 160,
+      "y": 806,
+      "s": 1.1,
+      "cascos": 1,
+      "habla": [
+       "a2"
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "espada",
+      "x": 390,
+      "y": 600,
+      "s": 2,
+      "flota": 1
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "cocina",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "[Э́тот:b] борщ — и́мба!",
+      "de": "b2",
+      "a": "b4",
+      "s": "esta sopa es una locura",
+      "t": 76
+     },
+     {
+      "q": "tira",
+      "tx": "[Э́та:v] пе́сня — и́мба!",
+      "de": "b4",
+      "s": "esta canción es una locura",
+      "t": 76
+     },
+     {
+      "q": "obj",
+      "k": "borsch",
+      "x": 400,
+      "y": 730,
+      "s": 1.4,
+      "a": "b4"
+     },
+     {
+      "q": "txt",
+      "tx": "♪ ♫",
+      "y": 560,
+      "de": "b4",
+      "x": 400,
+      "t": 110,
+      "g": 800
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 170,
+      "y": 806,
+      "s": 1.1,
+      "habla": [
+       "b2",
+       "b4"
+      ],
+      "emos": [
+       [
+        "b3",
+        "feliz"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "liso",
+    "e": [
+     {
+      "q": "carta",
+      "x": 144,
+      "y": 330,
+      "c": "b",
+      "l": [
+       [
+        "э́тот",
+        56,
+        -6
+       ],
+       [
+        "él",
+        32,
+        50
+       ]
+      ],
+      "de": "c1+1",
+      "h": 200
+     },
+     {
+      "q": "carta",
+      "x": 396,
+      "y": 330,
+      "c": "v",
+      "l": [
+       [
+        "э́та",
+        56,
+        -6
+       ],
+       [
+        "ella",
+        32,
+        50
+       ]
+      ],
+      "de": "c1+2.4",
+      "h": 200
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 270,
+      "y": 806,
+      "s": 1.1,
+      "habla": [
+       "c2"
+      ]
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "cocina",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "a": "d2",
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "tira",
+      "tx": "[Э́та:v] ры́ба — и́мба!",
+      "de": "d2",
+      "s": "este pescado es una locura",
+      "t": 76
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "э́тот",
+        "",
+        "b"
+       ],
+       [
+        "э́та",
+        "",
+        "v"
+       ]
+      ],
+      "ok": 1,
+      "p": "d1.b",
+      "r": "d2",
+      "y": 345
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 170,
+      "y": 806,
+      "s": 1.1,
+      "emos": [
+       [
+        "d2",
+        "feliz"
+       ]
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "pez",
+      "x": 400,
+      "y": 700,
+      "s": 1.3,
+      "flota": 1
+     }
+    ]
+   },
+   {
+    "d": "e1",
+    "f": "pixel",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.3,
+      "cascos": 1,
+      "emo": "feliz"
+     },
+     {
+      "q": "txt",
+      "tx": "♥ × 9",
+      "y": 250,
+      "t": 110,
+      "g": 800
+     }
+    ]
+   }
+  ],
+  "g": "gamer"
  },
  {
   "id": "davai",
@@ -11218,6 +14711,332 @@
   ]
  },
  {
+  "id": "arde",
+  "t": "Cuando te arde la partida",
+  "d": "бомби́т",
+  "tema": "gustar",
+  "nivel": "B1",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "Pierdes cinco seguidas. Se te sube la sangre. En ruso:",
+    "p": 0.2
+   },
+   {
+    "k": "a2",
+    "v": "m",
+    "dice": "У меня́ бомби́т!",
+    "p": 0.35
+   },
+   {
+    "k": "a3",
+    "v": "e",
+    "dice": "Me está bombardeando por dentro. O sea: estoy que exploto.",
+    "p": 0.7
+   },
+   {
+    "k": "b1",
+    "v": "e",
+    "dice": "Y si el que arde es otro:",
+    "p": 0.2
+   },
+   {
+    "k": "b2",
+    "v": "f",
+    "dice": "У него́ подгора́ет.",
+    "p": 0.35
+   },
+   {
+    "k": "b3",
+    "v": "e",
+    "dice": "Se le está quemando. Es un verbo de cocina.",
+    "p": 0.7
+   },
+   {
+    "k": "c1",
+    "v": "e",
+    "dice": "¿Qué se le dice a alguien así?",
+    "p": 0.2
+   },
+   {
+    "k": "c2",
+    "v": "f",
+    "dice": "Споко́йно!",
+    "p": 0.35
+   },
+   {
+    "k": "c3",
+    "v": "e",
+    "dice": "Tranquilo.",
+    "p": 0.45
+   },
+   {
+    "k": "c4",
+    "v": "f",
+    "dice": "Э́то про́сто игра́.",
+    "p": 0.35
+   },
+   {
+    "k": "c5",
+    "v": "e",
+    "dice": "Es solo un juego. Dilo, y corre.",
+    "p": 0.7
+   },
+   {
+    "k": "d1",
+    "v": "e",
+    "dice": "Te toca. El oso tiró el control. ¿Qué le dices?",
+    "p": 2.8
+   },
+   {
+    "k": "d2",
+    "v": "f",
+    "dice": "Споко́йно!",
+    "p": 0.3
+   },
+   {
+    "k": "d3",
+    "v": "e",
+    "dice": "Tranquilo. La otra, es echarle gasolina.",
+    "p": 0.6
+   },
+   {
+    "k": "e1",
+    "v": "e",
+    "dice": "Si te arde, descansa. La partida siempre vuelve.",
+    "p": 1.6
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "setup",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "У меня́ [бомби́т!:r]",
+      "de": "a2",
+      "s": "¡estoy que exploto!",
+      "t": 76
+     },
+     {
+      "q": "ani",
+      "k": "oso",
+      "x": 160,
+      "y": 806,
+      "s": 1.15,
+      "cascos": 1,
+      "habla": [
+       "a2"
+      ],
+      "emo": "enojo"
+     },
+     {
+      "q": "obj",
+      "k": "fuego",
+      "x": 160,
+      "y": 500,
+      "s": 1,
+      "de": "a2"
+     },
+     {
+      "q": "obj",
+      "k": "monitor",
+      "x": 400,
+      "y": 740,
+      "s": 1.2,
+      "seco": 1
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "cocina",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "У него́ [подгора́ет:r]",
+      "de": "b2",
+      "s": "se le está quemando",
+      "t": 76
+     },
+     {
+      "q": "obj",
+      "k": "blin",
+      "x": 270,
+      "y": 760,
+      "s": 1
+     },
+     {
+      "q": "obj",
+      "k": "fuego",
+      "x": 270,
+      "y": 690,
+      "s": 1,
+      "de": "b2"
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 420,
+      "y": 806,
+      "s": 0.95,
+      "habla": [
+       "b2"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "oso",
+      "x": 110,
+      "y": 806,
+      "s": 1,
+      "emo": "enojo"
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "parque",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "[Споко́йно!:t]",
+      "de": "c2",
+      "a": "c4",
+      "s": "¡tranquilo!",
+      "t": 76
+     },
+     {
+      "q": "tira",
+      "tx": "Э́то про́сто [игра́:v]",
+      "de": "c4",
+      "s": "es solo un juego",
+      "t": 76
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 140,
+      "y": 806,
+      "s": 1.05,
+      "habla": [
+       "c2",
+       "c4"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "oso",
+      "x": 400,
+      "y": 806,
+      "s": 1.2,
+      "emo": "enojo"
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "setup",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "a": "d2",
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "tira",
+      "tx": "[Споко́йно!:t]",
+      "de": "d2",
+      "s": "¡tranquilo!",
+      "t": 76
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "И́зи!",
+        "",
+        "v"
+       ],
+       [
+        "Споко́йно!",
+        "",
+        "t"
+       ]
+      ],
+      "ok": 1,
+      "p": "d1.b",
+      "r": "d2",
+      "y": 345,
+      "t": 38
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 110,
+      "y": 806,
+      "s": 0.95,
+      "cascos": 1,
+      "habla": [
+       "d2"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "oso",
+      "x": 290,
+      "y": 806,
+      "s": 1.15,
+      "cascos": 1,
+      "emo": "enojo",
+      "emos": [
+       [
+        "d3",
+        "feliz"
+       ]
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "mando",
+      "x": 440,
+      "y": 790,
+      "s": 0.9,
+      "r": 0.6
+     }
+    ]
+   },
+   {
+    "d": "e1",
+    "f": "noche",
+    "e": [
+     {
+      "q": "ani",
+      "k": "oso",
+      "x": 270,
+      "y": 812,
+      "s": 1.5,
+      "p": "duerme"
+     },
+     {
+      "q": "txt",
+      "tx": "Zzz",
+      "y": 230,
+      "t": 110,
+      "g": 800
+     }
+    ]
+   }
+  ],
+  "ir": "#hablar",
+  "g": "gamer"
+ },
+ {
   "id": "danet",
   "t": "¿Dijo que sí o que no?",
   "d": "Да нет, наве́рное",
@@ -12297,6 +16116,387 @@
     ]
    }
   ]
+ },
+ {
+  "id": "ganamos",
+  "t": "Ganamos, perdimos",
+  "d": "вы́играли · проигра́ли",
+  "tema": "prefijos",
+  "nivel": "A2",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "Del verbo jugar, salen el cielo y el infierno.",
+    "p": 0.25
+   },
+   {
+    "k": "a2",
+    "v": "f",
+    "dice": "Мы игра́ли.",
+    "p": 0.35
+   },
+   {
+    "k": "a3",
+    "v": "e",
+    "dice": "Jugábamos.",
+    "p": 0.6
+   },
+   {
+    "k": "b1",
+    "v": "e",
+    "dice": "Con esta cabeza:",
+    "p": 0.2
+   },
+   {
+    "k": "b2",
+    "v": "f",
+    "dice": "Мы вы́играли!",
+    "p": 0.35
+   },
+   {
+    "k": "b3",
+    "v": "e",
+    "dice": "¡Ganamos!",
+    "p": 0.5
+   },
+   {
+    "k": "b4",
+    "v": "e",
+    "dice": "Y con esta otra:",
+    "p": 0.2
+   },
+   {
+    "k": "b5",
+    "v": "f",
+    "dice": "Мы проигра́ли.",
+    "p": 0.35
+   },
+   {
+    "k": "b6",
+    "v": "e",
+    "dice": "Perdimos.",
+    "p": 0.7
+   },
+   {
+    "k": "c1",
+    "v": "e",
+    "dice": "En la jerga, perder es vaciar por el desagüe.",
+    "p": 0.2
+   },
+   {
+    "k": "c2",
+    "v": "m",
+    "dice": "Мы сли́ли ка́тку.",
+    "p": 0.35
+   },
+   {
+    "k": "c3",
+    "v": "e",
+    "dice": "Tiramos la partida.",
+    "p": 0.7
+   },
+   {
+    "k": "d1",
+    "v": "e",
+    "dice": "Te toca. ¿Cómo terminó?",
+    "p": 0.2
+   },
+   {
+    "k": "d2",
+    "v": "m",
+    "dice": "Мы вы́играли!",
+    "p": 2.8
+   },
+   {
+    "k": "d3",
+    "v": "e",
+    "dice": "Ganaron. La fuerza se va a la primera sílaba, de la emoción.",
+    "p": 0.6
+   },
+   {
+    "k": "e1",
+    "v": "e",
+    "dice": "Jugar, ganar, perder. Un solo verbo, con distinto sombrero.",
+    "p": 1.6
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "setup",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "Мы [игра́ли:g]",
+      "de": "a2",
+      "s": "jugábamos",
+      "t": 88
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 100,
+      "y": 806,
+      "s": 0.9,
+      "cascos": 1,
+      "habla": [
+       "a2"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 250,
+      "y": 806,
+      "s": 0.9,
+      "cascos": 1
+     },
+     {
+      "q": "obj",
+      "k": "monitor",
+      "x": 420,
+      "y": 740,
+      "s": 1.1,
+      "seco": 1
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "pixel",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "Мы [вы́:t]играли!",
+      "de": "b2",
+      "a": "b5",
+      "s": "¡ganamos!",
+      "t": 86
+     },
+     {
+      "q": "tira",
+      "tx": "Мы [про:r]игра́ли",
+      "de": "b5",
+      "s": "perdimos",
+      "t": 86
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 150,
+      "y": 806,
+      "s": 1.05,
+      "cascos": 1,
+      "habla": [
+       "b2",
+       "b5"
+      ],
+      "emos": [
+       [
+        "b2",
+        "feliz"
+       ],
+       [
+        "b5",
+        "triste"
+       ]
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 390,
+      "y": 806,
+      "s": 1.05,
+      "cascos": 1,
+      "emos": [
+       [
+        "b2",
+        "feliz"
+       ],
+       [
+        "b5",
+        "triste"
+       ]
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "trofeo",
+      "x": 270,
+      "y": 560,
+      "s": 1,
+      "de": "b3",
+      "a": "b5",
+      "flota": 1
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "setup",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "Мы [сли́ли:r] ка́тку",
+      "de": "c2",
+      "s": "tiramos la partida",
+      "t": 76
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 160,
+      "y": 806,
+      "s": 1.1,
+      "cascos": 1,
+      "habla": [
+       "c2"
+      ],
+      "emo": "triste"
+     },
+     {
+      "q": "obj",
+      "k": "monitor",
+      "x": 400,
+      "y": 740,
+      "s": 1.2,
+      "seco": 1
+     },
+     {
+      "q": "obj",
+      "k": "gota",
+      "x": 270,
+      "y": 560,
+      "s": 0.7,
+      "de": "c1+1.5",
+      "flota": 1
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "pixel",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "a": "d2",
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "tira",
+      "tx": "Мы [вы́:t]играли!",
+      "de": "d2",
+      "t": 86
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "perdieron",
+        "",
+        "r"
+       ],
+       [
+        "ganaron",
+        "",
+        "t"
+       ]
+      ],
+      "ok": 1,
+      "p": "d2.b",
+      "r": "d3",
+      "y": 345,
+      "de": "d2",
+      "t": 36
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 270,
+      "y": 806,
+      "s": 1.15,
+      "cascos": 1,
+      "habla": [
+       "d2"
+      ],
+      "emos": [
+       [
+        "d3",
+        "feliz"
+       ]
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "trofeo",
+      "x": 430,
+      "y": 740,
+      "s": 1,
+      "de": "d3"
+     }
+    ]
+   },
+   {
+    "d": "e1",
+    "f": "liso",
+    "e": [
+     {
+      "q": "carta",
+      "x": 144,
+      "y": 320,
+      "c": "t",
+      "l": [
+       [
+        "вы́-",
+        70,
+        0
+       ],
+       [
+        "ganar",
+        32,
+        52
+       ]
+      ],
+      "de": "e1+.8",
+      "h": 200
+     },
+     {
+      "q": "carta",
+      "x": 396,
+      "y": 320,
+      "c": "r",
+      "l": [
+       [
+        "про-",
+        70,
+        0
+       ],
+       [
+        "perder",
+        32,
+        52
+       ]
+      ],
+      "de": "e1+1.4",
+      "h": 200
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.15,
+      "cascos": 1
+     }
+    ]
+   }
+  ],
+  "g": "gamer"
  },
  {
   "id": "normal",
@@ -13450,6 +17650,370 @@
     ]
    }
   ]
+ },
+ {
+  "id": "vuelvo",
+  "t": "Mi mamá me llama a comer",
+  "d": "Я отошёл. Я верну́лся.",
+  "tema": "prefijos",
+  "nivel": "B1",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "Plena final, y desde la cocina se oye una voz.",
+    "p": 0.25
+   },
+   {
+    "k": "a2",
+    "v": "f",
+    "dice": "Ма́ма зовёт есть!",
+    "p": 0.35
+   },
+   {
+    "k": "a3",
+    "v": "e",
+    "dice": "Mamá llama a comer. El jefe final verdadero.",
+    "p": 0.7
+   },
+   {
+    "k": "b1",
+    "v": "e",
+    "dice": "Avisa a tu equipo antes de soltar el teclado.",
+    "p": 0.2
+   },
+   {
+    "k": "b2",
+    "v": "m",
+    "dice": "Я отойду́ на мину́ту.",
+    "p": 0.35
+   },
+   {
+    "k": "b3",
+    "v": "e",
+    "dice": "Me alejo un minuto.",
+    "p": 0.5
+   },
+   {
+    "k": "b4",
+    "v": "e",
+    "dice": "Y en el chat, los demás escriben:",
+    "p": 0.2
+   },
+   {
+    "k": "b5",
+    "v": "f",
+    "dice": "Он отошёл.",
+    "p": 0.35
+   },
+   {
+    "k": "b6",
+    "v": "e",
+    "dice": "Se alejó un momento.",
+    "p": 0.7
+   },
+   {
+    "k": "c1",
+    "v": "e",
+    "dice": "Cuando regresas, con la boca llena:",
+    "p": 0.2
+   },
+   {
+    "k": "c2",
+    "v": "m",
+    "dice": "Я верну́лся!",
+    "p": 0.35
+   },
+   {
+    "k": "c3",
+    "v": "e",
+    "dice": "¡Volví!",
+    "p": 0.5
+   },
+   {
+    "k": "c4",
+    "v": "e",
+    "dice": "Si eres mujer:",
+    "p": 0.2
+   },
+   {
+    "k": "c5",
+    "v": "f",
+    "dice": "Я верну́лась!",
+    "p": 0.7
+   },
+   {
+    "k": "d1",
+    "v": "e",
+    "dice": "Te toca. Terminaste de comer. ¿Qué escribe la gata?",
+    "p": 2.8
+   },
+   {
+    "k": "d2",
+    "v": "f",
+    "dice": "Я верну́лась!",
+    "p": 0.3
+   },
+   {
+    "k": "d3",
+    "v": "e",
+    "dice": "Ella volvió. Y trajo pescado.",
+    "p": 0.6
+   },
+   {
+    "k": "e1",
+    "v": "e",
+    "dice": "Ninguna partida vale más que la comida. Palabra de gato.",
+    "p": 1.6
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "setup",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "[Ма́ма:v] зовёт есть!",
+      "de": "a2",
+      "s": "¡mamá llama a comer!",
+      "t": 76
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 160,
+      "y": 806,
+      "s": 1.1,
+      "cascos": 1,
+      "emos": [
+       [
+        "a2",
+        "triste"
+       ]
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "monitor",
+      "x": 400,
+      "y": 740,
+      "s": 1.2,
+      "seco": 1
+     },
+     {
+      "q": "obj",
+      "k": "borsch",
+      "x": 270,
+      "y": 500,
+      "s": 0.9,
+      "de": "a3",
+      "flota": 1
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "pixel",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "Я [отойду́:v] на мину́ту",
+      "de": "b2",
+      "a": "b5",
+      "s": "me alejo un minuto",
+      "t": 76
+     },
+     {
+      "q": "tira",
+      "tx": "Он [отошёл:r]",
+      "de": "b5",
+      "s": "se alejó un momento",
+      "t": 88
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 270,
+      "y": 806,
+      "s": 1.1,
+      "cascos": 1,
+      "x2": 620,
+      "m": [
+       "b3",
+       "b5"
+      ],
+      "habla": [
+       "b2"
+      ],
+      "seco": 1
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 120,
+      "y": 806,
+      "s": 1,
+      "cascos": 1,
+      "habla": [
+       "b5"
+      ]
+     },
+     {
+      "q": "txt",
+      "tx": "AFK",
+      "y": 470,
+      "de": "b5",
+      "t": 110,
+      "g": 800
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "setup",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "Я верну́л[ся:t]!",
+      "de": "c2",
+      "a": "c4",
+      "s": "¡volví! (él)",
+      "t": 84
+     },
+     {
+      "q": "tira",
+      "tx": "Я верну́л[ась:v]!",
+      "de": "c5",
+      "s": "¡volví! (ella)",
+      "t": 84
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 160,
+      "y": 806,
+      "s": 1.1,
+      "cascos": 1,
+      "habla": [
+       "c2"
+      ],
+      "a": "c4",
+      "emo": "feliz"
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 160,
+      "y": 806,
+      "s": 1.1,
+      "cascos": 1,
+      "habla": [
+       "c5"
+      ],
+      "de": "c4",
+      "emo": "feliz"
+     },
+     {
+      "q": "obj",
+      "k": "monitor",
+      "x": 400,
+      "y": 740,
+      "s": 1.2,
+      "seco": 1
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "setup",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "a": "d2",
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "tira",
+      "tx": "Я верну́л[ась:v]!",
+      "de": "d2",
+      "s": "¡volví! (ella)",
+      "t": 84
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "верну́лся",
+        "",
+        "t"
+       ],
+       [
+        "верну́лась",
+        "",
+        "v"
+       ]
+      ],
+      "ok": 1,
+      "p": "d1.b",
+      "r": "d2",
+      "y": 345,
+      "t": 36
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 160,
+      "y": 806,
+      "s": 1.1,
+      "cascos": 1,
+      "habla": [
+       "d2"
+      ],
+      "emos": [
+       [
+        "d2.b",
+        "feliz"
+       ]
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "pez",
+      "x": 400,
+      "y": 600,
+      "s": 1,
+      "de": "d3",
+      "flota": 1
+     }
+    ]
+   },
+   {
+    "d": "e1",
+    "f": "cocina",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 170,
+      "y": 806,
+      "s": 1.2,
+      "emo": "feliz"
+     },
+     {
+      "q": "obj",
+      "k": "borsch",
+      "x": 400,
+      "y": 740,
+      "s": 1.4
+     }
+    ]
+   }
+  ],
+  "g": "gamer"
  },
  {
   "id": "blin",
@@ -14887,6 +19451,373 @@
    }
   ],
   "ir": "#numeros/b"
+ },
+ {
+  "id": "ultima",
+  "t": "La mentira más grande del mundo",
+  "d": "После́дняя ка́тка!",
+  "tema": "genitivo",
+  "nivel": "A2",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "Dos de la mañana. Alguien dice la mentira más grande del mundo.",
+    "p": 0.25
+   },
+   {
+    "k": "a2",
+    "v": "m",
+    "dice": "После́дняя ка́тка, и спать!",
+    "p": 0.35
+   },
+   {
+    "k": "a3",
+    "v": "e",
+    "dice": "La última partida, y a dormir.",
+    "p": 0.7
+   },
+   {
+    "k": "b1",
+    "v": "e",
+    "dice": "Media hora después:",
+    "p": 0.2
+   },
+   {
+    "k": "b2",
+    "v": "m",
+    "dice": "Ещё одна́!",
+    "p": 0.35
+   },
+   {
+    "k": "b3",
+    "v": "e",
+    "dice": "Una más.",
+    "p": 0.5
+   },
+   {
+    "k": "b4",
+    "v": "e",
+    "dice": "Otra media hora:",
+    "p": 0.2
+   },
+   {
+    "k": "b5",
+    "v": "m",
+    "dice": "Ну, ещё ра́зик!",
+    "p": 0.35
+   },
+   {
+    "k": "b6",
+    "v": "e",
+    "dice": "Anda, otra vececita.",
+    "p": 0.7
+   },
+   {
+    "k": "c1",
+    "v": "e",
+    "dice": "Esta palabra es oro. Sirve para pedir más de lo que sea.",
+    "p": 0.2
+   },
+   {
+    "k": "c2",
+    "v": "f",
+    "dice": "Ещё!",
+    "p": 0.3
+   },
+   {
+    "k": "c3",
+    "v": "e",
+    "dice": "¡Más!",
+    "p": 0.4
+   },
+   {
+    "k": "c4",
+    "v": "f",
+    "dice": "Ещё ры́бы!",
+    "p": 0.3
+   },
+   {
+    "k": "c5",
+    "v": "e",
+    "dice": "¡Más pescado!",
+    "p": 0.7
+   },
+   {
+    "k": "d1",
+    "v": "e",
+    "dice": "Te toca. Quieres jugar otra. ¿Qué dices?",
+    "p": 2.8
+   },
+   {
+    "k": "d2",
+    "v": "m",
+    "dice": "Ещё одна́!",
+    "p": 0.3
+   },
+   {
+    "k": "d3",
+    "v": "e",
+    "dice": "Una más. Son las cuatro.",
+    "p": 0.6
+   },
+   {
+    "k": "e1",
+    "v": "e",
+    "dice": "Última vez que lo digo: a dormir.",
+    "p": 1.8
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "setup",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "02:00",
+      "y": 230,
+      "a": "a2",
+      "t": 120,
+      "g": 800
+     },
+     {
+      "q": "tira",
+      "tx": "[После́дняя:v] ка́тка!",
+      "de": "a2",
+      "s": "¡la última partida, y a dormir!",
+      "t": 76
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 160,
+      "y": 806,
+      "s": 1.1,
+      "cascos": 1,
+      "habla": [
+       "a2"
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "monitor",
+      "x": 400,
+      "y": 740,
+      "s": 1.2,
+      "seco": 1
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "setup",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "02:30",
+      "y": 230,
+      "a": "b2",
+      "t": 120,
+      "g": 800
+     },
+     {
+      "q": "tira",
+      "tx": "[Ещё:v] одна́!",
+      "de": "b2",
+      "a": "b4",
+      "s": "¡una más!",
+      "t": 88
+     },
+     {
+      "q": "txt",
+      "tx": "03:00",
+      "y": 230,
+      "de": "b4",
+      "a": "b5",
+      "t": 120,
+      "g": 800
+     },
+     {
+      "q": "tira",
+      "tx": "Ну, [ещё:v] ра́зик!",
+      "de": "b5",
+      "s": "anda, otra vececita",
+      "t": 76
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 160,
+      "y": 806,
+      "s": 1.1,
+      "cascos": 1,
+      "habla": [
+       "b2",
+       "b5"
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "monitor",
+      "x": 400,
+      "y": 740,
+      "s": 1.2,
+      "seco": 1
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "cocina",
+    "e": [
+     {
+      "q": "tira",
+      "tx": "[Ещё!:v]",
+      "de": "c2",
+      "a": "c4",
+      "s": "¡más!",
+      "t": 110
+     },
+     {
+      "q": "tira",
+      "tx": "[Ещё:v] ры́бы!",
+      "de": "c4",
+      "s": "¡más pescado!",
+      "t": 88
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 170,
+      "y": 806,
+      "s": 1.2,
+      "habla": [
+       "c2",
+       "c4"
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "pez",
+      "x": 400,
+      "y": 700,
+      "s": 1,
+      "de": "c4",
+      "flota": 1
+     },
+     {
+      "q": "obj",
+      "k": "pez",
+      "x": 400,
+      "y": 620,
+      "s": 1,
+      "de": "c4+.4",
+      "flota": 1
+     },
+     {
+      "q": "obj",
+      "k": "pez",
+      "x": 400,
+      "y": 540,
+      "s": 1,
+      "de": "c4+.8",
+      "flota": 1
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "setup",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "a": "d2",
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "tira",
+      "tx": "[Ещё:v] одна́!",
+      "de": "d2",
+      "s": "¡una más!",
+      "t": 88
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "Ещё одна́!",
+        "",
+        "v"
+       ],
+       [
+        "ГГ, пока́!",
+        "",
+        "t"
+       ]
+      ],
+      "ok": 0,
+      "p": "d1.b",
+      "r": "d2",
+      "y": 345,
+      "t": 36
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 160,
+      "y": 806,
+      "s": 1.1,
+      "cascos": 1,
+      "habla": [
+       "d2"
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "monitor",
+      "x": 400,
+      "y": 740,
+      "s": 1.2,
+      "seco": 1
+     }
+    ]
+   },
+   {
+    "d": "e1",
+    "f": "noche",
+    "e": [
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 400,
+      "y": 812,
+      "s": 0.95,
+      "p": "duerme"
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 140,
+      "y": 812,
+      "s": 0.95,
+      "p": "duerme"
+     },
+     {
+      "q": "txt",
+      "tx": "04:00",
+      "y": 230,
+      "t": 110,
+      "g": 800
+     }
+    ]
+   }
+  ],
+  "ir": "#hablar",
+  "g": "gamer"
  },
  {
   "id": "mozhno",
