@@ -124,6 +124,15 @@ function tarjeta(C){
   $(".gesto",a).onclick=()=>{if(au.ended)au.currentTime=0;au.paused?corre():au.pause()};av.oninput=()=>{au.currentTime=+av.value;una()};
   $("[data-otra]",a).onclick=()=>{au.currentTime=0;corre()};$("[data-pr]",a).onclick=()=>location.hash=C.ir||"#tema/"+C.tema;
   a.entra=()=>{dentro=true;pl.hidden=false;if(solo()&&activo())corre()};a.inicio=()=>{au.currentTime=0};a.sale=()=>{dentro=false;au.pause()};a.suelta=()=>{au.pause();cancelAnimationFrame(id);ro.disconnect();fuera=true;if(url)URL.revokeObjectURL(url)};return a}
-/* dirección directa: #corto/caja */
-function pantalla(id){const C=D.cortos.find(c=>c.id===id)||D.cortos[0];document.body.classList.add("inm");M.innerHTML=`<h1 class="oculto">${h(C.t)}</h1><div id="muro"></div>`;const a=tarjeta(C);$("#muro").append(a);a.entra();limpiar.push(()=>{a.sale();a.suelta();document.body.classList.remove("inm")})}
-return {pinta,tarjeta,pantalla}})();
+/* dirección directa: #corto/caja. Al deslizar siguen los demás. */
+function pantalla(id){
+  const i=Math.max(0,D.cortos.findIndex(c=>c.id===id)),l=[...D.cortos.slice(i),...D.cortos.slice(0,i)];document.body.classList.add("inm");M.innerHTML=`<h1 class="oculto">Cortos</h1><div id="muro"></div><button class="vol" data-ir="#cortos">Todos los cortos</button>`;M.onclick=irA;const W=$("#muro");let act=null;const hechas=[];
+  const ob=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting&&e.target!==act){if(act)act.sale();act=e.target;act.entra();visto(act.dataset.id);pon()}},{root:W,threshold:.6});
+  const pon=()=>{while(hechas.length<l.length&&hechas.length<hechas.indexOf(act)+3){const a=tarjeta(l[hechas.length]);hechas.push(a);W.append(a);ob.observe(a)}};pon();
+  limpiar.push(()=>{ob.disconnect();hechas.forEach(a=>{a.sale();a.suelta()});document.body.classList.remove("inm")})}
+const visto=id=>{S.vistos[id]=[(S.vistos[id]?.[0]||0)+1,Date.now()/1e3];manda("/api/visto",{id})};
+/* todos, con portada */
+function lista(){
+  M.onclick=irA;M.innerHTML=`<div class="barra" style="max-width:none"><button class="btn sec" data-ir="#camino">Volver</button></div><div class="cab"><div><h1>Cortos</h1><p>Una idea por video, explicada en español. También salen en Descubrir.</p></div></div><div class="cts">${D.cortos.map((c,i)=>`<button data-ir="#corto/${c.id}"><canvas width="324" height="430" data-i="${i}" aria-hidden="true"></canvas><b>${h(c.t)}</b><span lang="ru">${h(c.d)}</span></button>`).join("")}</div>`;
+  document.fonts.ready.then(()=>M.querySelectorAll(".cts canvas").forEach(cv=>{const C=prepara(D.cortos[cv.dataset.i]),l=C.lineas.find(l=>l.v!=="e"),t=C.esc?l.b-.1:C.L.a4.b,g=document.createElement("canvas");g.width=324;g.height=576;pinta(g,C,t,false);cv.getContext("2d").drawImage(g,0,-78)}))}
+return {pinta,tarjeta,pantalla,lista}})();

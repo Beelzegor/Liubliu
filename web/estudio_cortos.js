@@ -2,7 +2,7 @@
 /* Estudio de cortos: decorados, personajes, objetos y rótulos que se combinan desde el guion (fuente/cortos2.py). */
 window.ESTUDIOC=(X)=>{
 const {K,lim,mez,sua,sale,reb,TAU,parpadeo}=X;
-const COL={v:K.va,t:K.esta,r:"#ff9db0",g:"#9fb5bf",b:"#9cc4ff",n:K.tinta},B=K.crema;
+let claro=false;const COL={v:K.va,t:K.esta,r:"#ff9db0",g:"#9fb5bf",b:"#9cc4ff",n:K.tinta},B=K.crema;
 /* "Мне [нра́вится:v] ко́фе" -> trozos con color */
 const marca=(s,base=B)=>{const r=[];let m,i=0;const e=/\[([^\]]+):([a-z])\]/g;while(m=e.exec(s)){if(m.index>i)r.push([s.slice(i,m.index),base]);r.push([m[1],COL[m[2]]]);i=m.index+m[0].length}if(i<s.length)r.push([s.slice(i),base]);return r};
 
@@ -32,7 +32,7 @@ function sienta(G,P,x,y,t,o){const r=Math.sin(t*2.1+x)*.012,ap=o.ap??1;G.con(x,y
 function anda(G,P,x,y,t,o){const paso=o.paso;G.con(x,y,()=>{const b=Math.abs(Math.sin(paso))*4;G.elip(0,2,70,8,"#0002");G.con(0,-b,()=>{G.con(-54,-62,()=>{if(P.ore==="pico")G.traza(`M2 0q-34-6-38-44q-2-20-16-${24+Math.sin(t*5)*6}`,P.a,14);else if(P.ore==="caida")G.con(0,0,()=>G.traza("M0 0q-26-8-30-38",P.a,13),{r:Math.sin(t*14)*.2});else if(P.ore==="orejon")G.traza("M0 8q-40 10-52-16",P.ro,5);else G.elip(-6,-6,11,11,P.a)});
   [[-40,0],[-22,Math.PI],[28,Math.PI],[46,0]].forEach(([px,f],i)=>G.con(px,-42,()=>{G.rect(-8,-6,16,46+b*.5,i%2?P.a:P.pa,8);G.elip(4,40,11,7,i%2?P.a:P.pa)},{r:Math.sin(paso+f)*.5}));
   G.rect(-62,-84,124,50,P.a,25);G.rect(-40,-50,82,16,P.b,8);if(o.mochila){G.rect(-38,-112,46,44,K.rojo,10);G.rect(-31,-98,32,18,"#e7768f",5);G.traza("M4-96q20 8 18 32",K.rojo,6)}G.con(66,-98,()=>cara(G,P,{...o,mira:.7}),{s:.86})})},{sx:o.s*(o.dir||1),sy:o.s})}
-function duerme(G,P,x,y,t,o){const r=Math.sin(t*1.6)*.025;G.con(x,y,()=>{G.elip(0,2,88,9,"#0002");G.con(0,0,()=>{G.forma("M-84 0Q-92-66-20-72Q70-76 84-24Q88 0 70 0Z",P.a)},{sy:1+r});G.traza("M76-10q22 12-24 14l-60 0",P.a,15);G.con(-52,-30,()=>cara(G,P,{ojo:0}),{s:.84,r:-.1})},{s:o.s});for(let i=0;i<3;i++){const q=(t*.42+i/3)%1;G.renglon([["z","#eaf4f2"]],x-20*o.s+q*44,y-90*o.s-q*90,22+q*26,{a:Math.sin(q*Math.PI)})}}
+function duerme(G,P,x,y,t,o){const r=Math.sin(t*1.6)*.025;G.con(x,y,()=>{G.elip(0,6,132,20,"#8d3350");G.elip(0,3,116,15,"#b3546a");G.con(0,0,()=>{G.forma("M-84 0Q-92-66-20-72Q70-76 84-24Q88 0 70 0Z",P.a)},{sy:1+r});G.traza("M76-10q22 12-24 14l-60 0",P.a,15);G.con(-52,-30,()=>cara(G,P,{ojo:0}),{s:.84,r:-.1})},{s:o.s});for(let i=0;i<3;i++){const q=(t*.42+i/3)%1;G.renglon([["z","#eaf4f2"]],x-20*o.s+q*44,y-90*o.s-q*90,22+q*26,{a:Math.sin(q*Math.PI)})}}
 
 /* ---------- objetos: centrados en 0,0, unos 100 de lado ---------- */
 const corazon=(G,c)=>G.forma("M0 34C-60-6-42-44-18-40Q-4-38 0-22Q4-38 18-40C42-44 60-6 0 34Z",c);
@@ -68,9 +68,9 @@ const O={
 
 /* ---------- decorados ---------- */
 const F={
- cuarto(G,v,t){X.cuarto(G,v);X.ventana(G,t,120,400)},cuarto2(G,v,t){G.rect(v.x,v.y,v.w,v.h,"#b4663c");G.rect(v.x,560,v.w,180,"#96512d");G.rect(v.x,556,v.w,7,"#ffffff22");G.rect(v.x,736,v.w,v.y+v.h-736,"#6d4a38");G.rect(v.x,736,v.w,12,"#452c20");X.ventana(G,t,424,410)},
+ cuarto(G,v,t,sv){X.cuarto(G,v);if(!sv)X.ventana(G,t,120,400)},cuarto2(G,v,t,sv){G.rect(v.x,v.y,v.w,v.h,"#b4663c");G.rect(v.x,560,v.w,180,"#96512d");G.rect(v.x,556,v.w,7,"#ffffff22");G.rect(v.x,736,v.w,v.y+v.h-736,"#6d4a38");G.rect(v.x,736,v.w,12,"#452c20");if(!sv)X.ventana(G,t,424,410)},
  cocina(G,v,t){G.rect(v.x,v.y,v.w,v.h,"#4a6d94");for(let x=Math.floor(v.x/60)*60;x<v.x+v.w;x+=60)G.rect(x,470,2,180,"#ffffff1c");for(let y=470;y<=650;y+=60)G.rect(v.x,y,v.w,2,"#ffffff1c");G.rect(v.x,650,v.w,26,"#f3e3c6");G.rect(v.x,676,v.w,v.y+v.h-676,"#2e4a6b");for(const x of [40,290]){G.rect(x,706,210,150,"#38587d",6);G.elip(x+190,770,6,6,"#f3e3c6")}},
- calle(G,v,t){X.calle(G,v)},parque(G,v,t){X.parque(G,v,t)},noche(G,v,t){G.rect(v.x,v.y,v.w,v.h,"#233a56");for(let i=0;i<34;i++)G.elip(v.x+(i*97)%Math.max(1,v.w),60+(i*83)%620,1.3+Math.sin(t*2+i)*.6,1.6,"#fff");G.elip(440,330,38,38,"#fbe2ac");G.elip(425,322,34,34,"#233a56");G.rect(v.x,744,v.w,v.y+v.h-744,"#31445a")},
+ calle(G,v,t){X.calle(G,v)},parque(G,v,t){X.parque(G,v,t)},noche(G,v,t){G.rect(v.x,v.y,v.w,v.h,"#233a56");for(let i=0;i<34;i++)G.elip(v.x+(i*97)%Math.max(1,v.w),60+(i*83)%620,1.3+Math.sin(t*2+i)*.6,1.6,"#fff");G.elip(440,330,38,38,"#fbe2ac");G.elip(425,322,34,34,"#233a56");G.rect(v.x,744,v.w,v.y+v.h-744,"#4b6484");G.rect(v.x,744,v.w,6,"#5f7a9c")},
  via(G,v,t){G.rect(v.x,v.y,v.w,v.h,"#a9d5e0");G.elip(430,350,32,32,"#fff3c4");for(let i=0;i<4;i++){const x=((i*210-t*60)%840+840)%840-150;G.poli([[x-150,744],[x,560+i%2*50],[x+150,744]],i%2?"#6fa48a":"#5b937a")}G.rect(v.x,740,v.w,v.y+v.h-740,"#8fae74");G.rect(v.x,812,v.w,26,"#8d7f6c");for(let i=0;i<12;i++){const x=((i*56-t*300)%672+672)%672-60;G.rect(x,810,26,30,"#6b5233")}G.rect(v.x,812,v.w,5,"#4a4f55")},
  carretera(G,v,t){G.rect(v.x,v.y,v.w,v.h,"#a9d5e0");G.elip(90,350,32,32,"#fff3c4");for(let i=0;i<7;i++){const x=((i*110-t*90)%770+770)%770-110,al=110+i*37%90;G.rect(x,744-al,92,al,["#e9b487","#c98f62","#8aa4ab"][i%3]);for(let k=0;k<3;k++)G.rect(x+12+k*26,744-al+20,14,18,"#fff3c4")}G.rect(v.x,744,v.w,v.y+v.h-744,"#4c565c");for(let i=0;i<6;i++){const x=((i*130-t*340)%780+780)%780-120;G.rect(x,838,70,7,"#fbe2ac")}},
  liso(G,v){G.rect(v.x,v.y,v.w,v.h,K.noche);G.elip(270,520,330,330,"#20364f");G.elip(270,520,220,220,"#284261")},vino(G,v){G.rect(v.x,v.y,v.w,v.h,"#5e2238");G.elip(270,520,330,330,"#6c2942");G.elip(270,520,220,220,"#7b314d")},bosque(G,v){G.rect(v.x,v.y,v.w,v.h,"#1f4b3d");G.elip(270,520,330,330,"#26594a");G.elip(270,520,220,220,"#2f6857")}};
@@ -79,7 +79,7 @@ const F={
 const caja=(G,x,y,w,al,col,r=14)=>G.rect(x-w/2,y-al/2,w,al,col,r);
 const Q={
  tira(G,C,e,t,v){const a=sale(lim((t-e.t0)/.28))*lim((e.t1-t)/.16),y=e.y||190,s=e.t||60;if(a<=0)return;const al=s*1.62+(e.s?38:0);G.rect(v.x,y-s*1.12,v.w,al,`rgba(13,26,36,${.84*a})`);G.renglon(marca(e.tx),270,y,s,{a});if(e.s)G.renglon([[e.s,"#cfe0e4"]],270,y+s*.5+20,26,{a,w:500})},
- txt(G,C,e,t){const p=lim((t-e.t0)/.4),a=lim((e.t1-t)/.16);G.con(e.x??270,e.y,()=>{const s=e.t||44;if(e.caja){G.fuente(s,700);const w=Math.max(e.w||0,G.c.measureText(e.tx.replace(/\[([^\]]+):[a-z]\]/g,"$1")).width+44);caja(G,0,-s*.34,w,s*1.5,COL[e.caja]||e.caja)}G.renglon(marca(e.tx,e.caja?K.tinta:B),0,0,s,{w:e.g||700})},{s:reb(p)||.01,a})},
+ txt(G,C,e,t){const p=lim((t-e.t0)/.4),a=lim((e.t1-t)/.16);G.con(e.x??270,e.y,()=>{const s=e.t||44;if(e.caja){G.fuente(s,700);const w=Math.max(e.w||0,G.c.measureText(e.tx.replace(/\[([^\]]+):[a-z]\]/g,"$1")).width+44);caja(G,0,-s*.34,w,s*1.5,COL[e.caja]||e.caja)}G.renglon(marca(e.tx,e.caja||claro?K.tinta:B),0,0,s,{w:e.g||700})},{s:reb(p)||.01,a})},
  ani(G,C,e,t){const P=ESP[e.k||"gato"],s=e.s||1;let x=e.x,y=e.y||806,dir=e.dir||1;const habla=(e.habla||[]).some(k=>t>=C.L[k].a&&t<C.L[k].b)?Math.abs(Math.sin(t*10.5))*.7+.3*Math.abs(Math.sin(t*17)):0;let emo=e.emo||"";for(const [k,m] of e.emos||[])if(t>=C.T(k))emo=m;const o={s,dir,ojo:parpadeo(t+x*.01),mira:e.mira??Math.sin(t*.9+x)*.5,boca:habla,emo,brazo:e.saluda};
   const en=e.seco?1:reb(lim((t-e.t0)/.4)),a=lim((e.t1-t)/.18);G.con(0,0,()=>{let p=e.p||"sienta";if(e.x2!==undefined){const [m0,m1]=e.m,q=lim((t-m0)/(m1-m0));x=mez(e.x,e.x2,e.suave?sua(q):q);if(e.x2<e.x)o.dir=-1;p=q>0&&q<1?"anda":e.p2||p;o.paso=(x-e.x)*.055/s*(o.dir)}
    if(p==="anda")anda(G,P,x,y,t,{...o,paso:o.paso??t*8.5,mochila:e.mochila});else if(p==="duerme")duerme(G,P,x,y,t,o);else if(p==="caja"){X.cajaAtras(G,x,y,s);G.c.save();G.c.beginPath();G.c.rect(x-200*s,y-340*s,400*s,248*s);G.c.clip();G.con(x,y-(112-(1-en)*120)*s+Math.sin(t*2)*1.5,()=>{G.rect(-32,20,64,60,P.a,20);cara(G,P,o)},{s});G.c.restore();X.cajaDelante(G,x,y,s);if(en>.9){G.elip(x-34*s,y-90*s,15*s,11*s,P.a);G.elip(x+34*s,y-90*s,15*s,11*s,P.a)}}
@@ -95,12 +95,13 @@ const Q={
  reto(G,C,e,t){const c=G.c,n=e.op.length,ok=t>=e.rt,w=n===3?158:212,cu=lim((t-e.qt)/Math.max(.2,e.rt-e.qt-.15)),y=e.y||330;e.op.forEach(([l,d,co],i)=>{const x=270+(i-(n-1)/2)*(w+14),bien=i===e.ok,col=COL[co]||co,s=e.t||(d?44:40);G.con(x,y,()=>{caja(G,0,0,w,100,ok&&bien?col:"#0d1a24");c.strokeStyle=col;c.lineWidth=5;c.beginPath();c.roundRect(-w/2,-50,w,100,14);c.stroke();const f=ok&&bien?K.tinta:B;G.renglon([[l,f]],0,d?3:14,s,{max:w-20});if(d)G.renglon([[d,f]],0,33,21,{w:600,max:w-16})},{a:(ok&&!bien?.22:1)*lim((e.t1-t)/.16),s:ok&&bien?1+.1*Math.sin(lim((t-e.rt-.05)/.5)*Math.PI):reb(lim((t-e.t0-i*.12)/.4))||.01})});
   if(!ok&&cu>0){G.rect(270-120,y+70,240,9,"#ffffff2e",5);G.rect(270-120,y+70,240*(1-cu),9,"#fff",5)}}
 };
+const CLAROS=["calle","parque","via","carretera"];
 function escena(G,C,t,v){
-  let i=C.esc.length-1;while(i&&t<C.esc[i].t0-.12)i--;const e=C.esc[i];F[e.f](G,v,t);for(const x of e.e)if(t>=x.t0&&t<x.t1)Q[x.q](G,C,x,t,v);
+  let i=C.esc.length-1;while(i&&t<C.esc[i].t0-.12)i--;const e=C.esc[i];claro=CLAROS.includes(e.f);F[e.f](G,v,t,e.sv);for(const x of e.e)if(t>=x.t0&&t<x.t1)Q[x.q](G,C,x,t,v);
   for(const s of C.esc.slice(1)){const q=(t-(s.t0-.12))/.22;if(q>-1&&q<1){const a=1-Math.abs(q);G.rect(v.x,v.y,v.w,v.h,`rgba(13,26,36,${a*a})`)}}}
 /* tiempos: "b2", "b2+.5", "b2.b-.3" */
 function prepara(C){
   C.T=s=>{if(typeof s==="number")return s;const m=/^([a-z]\d+)(\.b)?([+-][\d.]+)?$/.exec(s);if(!m||!C.L[m[1]])throw Error(C.id+": tiempo "+s);return C.L[m[1]][m[2]?"b":"a"]+(+m[3]||0)};
-  C.esc.forEach((s,i)=>{s.t0=i?C.T(s.d):0;s.t1=i+1<C.esc.length?C.T(C.esc[i+1].d)-.12:C.dura+9});
+  C.esc.forEach((s,i)=>{s.sv=s.e.some(x=>x.q==="reto"||x.q==="carta"||x.q==="obj"&&x.y<600);s.t0=i?C.T(s.d):0;s.t1=i+1<C.esc.length?C.T(C.esc[i+1].d)-.12:C.dura+9});
   for(const s of C.esc)for(const e of s.e){e.t0=e.de?C.T(e.de)-.08:s.t0-.12;e.t1=e.a?C.T(e.a)-.06:s.t1;if(e.m)e.m=e.m.map(C.T);if(e.q==="piezas")e.l.forEach((q,i)=>q.t=q[3]?C.T(q[3]):e.t0+i*.25);if(e.q==="reto"){e.rt=C.T(e.r);e.qt=C.T(e.p)}}}
 return {escena,prepara,ESP,O,F,Q}};

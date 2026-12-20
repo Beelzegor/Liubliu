@@ -33,7 +33,7 @@ corto("gusta","El café me gusta a mí","Мне нра́вится","gustar","A1
 ("e1","e","Piensa en español, y por una vez, aciertas.",1.5)],[
 E("a1","cocina",ani("gato",270,s=1.25,emos=[["a2","feliz"]],habla=["a2"]),txt("Esta es fácil",210,a="a2",t=72,g=800),tira("[Мне:v] [нра'вится:t] ко'фе","a2",s="a mí me gusta el café",t=56),obj("cafe",430,620,.95,"a2+.6",flota=1)),
 E("b1","liso",piezas([["Мне","a mí","v","b1"],["нра'вится","gusta","t","b1+1.7"],["ко'фе","el café","n","b1+2.6"]],230,a="b2",t=44),tira("[Мне:v] нра'вится ко'фе","b2","b3",s="a mí",t=56),tira("[Тебе':v] нра'вится ко'фе","b3","b4",s="a ti",t=56),tira("[Ему':v] нра'вится ко'фе","b4","b5",s="a él",t=56),tira("[Ей:v] нра'вится ко'фе","b5",s="a ella",t=56),
- ani("gato",150,s=.92,a="b4",seco=1),ani("perro",390,s=.98,de="b3",habla=["b3"]),ani("oso",150,s=1.02,de="b4"),ani("gata",390,s=.94,de="b5",a=None) if False else ani("gata",270,y=812,s=.94,de="b5"),obj("cafe",270,520,1.05,flota=1)),
+ ani("gato",150,s=.92,a="b4",seco=1),ani("perro",390,s=.98,de="b3"),ani("oso",150,s=1.02,de="b4"),ani("gata",270,y=812,s=.94,de="b5"),obj("cafe",270,520,1.05,flota=1)),
 E("c1","cuarto2",ani("gato",130,s=.95,emos=[["c3","feliz"]]),tira("Мне нра'в[ит:t]ся коро'бка","c2","c3",s="me gusta la caja",t=50),tira("Мне нра'в[ят:v]ся коро'бки","c3",s="me gustan las cajas",t=50),obj("caja",380,770,1.2),obj("caja",440,660,1,"c3"),obj("caja",330,668,.95,"c3+.2"),obj("caja",392,576,.9,"c3+.4")),
 E("d1","vino",txt("Te toca",190,a="d2",t=84,g=800),tira("[Ей:v] нра'вится коро'бка","d2",s="a ella le gusta la caja",t=52),reto([["Ей","","v"],["Она'","","t"]],0,"d1.b","d2",y=340),ani("gata",200,s=1.05,emos=[["d2","feliz"]]),obj("caja",410,760,1.2)),
 E("e1","cocina",carta(270,300,"v",[["Мне",96,10],["a mí",44,78]],w=270,h=240,r=-.03),ani("gato",270,812,1.2,emo="feliz"),obj("cafe",440,640,.9,flota=1))])
@@ -78,9 +78,9 @@ corto("nohay","Aquí no hay gato","кот · нет кота́","genitivo","A2",
 ("d5","e","Acababa en a, así que cambia de letra.",.6),
 ("e1","e","Si está, normal. Si falta, cambia.",.4),("e2","f","О, кот!",.3),
 ("e3","e","Y si vuelve, la palabra también.",1.5)],[
-E("a1","cuarto2",ani("gato",230,s=1.25,a="a3+.5",seco=1),tira("Здесь кот","a2","a4",s="aquí hay un gato",t=66),tira("Здесь нет кот[а':v]","a4",s="aquí no hay gato",t=60),obj("duda",240,680,1,"a3+.9")),
+E("a1","cuarto2",ani("gato",230,s=1.25,a="a3+.5",seco=1),tira("Здесь кот","a2","a3",s="aquí hay un gato",t=66),tira("Здесь нет кот[а':v]","a4",s="aquí no hay gato",t=60),obj("duda",240,680,1,"a3+.9")),
 E("b1","liso",tira("[нет:r] = no hay","b1+.6","b2",t=62),tira("кот  ·  нет кот[а':v]","b2","b4",t=56),tira("хлеб  ·  нет хле'б[а:v]","b4",t=54),obj("pan",270,520,1.5,"b4"),tacha(270,520,"b4+1",170),ani("gato",270,s=1.1,de="b2",a="b4"),tacha(270,690,"b2+.9",200,a="b4"),txt("+ [а:v]",420,"b3+1.3","b4",t=90)),
-E("c1","bosque",txt("[а:t]  →  [ы:v]",230,"c1+.8","c2",t=110),tira("ры'б[а:t]  ·  нет ры'б[ы:v]","c2","c3",t=52),tira("вод[а':t]  ·  нет вод[ы':v]","c3",t=52),obj("pez",270,480,1.7,"c2","c3"),tacha(270,480,"c2+1",190,a="c3"),obj("compota",270,480,0.01,"c3") if False else txt("H₂O",520,"c3",t=120,g=800),tacha(270,484,"c3+1",190),ani("gato",270,s=.95,emos=[["c2+1","triste"]])),
+E("c1","bosque",txt("[а:t]  →  [ы:v]",230,"c1+.8","c2",t=110),tira("ры'б[а:t]  ·  нет ры'б[ы:v]","c2","c3",t=52),tira("вод[а':t]  ·  нет вод[ы':v]","c3",t=52),obj("pez",270,480,1.7,"c2","c3"),tacha(270,480,"c2+1",190,a="c3"),txt("H₂O",520,"c3",t=120,g=800),tacha(270,484,"c3+1",190),ani("gato",270,s=.95,emos=[["c2+1","triste"]])),
 E("d1","cuarto",txt("Te toca",190,a="d2",t=84,g=800),tira("ла'мпа","d2","d4",s="lámpara",t=72),tira("нет ла'мп[ы:v]","d4",s="no hay lámpara",t=66),obj("lampara",380,740,1.45,a="d3"),reto([["нет ла'мпа","","v"],["нет ла'мпы","","t"]],1,"d3.b","d4",y=345,de="d3",t=34),ani("gato",170,s=1.05,emos=[["d3","triste"],["d4","feliz"]])),
 E("e1","cuarto2",carta(144,300,"t",[["está",34,-70],["кот",70,20]],"e1",h=230,r=-.03),carta(396,300,"v",[["falta",34,-70],["кота'",70,20]],"e1+1.1",h=230,r=.03),ani("gato",270,812,1.25,p="cae",de="e2",seco=1,emos=[["e3","feliz"]]))])
 
@@ -96,12 +96,12 @@ corto("ruedas","¿Patas o ruedas?","идти́ · е́хать","movimiento","A1
 ("d1","e","Te toca. Vas al mar, en tren. ¿Cuál usas?",2.8),
 ("d2","f","Я е'ду на мо'ре.",.3),("d3","e","Con ruedas: esta.",.7),
 ("e1","e","¿Patas, o ruedas? Pregúntatelo antes de salir.",1.5)],[
-E("a1","calle",ani("gato",-70,s=1,x2=610,m=["a1","a1.b+.3"],paso=0),txt("voy",230,a="a2",t=120,g=800),tira("идти'  ·  е'хать","a2",t=66)),
+E("a1","calle",ani("gato",-70,s=1,x2=610,m=["a1","a2.b+.3"]),txt("voy",230,a="a2",t=120,g=800),tira("идти'  ·  е'хать","a2",t=66)),
 E("a3","calle",tira("Я [иду':v]","a3",s="voy, a pie",t=78),ani("gato",90,s=1.2,x2=430,m=["a3","a4.b+.4"],emo="feliz")),
-E("a5","carretera",tira("Я [е'ду:t]","a5",s="voy, en algo",t=78),obj("bus",270,772,1.6,seco=1),ani("gato",262,y=790,s=.62,seco=1) if False else txt("",0)),
-E("b1","calle",tira("Я [иду':v] в магази'н","b1",s="voy a la tienda",t=56),obj("tienda",400,690,1.12,seco=1),ani("gato",0,s=1,x2=250,m=["b1","b2.b+.2"],mochila=1)),
+E("a5","carretera",tira("Я [е'ду:t]","a5",s="voy, en algo",t=78),obj("bus",270,772,1.6,seco=1)),
+E("b1","calle",tira("Я [иду':v] в магази'н","b1",s="voy a la tienda",t=56),obj("tienda",400,690,1.12,seco=1),ani("gato",-80,s=1,x2=240,m=["b1","b2.b+.2"],mochila=1)),
 E("b3","via",tira("Я [е'ду:t] в Москву'","b3",s="voy a Moscú",t=58),obj("tren",300,772,1.05,seco=1)),
-E("c1","carretera",txt("¿Camina?",210,"c1+2.2","c2",t=84,g=800),tira("Авто'бус [идёт:v]","c2",s="el autobús viene (camina)",t=60),obj("bus",-160,772,1.35,x2=300,m=["c1","c1.b"],seco=1),ani("gato",440,s=.8,de="c3",emo="enojo") if False else obj("duda",430,560,1,"c3")),
+E("c1","carretera",txt("¿Camina?",210,"c1+2.2","c2",t=84,g=800),tira("Авто'бус [идёт:v]","c2",s="el autobús viene (camina)",t=60),obj("bus",-160,772,1.35,x2=300,m=["c1","c1.b"],seco=1),obj("duda",430,560,1,"c3")),
 E("d1","via",txt("Te toca",180,a="d2",t=84,g=800),tira("Я [е'ду:t] на мо'ре","d2",s="voy al mar",t=60),reto([["иду'","patas","v"],["е'ду","ruedas","t"]],1,"d1.b","d2",y=345),obj("tren",300,772,1.05,seco=1)),
 E("e1","noche",carta(144,310,"v",[["иду'",80,0],["patas",34,62]],"e1",r=-.03),carta(396,310,"t",[["е'ду",80,0],["ruedas",34,62]],"e1+.6",r=.03),ani("gato",180,812,1.05),obj("bus",400,778,.85))])
 
@@ -116,12 +116,12 @@ corto("final","Mira cómo termina","мой, моя́, моё","concordancia","A1
 ("e1","e","Y hay un rebelde. Papá acaba en a, pero es él.",.25),("e2","f","Мой па'па.",.6),
 ("f1","e","Mira el final. Y con papá, no discutas.",1.5)],[
 E("a1","vino",txt("¿él o ella?",220,t=84,g=800,a="a1.b+.2"),ani("gato",270,s=1.25,emo="")),
-E("b1","liso",tira("[мой:b] дом","b2","b4",s="mi casa",t=72),tira("[моя':v] ры'б[а:v]","b4","b6",s="mi pescado",t=72),tira("[моё:t] молок[о':t]","b6",s="mi leche",t=66),
+E("b1","liso",tira("[мой:b] дом","b2","b3",s="mi casa",t=72),tira("[моя':v] ры'б[а:v]","b4","b5",s="mi pescado",t=72),tira("[моё:t] молок[о':t]","b6",s="mi leche",t=66),
  txt("consonante",210,"b1+.6","b2",t=56),txt("-[а:v]",230,"b3+.5","b4",t=110),txt("-[о:t]",230,"b5+.5","b6",t=110),
  obj("casa",100,480,1.15,"b1+.5"),obj("pez",270,480,1.15,"b3+.4"),obj("leche",440,480,1.15,"b5+.4"),ani("gato",270,s=1,habla=["b2","b4","b6"])),
 E("c1","cocina",carta(100,300,"#9cc4ff",[["мой",58,-8],["él",30,46]],"c1",w=154,h=190),carta(270,300,"v",[["моя'",58,-8],["ella",30,46]],"c1+.7",w=154,h=190),carta(440,300,"t",[["моё",58,-8],["neutro",30,46]],"c1+1.5",w=154,h=190),ani("gato",270,812,1.25,emos=[["c1+3.4","enojo"]]),obj("pez",440,740,.9),obj("leche",110,740,1)),
 E("d1","bosque",txt("Te toca",190,a="d2",t=84,g=800),tira("окн[о':t]","d2","d4",s="ventana",t=78),tira("[моё:t] окн[о':t]","d4",s="mi ventana",t=72),reto([["мой","","b"],["моя'","","v"],["моё","","t"]],2,"d3.b","d4",y=345,de="d3"),obj("ventana",390,690,1.5),ani("gato",180,s=1.05,emos=[["d4","feliz"]])),
-E("e1","cuarto2",tira("[мой:b] па'п[а:v]","e2",s="mi papá",t=72),txt("папá",200,a="e2",t=10) if False else txt("El rebelde",210,a="e2",t=80,g=800),ani("oso",350,s=1.35),ani("oso",150,s=.7,habla=["e2"],emo="feliz")),
+E("e1","cuarto2",tira("[мой:b] па'п[а:v]","e2",s="mi papá",t=72),txt("El rebelde",210,a="e2",t=80,g=800),ani("oso",350,s=1.35),ani("oso",150,s=.7,habla=["e2"],emo="feliz")),
 E("f1","noche",txt("Mira el final",250,t=74,g=800),ani("gato",170,812,1.05),ani("oso",390,812,1.2,emo="enojo"))])
 
 corto("pasado","El pasado más fácil","спал · спала́","tiempo","A1",[
@@ -154,7 +154,7 @@ corto("tengo","En ruso no tienes nada","У меня́ есть","gustar","A1",[
 ("d2","f","У меня' есть кот.",.3),
 ("d3","e","Cuidado con la otra. Quiere decir: yo soy un gato.",.4),
 ("d4","e","Y eso solo puedo decirlo yo.",1.6)],[
-E("a1","cocina",txt("[tengo:g]",220,a="a2",t=100,g=800),tacha(270,186,"a1+1.6",150,a="a2"),tira("[У меня':v] есть ры'ба","a2",s="tengo un pescado",t=56),piezas([["У меня'","junto a mí","v","a3+1.2"],["есть","hay","t","a3+1.9"],["ры'ба","pescado","n","a3+2.3"]],400,"a3+1.1",t=38),ani("gato",200,s=1.15,habla=["a2"],emos=[["a3+3","feliz"]]),obj("pez",400,740,1.25,"a2+.8")),
+E("a1","cocina",txt("[tengo:g]",220,a="a2",t=100,g=800),tacha(270,186,"a1+1.6",150,a="a2"),tira("[У меня':v] есть ры'ба","a2",s="tengo un pescado",t=56),piezas([["У меня'","junto a mí","v","a3+1.2"],["есть","hay","t","a3+1.9"],["ры'ба","pescado","n","a3+2.3"]],400,"a3+1.1",t=48),ani("gato",200,s=1.15,habla=["a2"],emos=[["a3+3","feliz"]]),obj("pez",400,740,1.25,"a2+.8")),
 E("b1","liso",tira("[У меня':v] есть ры'ба","b1","b2",s="yo tengo",t=56),tira("[У тебя':v] есть ры'ба","b2","b3",s="tú tienes",t=56),tira("[У него':v] есть ры'ба","b3","b4",s="él tiene",t=56),tira("[У неё:v] есть ры'ба","b4",s="ella tiene",t=56),ani("gato",100,s=.72,seco=1),ani("perro",213,s=.72,seco=1),ani("oso",327,s=.76,seco=1),ani("gata",440,s=.72,seco=1),
  dict(q="obj",k="pez",x=100,y=560,s=.95,x2=213,m=["b2-.25","b2+.15"],a="b3-.25",seco=1),dict(q="obj",k="pez",x=213,y=560,s=.95,x2=327,m=["b3-.25","b3+.15"],de="b3-.25",a="b4-.25",seco=1),dict(q="obj",k="pez",x=327,y=560,s=.95,x2=440,m=["b4-.25","b4+.15"],de="b4-.25",seco=1)),
 E("c1","calle",tira("[У вас:v] есть ко'фе?","c2",s="¿tienen café?",t=58),txt("↗",250,"c1+2.1","c2",t=130),obj("tienda",370,694,1.2,seco=1),ani("perro",130,s=.98,habla=["c2"],seco=1),obj("cafe",130,530,.8,"c3",flota=1)),
@@ -172,9 +172,9 @@ corto("sobrediez","Once es uno sobre diez","11 – 19","genitivo","A1",[
 ("d1","e","Te toca. ¿Qué número es?",.2),("d2","f","Восемна'дцать.",2.8),
 ("d3","e","Ocho sobre diez: dieciocho.",.6),
 ("e1","e","Nueve números gratis. De nada.",1.5)],[
-E("a1","bosque",txt("11 – 19",230,a="a2",t=110,g=800),txt("3",470,"a2","a3",t=170,g=800),txt("10",660,"a2+1.2","a3",t=170,g=800),piezas([["три","3","u","a3"],["на","sobre","n","a3+.55"],["де'сять","10","d","a3+1"]],300,"a3","a4",t=52),piezas([["три","3","u"],["на'","sobre","n"],["дцать","10","d"]],300,"a4",t=60,sep=2),txt("13",560,"a5+.9",t=150,g=800),ani("gato",270,s=.85)),
+E("a1","bosque",txt("11 – 19",230,a="a2",t=110,g=800),txt("3",370,"a2","a3",t=150,g=800),txt("10",560,"a2+1.2","a3",t=150,g=800),piezas([["три","3","u","a3"],["на","sobre","n","a3+.55"],["де'сять","10","d","a3+1"]],300,"a3","a4",t=52),piezas([["три","3","u"],["на'","sobre","n"],["дцать","10","d"]],300,"a4",t=60,sep=2),txt("13",560,"a5+.9",t=150,g=800),ani("gato",270,s=.85)),
 E("b1","liso",piezas([["сем","7","u","b1"],["на'","sobre","n","b1+.5"],["дцать","10","d","b1+.9"]],270,a="b3",t=60,sep=2),txt("17",480,"b2",a="b3",t=150,g=800),piezas([["девят","9","u","b3"],["на'","sobre","n","b3+.5"],["дцать","10","d","b3+.9"]],270,"b3",t=56,sep=2),txt("19",480,"b4",t=150,g=800),ani("raton",270,s=1,habla=["b2","b4"])),
-E("c1","vino",txt("2 detalles",220,a="c1+1.6",t=80,g=800),piezas([["две","2","x","c1+1.7"],["на'","sobre","n","c1+1.9"],["дцать","10","d","c1+2.1"]],270,"c1+1.6","c3",t=60,sep=2),txt("12",480,"c2","c3",t=150,g=800),piezas([["четы'р[ ]".replace("[ ]",""),"4","x","c3+.6"],["на","sobre","n","c3+.8"],["дцать","10","d","c3+1"]],270,"c3+.5",t=54,sep=2),txt("четы'р[е:r]",400,"c3+1","c4",t=50),txt("14",480,"c4",t=150,g=800),ani("gato",270,s=.95)),
+E("c1","vino",txt("2 detalles",220,a="c1+1.6",t=80,g=800),piezas([["две","2","x","c1+1.7"],["на'","sobre","n","c1+1.9"],["дцать","10","d","c1+2.1"]],270,"c1+1.6","c3",t=60,sep=2),txt("12",480,"c2","c3",t=150,g=800),piezas([["четы'р","4","x","c3+.6"],["на","sobre","n","c3+.8"],["дцать","10","d","c3+1"]],270,"c3+.5",t=54,sep=2),txt("четы'р[е:r]",400,"c3+1","c4",t=50),txt("14",480,"c4",t=150,g=800),ani("gato",270,s=.95)),
 E("d1","cuarto",txt("Te toca",190,a="d2",t=84,g=800),tira("восем[на'дцать:v]","d3",t=62),reto([["18","","v"],["80","","t"],["8","","b"]],0,"d2.b","d3",y=345,t=58,de="d2"),ani("gato",190,s=1.05,emos=[["d3","feliz"]]),ani("raton",400,s=.85,habla=["d2"])),
 E("e1","bosque",piezas([["1–9","","u"],["на","sobre","n"],["дцать","10","d"]],280,t=60,sep=2),ani("gato",270,812,1.3,emo="feliz",saluda=1))],ir="#numeros/b")
 
@@ -190,7 +190,7 @@ corto("ser","El verbo que no está","Я до́ма","lugar","A1",[
 ("d1","e","Te toca. ¿Cómo dices: ella está en casa?",2.8),
 ("d2","f","Она' до'ма.",.3),("d3","e","Ella, en casa. Y ya.",.6),
 ("e1","e","Menos palabras. Más siesta.",1.6)],[
-E("a1","vino",txt("ser",230,a="a2+1.6",t=110,g=800,x=150),txt("estar",230,a="a2+1.6",t=110,g=800,x=385),tacha(150,194,"a2+.7",110,a="a2+1.6"),tacha(385,194,"a2+1",130,a="a2+1.6"),ani("gato",270,s=1.25)),
+E("a1","vino",txt("ser",230,a="a2+1.6",t=88,g=800,x=130),txt("estar",230,a="a2+1.6",t=88,g=800,x=380),tacha(130,200,"a2+.7",110,a="a2+1.6"),tacha(380,200,"a2+1",130,a="a2+1.6"),ani("gato",270,s=1.25)),
 E("a3","cuarto",tira("Я [·:g] кот","a3","a5",s="yo (soy) gato",t=78),tira("Я [·:g] до'ма","a5",s="yo (estoy) en casa",t=78),ani("gato",300,s=1.25,habla=["a3","a5"],seco=1)),
 E("b1","cocina",tira("Э'то [·:g] молоко'","b1","b3",s="esto (es) leche",t=66),tira("Где [·:g] молоко'?","b3",s="¿dónde (está) la leche?",t=66),obj("leche",400,730,1.35,a="b3"),ani("gato",200,s=1.15,habla=["b1","b3"],emos=[["b3","triste"]],seco=1),obj("duda",400,700,1.1,"b3+.5")),
 E("c1","noche",txt("ayer",220,a="c2",t=90,g=800),tira("Я [был:v] до'ма","c2","c4",s="yo estaba en casa",t=66),txt("mañana",220,"c4","c5",t=90,g=800),tira("Я [бу'ду:t] до'ма","c5",s="yo estaré en casa",t=66),obj("casa",390,720,1.9),ani("gato",160,s=1,habla=["c2","c5"])),
@@ -213,5 +213,5 @@ E("b1","cuarto2",tira("магази'н","b1",s="tienda",t=78),obj("revista",150,
 E("b3","cuarto",tira("фами'лия","b3","b5",s="apellido",t=78),tira("Кака'я у вас фами'лия?","b5",s="¿cuál es su apellido?",t=46),obj("familia",140,480,1.35,"b4"),tacha(140,480,"b4+1",170),obj("carnet",400,480,1.35,"b4+1.5"),ani("gato",160,s=.9,emos=[["b6","feliz"]]),ani("perro",390,s=.95,habla=["b5"])),
 E("c1","liso",tira("гимна'зия","c1","c3",s="escuela secundaria",t=74),obj("pesa",140,480,1.35,"c2","c3"),tacha(140,480,"c2+1.1",150,a="c3"),obj("escuelita",390,480,1.1,"c2+1.6","c3"),tira("компо'т","c3",s="bebida de fruta cocida",t=78),obj("compota",270,500,1.9,"c3"),ani("gato",270,s=.95,emos=[["c4+1","feliz"]])),
 E("d1","bosque",txt("Las sinceras",220,a="d2",t=76,g=800),tira("ко'фе","d2","d2+.95",t=72),tira("шокола'д","d2+.95","d2+1.95",t=72),tira("музе'й","d2+1.95",t=72),obj("cafe",100,490,1.2,"d2"),obj("chocolate",270,490,1.15,"d2+.95"),obj("museo",440,490,1.15,"d2+1.95"),ani("gato",270,s=1,emo="feliz")),
-E("e1","calle",txt("Te toca",180,a="e2",t=84,g=800),tira("Я иду' в магази'н","e2",t=56),dict(q="reto",op=[["tienda","","v"],["revistas","","t"]],ok=0,p="e2.b",r="e3",y=345,de="e2"),ani("gato",60,s=1,x2=190,m=["e2","e3"],habla=["e2"]),obj("tienda",410,700,1.05,seco=1,de="e3")),
+E("e1","calle",txt("Te toca",180,a="e2",t=84,g=800),tira("Я иду' в магази'н","e2",t=56),reto([["tienda","","v"],["revistas","","t"]],0,"e2.b","e3",y=345,de="e2"),ani("gato",60,s=1,x2=190,m=["e2","e3"],habla=["e2"]),obj("tienda",410,700,1.05,seco=1,de="e3")),
 E("f1","cuarto2",txt("Falsos amigos",230,t=72,g=800),ani("gato",170,812,1.1,emo="feliz"),ani("perro",390,812,1.1,emo="feliz",saluda=1))],ir="#palabras")

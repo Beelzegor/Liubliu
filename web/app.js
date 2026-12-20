@@ -75,8 +75,8 @@ function mazo(){
 const flojos=()=>new Set(D.unidades.flatMap(u=>u.escenas).flatMap(e=>e.items||[]).filter(x=>S.fallos.includes(x.id)).map(x=>x.pat));
 function siguiente(){
   turno++;const {tj,vd}=mazo();let x=null;
-  /* los cortos propios van primero; los ya vistos vuelven de vez en cuando */
-  const pr=D.cortos.find(c=>!S.vistos["c-"+c.id]&&!recientes.includes("c-"+c.id))||turno%23===0&&[...D.cortos].sort((a,b)=>(S.vistos["c-"+a.id]?.[1]||0)-(S.vistos["c-"+b.id]?.[1]||0)).find(c=>!recientes.includes("c-"+c.id));if(pr){recientes.push("c-"+pr.id);return {propio:pr}}
+  /* los cortos propios abren Descubrir y salen uno de cada cuatro mientras queden sin ver; los vistos vuelven de vez en cuando */
+  const pr=(turno===1||turno%4===0)&&D.cortos.find(c=>!S.vistos["c-"+c.id]&&!recientes.includes("c-"+c.id))||turno%12===0&&[...D.cortos].sort((a,b)=>(S.vistos["c-"+a.id]?.[1]||0)-(S.vistos["c-"+b.id]?.[1]||0)).find(c=>!recientes.includes("c-"+c.id));if(pr){recientes.push("c-"+pr.id);return {propio:pr}}
   /* de cada cinco pantallas, dos son videos; de cada cinco tarjetas, una es vocabulario y otra un juego */
   if((turno%5===2||turno%5===0)&&navigator.onLine!==false&&vd.length){
     const ult=recientes.filter(i=>i[0]==="v").slice(-2).map(i=>D.videos.videos.find(v=>"v"+v.id===i)?.c);
@@ -393,9 +393,9 @@ function archivo(A){return `<p style="margin:10px 0 18px">Tus hojas en PDF y tu 
 /* ================= RUTAS ================= */
 function ir(){
   limpiar.forEach(f=>f());limpiar=[];parar();soltarMicro();usaCampo(null);$("#globo").hidden=$("#aviso").hidden=true;M.onclick=null;
-  const [r,a,b]=(location.hash.slice(1)||"descubrir").split("/");const sec={escena:"camino",palabras:"camino",pronunciar:"camino",gramatica:"camino",tema:"camino",numeros:"camino",corto:"descubrir",llamar:"hablar",simulacro:"mio"}[r]||r;
+  const [r,a,b]=(location.hash.slice(1)||"descubrir").split("/");const sec={escena:"camino",palabras:"camino",pronunciar:"camino",gramatica:"camino",tema:"camino",numeros:"camino",corto:"camino",cortos:"camino",llamar:"hablar",simulacro:"mio"}[r]||r;
   document.querySelectorAll("#nav a").forEach(x=>x.hash==="#"+sec?x.setAttribute("aria-current","page"):x.removeAttribute("aria-current"));
-  scrollTo(0,0);({descubrir,camino,jugar:JUEGOS.pantalla,numeros:NUMEROS.pantalla,corto:CORTOS.pantalla,videos:()=>location.replace("#jugar"),historias,hablar,mio,escena,llamar:k=>VOZIA.pantalla(k),palabras:ESTUDIO.palabras,pronunciar:ESTUDIO.pronuncia,gramatica:ESTUDIO.gramatica,tema:ESTUDIO.tema,simulacro:ESTUDIO.simulacro}[r]||descubrir)(a,b);M.focus({preventScroll:true})}
+  scrollTo(0,0);({descubrir,camino,jugar:JUEGOS.pantalla,numeros:NUMEROS.pantalla,corto:CORTOS.pantalla,cortos:CORTOS.lista,videos:()=>location.replace("#jugar"),historias,hablar,mio,escena,llamar:k=>VOZIA.pantalla(k),palabras:ESTUDIO.palabras,pronunciar:ESTUDIO.pronuncia,gramatica:ESTUDIO.gramatica,tema:ESTUDIO.tema,simulacro:ESTUDIO.simulacro}[r]||descubrir)(a,b);M.focus({preventScroll:true})}
 (async()=>{try{
   const n=["unidades","historias","tarjetas","dialogos","glosario","palabras","banco","pronunciacion","gramatica","juegos","numeros","cortos"];
   const r=await Promise.all([...n.map(x=>api(`/contenido/${x}.json`)),api("/api/videos"),api("/api/estado")]);n.forEach((x,i)=>D[x]=r[i]);D.videos=r[n.length];S=r[n.length+1];S.repaso||={};S.simulacros||=[];S.videos||={};S.llamadas||=[];
