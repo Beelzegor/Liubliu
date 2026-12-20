@@ -1,6 +1,6 @@
-@font-face{font-family:Golos;src:url(fuentes/golos-text-cyrillic-wght-normal.woff2) format("woff2");font-weight:400 900;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap}
+@font-face{font-family:Golos;src:url(fuentes/golos-text-cyrillic-2.woff2) format("woff2");font-weight:400 900;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap}
 @font-face{font-family:Golos;src:url(fuentes/golos-text-latin-wght-normal.woff2) format("woff2");font-weight:400 900;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193;font-display:swap}
-@font-face{font-family:Sofia;src:url(fuentes/sofia-sans-extra-condensed-cyrillic-wght-normal.woff2) format("woff2");font-weight:1 1000;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap}
+@font-face{font-family:Sofia;src:url(fuentes/sofia-sans-extra-condensed-cyrillic-2.woff2) format("woff2");font-weight:1 1000;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap}
 @font-face{font-family:Sofia;src:url(fuentes/sofia-sans-extra-condensed-latin-wght-normal.woff2) format("woff2");font-weight:1 1000;unicode-range:U+0000-00FF,U+2000-206F;font-display:swap}
 :root{--cal:#e8eef0;--hoja:#fbfdfd;--tinta:#17303a;--suave:#4c656e;--linea:#c3d0d4;--pintura:#2f6f6e;--pintura2:#235857;--sobre:#f3fbfa;--ventana:#f6b73c;--ventana2:#fbe2ac;--esmalte:#1f3fa6;--mal:#a9264a;--bien:#23683f;--noche:#182a40;color-scheme:light}
 @media (prefers-color-scheme:dark){:root:not([data-tema=claro]){--cal:#14232b;--hoja:#1d313a;--tinta:#e7f0f1;--suave:#a4b9bf;--linea:#38505a;--pintura:#2b6564;--pintura2:#1f4e4e;--ventana2:#5a4a26;--mal:#ff9db2;--bien:#8fdcae;--noche:#0e1a2a;color-scheme:dark}}

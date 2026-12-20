@@ -31,7 +31,7 @@ curioso("gatosmuseo","El museo que contrató gatos","Эрмита́ж","lugar","
 ("c4","f","Коты' рабо'тают в музе'е.",.3),("c5","e","Los gatos trabajan en el museo.",.7),
 ("d1","e","Te toca. El gato ya está en el museo. ¿Cuál es?",2.8),("d2","f","Кот в музе'е.",.3),("d3","e","Ya está ahí, así que termina en e.",.6),
 ("e1","e","Yo también acepto trabajo. Pero no antes de las once.",1.6)],[
-E("a1","invierno",T("Эрмита'ж","a2",s="Hermitage, en San Petersburgo"),obj("palacio",270,640,1.35,seco=1),ani("gato",270,812,.75,emos=[["a3","feliz"]],seco=1)),
+E("a1","invierno",T("Эрмита'ж","a2",s="Hermitage, en San Petersburgo"),obj("palacio",270,640,1.35,seco=1),ani("gato",120,816,.85,emos=[["a3","feliz"]],seco=1)),
 E("b1","palacio",txt("1745",230,a="b3",t=120,g=800),ani("raton",90,s=.6,a="b2+4"),ani("raton",270,s=.6,a="b2+4.2"),ani("raton",450,s=.6,a="b2+4.4"),obj("corona",270,420,1.5,"b2",a="b3",flota=1),
  T("Кот ло'вит [мыше'й:v]","b3",s="el gato caza ratones"),ani("raton",150,s=.6,x2=620,m=["b3","b4.b"],de="b3",seco=1),ani("gato",-90,s=1.05,x2=420,m=["b3","b4.b"],de="b3",seco=1)),
 E("c1","palacio",T("Коты' [живу'т:v] в музе'[е:t]","c2","c4",s="los gatos viven en el museo"),T("Коты' [рабо'тают:v] в музе'[е:t]","c4",s="los gatos trabajan en el museo"),ani("gato",110,s=.9,habla=["c2"]),ani("gata",270,s=.95,emo="feliz"),ani("gato",430,s=.85,emos=[["c4","enojo"]])),
@@ -45,7 +45,7 @@ calle("danet","¿Dijo que sí o que no?","Да нет, наве́рное","pres
 ("c1","e","Todo junto: pues no, creo que no.",.25),("c2","f","Да нет, наве'рное.",.7),
 ("d1","e","Te toca. Invitas al oso a nadar, y responde esto. ¿Va, o no va?",.2),("d2","m","Да нет, наве'рное.",2.8),("d3","e","No va. Pero te lo dice con cariño.",.6),
 ("e1","e","La que manda es la del medio.",1.5)],[
-E("a1","cuarto2",piezas([["Да","sí","t","a2"],["нет","no","r","a2+.25"],["наве'рное","quizás","v","a2+.6"]],230,"a2",t=56),ani("perro",390,s=1,habla=["a2"]),ani("gato",150,s=1.05,emos=[["a3","triste"]]),obj("duda",150,500,1,"a3")),
+E("a1","cuarto2",piezas([["Да","sí","t","a2"],["нет","no","x","a2+.25"],["наве'рное","quizás","v","a2+.6"]],230,"a2",t=56),ani("perro",390,s=1,habla=["a2"]),ani("gato",150,s=1.05,emos=[["a3","triste"]]),obj("duda",150,500,1,"a3")),
 E("b1","liso",txt("= [NO:r]",250,"b1+.1","b2",t=130,g=800),T("[Да нет:r]","b2","b4",s="pues no · qué va",t=90),T("[Наве'рное:v]","b5",s="probablemente",t=84),ani("gato",270,s=1.15,habla=["b2","b5"])),
 E("c1","bosque",piezas([["Да","pues","n","c1+1.1"],["нет","no","x","c1+1.5"],["наве'рное","creo","v","c1+1.9"]],250,"c1+1",t=56),ani("perro",270,s=1.2,habla=["c2"])),
 E("d1","playa",TT("d2"),T("Да нет, наве'рное","d2"),reto([["va","","t"],["no va","","v"]],1,"d2.b","d3",y=345,de="d2"),ani("gato",140,s=.95,emos=[["d3","triste"]]),ani("oso",390,s=1.15,habla=["d2"])),
@@ -58,10 +58,10 @@ curioso("flores","Nunca regales doce rosas","три ро́зы · пять ро�
 ("d1","e","Te toca. Vas a un cumpleaños. ¿Cuál ramo llevas?",2.8),("d2","f","Семь роз.",.3),("d3","e","Siete, impar. El otro lleva seis.",.6),
 ("e1","f","С днём рожде'ния!",.3),("e2","e","Feliz cumpleaños. Con flores impares.",1.5)],[
 E("a1","vino",txt("12",250,a="a2+3.3",t=150,g=800),*[obj("rosa",78+i%6*77,400+i//6*110,.7,a="a2+3.3") for i in range(12)],tacha(270,430,"a1+1.6",330,a="a2+3.3"),txt("¡impar!",230,"a2+4",t=96,g=800),*[obj("rosa",160+i*110,430,1.1,"a2+4") for i in range(3)],ani("gata",270,s=1,emo="triste",emos=[["a2+4","feliz"]])),
-E("b1","liso",T("одна' ро'з[а:v]","b1","b2",s="una rosa"),T("три ро'з[ы:t]","b2","b3",s="tres rosas"),T("пять роз[ ·:r]","b3",s="cinco rosas"),obj("rosa",270,460,1.2),*[obj("rosa",270+d*90,460,1.1,"b2") for d in (-1,1)],*[obj("rosa",270+d*90,460,1,"b3") for d in (-2,2)],ani("gata",270,s=1,habla=["b1","b2","b3"])),
+E("b1","liso",T("одна' ро'з[а:v]","b1","b2",s="una rosa"),T("три ро'з[ы:t]","b2","b3",s="tres rosas"),T("пять роз","b3",s="cinco rosas"),obj("rosa",270,460,1.2),*[obj("rosa",270+d*90,460,1.1,"b2") for d in (-1,1)],*[obj("rosa",270+d*90,460,1,"b3") for d in (-2,2)],ani("gata",270,s=1,habla=["b1","b2","b3"])),
 E("c1","bosque",carta(100,320,"v",[["1",74,-30],["ро'за",46,50]],"c1",w=158,h=210),carta(270,320,"t",[["2 – 4",60,-30],["ро'зы",46,50]],"c1+1.6",w=158,h=210),carta(440,320,"r",[["5 – 20",50,-30],["роз",46,50]],"c1+4.2",w=158,h=210),ani("gato",270,s=1.05)),
 E("d1","cuarto2",TT("d2"),T("семь роз","d2",s="siete rosas"),reto([["шесть роз","6","v"],["семь роз","7","t"]],1,"d1.b","d2",y=345,t=38),ani("gato",160,s=1.05),*[obj("rosa",330+i*28,690-(i%2)*26,.62,"d2",r=(i-3)*.1) for i in range(7)]),
-E("e1","cuarto2",T("С днём рожде'ния!","e1",s="¡feliz cumpleaños!"),ani("gato",140,s=.95,habla=["e1"]),ani("gata",400,s=1.05,emo="feliz"),*[obj("rosa",214+i*28,690-(i%2)*26,.62,r=(i-3)*.1) for i in range(7)])])
+E("e1","cuarto2",T("С днём рожде'ния!","e1",s="¡feliz cumpleaños!"),ani("gato",104,s=.95,habla=["e1"]),ani("gata",452,s=1,emo="feliz"),*[obj("rosa",200+i*25,690-(i%2)*26,.62,r=(i-3)*.1) for i in range(7)])])
 
 calle("normal","¿Cómo estás? Normal","Норма́льно","gustar","A1",[
 ("a1","e","Le preguntas a un ruso cómo está, y responde esto.",.2),("a2","m","Норма'льно.",.4),("a3","e","Normal. Y no, no está triste. Quiere decir que todo va bien.",.7),
@@ -97,7 +97,7 @@ E("a1","espacio",txt("12 · IV · 1961",230,a="a2+.4",t=72,g=800),dict(q="obj",k
 E("b1","carretera",T("Ну, [пое'хали!:v]","b2",s="bueno, ¡vámonos!"),obj("bus",270,772,1.6,seco=1)),
 E("c1","parque",T("[Пошли'!:t]","c2",s="¡vamos! (a pie)",t=92),ani("gata",-60,s=1,x2=400,m=["c1","c3.b"]),ani("perro",-210,s=1,x2=200,m=["c1","c3.b"])),
 E("d1","carretera",TT("d2"),T("[Пое'хали!:v]","d2",s="¡vámonos!",t=92),reto([["Пошли'!","a pie","t"],["Пое'хали!","sobre ruedas","v"]],1,"d1.b","d2",y=345,t=40),obj("bus",270,772,1.5,seco=1)),
-E("e1","espacio",dict(q="obj",k="cohete",x=270,y=600,s=1.3,x2=440,y2=330,m=["e1","e1.b+1"],seco=1),ani("raton",270,s=.9,saluda=1,emo="feliz"))])
+E("e1","espacio",dict(q="obj",k="cohete",x=270,y=600,s=1.3,x2=250,y2=330,m=["e1","e1.b+1"],seco=1),ani("raton",270,s=.9,saluda=1,emo="feliz"))])
 
 calle("mozhno","Pide lo que sea con una palabra","Мо́жно?","imperativo","A1",[
 ("a1","e","Una sola palabra para pedir casi cualquier cosa.",.25),("a2","f","Мо'жно?",.3),("a3","e","¿Puedo? ¿Se puede?",.7),
@@ -118,7 +118,7 @@ curioso("azules","El color que tú no ves","си́ний · голубо́й","c
 ("c1","f","Си'нее мо'ре.",.3),("c2","e","Mar azul.",.45),("c3","f","Голубо'е не'бо.",.3),("c4","e","Cielo celeste.",.7),
 ("d1","e","Te toca. Una casa del color del cielo. ¿Cuál es?",2.8),("d2","f","Голубо'й дом.",.3),("d3","e","Celeste. Casa es masculino, así que termina así.",.6),
 ("e1","e","Mis ojos son amarillos. Gracias por preguntar.",1.6)],[
-E("a1","vino",carta(144,350,"#2446b8",[[" ",20,0]],"a1+.1",w=210,h=230),carta(396,350,"#7cc4f2",[[" ",20,0]],"a1+.4",w=210,h=230),T("[си'ний:b]","a2","a4",s="azul oscuro"),T("[голубо'й:b]","a4",s="celeste"),txt("си'ний",380,"a2",t=50,x=144,g=800),txt("голубо'й",380,"a4",t=44,x=396,g=800),ani("gato",270,s=1.15)),
+E("a1","vino",carta(144,390,"#2446b8",[[" ",20,0]],"a1+.1",w=210,h=230),carta(396,390,"#7cc4f2",[[" ",20,0]],"a1+.4",w=210,h=230),T("[си'ний:b]","a2","a4",s="azul oscuro"),T("[голубо'й:b]","a4",s="celeste"),txt("си'ний",406,"a2",t=50,x=144,g=800),txt("голубо'й",406,"a4",t=44,x=396,g=800),ani("gato",270,s=1.15)),
 E("b1","campo",obj("arco",270,520,1.5,"b1+4.4"),carta(144,300,"#e0385f",[["rojo",40,12]],"b1+2.6",a="b1+4.4",w=190,h=120),carta(396,300,"#f4a3b7",[["rosado",40,12]],"b1+3.2",a="b1+4.4",w=190,h=120),ani("gato",270,s=1)),
 E("c1","playa",T("[си'нее:b] мо'ре","c1","c3",s="mar azul"),T("[голубо'е:b] не'бо","c3",s="cielo celeste"),ani("gata",270,s=1.15,habla=["c1","c3"])),
 E("d1","campo",TT("d2"),T("[голубо'й:b] дом","d2",s="casa celeste"),reto([["си'ний","","#5f82ee"],["голубо'й","","#9ad5f8"]],1,"d1.b","d2",y=345,t=40),obj("casaceleste",370,690,2.1),ani("gato",130,s=.95)),

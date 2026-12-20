@@ -6,9 +6,9 @@ R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'); OUT=os.path.joi
 G=json.load(open(os.path.join(R,'contenido','gramatica.json'),encoding='utf-8'))
 F='file://'+os.path.abspath(os.path.join(R,'web','fuentes'))+'/'
 e=lambda t:re.sub(r'([а-яёА-ЯЁ\u0301][а-яёА-ЯЁ\u0301 .,!?-]*)',r'<span lang="ru">\1</span>',html.escape(t))
-CSS='''@font-face{font-family:Golos;src:url(%sgolos-text-cyrillic-wght-normal.woff2);font-weight:400 900;unicode-range:U+0301,U+0400-045F}
+CSS='''@font-face{font-family:Golos;src:url(%sgolos-text-cyrillic-2.woff2);font-weight:400 900;unicode-range:U+0301,U+0400-045F}
 @font-face{font-family:Golos;src:url(%sgolos-text-latin-wght-normal.woff2);font-weight:400 900;unicode-range:U+0000-00FF,U+2000-206F}
-@font-face{font-family:Sofia;src:url(%ssofia-sans-extra-condensed-cyrillic-wght-normal.woff2);font-weight:1 1000;unicode-range:U+0301,U+0400-045F}
+@font-face{font-family:Sofia;src:url(%ssofia-sans-extra-condensed-cyrillic-2.woff2);font-weight:1 1000;unicode-range:U+0301,U+0400-045F}
 @font-face{font-family:Sofia;src:url(%ssofia-sans-extra-condensed-latin-wght-normal.woff2);font-weight:1 1000;unicode-range:U+0000-00FF,U+2000-206F}
 @page{size:A4;margin:17mm 18mm 16mm}*{box-sizing:border-box}body{margin:0;font:11.2pt/1.48 Golos;color:#17303a}
 h1,h2,h3{font-family:Sofia;font-weight:800;line-height:1.05;margin:0}h1{font-size:35pt}h2{font-size:20pt;margin:0 0 5pt}h3{font-size:15pt;margin:0 0 4pt}
