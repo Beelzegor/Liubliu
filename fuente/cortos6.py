@@ -9,7 +9,7 @@ def de(g):
     def f(*a,ir=None): corto(*a,ir=ir); CORTOS6[-1]["g"]=g
     return f
 pelea,moba,tiros,bloques=map(de,("pelea","moba","tiros","bloques"))
-def hud(a=1,b=1,a2=None,b2=None,m=None,n="99",**o): return dict(q="hud",v=a,w=b,n=n,**({"v2":a if a2 is None else a2,"w2":b if b2 is None else b2,"m":m} if m else {}),**o)
+def hud(izq=1,der=1,i2=None,d2=None,m=None,n="99",**o): return dict(q="hud",v=izq,w=der,n=n,**({"v2":izq if i2 is None else i2,"w2":der if d2 is None else d2,"m":m} if m else {}),**o)
 TR=lambda:obj("torre",450,660,1.3,seco=1)
 
 # ---------------------------------------------------------------- pelea
