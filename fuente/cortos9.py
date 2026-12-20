@@ -8,12 +8,13 @@ TAM=dict(oso=1.18,raton=.78,zorra=1.02,liebre=.95)
 GORRO=dict(gato="sombrero",oso="gorra",gata="gafas",zorra="perlas")
 ORD=["пе'рвая","втора'я","тре'тья","четвёртая","пя'тая","шеста'я","седьма'я","восьма'я","девя'тая","деся'тая"]
 NUM="uno dos tres cuatro cinco seis siete ocho nueve diez".split()
+SER=dict(id="tren",base=0,es="El tren nocturno",intro=" Un misterio en diez capítulos. Fíjate en las pistas.",ru="Ночно'й по'езд",fuera="anden",casa="comedor")
 def S(f,p,*l,mas=()): return f,p,l,mas
 def A(k,x,y=806,s=1,**o): return ani(k,x,y,round(s*TAM.get(k,1),2),**({"gorro":GORRO[k]} if k in GORRO else {}),**o)
 def cap(n,es,ru,nivel,escenas,preg,ops,ok,exp,fin,ultimo=0):
-    id=f"tren-{n}"
-    L=[("a1","e",f"El tren nocturno. Capítulo {NUM[n-1]}: {es}."+(" Un misterio en diez capítulos. Fíjate en las pistas." if n==1 else ""),.3),("a2","f","Глава' "+ORD[n-1]+".",.6,"n",f"Capítulo {NUM[n-1]}.")]
-    X=[E("a1","anden",txt("Ночно'й по'езд",170,t=62,g=800),txt(f"Глава' {n}",250,t=44,g=700),txt(ru,330,"a2",t=56 if len(ru)<15 else 44,g=800),txt(es,384,"a2+.3",t=30,g=600),A("gato",270,s=1.05))]
+    R=SER; id=f"{R['id']}-{n}"; o=R["base"]+n
+    L=[("a1","e",f"{R['es']}. Capítulo {NUM[n-1]}: {es}."+(R["intro"] if n==1 else ""),.3),("a2","f","Глава' "+ORD[n-1]+".",.6,"n",f"Capítulo {NUM[n-1]}.")]
+    X=[E("a1",R["fuera"],txt(R["ru"],170,t=62,g=800),txt(f"Глава' {n}",250,t=44,g=700),txt(ru,330,"a2",t=56 if len(ru)<15 else 44,g=800),txt(es,384,"a2+.3",t=30,g=600),A("gato",270,s=1.05))]
     def escena(q,sc,pausa=1.35):
         f,p,l,mas=sc; els=[]; ks=[]
         for i,(w,r,e) in enumerate(l):
@@ -28,12 +29,13 @@ def cap(n,es,ru,nivel,escenas,preg,ops,ok,exp,fin,ultimo=0):
         X.append(E(f"{q}1",f,*[{a:rel(v) for a,v in m.items()} for m in mas],*g,*els))
     for q,sc in zip("bcdefgh",escenas): escena(q,sc)
     L.append(("p1","e","Te toca. "+preg,3)); L.append(("p2","e",exp,.8))
-    X.append(E("p1","comedor",txt("Te toca",190,t=84,g=800),reto([[o,"",c] for o,c in zip(ops,"vt")],ok,"p1.b","p2",y=345,t=38),A("gato",170,s=1.1,emos=[["p2","feliz"]]),obj("lupa",390,690,1.3)))
+    X.append(E("p1",R["casa"],txt("Te toca",190,t=84,g=800),reto([[o,"",c] for o,c in zip(ops,"vt")],ok,"p1.b","p2",y=345,t=38),A("gato",170,s=1.1,emos=[["p2","feliz"]]),obj("lupa",390,690,1.3)))
     escena("y",fin)
     fr,fe=("Коне'ц.","Fin.") if ultimo else ("Продолже'ние сле'дует.","Continuará.")
     L.append(("z1","f",fr,1.6,"n",fe))
-    X.append(E("z1","anden",txt(fr,250,t=96 if ultimo else 46,g=800),txt(fe,320,"z1+.6",t=34,g=600)))
-    corto(id,f"{n}. {es}",ru,"lugar",nivel,L,X,ir="#leer/"+id); CORTOS9[-1].update(g="tren",s="tren",n=n)
+    X.append(E("z1",R["fuera"],txt(fr,250,t=96 if ultimo else 46,g=800),txt(fe,320,"z1+.6",t=34,g=600)))
+    corto(id,f"{n}. {es}",ru,"lugar",nivel,L,X,ir="#leer/"+id); cortos2.CORTOS2[-1].update(g=R["id"],s=R["id"],n=n,o=o,**({"pre":ANT[-1]} if ANT else {})); ANT.append(id)
+ANT=[]
 SAM=lambda x=270,y=690,s=1.1,**o:obj("samovar",x,y,s,seco=1,**o)
 PIE=lambda x=270,**o:obj("mesa",x,762,1.1,seco=1,**o)
 

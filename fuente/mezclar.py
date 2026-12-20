@@ -6,7 +6,7 @@ B=os.path.join(os.path.dirname(os.path.abspath(__file__)),".."); sys.path[:0]=[B
 import cortos, taller
 SR=44100; rng=np.random.default_rng(7)
 # cada personaje de las historias tiene su tono
-TONO={"gato":1.1,"gata":1.07,"perro":.98,"oso":.83,"raton":1.27,"abuela":.88,"zorra":.93,"liebre":1.21}
+TONO={"gato":1.1,"gata":1.07,"perro":.98,"oso":.83,"raton":1.27,"abuela":.88,"zorra":.93,"liebre":1.21,"tigre":.76,"foca":1.36}
 def lee(r,tono=1):
     x=np.frombuffer(subprocess.run(["ffmpeg","-v","error","-i",r,*(["-af",f"aresample={SR},asetrate={int(SR*tono)},aresample={SR},atempo={1/tono:.4f}"] if tono!=1 else []),"-ac","1","-ar",str(SR),"-f","f32le","-"],capture_output=True,check=True).stdout,np.float32).copy()
     m=np.abs(x)>.012*max(1e-6,np.abs(x).max())*1.6; i=np.flatnonzero(m); x=x[max(0,i[0]-int(.03*SR)):i[-1]+int(.09*SR)]

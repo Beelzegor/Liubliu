@@ -183,6 +183,442 @@
   ]
  },
  {
+  "id": "faro-1",
+  "t": "1. La última parada",
+  "d": "Коне́чная ста́нция",
+  "tema": "lugar",
+  "nivel": "A2",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "El secreto del faro. Capítulo uno: La última parada. Segunda temporada, diez capítulos. Las pistas están a la vista.",
+    "p": 0.3
+   },
+   {
+    "k": "a2",
+    "v": "f",
+    "dice": "Глава́ пе́рвая.",
+    "p": 0.6,
+    "q": "n",
+    "es": "Capítulo uno."
+   },
+   {
+    "k": "b1",
+    "v": "f",
+    "dice": "По́езд прие́хал во Владивосто́к.",
+    "p": 1.35,
+    "q": "n",
+    "es": "El tren llegó a Vladivostok."
+   },
+   {
+    "k": "b2",
+    "v": "m",
+    "dice": "Коне́чная! Все выхо́дят!",
+    "p": 1.35,
+    "q": "oso",
+    "es": "¡Última parada! ¡Todos bajan!"
+   },
+   {
+    "k": "c1",
+    "v": "m",
+    "dice": "Добро́ пожа́ловать! Я капита́н Ти́хон.",
+    "p": 1.35,
+    "q": "tigre",
+    "es": "¡Bienvenidos! Soy el capitán Tijon."
+   },
+   {
+    "k": "c2",
+    "v": "m",
+    "dice": "Мая́к не рабо́тает уже́ неде́лю.",
+    "p": 1.35,
+    "q": "tigre",
+    "es": "El faro lleva una semana sin funcionar."
+   },
+   {
+    "k": "d1",
+    "v": "m",
+    "dice": "Сего́дня на у́жин ры́ба!",
+    "p": 1.35,
+    "q": "tigre",
+    "es": "¡Hoy hay pescado de cena!"
+   },
+   {
+    "k": "d2",
+    "v": "m",
+    "dice": "Мне нра́вится э́та гости́ница.",
+    "p": 1.35,
+    "q": "gato",
+    "es": "Me gusta este hotel."
+   },
+   {
+    "k": "e1",
+    "v": "m",
+    "dice": "Вы слы́шите? Кто́-то пла́чет.",
+    "p": 1.35,
+    "q": "gato",
+    "es": "¿Oyen? Alguien llora."
+   },
+   {
+    "k": "e2",
+    "v": "m",
+    "dice": "Э́то про́сто ве́тер.",
+    "p": 1.35,
+    "q": "tigre",
+    "es": "Es solo el viento."
+   },
+   {
+    "k": "p1",
+    "v": "e",
+    "dice": "Te toca. ¿Desde cuándo no funciona el faro?",
+    "p": 3
+   },
+   {
+    "k": "p2",
+    "v": "e",
+    "dice": "Hace una semana. Apunta ese dato.",
+    "p": 0.8
+   },
+   {
+    "k": "y1",
+    "v": "m",
+    "dice": "Где моя́ ры́ба?!",
+    "p": 1.35,
+    "q": "tigre",
+    "es": "¡¿Dónde está mi pescado?!"
+   },
+   {
+    "k": "z1",
+    "v": "f",
+    "dice": "Продолже́ние сле́дует.",
+    "p": 1.6,
+    "q": "n",
+    "es": "Continuará."
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "faronoche",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Та́йна маяка́",
+      "y": 170,
+      "t": 62,
+      "g": 800
+     },
+     {
+      "q": "txt",
+      "tx": "Глава́ 1",
+      "y": 250,
+      "t": 44,
+      "g": 700
+     },
+     {
+      "q": "txt",
+      "tx": "Коне́чная ста́нция",
+      "y": 330,
+      "de": "a2",
+      "t": 44,
+      "g": 800
+     },
+     {
+      "q": "txt",
+      "tx": "La última parada",
+      "y": 384,
+      "de": "a2+.3",
+      "t": 30,
+      "g": 600
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.05,
+      "gorro": "sombrero"
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "anden",
+    "e": [
+     {
+      "q": "ani",
+      "k": "oso",
+      "x": 400,
+      "y": 806,
+      "s": 1.18,
+      "gorro": "gorra",
+      "habla": [
+       "b2"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "По́езд прие́хал во Владивосто́к.",
+      "de": "b1",
+      "s": "El tren llegó a Vladivostok.",
+      "sd": "b1.b-.1",
+      "t": 60,
+      "a": "b2"
+     },
+     {
+      "q": "tira",
+      "tx": "Коне́чная! Все выхо́дят!",
+      "de": "b2",
+      "s": "¡Última parada! ¡Todos bajan!",
+      "sd": "b2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "faro",
+    "e": [
+     {
+      "q": "ani",
+      "k": "tigre",
+      "x": 170,
+      "y": 806,
+      "s": 1.16,
+      "gorro": "marino",
+      "habla": [
+       "c1",
+       "c2"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "Добро́ пожа́ловать! Я капита́н Ти́хон.",
+      "de": "c1",
+      "s": "¡Bienvenidos! Soy el capitán Tijon.",
+      "sd": "c1.b-.1",
+      "t": 60,
+      "a": "c2"
+     },
+     {
+      "q": "tira",
+      "tx": "Мая́к не рабо́тает уже́ неде́лю.",
+      "de": "c2",
+      "s": "El faro lleva una semana sin funcionar.",
+      "sd": "c2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "hotel",
+    "e": [
+     {
+      "q": "obj",
+      "k": "pez",
+      "x": 270,
+      "y": 570,
+      "s": 1.1,
+      "flota": 1
+     },
+     {
+      "q": "ani",
+      "k": "tigre",
+      "x": 400,
+      "y": 806,
+      "s": 1.16,
+      "gorro": "marino",
+      "habla": [
+       "d1"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 140,
+      "y": 806,
+      "s": 1,
+      "gorro": "sombrero",
+      "habla": [
+       "d2"
+      ],
+      "emo": "feliz"
+     },
+     {
+      "q": "tira",
+      "tx": "Сего́дня на у́жин ры́ба!",
+      "de": "d1",
+      "s": "¡Hoy hay pescado de cena!",
+      "sd": "d1.b-.1",
+      "t": 60,
+      "a": "d2"
+     },
+     {
+      "q": "tira",
+      "tx": "Мне нра́вится э́та гости́ница.",
+      "de": "d2",
+      "s": "Me gusta este hotel.",
+      "sd": "d2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "e1",
+    "f": "hotelnoche",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 140,
+      "y": 806,
+      "s": 1,
+      "gorro": "sombrero",
+      "habla": [
+       "e1"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "tigre",
+      "x": 400,
+      "y": 806,
+      "s": 1.16,
+      "gorro": "marino",
+      "habla": [
+       "e2"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "Вы слы́шите? Кто́-то пла́чет.",
+      "de": "e1",
+      "s": "¿Oyen? Alguien llora.",
+      "sd": "e1.b-.1",
+      "t": 60,
+      "a": "e2"
+     },
+     {
+      "q": "tira",
+      "tx": "Э́то про́сто ве́тер.",
+      "de": "e2",
+      "s": "Es solo el viento.",
+      "sd": "e2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "p1",
+    "f": "hotel",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "una semana",
+        "",
+        "v"
+       ],
+       [
+        "un año",
+        "",
+        "t"
+       ]
+      ],
+      "ok": 0,
+      "p": "p1.b",
+      "r": "p2",
+      "y": 345,
+      "t": 38
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 170,
+      "y": 806,
+      "s": 1.1,
+      "gorro": "sombrero",
+      "emos": [
+       [
+        "p2",
+        "feliz"
+       ]
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "lupa",
+      "x": 390,
+      "y": 690,
+      "s": 1.3
+     }
+    ]
+   },
+   {
+    "d": "y1",
+    "f": "cocina",
+    "e": [
+     {
+      "q": "ani",
+      "k": "tigre",
+      "x": 270,
+      "y": 806,
+      "s": 1.51,
+      "gorro": "marino",
+      "habla": [
+       "y1"
+      ],
+      "emo": "enojo"
+     },
+     {
+      "q": "tira",
+      "tx": "Где моя́ ры́ба?!",
+      "de": "y1",
+      "s": "¡¿Dónde está mi pescado?!",
+      "sd": "y1.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "z1",
+    "f": "faronoche",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Продолже́ние сле́дует.",
+      "y": 250,
+      "t": 46,
+      "g": 800
+     },
+     {
+      "q": "txt",
+      "tx": "Continuará.",
+      "y": 320,
+      "de": "z1+.6",
+      "t": 34,
+      "g": 600
+     }
+    ]
+   }
+  ],
+  "ir": "#leer/faro-1",
+  "g": "faro",
+  "s": "faro",
+  "n": 1,
+  "o": 11,
+  "pre": "tren-10"
+ },
+ {
   "id": "tren-1",
   "t": "1. El samovar de oro",
   "d": "Золото́й самова́р",
@@ -662,7 +1098,8 @@
   "ir": "#leer/tren-1",
   "g": "tren",
   "s": "tren",
-  "n": 1
+  "n": 1,
+  "o": 1
  },
  {
   "id": "h-vecinos",
@@ -4393,6 +4830,403 @@
   "g": "curioso"
  },
  {
+  "id": "faro-2",
+  "t": "2. La cocina vacía",
+  "d": "Пуста́я ку́хня",
+  "tema": "lugar",
+  "nivel": "A2",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "El secreto del faro. Capítulo dos: La cocina vacía.",
+    "p": 0.3
+   },
+   {
+    "k": "a2",
+    "v": "f",
+    "dice": "Глава́ втора́я.",
+    "p": 0.6,
+    "q": "n",
+    "es": "Capítulo dos."
+   },
+   {
+    "k": "b1",
+    "v": "m",
+    "dice": "Вчера́ бы́ло де́сять рыб.",
+    "p": 1.35,
+    "q": "tigre",
+    "es": "Ayer había diez pescados."
+   },
+   {
+    "k": "b2",
+    "v": "m",
+    "dice": "А сего́дня — семь!",
+    "p": 1.35,
+    "q": "tigre",
+    "es": "¡Y hoy hay siete!"
+   },
+   {
+    "k": "c1",
+    "v": "f",
+    "dice": "Ты хорошо́ спал?",
+    "p": 1.35,
+    "q": "raton",
+    "es": "¿Dormiste bien?"
+   },
+   {
+    "k": "c2",
+    "v": "m",
+    "dice": "Я спал всю ночь. Но я о́чень уста́л.",
+    "p": 1.35,
+    "q": "gato",
+    "es": "Dormí toda la noche. Pero estoy muy cansado."
+   },
+   {
+    "k": "d1",
+    "v": "f",
+    "dice": "Смотри́, окно́ откры́то!",
+    "p": 1.35,
+    "q": "raton",
+    "es": "¡Mira, la ventana está abierta!"
+   },
+   {
+    "k": "d2",
+    "v": "m",
+    "dice": "Вор вы́шел че́рез окно́.",
+    "p": 1.35,
+    "q": "gato",
+    "es": "El ladrón salió por la ventana."
+   },
+   {
+    "k": "p1",
+    "v": "e",
+    "dice": "Te toca. ¿Cuántos pescados faltan?",
+    "p": 3
+   },
+   {
+    "k": "p2",
+    "v": "e",
+    "dice": "Diez menos siete: faltan tres. Y la ventana, abierta.",
+    "p": 0.8
+   },
+   {
+    "k": "y1",
+    "v": "f",
+    "dice": "На сле́дующую ночь ры́ба сно́ва пропа́ла.",
+    "p": 1.35,
+    "q": "n",
+    "es": "A la noche siguiente, volvió a desaparecer pescado."
+   },
+   {
+    "k": "z1",
+    "v": "f",
+    "dice": "Продолже́ние сле́дует.",
+    "p": 1.6,
+    "q": "n",
+    "es": "Continuará."
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "faronoche",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Та́йна маяка́",
+      "y": 170,
+      "t": 62,
+      "g": 800
+     },
+     {
+      "q": "txt",
+      "tx": "Глава́ 2",
+      "y": 250,
+      "t": 44,
+      "g": 700
+     },
+     {
+      "q": "txt",
+      "tx": "Пуста́я ку́хня",
+      "y": 330,
+      "de": "a2",
+      "t": 56,
+      "g": 800
+     },
+     {
+      "q": "txt",
+      "tx": "La cocina vacía",
+      "y": 384,
+      "de": "a2+.3",
+      "t": 30,
+      "g": 600
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.05,
+      "gorro": "sombrero"
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "cocina",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "10",
+      "y": 560,
+      "de": "b1.b-.7",
+      "a": "b2",
+      "t": 110,
+      "x": 150,
+      "g": 800
+     },
+     {
+      "q": "txt",
+      "tx": "7",
+      "y": 560,
+      "de": "b2",
+      "t": 120,
+      "x": 150,
+      "g": 800
+     },
+     {
+      "q": "ani",
+      "k": "tigre",
+      "x": 400,
+      "y": 806,
+      "s": 1.16,
+      "gorro": "marino",
+      "habla": [
+       "b1",
+       "b2"
+      ],
+      "emo": "enojo"
+     },
+     {
+      "q": "tira",
+      "tx": "Вчера́ бы́ло де́сять рыб.",
+      "de": "b1",
+      "s": "Ayer había diez pescados.",
+      "sd": "b1.b-.1",
+      "t": 60,
+      "a": "b2"
+     },
+     {
+      "q": "tira",
+      "tx": "А сего́дня — семь!",
+      "de": "b2",
+      "s": "¡Y hoy hay siete!",
+      "sd": "b2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "hotel",
+    "e": [
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 390,
+      "y": 806,
+      "s": 0.78,
+      "habla": [
+       "c1"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 150,
+      "y": 806,
+      "s": 1,
+      "gorro": "sombrero",
+      "habla": [
+       "c2"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "Ты хорошо́ спал?",
+      "de": "c1",
+      "s": "¿Dormiste bien?",
+      "sd": "c1.b-.1",
+      "t": 60,
+      "a": "c2"
+     },
+     {
+      "q": "tira",
+      "tx": "Я спал всю ночь. Но я о́чень уста́л.",
+      "de": "c2",
+      "s": "Dormí toda la noche. Pero estoy muy cansado.",
+      "sd": "c2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "cocina",
+    "e": [
+     {
+      "q": "obj",
+      "k": "ventanaa",
+      "x": 430,
+      "y": 540,
+      "s": 1
+     },
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 110,
+      "y": 806,
+      "s": 0.78,
+      "habla": [
+       "d1"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 230,
+      "y": 806,
+      "s": 1,
+      "gorro": "sombrero",
+      "habla": [
+       "d2"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "Смотри́, окно́ откры́то!",
+      "de": "d1",
+      "s": "¡Mira, la ventana está abierta!",
+      "sd": "d1.b-.1",
+      "t": 60,
+      "a": "d2"
+     },
+     {
+      "q": "tira",
+      "tx": "Вор вы́шел че́рез окно́.",
+      "de": "d2",
+      "s": "El ladrón salió por la ventana.",
+      "sd": "d2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "p1",
+    "f": "hotel",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "tres",
+        "",
+        "v"
+       ],
+       [
+        "siete",
+        "",
+        "t"
+       ]
+      ],
+      "ok": 0,
+      "p": "p1.b",
+      "r": "p2",
+      "y": 345,
+      "t": 38
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 170,
+      "y": 806,
+      "s": 1.1,
+      "gorro": "sombrero",
+      "emos": [
+       [
+        "p2",
+        "feliz"
+       ]
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "lupa",
+      "x": 390,
+      "y": 690,
+      "s": 1.3
+     }
+    ]
+   },
+   {
+    "d": "y1",
+    "f": "cocinanoche",
+    "e": [
+     {
+      "q": "obj",
+      "k": "ventanaa",
+      "x": 270,
+      "y": 560,
+      "s": 1.4
+     },
+     {
+      "q": "tira",
+      "tx": "На сле́дующую ночь ры́ба сно́ва пропа́ла.",
+      "de": "y1",
+      "s": "A la noche siguiente, volvió a desaparecer pescado.",
+      "sd": "y1.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "z1",
+    "f": "faronoche",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Продолже́ние сле́дует.",
+      "y": 250,
+      "t": 46,
+      "g": 800
+     },
+     {
+      "q": "txt",
+      "tx": "Continuará.",
+      "y": 320,
+      "de": "z1+.6",
+      "t": 34,
+      "g": 600
+     }
+    ]
+   }
+  ],
+  "ir": "#leer/faro-2",
+  "g": "faro",
+  "s": "faro",
+  "n": 2,
+  "o": 12,
+  "pre": "faro-1"
+ },
+ {
   "id": "tren-2",
   "t": "2. El detective duerme",
   "d": "Детекти́в спит",
@@ -4827,7 +5661,9 @@
   "ir": "#leer/tren-2",
   "g": "tren",
   "s": "tren",
-  "n": 2
+  "n": 2,
+  "o": 2,
+  "pre": "tren-1"
  },
  {
   "id": "h-pescado",
@@ -8833,6 +9669,448 @@
   "g": "curioso"
  },
  {
+  "id": "faro-3",
+  "t": "3. Huellas",
+  "d": "Следы́",
+  "tema": "lugar",
+  "nivel": "A2",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "El secreto del faro. Capítulo tres: Huellas.",
+    "p": 0.3
+   },
+   {
+    "k": "a2",
+    "v": "f",
+    "dice": "Глава́ тре́тья.",
+    "p": 0.6,
+    "q": "n",
+    "es": "Capítulo tres."
+   },
+   {
+    "k": "b1",
+    "v": "f",
+    "dice": "Следы́ на снегу́!",
+    "p": 1.35,
+    "q": "raton",
+    "es": "¡Huellas en la nieve!"
+   },
+   {
+    "k": "b2",
+    "v": "m",
+    "dice": "Ма́ленькие ла́пы. Э́то не капита́н.",
+    "p": 1.35,
+    "q": "gato",
+    "es": "Patas pequeñas. No es el capitán."
+   },
+   {
+    "k": "c1",
+    "v": "f",
+    "dice": "Они́ иду́т к маяку́…",
+    "p": 1.35,
+    "q": "raton",
+    "es": "Van hacia el faro…"
+   },
+   {
+    "k": "c2",
+    "v": "m",
+    "dice": "И обра́тно в гости́ницу.",
+    "p": 1.35,
+    "q": "gato",
+    "es": "Y de vuelta al hotel."
+   },
+   {
+    "k": "d1",
+    "v": "m",
+    "dice": "Зна́чит, вор живёт здесь.",
+    "p": 1.35,
+    "q": "gato",
+    "es": "Entonces, el ladrón vive aquí."
+   },
+   {
+    "k": "d2",
+    "v": "f",
+    "dice": "А почему́ твоя́ шля́па мо́края?",
+    "p": 1.35,
+    "q": "raton",
+    "es": "¿Y por qué está mojado tu sombrero?"
+   },
+   {
+    "k": "d3",
+    "v": "m",
+    "dice": "Э́то тума́н.",
+    "p": 1.35,
+    "q": "gato",
+    "es": "Es la niebla."
+   },
+   {
+    "k": "p1",
+    "v": "e",
+    "dice": "Te toca. ¿A dónde iban las huellas?",
+    "p": 3
+   },
+   {
+    "k": "p2",
+    "v": "e",
+    "dice": "Al faro, y de vuelta al hotel. El ladrón duerme bajo este techo.",
+    "p": 0.8
+   },
+   {
+    "k": "y1",
+    "v": "f",
+    "dice": "Э́то ла́пы ко́шки!",
+    "p": 1.35,
+    "q": "raton",
+    "es": "¡Son patas de gata!"
+   },
+   {
+    "k": "z1",
+    "v": "f",
+    "dice": "Продолже́ние сле́дует.",
+    "p": 1.6,
+    "q": "n",
+    "es": "Continuará."
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "faronoche",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Та́йна маяка́",
+      "y": 170,
+      "t": 62,
+      "g": 800
+     },
+     {
+      "q": "txt",
+      "tx": "Глава́ 3",
+      "y": 250,
+      "t": 44,
+      "g": 700
+     },
+     {
+      "q": "txt",
+      "tx": "Следы́",
+      "y": 330,
+      "de": "a2",
+      "t": 56,
+      "g": 800
+     },
+     {
+      "q": "txt",
+      "tx": "Huellas",
+      "y": 384,
+      "de": "a2+.3",
+      "t": 30,
+      "g": 600
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.05,
+      "gorro": "sombrero"
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "faro",
+    "e": [
+     {
+      "q": "obj",
+      "k": "huellas",
+      "x": 400,
+      "y": 815,
+      "s": 0.9,
+      "seco": 1
+     },
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 110,
+      "y": 806,
+      "s": 0.78,
+      "habla": [
+       "b1"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 240,
+      "y": 806,
+      "s": 1,
+      "gorro": "sombrero",
+      "habla": [
+       "b2"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "Следы́ на снегу́!",
+      "de": "b1",
+      "s": "¡Huellas en la nieve!",
+      "sd": "b1.b-.1",
+      "t": 60,
+      "a": "b2"
+     },
+     {
+      "q": "tira",
+      "tx": "Ма́ленькие ла́пы. Э́то не капита́н.",
+      "de": "b2",
+      "s": "Patas pequeñas. No es el capitán.",
+      "sd": "b2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "faro",
+    "e": [
+     {
+      "q": "obj",
+      "k": "huellas",
+      "x": 400,
+      "y": 790,
+      "s": 0.8,
+      "seco": 1
+     },
+     {
+      "q": "obj",
+      "k": "huellas",
+      "x": 400,
+      "y": 828,
+      "s": 0.8,
+      "de": "c2",
+      "r": 3.14
+     },
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 110,
+      "y": 806,
+      "s": 0.78,
+      "habla": [
+       "c1"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 240,
+      "y": 806,
+      "s": 1,
+      "gorro": "sombrero",
+      "habla": [
+       "c2"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "Они́ иду́т к маяку́…",
+      "de": "c1",
+      "s": "Van hacia el faro…",
+      "sd": "c1.b-.1",
+      "t": 60,
+      "a": "c2"
+     },
+     {
+      "q": "tira",
+      "tx": "И обра́тно в гости́ницу.",
+      "de": "c2",
+      "s": "Y de vuelta al hotel.",
+      "sd": "c2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "hotel",
+    "e": [
+     {
+      "q": "obj",
+      "k": "sombrero",
+      "x": 270,
+      "y": 580,
+      "s": 1,
+      "de": "d2",
+      "flota": 1
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 140,
+      "y": 806,
+      "s": 1,
+      "gorro": "sombrero",
+      "habla": [
+       "d1",
+       "d3"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 400,
+      "y": 806,
+      "s": 0.78,
+      "habla": [
+       "d2"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "Зна́чит, вор живёт здесь.",
+      "de": "d1",
+      "s": "Entonces, el ladrón vive aquí.",
+      "sd": "d1.b-.1",
+      "t": 60,
+      "a": "d2"
+     },
+     {
+      "q": "tira",
+      "tx": "А почему́ твоя́ шля́па мо́края?",
+      "de": "d2",
+      "s": "¿Y por qué está mojado tu sombrero?",
+      "sd": "d2.b-.1",
+      "t": 60,
+      "a": "d3"
+     },
+     {
+      "q": "tira",
+      "tx": "Э́то тума́н.",
+      "de": "d3",
+      "s": "Es la niebla.",
+      "sd": "d3.b-.1",
+      "t": 80
+     }
+    ]
+   },
+   {
+    "d": "p1",
+    "f": "hotel",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "al tren",
+        "",
+        "v"
+       ],
+       [
+        "al faro",
+        "",
+        "t"
+       ]
+      ],
+      "ok": 1,
+      "p": "p1.b",
+      "r": "p2",
+      "y": 345,
+      "t": 38
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 170,
+      "y": 806,
+      "s": 1.1,
+      "gorro": "sombrero",
+      "emos": [
+       [
+        "p2",
+        "feliz"
+       ]
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "lupa",
+      "x": 390,
+      "y": 690,
+      "s": 1.3
+     }
+    ]
+   },
+   {
+    "d": "y1",
+    "f": "faro",
+    "e": [
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 150,
+      "y": 806,
+      "s": 1.05,
+      "habla": [
+       "y1"
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "huellas",
+      "x": 390,
+      "y": 800,
+      "s": 1,
+      "seco": 1
+     },
+     {
+      "q": "tira",
+      "tx": "Э́то ла́пы ко́шки!",
+      "de": "y1",
+      "s": "¡Son patas de gata!",
+      "sd": "y1.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "z1",
+    "f": "faronoche",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Продолже́ние сле́дует.",
+      "y": 250,
+      "t": 46,
+      "g": 800
+     },
+     {
+      "q": "txt",
+      "tx": "Continuará.",
+      "y": 320,
+      "de": "z1+.6",
+      "t": 34,
+      "g": 600
+     }
+    ]
+   }
+  ],
+  "ir": "#leer/faro-3",
+  "g": "faro",
+  "s": "faro",
+  "n": 3,
+  "o": 13,
+  "pre": "faro-2"
+ },
+ {
   "id": "tren-3",
   "t": "3. El revisor",
   "d": "Проводни́к",
@@ -9265,7 +10543,9 @@
   "ir": "#leer/tren-3",
   "g": "tren",
   "s": "tren",
-  "n": 3
+  "n": 3,
+  "o": 3,
+  "pre": "tren-2"
  },
  {
   "id": "h-caja",
@@ -13268,6 +14548,399 @@
   "g": "curioso"
  },
  {
+  "id": "faro-4",
+  "t": "4. Sonia y la tinta",
+  "d": "Со́ня и черни́ла",
+  "tema": "lugar",
+  "nivel": "B1",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "El secreto del faro. Capítulo cuatro: Sonia y la tinta.",
+    "p": 0.3
+   },
+   {
+    "k": "a2",
+    "v": "f",
+    "dice": "Глава́ четвёртая.",
+    "p": 0.6,
+    "q": "n",
+    "es": "Capítulo cuatro."
+   },
+   {
+    "k": "b1",
+    "v": "f",
+    "dice": "Со́ня, где ты была́ но́чью?",
+    "p": 1.35,
+    "q": "raton",
+    "es": "Sonia, ¿dónde estuviste anoche?"
+   },
+   {
+    "k": "b2",
+    "v": "f",
+    "dice": "Здесь. Я писа́ла но́вый рома́н.",
+    "p": 1.35,
+    "q": "gata",
+    "es": "Aquí. Escribía una novela nueva."
+   },
+   {
+    "k": "c1",
+    "v": "f",
+    "dice": "Мои́ ла́пы в черни́лах. А следы́ чи́стые.",
+    "p": 1.35,
+    "q": "gata",
+    "es": "Tengo tinta en las patas. Y las huellas están limpias."
+   },
+   {
+    "k": "c2",
+    "v": "m",
+    "dice": "Она́ права́.",
+    "p": 1.35,
+    "q": "gato",
+    "es": "Tiene razón."
+   },
+   {
+    "k": "d1",
+    "v": "m",
+    "dice": "Вы что́-нибудь слы́шали?",
+    "p": 1.35,
+    "q": "gato",
+    "es": "¿Oyó usted algo?"
+   },
+   {
+    "k": "d2",
+    "v": "f",
+    "dice": "Кто́-то ходи́л по коридо́ру. О́чень ме́дленно.",
+    "p": 1.35,
+    "q": "gata",
+    "es": "Alguien andaba por el pasillo. Muy despacio."
+   },
+   {
+    "k": "p1",
+    "v": "e",
+    "dice": "Te toca. ¿Qué tenía Sonia en las patas?",
+    "p": 3
+   },
+   {
+    "k": "p2",
+    "v": "e",
+    "dice": "Tinta. Y un dato: en ruso, la palabra para gata sirve para cualquier gato.",
+    "p": 0.8
+   },
+   {
+    "k": "y1",
+    "v": "f",
+    "dice": "И он что́-то говори́л. Ти́хо-ти́хо.",
+    "p": 1.35,
+    "q": "gata",
+    "es": "Y decía algo. Muy bajito."
+   },
+   {
+    "k": "z1",
+    "v": "f",
+    "dice": "Продолже́ние сле́дует.",
+    "p": 1.6,
+    "q": "n",
+    "es": "Continuará."
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "faronoche",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Та́йна маяка́",
+      "y": 170,
+      "t": 62,
+      "g": 800
+     },
+     {
+      "q": "txt",
+      "tx": "Глава́ 4",
+      "y": 250,
+      "t": 44,
+      "g": 700
+     },
+     {
+      "q": "txt",
+      "tx": "Со́ня и черни́ла",
+      "y": 330,
+      "de": "a2",
+      "t": 44,
+      "g": 800
+     },
+     {
+      "q": "txt",
+      "tx": "Sonia y la tinta",
+      "y": 384,
+      "de": "a2+.3",
+      "t": 30,
+      "g": 600
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.05,
+      "gorro": "sombrero"
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "hotel",
+    "e": [
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 120,
+      "y": 806,
+      "s": 0.78,
+      "habla": [
+       "b1"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 400,
+      "y": 806,
+      "s": 1,
+      "gorro": "gafas",
+      "habla": [
+       "b2"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "Со́ня, где ты была́ но́чью?",
+      "de": "b1",
+      "s": "Sonia, ¿dónde estuviste anoche?",
+      "sd": "b1.b-.1",
+      "t": 60,
+      "a": "b2"
+     },
+     {
+      "q": "tira",
+      "tx": "Здесь. Я писа́ла но́вый рома́н.",
+      "de": "b2",
+      "s": "Aquí. Escribía una novela nueva.",
+      "sd": "b2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "hotel",
+    "e": [
+     {
+      "q": "obj",
+      "k": "tinta",
+      "x": 270,
+      "y": 600,
+      "s": 0.9,
+      "flota": 1
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 400,
+      "y": 806,
+      "s": 1,
+      "gorro": "gafas",
+      "habla": [
+       "c1"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 130,
+      "y": 806,
+      "s": 1,
+      "gorro": "sombrero",
+      "habla": [
+       "c2"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "Мои́ ла́пы в черни́лах. А следы́ чи́стые.",
+      "de": "c1",
+      "s": "Tengo tinta en las patas. Y las huellas están limpias.",
+      "sd": "c1.b-.1",
+      "t": 60,
+      "a": "c2"
+     },
+     {
+      "q": "tira",
+      "tx": "Она́ права́.",
+      "de": "c2",
+      "s": "Tiene razón.",
+      "sd": "c2.b-.1",
+      "t": 80
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "hotel",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 400,
+      "y": 806,
+      "s": 1,
+      "gorro": "gafas",
+      "habla": [
+       "d2"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 130,
+      "y": 806,
+      "s": 1,
+      "gorro": "sombrero",
+      "habla": [
+       "d1"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "Вы что́-нибудь слы́шали?",
+      "de": "d1",
+      "s": "¿Oyó usted algo?",
+      "sd": "d1.b-.1",
+      "t": 60,
+      "a": "d2"
+     },
+     {
+      "q": "tira",
+      "tx": "Кто́-то ходи́л по коридо́ру. О́чень ме́дленно.",
+      "de": "d2",
+      "s": "Alguien andaba por el pasillo. Muy despacio.",
+      "sd": "d2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "p1",
+    "f": "hotel",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "pescado",
+        "",
+        "v"
+       ],
+       [
+        "tinta",
+        "",
+        "t"
+       ]
+      ],
+      "ok": 1,
+      "p": "p1.b",
+      "r": "p2",
+      "y": 345,
+      "t": 38
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 170,
+      "y": 806,
+      "s": 1.1,
+      "gorro": "sombrero",
+      "emos": [
+       [
+        "p2",
+        "feliz"
+       ]
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "lupa",
+      "x": 390,
+      "y": 690,
+      "s": 1.3
+     }
+    ]
+   },
+   {
+    "d": "y1",
+    "f": "hotelnoche",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 270,
+      "y": 806,
+      "s": 1.3,
+      "gorro": "gafas",
+      "habla": [
+       "y1"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "И он что́-то говори́л. Ти́хо-ти́хо.",
+      "de": "y1",
+      "s": "Y decía algo. Muy bajito.",
+      "sd": "y1.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "z1",
+    "f": "faronoche",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Продолже́ние сле́дует.",
+      "y": 250,
+      "t": 46,
+      "g": 800
+     },
+     {
+      "q": "txt",
+      "tx": "Continuará.",
+      "y": 320,
+      "de": "z1+.6",
+      "t": 34,
+      "g": 600
+     }
+    ]
+   }
+  ],
+  "ir": "#leer/faro-4",
+  "g": "faro",
+  "s": "faro",
+  "n": 4,
+  "o": 14,
+  "pre": "faro-3"
+ },
+ {
   "id": "tren-4",
   "t": "4. La escritora",
   "d": "Писа́тельница",
@@ -13666,7 +15339,9 @@
   "ir": "#leer/tren-4",
   "g": "tren",
   "s": "tren",
-  "n": 4
+  "n": 4,
+  "o": 4,
+  "pre": "tren-3"
  },
  {
   "id": "h-paraguas",
@@ -17464,6 +19139,424 @@
   "g": "curioso"
  },
  {
+  "id": "faro-5",
+  "t": "5. Un testigo",
+  "d": "Свиде́тель",
+  "tema": "lugar",
+  "nivel": "B1",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "El secreto del faro. Capítulo cinco: Un testigo.",
+    "p": 0.3
+   },
+   {
+    "k": "a2",
+    "v": "f",
+    "dice": "Глава́ пя́тая.",
+    "p": 0.6,
+    "q": "n",
+    "es": "Capítulo cinco."
+   },
+   {
+    "k": "b1",
+    "v": "f",
+    "dice": "Али́са, э́то ты!",
+    "p": 1.35,
+    "q": "raton",
+    "es": "¡Alisa, fuiste tú!"
+   },
+   {
+    "k": "b2",
+    "v": "f",
+    "dice": "Я не ем по́сле шести́. Я певи́ца!",
+    "p": 1.35,
+    "q": "zorra",
+    "es": "Yo no como después de las seis. ¡Soy cantante!"
+   },
+   {
+    "k": "c1",
+    "v": "m",
+    "dice": "А я тепе́рь рабо́таю здесь!",
+    "p": 1.35,
+    "q": "liebre",
+    "es": "¡Y yo ahora trabajo aquí!"
+   },
+   {
+    "k": "c2",
+    "v": "m",
+    "dice": "У вас есть ключ от ку́хни?",
+    "p": 1.35,
+    "q": "gato",
+    "es": "¿Tiene usted la llave de la cocina?"
+   },
+   {
+    "k": "c3",
+    "v": "m",
+    "dice": "Есть. Но я ем то́лько морко́вь.",
+    "p": 1.35,
+    "q": "liebre",
+    "es": "Sí. Pero yo solo como zanahoria."
+   },
+   {
+    "k": "d1",
+    "v": "m",
+    "dice": "Но́чью я ви́дел во́ра.",
+    "p": 1.35,
+    "q": "liebre",
+    "es": "Anoche vi al ladrón."
+   },
+   {
+    "k": "d2",
+    "v": "m",
+    "dice": "Его́ глаза́ бы́ли закры́ты!",
+    "p": 1.35,
+    "q": "liebre",
+    "es": "¡Tenía los ojos cerrados!"
+   },
+   {
+    "k": "p1",
+    "v": "e",
+    "dice": "Te toca. ¿Qué tenía de raro el ladrón?",
+    "p": 3
+   },
+   {
+    "k": "p2",
+    "v": "e",
+    "dice": "Caminaba con los ojos cerrados. Rarísimo.",
+    "p": 0.8
+   },
+   {
+    "k": "y1",
+    "v": "m",
+    "dice": "И от него́ па́хло ры́бой.",
+    "p": 1.35,
+    "q": "liebre",
+    "es": "Y olía a pescado."
+   },
+   {
+    "k": "z1",
+    "v": "f",
+    "dice": "Продолже́ние сле́дует.",
+    "p": 1.6,
+    "q": "n",
+    "es": "Continuará."
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "faronoche",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Та́йна маяка́",
+      "y": 170,
+      "t": 62,
+      "g": 800
+     },
+     {
+      "q": "txt",
+      "tx": "Глава́ 5",
+      "y": 250,
+      "t": 44,
+      "g": 700
+     },
+     {
+      "q": "txt",
+      "tx": "Свиде́тель",
+      "y": 330,
+      "de": "a2",
+      "t": 56,
+      "g": 800
+     },
+     {
+      "q": "txt",
+      "tx": "Un testigo",
+      "y": 384,
+      "de": "a2+.3",
+      "t": 30,
+      "g": 600
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.05,
+      "gorro": "sombrero"
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "hotel",
+    "e": [
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 120,
+      "y": 806,
+      "s": 0.78,
+      "habla": [
+       "b1"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "zorra",
+      "x": 400,
+      "y": 806,
+      "s": 1.02,
+      "gorro": "perlas",
+      "habla": [
+       "b2"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "Али́са, э́то ты!",
+      "de": "b1",
+      "s": "¡Alisa, fuiste tú!",
+      "sd": "b1.b-.1",
+      "t": 60,
+      "a": "b2"
+     },
+     {
+      "q": "tira",
+      "tx": "Я не ем по́сле шести́. Я певи́ца!",
+      "de": "b2",
+      "s": "Yo no como después de las seis. ¡Soy cantante!",
+      "sd": "b2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "hotel",
+    "e": [
+     {
+      "q": "obj",
+      "k": "llave",
+      "x": 270,
+      "y": 590,
+      "s": 0.8,
+      "de": "c2.b-.4",
+      "a": "c3",
+      "flota": 1
+     },
+     {
+      "q": "obj",
+      "k": "zanahoria",
+      "x": 270,
+      "y": 590,
+      "s": 0.9,
+      "de": "c3",
+      "flota": 1
+     },
+     {
+      "q": "ani",
+      "k": "liebre",
+      "x": 400,
+      "y": 806,
+      "s": 0.95,
+      "habla": [
+       "c1",
+       "c3"
+      ],
+      "emo": "feliz"
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 130,
+      "y": 806,
+      "s": 1,
+      "gorro": "sombrero",
+      "habla": [
+       "c2"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "А я тепе́рь рабо́таю здесь!",
+      "de": "c1",
+      "s": "¡Y yo ahora trabajo aquí!",
+      "sd": "c1.b-.1",
+      "t": 60,
+      "a": "c2"
+     },
+     {
+      "q": "tira",
+      "tx": "У вас есть ключ от ку́хни?",
+      "de": "c2",
+      "s": "¿Tiene usted la llave de la cocina?",
+      "sd": "c2.b-.1",
+      "t": 60,
+      "a": "c3"
+     },
+     {
+      "q": "tira",
+      "tx": "Есть. Но я ем то́лько морко́вь.",
+      "de": "c3",
+      "s": "Sí. Pero yo solo como zanahoria.",
+      "sd": "c3.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "hotelnoche",
+    "e": [
+     {
+      "q": "ani",
+      "k": "liebre",
+      "x": 270,
+      "y": 806,
+      "s": 0.95,
+      "habla": [
+       "d1",
+       "d2"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "Но́чью я ви́дел во́ра.",
+      "de": "d1",
+      "s": "Anoche vi al ladrón.",
+      "sd": "d1.b-.1",
+      "t": 60,
+      "a": "d2"
+     },
+     {
+      "q": "tira",
+      "tx": "Его́ глаза́ бы́ли закры́ты!",
+      "de": "d2",
+      "s": "¡Tenía los ojos cerrados!",
+      "sd": "d2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "p1",
+    "f": "hotel",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "una llave",
+        "",
+        "v"
+       ],
+       [
+        "los ojos cerrados",
+        "",
+        "t"
+       ]
+      ],
+      "ok": 1,
+      "p": "p1.b",
+      "r": "p2",
+      "y": 345,
+      "t": 38
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 170,
+      "y": 806,
+      "s": 1.1,
+      "gorro": "sombrero",
+      "emos": [
+       [
+        "p2",
+        "feliz"
+       ]
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "lupa",
+      "x": 390,
+      "y": 690,
+      "s": 1.3
+     }
+    ]
+   },
+   {
+    "d": "y1",
+    "f": "hotel",
+    "e": [
+     {
+      "q": "ani",
+      "k": "liebre",
+      "x": 160,
+      "y": 806,
+      "s": 1.23,
+      "habla": [
+       "y1"
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "pez",
+      "x": 400,
+      "y": 640,
+      "s": 1.1,
+      "flota": 1
+     },
+     {
+      "q": "tira",
+      "tx": "И от него́ па́хло ры́бой.",
+      "de": "y1",
+      "s": "Y olía a pescado.",
+      "sd": "y1.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "z1",
+    "f": "faronoche",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Продолже́ние сле́дует.",
+      "y": 250,
+      "t": 46,
+      "g": 800
+     },
+     {
+      "q": "txt",
+      "tx": "Continuará.",
+      "y": 320,
+      "de": "z1+.6",
+      "t": 34,
+      "g": 600
+     }
+    ]
+   }
+  ],
+  "ir": "#leer/faro-5",
+  "g": "faro",
+  "s": "faro",
+  "n": 5,
+  "o": 15,
+  "pre": "faro-4"
+ },
+ {
   "id": "tren-5",
   "t": "5. La nariz de Sharik",
   "d": "Нос Ша́рика",
@@ -17904,7 +19997,9 @@
   "ir": "#leer/tren-5",
   "g": "tren",
   "s": "tren",
-  "n": 5
+  "n": 5,
+  "o": 5,
+  "pre": "tren-4"
  },
  {
   "id": "h-medico",
@@ -21868,6 +23963,419 @@
   "g": "curioso"
  },
  {
+  "id": "faro-6",
+  "t": "6. Ojos en el agua",
+  "d": "Глаза́ в воде́",
+  "tema": "lugar",
+  "nivel": "B1",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "El secreto del faro. Capítulo seis: Ojos en el agua.",
+    "p": 0.3
+   },
+   {
+    "k": "a2",
+    "v": "f",
+    "dice": "Глава́ шеста́я.",
+    "p": 0.6,
+    "q": "n",
+    "es": "Capítulo seis."
+   },
+   {
+    "k": "b1",
+    "v": "m",
+    "dice": "Ша́рик, куда́ веду́т следы́?",
+    "p": 1.35,
+    "q": "gato",
+    "es": "Sharik, ¿a dónde llevan las huellas?"
+   },
+   {
+    "k": "b2",
+    "v": "m",
+    "dice": "К мо́рю! Там па́хнет ры́бой!",
+    "p": 1.35,
+    "q": "perro",
+    "es": "¡Al mar! ¡Allá huele a pescado!"
+   },
+   {
+    "k": "c1",
+    "v": "f",
+    "dice": "Тума́н был густо́й, как молоко́.",
+    "p": 1.35,
+    "q": "n",
+    "es": "La niebla era espesa como la leche."
+   },
+   {
+    "k": "c2",
+    "v": "f",
+    "dice": "Смотри́: ко́сти. Кто́-то здесь у́жинал.",
+    "p": 1.35,
+    "q": "raton",
+    "es": "Mira: espinas. Alguien cenó aquí."
+   },
+   {
+    "k": "d1",
+    "v": "f",
+    "dice": "Стой! Там глаза́!",
+    "p": 1.35,
+    "q": "raton",
+    "es": "¡Quieto! ¡Ahí hay unos ojos!"
+   },
+   {
+    "k": "d2",
+    "v": "m",
+    "dice": "В воде́?",
+    "p": 1.35,
+    "q": "gato",
+    "es": "¿En el agua?"
+   },
+   {
+    "k": "p1",
+    "v": "e",
+    "dice": "Te toca. ¿Dónde estaban los ojos?",
+    "p": 3
+   },
+   {
+    "k": "p2",
+    "v": "e",
+    "dice": "En el agua, y miraban hacia el hotel.",
+    "p": 0.8
+   },
+   {
+    "k": "y1",
+    "v": "f",
+    "dice": "И сно́ва кто́-то запла́кал.",
+    "p": 1.35,
+    "q": "n",
+    "es": "Y otra vez, alguien se echó a llorar."
+   },
+   {
+    "k": "z1",
+    "v": "f",
+    "dice": "Продолже́ние сле́дует.",
+    "p": 1.6,
+    "q": "n",
+    "es": "Continuará."
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "faronoche",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Та́йна маяка́",
+      "y": 170,
+      "t": 62,
+      "g": 800
+     },
+     {
+      "q": "txt",
+      "tx": "Глава́ 6",
+      "y": 250,
+      "t": 44,
+      "g": 700
+     },
+     {
+      "q": "txt",
+      "tx": "Глаза́ в воде́",
+      "y": 330,
+      "de": "a2",
+      "t": 56,
+      "g": 800
+     },
+     {
+      "q": "txt",
+      "tx": "Ojos en el agua",
+      "y": 384,
+      "de": "a2+.3",
+      "t": 30,
+      "g": 600
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.05,
+      "gorro": "sombrero"
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "faro",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 130,
+      "y": 806,
+      "s": 1,
+      "gorro": "sombrero",
+      "habla": [
+       "b1"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 260,
+      "y": 806,
+      "s": 1,
+      "habla": [
+       "b2"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "Ша́рик, куда́ веду́т следы́?",
+      "de": "b1",
+      "s": "Sharik, ¿a dónde llevan las huellas?",
+      "sd": "b1.b-.1",
+      "t": 60,
+      "a": "b2"
+     },
+     {
+      "q": "tira",
+      "tx": "К мо́рю! Там па́хнет ры́бой!",
+      "de": "b2",
+      "s": "¡Al mar! ¡Allá huele a pescado!",
+      "sd": "b2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "faro",
+    "e": [
+     {
+      "q": "obj",
+      "k": "raspa",
+      "x": 420,
+      "y": 800,
+      "s": 0.8,
+      "de": "c2",
+      "r": 0.2
+     },
+     {
+      "q": "obj",
+      "k": "raspa",
+      "x": 380,
+      "y": 830,
+      "s": 0.7,
+      "de": "c2+.3",
+      "r": -0.3
+     },
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 120,
+      "y": 806,
+      "s": 0.78,
+      "habla": [
+       "c2"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 250,
+      "y": 806,
+      "s": 1,
+      "gorro": "sombrero"
+     },
+     {
+      "q": "tira",
+      "tx": "Тума́н был густо́й, как молоко́.",
+      "de": "c1",
+      "s": "La niebla era espesa como la leche.",
+      "sd": "c1.b-.1",
+      "t": 60,
+      "a": "c2"
+     },
+     {
+      "q": "tira",
+      "tx": "Смотри́: ко́сти. Кто́-то здесь у́жинал.",
+      "de": "c2",
+      "s": "Mira: espinas. Alguien cenó aquí.",
+      "sd": "c2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "faronoche",
+    "e": [
+     {
+      "q": "obj",
+      "k": "ojosb",
+      "x": 400,
+      "y": 690,
+      "s": 0.8,
+      "de": "d1",
+      "flota": 1
+     },
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 110,
+      "y": 806,
+      "s": 0.78,
+      "habla": [
+       "d1"
+      ],
+      "emo": "triste"
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 240,
+      "y": 806,
+      "s": 1,
+      "gorro": "sombrero",
+      "habla": [
+       "d2"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "Стой! Там глаза́!",
+      "de": "d1",
+      "s": "¡Quieto! ¡Ahí hay unos ojos!",
+      "sd": "d1.b-.1",
+      "t": 60,
+      "a": "d2"
+     },
+     {
+      "q": "tira",
+      "tx": "В воде́?",
+      "de": "d2",
+      "s": "¿En el agua?",
+      "sd": "d2.b-.1",
+      "t": 80
+     }
+    ]
+   },
+   {
+    "d": "p1",
+    "f": "hotel",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "en el agua",
+        "",
+        "v"
+       ],
+       [
+        "en el faro",
+        "",
+        "t"
+       ]
+      ],
+      "ok": 0,
+      "p": "p1.b",
+      "r": "p2",
+      "y": 345,
+      "t": 38
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 170,
+      "y": 806,
+      "s": 1.1,
+      "gorro": "sombrero",
+      "emos": [
+       [
+        "p2",
+        "feliz"
+       ]
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "lupa",
+      "x": 390,
+      "y": 690,
+      "s": 1.3
+     }
+    ]
+   },
+   {
+    "d": "y1",
+    "f": "faronoche",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 130,
+      "y": 806,
+      "s": 1,
+      "gorro": "sombrero"
+     },
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 250,
+      "y": 806,
+      "s": 0.78,
+      "emo": "triste"
+     },
+     {
+      "q": "tira",
+      "tx": "И сно́ва кто́-то запла́кал.",
+      "de": "y1",
+      "s": "Y otra vez, alguien se echó a llorar.",
+      "sd": "y1.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "z1",
+    "f": "faronoche",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Продолже́ние сле́дует.",
+      "y": 250,
+      "t": 46,
+      "g": 800
+     },
+     {
+      "q": "txt",
+      "tx": "Continuará.",
+      "y": 320,
+      "de": "z1+.6",
+      "t": 34,
+      "g": 600
+     }
+    ]
+   }
+  ],
+  "ir": "#leer/faro-6",
+  "g": "faro",
+  "s": "faro",
+  "n": 6,
+  "o": 16,
+  "pre": "faro-5"
+ },
+ {
   "id": "tren-6",
   "t": "6. La liebre",
   "d": "За́яц",
@@ -22295,7 +24803,9 @@
   "ir": "#leer/tren-6",
   "g": "tren",
   "s": "tren",
-  "n": 6
+  "n": 6,
+  "o": 6,
+  "pre": "tren-5"
  },
  {
   "id": "h-tren",
@@ -24901,6 +27411,448 @@
   "g": "curioso"
  },
  {
+  "id": "faro-7",
+  "t": "7. La trampa",
+  "d": "Лову́шка",
+  "tema": "lugar",
+  "nivel": "B1",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "El secreto del faro. Capítulo siete: La trampa.",
+    "p": 0.3
+   },
+   {
+    "k": "a2",
+    "v": "f",
+    "dice": "Глава́ седьма́я.",
+    "p": 0.6,
+    "q": "n",
+    "es": "Capítulo siete."
+   },
+   {
+    "k": "b1",
+    "v": "m",
+    "dice": "Сего́дня но́чью мы пойма́ем во́ра.",
+    "p": 1.35,
+    "q": "gato",
+    "es": "Esta noche atraparemos al ladrón."
+   },
+   {
+    "k": "b2",
+    "v": "m",
+    "dice": "Наконе́ц-то!",
+    "p": 1.35,
+    "q": "tigre",
+    "es": "¡Por fin!"
+   },
+   {
+    "k": "c1",
+    "v": "m",
+    "dice": "Пик, насы́пь муки́ на пол.",
+    "p": 1.35,
+    "q": "gato",
+    "es": "Pik, echa harina en el piso."
+   },
+   {
+    "k": "c2",
+    "v": "f",
+    "dice": "Отли́чно! Бу́дут следы́.",
+    "p": 1.35,
+    "q": "raton",
+    "es": "¡Genial! Quedarán huellas."
+   },
+   {
+    "k": "d1",
+    "v": "f",
+    "dice": "А е́сли ты уснёшь?",
+    "p": 1.35,
+    "q": "raton",
+    "es": "¿Y si te duermes?"
+   },
+   {
+    "k": "d2",
+    "v": "m",
+    "dice": "Я? Никогда́!",
+    "p": 1.35,
+    "q": "gato",
+    "es": "¿Yo? ¡Nunca!"
+   },
+   {
+    "k": "e1",
+    "v": "f",
+    "dice": "Че́рез пять мину́т Ча́йник уже́ спал.",
+    "p": 1.35,
+    "q": "n",
+    "es": "Cinco minutos después, Tetera ya dormía."
+   },
+   {
+    "k": "p1",
+    "v": "e",
+    "dice": "Te toca. ¿Qué echaron en el piso?",
+    "p": 3
+   },
+   {
+    "k": "p2",
+    "v": "e",
+    "dice": "Harina. Quien pase por ahí va a dejar huellas.",
+    "p": 0.8
+   },
+   {
+    "k": "y1",
+    "v": "f",
+    "dice": "В по́лночь дверь откры́лась…",
+    "p": 1.35,
+    "q": "n",
+    "es": "A medianoche se abrió la puerta…"
+   },
+   {
+    "k": "z1",
+    "v": "f",
+    "dice": "Продолже́ние сле́дует.",
+    "p": 1.6,
+    "q": "n",
+    "es": "Continuará."
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "faronoche",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Та́йна маяка́",
+      "y": 170,
+      "t": 62,
+      "g": 800
+     },
+     {
+      "q": "txt",
+      "tx": "Глава́ 7",
+      "y": 250,
+      "t": 44,
+      "g": 700
+     },
+     {
+      "q": "txt",
+      "tx": "Лову́шка",
+      "y": 330,
+      "de": "a2",
+      "t": 56,
+      "g": 800
+     },
+     {
+      "q": "txt",
+      "tx": "La trampa",
+      "y": 384,
+      "de": "a2+.3",
+      "t": 30,
+      "g": 600
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.05,
+      "gorro": "sombrero"
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "cocina",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 140,
+      "y": 806,
+      "s": 1,
+      "gorro": "sombrero",
+      "habla": [
+       "b1"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "tigre",
+      "x": 400,
+      "y": 806,
+      "s": 1.16,
+      "gorro": "marino",
+      "habla": [
+       "b2"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "Сего́дня но́чью мы пойма́ем во́ра.",
+      "de": "b1",
+      "s": "Esta noche atraparemos al ladrón.",
+      "sd": "b1.b-.1",
+      "t": 60,
+      "a": "b2"
+     },
+     {
+      "q": "tira",
+      "tx": "Наконе́ц-то!",
+      "de": "b2",
+      "s": "¡Por fin!",
+      "sd": "b2.b-.1",
+      "t": 80
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "cocina",
+    "e": [
+     {
+      "q": "obj",
+      "k": "harina",
+      "x": 270,
+      "y": 580,
+      "s": 1,
+      "flota": 1
+     },
+     {
+      "q": "obj",
+      "k": "polvo",
+      "x": 270,
+      "y": 822,
+      "s": 1.1,
+      "de": "c1.b"
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 140,
+      "y": 806,
+      "s": 1,
+      "gorro": "sombrero",
+      "habla": [
+       "c1"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 400,
+      "y": 806,
+      "s": 0.78,
+      "habla": [
+       "c2"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "Пик, насы́пь муки́ на пол.",
+      "de": "c1",
+      "s": "Pik, echa harina en el piso.",
+      "sd": "c1.b-.1",
+      "t": 60,
+      "a": "c2"
+     },
+     {
+      "q": "tira",
+      "tx": "Отли́чно! Бу́дут следы́.",
+      "de": "c2",
+      "s": "¡Genial! Quedarán huellas.",
+      "sd": "c2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "hotelnoche",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 140,
+      "y": 806,
+      "s": 1,
+      "gorro": "sombrero",
+      "habla": [
+       "d2"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 400,
+      "y": 806,
+      "s": 0.78,
+      "habla": [
+       "d1"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "А е́сли ты уснёшь?",
+      "de": "d1",
+      "s": "¿Y si te duermes?",
+      "sd": "d1.b-.1",
+      "t": 60,
+      "a": "d2"
+     },
+     {
+      "q": "tira",
+      "tx": "Я? Никогда́!",
+      "de": "d2",
+      "s": "¿Yo? ¡Nunca!",
+      "sd": "d2.b-.1",
+      "t": 80
+     }
+    ]
+   },
+   {
+    "d": "e1",
+    "f": "hotelnoche",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 300,
+      "y": 812,
+      "s": 1.1,
+      "p": "duerme"
+     },
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 90,
+      "y": 806,
+      "s": 0.78
+     },
+     {
+      "q": "tira",
+      "tx": "Че́рез пять мину́т Ча́йник уже́ спал.",
+      "de": "e1",
+      "s": "Cinco minutos después, Tetera ya dormía.",
+      "sd": "e1.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "p1",
+    "f": "hotel",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "harina",
+        "",
+        "v"
+       ],
+       [
+        "azúcar",
+        "",
+        "t"
+       ]
+      ],
+      "ok": 0,
+      "p": "p1.b",
+      "r": "p2",
+      "y": 345,
+      "t": 38
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 170,
+      "y": 806,
+      "s": 1.1,
+      "gorro": "sombrero",
+      "emos": [
+       [
+        "p2",
+        "feliz"
+       ]
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "lupa",
+      "x": 390,
+      "y": 690,
+      "s": 1.3
+     }
+    ]
+   },
+   {
+    "d": "y1",
+    "f": "cocinanoche",
+    "e": [
+     {
+      "q": "obj",
+      "k": "puerta",
+      "x": 270,
+      "y": 672,
+      "s": 1.35,
+      "seco": 1
+     },
+     {
+      "q": "obj",
+      "k": "polvo",
+      "x": 270,
+      "y": 826,
+      "s": 1.1,
+      "seco": 1
+     },
+     {
+      "q": "tira",
+      "tx": "В по́лночь дверь откры́лась…",
+      "de": "y1",
+      "s": "A medianoche se abrió la puerta…",
+      "sd": "y1.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "z1",
+    "f": "faronoche",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Продолже́ние сле́дует.",
+      "y": 250,
+      "t": 46,
+      "g": 800
+     },
+     {
+      "q": "txt",
+      "tx": "Continuará.",
+      "y": 320,
+      "de": "z1+.6",
+      "t": 34,
+      "g": 600
+     }
+    ]
+   }
+  ],
+  "ir": "#leer/faro-7",
+  "g": "faro",
+  "s": "faro",
+  "n": 7,
+  "o": 17,
+  "pre": "faro-6"
+ },
+ {
   "id": "tren-7",
   "t": "7. La sombra grande",
   "d": "Больша́я тень",
@@ -25317,7 +28269,9 @@
   "ir": "#leer/tren-7",
   "g": "tren",
   "s": "tren",
-  "n": 7
+  "n": 7,
+  "o": 7,
+  "pre": "tren-6"
  },
  {
   "id": "h-sorpresa",
@@ -27666,6 +30620,396 @@
   "g": "curioso"
  },
  {
+  "id": "faro-8",
+  "t": "8. Medianoche",
+  "d": "По́лночь",
+  "tema": "lugar",
+  "nivel": "B1",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "El secreto del faro. Capítulo ocho: Medianoche.",
+    "p": 0.3
+   },
+   {
+    "k": "a2",
+    "v": "f",
+    "dice": "Глава́ восьма́я.",
+    "p": 0.6,
+    "q": "n",
+    "es": "Capítulo ocho."
+   },
+   {
+    "k": "b1",
+    "v": "f",
+    "dice": "Кто там?",
+    "p": 1.35,
+    "q": "raton",
+    "es": "¿Quién anda ahí?"
+   },
+   {
+    "k": "b2",
+    "v": "f",
+    "dice": "Никто́ не отве́тил.",
+    "p": 1.35,
+    "q": "n",
+    "es": "Nadie contestó."
+   },
+   {
+    "k": "c1",
+    "v": "f",
+    "dice": "Следы́! Они́ иду́т… из на́шей ко́мнаты?",
+    "p": 1.35,
+    "q": "raton",
+    "es": "¡Huellas! Salen… ¿de nuestro cuarto?"
+   },
+   {
+    "k": "d1",
+    "v": "f",
+    "dice": "Пик уви́дел шля́пу. И усы́.",
+    "p": 1.35,
+    "q": "n",
+    "es": "Pik vio un sombrero. Y unos bigotes."
+   },
+   {
+    "k": "d2",
+    "v": "f",
+    "dice": "Стой! Кто ты?",
+    "p": 1.35,
+    "q": "raton",
+    "es": "¡Alto! ¿Quién eres?"
+   },
+   {
+    "k": "d3",
+    "v": "m",
+    "dice": "Пять мину́т…",
+    "p": 1.35,
+    "q": "gato",
+    "es": "Cinco minutos…"
+   },
+   {
+    "k": "p1",
+    "v": "e",
+    "dice": "Te toca. ¿Quién dice siempre «cinco minutos»?",
+    "p": 3
+   },
+   {
+    "k": "p2",
+    "v": "e",
+    "dice": "Tetera. Lo dijo en el tren, la primera noche.",
+    "p": 0.8
+   },
+   {
+    "k": "y1",
+    "v": "f",
+    "dice": "Он спит! Спит… и идёт!",
+    "p": 1.35,
+    "q": "raton",
+    "es": "¡Está dormido! Duerme… ¡y camina!"
+   },
+   {
+    "k": "z1",
+    "v": "f",
+    "dice": "Продолже́ние сле́дует.",
+    "p": 1.6,
+    "q": "n",
+    "es": "Continuará."
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "faronoche",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Та́йна маяка́",
+      "y": 170,
+      "t": 62,
+      "g": 800
+     },
+     {
+      "q": "txt",
+      "tx": "Глава́ 8",
+      "y": 250,
+      "t": 44,
+      "g": 700
+     },
+     {
+      "q": "txt",
+      "tx": "По́лночь",
+      "y": 330,
+      "de": "a2",
+      "t": 56,
+      "g": 800
+     },
+     {
+      "q": "txt",
+      "tx": "Medianoche",
+      "y": 384,
+      "de": "a2+.3",
+      "t": 30,
+      "g": 600
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.05,
+      "gorro": "sombrero"
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "oscuro",
+    "e": [
+     {
+      "q": "obj",
+      "k": "ojosb",
+      "x": 150,
+      "y": 700,
+      "s": 0.8,
+      "seco": 1
+     },
+     {
+      "q": "tira",
+      "tx": "Кто там?",
+      "de": "b1",
+      "s": "¿Quién anda ahí?",
+      "sd": "b1.b-.1",
+      "t": 80,
+      "a": "b2"
+     },
+     {
+      "q": "tira",
+      "tx": "Никто́ не отве́тил.",
+      "de": "b2",
+      "s": "Nadie contestó.",
+      "sd": "b2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "cocinanoche",
+    "e": [
+     {
+      "q": "obj",
+      "k": "polvo",
+      "x": 350,
+      "y": 820,
+      "s": 1.1,
+      "seco": 1
+     },
+     {
+      "q": "obj",
+      "k": "huellas",
+      "x": 350,
+      "y": 820,
+      "s": 1,
+      "seco": 1
+     },
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 120,
+      "y": 806,
+      "s": 0.78,
+      "habla": [
+       "c1"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "Следы́! Они́ иду́т… из на́шей ко́мнаты?",
+      "de": "c1",
+      "s": "¡Huellas! Salen… ¿de nuestro cuarto?",
+      "sd": "c1.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "hotelnoche",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 400,
+      "y": 806,
+      "s": 1,
+      "gorro": "sombrero",
+      "habla": [
+       "d3"
+      ],
+      "emo": "dormido"
+     },
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 110,
+      "y": 806,
+      "s": 0.78,
+      "habla": [
+       "d2"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "Пик уви́дел шля́пу. И усы́.",
+      "de": "d1",
+      "s": "Pik vio un sombrero. Y unos bigotes.",
+      "sd": "d1.b-.1",
+      "t": 60,
+      "a": "d2"
+     },
+     {
+      "q": "tira",
+      "tx": "Стой! Кто ты?",
+      "de": "d2",
+      "s": "¡Alto! ¿Quién eres?",
+      "sd": "d2.b-.1",
+      "t": 60,
+      "a": "d3"
+     },
+     {
+      "q": "tira",
+      "tx": "Пять мину́т…",
+      "de": "d3",
+      "s": "Cinco minutos…",
+      "sd": "d3.b-.1",
+      "t": 80
+     }
+    ]
+   },
+   {
+    "d": "p1",
+    "f": "hotel",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "Misha",
+        "",
+        "v"
+       ],
+       [
+        "Tetera",
+        "",
+        "t"
+       ]
+      ],
+      "ok": 1,
+      "p": "p1.b",
+      "r": "p2",
+      "y": 345,
+      "t": 38
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 170,
+      "y": 806,
+      "s": 1.1,
+      "gorro": "sombrero",
+      "emos": [
+       [
+        "p2",
+        "feliz"
+       ]
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "lupa",
+      "x": 390,
+      "y": 690,
+      "s": 1.3
+     }
+    ]
+   },
+   {
+    "d": "y1",
+    "f": "hotelnoche",
+    "e": [
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 110,
+      "y": 806,
+      "s": 0.78,
+      "habla": [
+       "y1"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 260,
+      "y": 806,
+      "s": 1,
+      "gorro": "sombrero",
+      "x2": 440,
+      "m": [
+       "y1",
+       "y1.b+1"
+      ],
+      "p2": "sienta",
+      "emo": "dormido"
+     },
+     {
+      "q": "tira",
+      "tx": "Он спит! Спит… и идёт!",
+      "de": "y1",
+      "s": "¡Está dormido! Duerme… ¡y camina!",
+      "sd": "y1.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "z1",
+    "f": "faronoche",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Продолже́ние сле́дует.",
+      "y": 250,
+      "t": 46,
+      "g": 800
+     },
+     {
+      "q": "txt",
+      "tx": "Continuará.",
+      "y": 320,
+      "de": "z1+.6",
+      "t": 34,
+      "g": 600
+     }
+    ]
+   }
+  ],
+  "ir": "#leer/faro-8",
+  "g": "faro",
+  "s": "faro",
+  "n": 8,
+  "o": 18,
+  "pre": "faro-7"
+ },
+ {
   "id": "tren-8",
   "t": "8. La bolsa de Alisa",
   "d": "Су́мка Али́сы",
@@ -28141,7 +31485,9 @@
   "ir": "#leer/tren-8",
   "g": "tren",
   "s": "tren",
-  "n": 8
+  "n": 8,
+  "o": 8,
+  "pre": "tren-7"
  },
  {
   "id": "h-ruido",
@@ -30396,6 +33742,426 @@
   "g": "curioso"
  },
  {
+  "id": "faro-9",
+  "t": "9. ¿A dónde vas?",
+  "d": "Куда́ ты идёшь?",
+  "tema": "lugar",
+  "nivel": "B1",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "El secreto del faro. Capítulo nueve: ¿A dónde vas?.",
+    "p": 0.3
+   },
+   {
+    "k": "a2",
+    "v": "f",
+    "dice": "Глава́ девя́тая.",
+    "p": 0.6,
+    "q": "n",
+    "es": "Capítulo nueve."
+   },
+   {
+    "k": "b1",
+    "v": "f",
+    "dice": "Пик пошёл за ним к мо́рю.",
+    "p": 1.35,
+    "q": "n",
+    "es": "Pik lo siguió hasta el mar."
+   },
+   {
+    "k": "b2",
+    "v": "f",
+    "dice": "Ча́йник нёс три ры́бы.",
+    "p": 1.35,
+    "q": "n",
+    "es": "Tetera llevaba tres pescados."
+   },
+   {
+    "k": "c1",
+    "v": "f",
+    "dice": "Он положи́л ры́бу на ка́мень.",
+    "p": 1.35,
+    "q": "n",
+    "es": "Puso el pescado sobre una piedra."
+   },
+   {
+    "k": "c2",
+    "v": "f",
+    "dice": "Из воды́ вы́лез ма́ленький тюле́нь.",
+    "p": 1.35,
+    "q": "n",
+    "es": "Del agua salió una foquita."
+   },
+   {
+    "k": "d1",
+    "v": "f",
+    "dice": "Так э́то ты пла́кал!",
+    "p": 1.35,
+    "q": "raton",
+    "es": "¡Así que eras tú quien lloraba!"
+   },
+   {
+    "k": "d2",
+    "v": "f",
+    "dice": "Я потеря́л ма́му. Мая́к не рабо́тает.",
+    "p": 1.35,
+    "q": "foca",
+    "es": "Perdí a mi mamá. El faro no funciona."
+   },
+   {
+    "k": "p1",
+    "v": "e",
+    "dice": "Te toca. ¿Quién lloraba por las noches?",
+    "p": 3
+   },
+   {
+    "k": "p2",
+    "v": "e",
+    "dice": "La foquita. Sin la luz del faro, su mamá no la encuentra.",
+    "p": 0.8
+   },
+   {
+    "k": "y1",
+    "v": "f",
+    "dice": "Ча́йник, просни́сь!",
+    "p": 1.35,
+    "q": "raton",
+    "es": "¡Tetera, despierta!"
+   },
+   {
+    "k": "z1",
+    "v": "f",
+    "dice": "Продолже́ние сле́дует.",
+    "p": 1.6,
+    "q": "n",
+    "es": "Continuará."
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "faronoche",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Та́йна маяка́",
+      "y": 170,
+      "t": 62,
+      "g": 800
+     },
+     {
+      "q": "txt",
+      "tx": "Глава́ 9",
+      "y": 250,
+      "t": 44,
+      "g": 700
+     },
+     {
+      "q": "txt",
+      "tx": "Куда́ ты идёшь?",
+      "y": 330,
+      "de": "a2",
+      "t": 44,
+      "g": 800
+     },
+     {
+      "q": "txt",
+      "tx": "¿A dónde vas?",
+      "y": 384,
+      "de": "a2+.3",
+      "t": 30,
+      "g": 600
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.05,
+      "gorro": "sombrero"
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "faronoche",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 170,
+      "y": 806,
+      "s": 1,
+      "gorro": "sombrero",
+      "x2": 330,
+      "m": [
+       "b1",
+       "b2.b"
+      ],
+      "p2": "sienta",
+      "emo": "dormido"
+     },
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 60,
+      "y": 806,
+      "s": 0.78,
+      "x2": 150,
+      "m": [
+       "b1",
+       "b2.b"
+      ],
+      "p2": "sienta"
+     },
+     {
+      "q": "obj",
+      "k": "caja3",
+      "x": 420,
+      "y": 560,
+      "s": 0.8,
+      "de": "b2",
+      "flota": 1
+     },
+     {
+      "q": "tira",
+      "tx": "Пик пошёл за ним к мо́рю.",
+      "de": "b1",
+      "s": "Pik lo siguió hasta el mar.",
+      "sd": "b1.b-.1",
+      "t": 60,
+      "a": "b2"
+     },
+     {
+      "q": "tira",
+      "tx": "Ча́йник нёс три ры́бы.",
+      "de": "b2",
+      "s": "Tetera llevaba tres pescados.",
+      "sd": "b2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "faronoche",
+    "e": [
+     {
+      "q": "obj",
+      "k": "piedra",
+      "x": 380,
+      "y": 810,
+      "s": 1.1,
+      "seco": 1
+     },
+     {
+      "q": "obj",
+      "k": "caja3",
+      "x": 380,
+      "y": 752,
+      "s": 0.6,
+      "de": "c1.b-.6",
+      "a": "c2"
+     },
+     {
+      "q": "ani",
+      "k": "foca",
+      "x": 380,
+      "y": 790,
+      "s": 0.8,
+      "de": "c2"
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 130,
+      "y": 806,
+      "s": 1,
+      "gorro": "sombrero",
+      "emo": "dormido"
+     },
+     {
+      "q": "tira",
+      "tx": "Он положи́л ры́бу на ка́мень.",
+      "de": "c1",
+      "s": "Puso el pescado sobre una piedra.",
+      "sd": "c1.b-.1",
+      "t": 60,
+      "a": "c2"
+     },
+     {
+      "q": "tira",
+      "tx": "Из воды́ вы́лез ма́ленький тюле́нь.",
+      "de": "c2",
+      "s": "Del agua salió una foquita.",
+      "sd": "c2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "faronoche",
+    "e": [
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 120,
+      "y": 806,
+      "s": 0.78,
+      "habla": [
+       "d1"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "foca",
+      "x": 390,
+      "y": 806,
+      "s": 0.8,
+      "habla": [
+       "d2"
+      ],
+      "emo": "triste"
+     },
+     {
+      "q": "tira",
+      "tx": "Так э́то ты пла́кал!",
+      "de": "d1",
+      "s": "¡Así que eras tú quien lloraba!",
+      "sd": "d1.b-.1",
+      "t": 60,
+      "a": "d2"
+     },
+     {
+      "q": "tira",
+      "tx": "Я потеря́л ма́му. Мая́к не рабо́тает.",
+      "de": "d2",
+      "s": "Perdí a mi mamá. El faro no funciona.",
+      "sd": "d2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "p1",
+    "f": "hotel",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "la foquita",
+        "",
+        "v"
+       ],
+       [
+        "el viento",
+        "",
+        "t"
+       ]
+      ],
+      "ok": 0,
+      "p": "p1.b",
+      "r": "p2",
+      "y": 345,
+      "t": 38
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 170,
+      "y": 806,
+      "s": 1.1,
+      "gorro": "sombrero",
+      "emos": [
+       [
+        "p2",
+        "feliz"
+       ]
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "lupa",
+      "x": 390,
+      "y": 690,
+      "s": 1.3
+     }
+    ]
+   },
+   {
+    "d": "y1",
+    "f": "faronoche",
+    "e": [
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 130,
+      "y": 806,
+      "s": 0.94,
+      "habla": [
+       "y1"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 370,
+      "y": 806,
+      "s": 1.1,
+      "gorro": "sombrero",
+      "emo": "dormido"
+     },
+     {
+      "q": "tira",
+      "tx": "Ча́йник, просни́сь!",
+      "de": "y1",
+      "s": "¡Tetera, despierta!",
+      "sd": "y1.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "z1",
+    "f": "faronoche",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Продолже́ние сле́дует.",
+      "y": 250,
+      "t": 46,
+      "g": 800
+     },
+     {
+      "q": "txt",
+      "tx": "Continuará.",
+      "y": 320,
+      "de": "z1+.6",
+      "t": 34,
+      "g": 600
+     }
+    ]
+   }
+  ],
+  "ir": "#leer/faro-9",
+  "g": "faro",
+  "s": "faro",
+  "n": 9,
+  "o": 19,
+  "pre": "faro-8"
+ },
+ {
   "id": "tren-9",
   "t": "9. Ya sé dónde está",
   "d": "Все здесь",
@@ -30848,7 +34614,9 @@
   "ir": "#leer/tren-9",
   "g": "tren",
   "s": "tren",
-  "n": 9
+  "n": 9,
+  "o": 9,
+  "pre": "tren-8"
  },
  {
   "id": "h-bosque",
@@ -33110,6 +36878,483 @@
   "g": "curioso"
  },
  {
+  "id": "faro-10",
+  "t": "10. La luz del faro",
+  "d": "Свет маяка́",
+  "tema": "lugar",
+  "nivel": "B1",
+  "lineas": [
+   {
+    "k": "a1",
+    "v": "e",
+    "dice": "El secreto del faro. Capítulo diez: La luz del faro.",
+    "p": 0.3
+   },
+   {
+    "k": "a2",
+    "v": "f",
+    "dice": "Глава́ деся́тая.",
+    "p": 0.6,
+    "q": "n",
+    "es": "Capítulo diez."
+   },
+   {
+    "k": "b1",
+    "v": "m",
+    "dice": "Где я? Почему́ я на мо́ре?",
+    "p": 1.35,
+    "q": "gato",
+    "es": "¿Dónde estoy? ¿Qué hago en el mar?"
+   },
+   {
+    "k": "b2",
+    "v": "f",
+    "dice": "Ты вор, Ча́йник. Са́мый до́брый вор в ми́ре.",
+    "p": 1.35,
+    "q": "raton",
+    "es": "Eres el ladrón, Tetera. El más bueno del mundo."
+   },
+   {
+    "k": "b3",
+    "v": "m",
+    "dice": "Я слы́шал его́ да́же во сне.",
+    "p": 1.35,
+    "q": "gato",
+    "es": "Lo oía hasta en sueños."
+   },
+   {
+    "k": "c1",
+    "v": "f",
+    "dice": "Ми́ша почини́л мая́к.",
+    "p": 1.35,
+    "q": "n",
+    "es": "Misha arregló el faro."
+   },
+   {
+    "k": "c2",
+    "v": "m",
+    "dice": "Да бу́дет свет!",
+    "p": 1.35,
+    "q": "tigre",
+    "es": "¡Que se haga la luz!"
+   },
+   {
+    "k": "d1",
+    "v": "f",
+    "dice": "Ма́ма уви́дела свет и приплыла́.",
+    "p": 1.35,
+    "q": "n",
+    "es": "La mamá vio la luz y llegó nadando."
+   },
+   {
+    "k": "d2",
+    "v": "f",
+    "dice": "Ма́ма!",
+    "p": 1.35,
+    "q": "foca",
+    "es": "¡Mamá!"
+   },
+   {
+    "k": "e1",
+    "v": "m",
+    "dice": "Сего́дня ры́ба для всех!",
+    "p": 1.35,
+    "q": "tigre",
+    "es": "¡Hoy hay pescado para todos!"
+   },
+   {
+    "k": "p1",
+    "v": "e",
+    "dice": "Te toca. ¿Por qué salía Tetera de noche?",
+    "p": 3
+   },
+   {
+    "k": "p2",
+    "v": "e",
+    "dice": "Oía llorar. Dormido y todo, estaba resolviendo el caso.",
+    "p": 0.8
+   },
+   {
+    "k": "y1",
+    "v": "m",
+    "dice": "Де́ло закры́то. А тепе́рь… пять мину́т.",
+    "p": 1.35,
+    "q": "gato",
+    "es": "Caso cerrado. Y ahora… cinco minutos."
+   },
+   {
+    "k": "z1",
+    "v": "f",
+    "dice": "Коне́ц.",
+    "p": 1.6,
+    "q": "n",
+    "es": "Fin."
+   }
+  ],
+  "esc": [
+   {
+    "d": "a1",
+    "f": "faronoche",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Та́йна маяка́",
+      "y": 170,
+      "t": 62,
+      "g": 800
+     },
+     {
+      "q": "txt",
+      "tx": "Глава́ 10",
+      "y": 250,
+      "t": 44,
+      "g": 700
+     },
+     {
+      "q": "txt",
+      "tx": "Свет маяка́",
+      "y": 330,
+      "de": "a2",
+      "t": 56,
+      "g": 800
+     },
+     {
+      "q": "txt",
+      "tx": "La luz del faro",
+      "y": 384,
+      "de": "a2+.3",
+      "t": 30,
+      "g": 600
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 270,
+      "y": 806,
+      "s": 1.05,
+      "gorro": "sombrero"
+     }
+    ]
+   },
+   {
+    "d": "b1",
+    "f": "faronoche",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 390,
+      "y": 806,
+      "s": 1,
+      "gorro": "sombrero",
+      "habla": [
+       "b1",
+       "b3"
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "raton",
+      "x": 130,
+      "y": 806,
+      "s": 0.78,
+      "habla": [
+       "b2"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "Где я? Почему́ я на мо́ре?",
+      "de": "b1",
+      "s": "¿Dónde estoy? ¿Qué hago en el mar?",
+      "sd": "b1.b-.1",
+      "t": 60,
+      "a": "b2"
+     },
+     {
+      "q": "tira",
+      "tx": "Ты вор, Ча́йник. Са́мый до́брый вор в ми́ре.",
+      "de": "b2",
+      "s": "Eres el ladrón, Tetera. El más bueno del mundo.",
+      "sd": "b2.b-.1",
+      "t": 60,
+      "a": "b3"
+     },
+     {
+      "q": "tira",
+      "tx": "Я слы́шал его́ да́же во сне.",
+      "de": "b3",
+      "s": "Lo oía hasta en sueños.",
+      "sd": "b3.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "c1",
+    "f": "faroluz",
+    "e": [
+     {
+      "q": "ani",
+      "k": "oso",
+      "x": 130,
+      "y": 806,
+      "s": 1.18,
+      "gorro": "gorra",
+      "emo": "feliz"
+     },
+     {
+      "q": "ani",
+      "k": "tigre",
+      "x": 290,
+      "y": 806,
+      "s": 1.16,
+      "gorro": "marino",
+      "habla": [
+       "c2"
+      ]
+     },
+     {
+      "q": "tira",
+      "tx": "Ми́ша почини́л мая́к.",
+      "de": "c1",
+      "s": "Misha arregló el faro.",
+      "sd": "c1.b-.1",
+      "t": 60,
+      "a": "c2"
+     },
+     {
+      "q": "tira",
+      "tx": "Да бу́дет свет!",
+      "de": "c2",
+      "s": "¡Que se haga la luz!",
+      "sd": "c2.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "d1",
+    "f": "faroluz",
+    "e": [
+     {
+      "q": "ani",
+      "k": "foca",
+      "x": 170,
+      "y": 806,
+      "s": 0.8,
+      "habla": [
+       "d2"
+      ],
+      "emos": [
+       [
+        "d1.b",
+        "feliz"
+       ]
+      ]
+     },
+     {
+      "q": "ani",
+      "k": "foca",
+      "x": 330,
+      "y": 806,
+      "s": 1.25,
+      "de": "d1.b-.8",
+      "emo": "feliz"
+     },
+     {
+      "q": "tira",
+      "tx": "Ма́ма уви́дела свет и приплыла́.",
+      "de": "d1",
+      "s": "La mamá vio la luz y llegó nadando.",
+      "sd": "d1.b-.1",
+      "t": 60,
+      "a": "d2"
+     },
+     {
+      "q": "tira",
+      "tx": "Ма́ма!",
+      "de": "d2",
+      "s": "¡Mamá!",
+      "sd": "d2.b-.1",
+      "t": 80
+     }
+    ]
+   },
+   {
+    "d": "e1",
+    "f": "hotel",
+    "e": [
+     {
+      "q": "ani",
+      "k": "tigre",
+      "x": 270,
+      "y": 806,
+      "s": 1.22,
+      "gorro": "marino",
+      "habla": [
+       "e1"
+      ],
+      "emo": "feliz"
+     },
+     {
+      "q": "ani",
+      "k": "zorra",
+      "x": 60,
+      "y": 806,
+      "s": 0.73,
+      "gorro": "perlas",
+      "emo": "feliz"
+     },
+     {
+      "q": "ani",
+      "k": "gata",
+      "x": 150,
+      "y": 806,
+      "s": 0.72,
+      "gorro": "gafas",
+      "emo": "feliz"
+     },
+     {
+      "q": "ani",
+      "k": "perro",
+      "x": 390,
+      "y": 806,
+      "s": 0.72,
+      "emo": "feliz"
+     },
+     {
+      "q": "ani",
+      "k": "liebre",
+      "x": 480,
+      "y": 806,
+      "s": 0.68,
+      "emo": "feliz"
+     },
+     {
+      "q": "obj",
+      "k": "caja3",
+      "x": 270,
+      "y": 500,
+      "s": 0.9,
+      "flota": 1
+     },
+     {
+      "q": "tira",
+      "tx": "Сего́дня ры́ба для всех!",
+      "de": "e1",
+      "s": "¡Hoy hay pescado para todos!",
+      "sd": "e1.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "p1",
+    "f": "hotel",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Te toca",
+      "y": 190,
+      "t": 84,
+      "g": 800
+     },
+     {
+      "q": "reto",
+      "op": [
+       [
+        "tenía hambre",
+        "",
+        "v"
+       ],
+       [
+        "oía llorar",
+        "",
+        "t"
+       ]
+      ],
+      "ok": 1,
+      "p": "p1.b",
+      "r": "p2",
+      "y": 345,
+      "t": 38
+     },
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 170,
+      "y": 806,
+      "s": 1.1,
+      "gorro": "sombrero",
+      "emos": [
+       [
+        "p2",
+        "feliz"
+       ]
+      ]
+     },
+     {
+      "q": "obj",
+      "k": "lupa",
+      "x": 390,
+      "y": 690,
+      "s": 1.3
+     }
+    ]
+   },
+   {
+    "d": "y1",
+    "f": "hotelnoche",
+    "e": [
+     {
+      "q": "ani",
+      "k": "gato",
+      "x": 290,
+      "y": 812,
+      "s": 1.15,
+      "p": "duerme"
+     },
+     {
+      "q": "tira",
+      "tx": "Де́ло закры́то. А тепе́рь… пять мину́т.",
+      "de": "y1",
+      "s": "Caso cerrado. Y ahora… cinco minutos.",
+      "sd": "y1.b-.1",
+      "t": 60
+     }
+    ]
+   },
+   {
+    "d": "z1",
+    "f": "faronoche",
+    "e": [
+     {
+      "q": "txt",
+      "tx": "Коне́ц.",
+      "y": 250,
+      "t": 96,
+      "g": 800
+     },
+     {
+      "q": "txt",
+      "tx": "Fin.",
+      "y": 320,
+      "de": "z1+.6",
+      "t": 34,
+      "g": 600
+     }
+    ]
+   }
+  ],
+  "ir": "#leer/faro-10",
+  "g": "faro",
+  "s": "faro",
+  "n": 10,
+  "o": 20,
+  "pre": "faro-9"
+ },
+ {
   "id": "tren-10",
   "t": "10. Té para todos",
   "d": "Чай для всех",
@@ -33595,7 +37840,9 @@
   "ir": "#leer/tren-10",
   "g": "tren",
   "s": "tren",
-  "n": 10
+  "n": 10,
+  "o": 10,
+  "pre": "tren-9"
  },
  {
   "id": "h-trabajo",

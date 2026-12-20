@@ -78,7 +78,7 @@ const flojos=()=>new Set(D.unidades.flatMap(u=>u.escenas).flatMap(e=>e.items||[]
 function siguiente(){
   turno++;const {tj,vd}=mazo();let x=null;
   /* los cortos propios abren Descubrir y salen uno de cada cuatro: primero los que no has visto, después los que viste hace más tiempo */
-  const pr=(turno===1||turno%4===0)&&[...D.cortos].filter(c=>!recientes.includes("c-"+c.id)&&hace("c-"+c.id)>12*3600&&!(c.s&&(deSerie||c.n>1&&!S.vistos["c-"+c.s+"-"+(c.n-1)]))).sort((a,b)=>(S.vistos["c-"+a.id]?.[1]||0)-(S.vistos["c-"+b.id]?.[1]||0))[0];if(pr){deSerie=pr.s?1:0;/* la serie sale en orden y alternada con otros */recientes.push("c-"+pr.id);return {propio:pr}}
+  const pr=(turno===1||turno%4===0)&&[...D.cortos].filter(c=>!recientes.includes("c-"+c.id)&&hace("c-"+c.id)>12*3600&&!(c.s&&(deSerie||c.pre&&!S.vistos["c-"+c.pre]))).sort((a,b)=>(S.vistos["c-"+a.id]?.[1]||0)-(S.vistos["c-"+b.id]?.[1]||0))[0];if(pr){deSerie=pr.s?1:0;/* la serie sale en orden y alternada con otros */recientes.push("c-"+pr.id);return {propio:pr}}
   /* de cada cinco pantallas, dos son videos; de cada cinco tarjetas, una es vocabulario y otra un juego */
   if((turno%5===2||turno%5===0)&&navigator.onLine!==false&&vd.length){
     const ult=recientes.filter(i=>i[0]==="v").slice(-2).map(i=>D.videos.videos.find(v=>"v"+v.id===i)?.c);

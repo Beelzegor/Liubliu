@@ -14,30 +14,34 @@ const ESP={
  oso:{a:"#7b5236",b:"#c79d76",pa:"#65422b",ojo:"#fff",ni:"#23150c",ore:"bola",ro:"#2b1a10",hoc:1},
  blanco:{a:"#eef1f2",b:"#ffffff",pa:"#d5dbde",ojo:K.va,ni:"#12191d",ore:"pico",ro:K.rosa},
  zorra:{a:"#cf4b2a",b:"#fff4e8",pa:"#8f2f1a",ojo:"#f6d36b",ni:"#12191d",ore:"pico",ro:"#3a1a12",zorro:1},
+ tigre:{a:"#e08a2e",b:"#fff4e2",pa:"#b9681b",ojo:"#f6d36b",ni:"#12191d",ore:"bola",ro:"#3a1a12",rayas:1},
+ foca:{a:"#8fa0aa",b:"#dfe7ea",pa:"#72838d",ojo:"#fff",ni:"#12191d",ore:"nada",ro:"#1d262c",hoc:1,foca:1},
  liebre:{a:"#cbb9a3",b:"#f6eee2",pa:"#ab987f",ojo:"#fff",ni:"#2a1b12",ore:"larga",ro:"#eeb0ac"},
  raton:{a:"#aeb9c0",b:"#e6ecef",pa:"#95a2aa",ojo:"#fff",ni:"#1b2226",ore:"orejon",ro:"#f0a3ae"}};
 function cara(G,P,{ojo=1,mira=0,boca=0,oreja=0,emo="",cascos=0,gorro=""}={}){
-  const s1=[-1,1];
+  const s1=[-1,1];if(emo==="dormido")ojo=0;
   if(P.ore==="pico")for(const s of s1){G.poli([[s*40,-18],[s*46+oreja*3,-66],[s*10,-42]],P.a);G.poli([[s*35,-30],[s*39+oreja*3,-54],[s*19,-42]],P.ro)}
   if(P.ore==="bola")for(const s of s1){G.elip(s*34,-44,17,17,P.a);G.elip(s*34,-44,9,9,P.b)}
   if(P.ore==="orejon")for(const s of s1){G.elip(s*40,-50,27,27,P.a);G.elip(s*40,-50,18,18,P.ro)}
   if(P.ore==="larga")for(const s of s1)G.con(s*20,-40,()=>{G.elip(0,-40,13,46,P.a);G.elip(0,-38,6.5,34,P.ro)},{r:s*(.14+oreja*.03)});
   G.elip(0,-10,48,40,P.a);if(P.zorro)for(const s of s1)G.elip(s*24,10,24,17,P.b,s*-.35);if(P.ore==="caida")for(const s of s1)G.elip(s*45,-8,14,31,P.pa,s*-.22);
+  if(P.rayas){G.traza("M0-47v13M-13-45l3 11M13-45l-3 11",P.ni,5);for(const s of s1)G.traza(`M${s*47}-14l${-s*12} 4M${s*46} 4l${-s*12} 1M${s*39} 18l${-s*10}-4`,P.ni,4.5)}if(P.foca)for(const [x,y] of [[-22,-38],[8,-43],[30,-32],[-40,4],[41,6]])G.elip(x,y,5,4,P.pa);
   G.elip(0,7,P.hoc?28:25,P.hoc?20:17,P.b);
   for(const s of s1){if(ojo<.12||emo==="feliz"){G.traza(emo==="feliz"?`M${s*20-10} -9q10 -12 20 0`:`M${s*20-9} -13q9 7 18 0`,P.ojo==="#fff"?P.ni:P.ojo,3.8);continue}
     G.con(s*20,-14,()=>{G.elip(0,0,11.5,12.5,P.ojo);P.ojo==="#fff"?G.elip(mira*4,0,6,7,P.ni):G.elip(mira*4.5,0,4.6,9.5,P.ni);G.elip(mira*4.5+2,-4,2.2,2.6,"#fff")},{sy:ojo})}
   if(emo==="triste")for(const s of s1)G.traza(`M${s*32} -30l${-s*18} -8`,P.ni,3.4);if(emo==="enojo")for(const s of s1)G.traza(`M${s*32} -36l${-s*20} 9`,P.ni,4);
   if(P.hoc)G.elip(0,-1,9,6.500,P.ro);else G.poli([[-5,-1],[5,-1],[0,5]],P.ro);
   if(boca>.12){G.elip(0,14,7+boca*3,2+boca*9,"#5a1f2b");G.elip(0,16+boca*4,4.5,boca*4,"#e7768f")}else G.traza(emo==="triste"?"M-9 15q9-8 18 0":"M0 5v4q-5 6-10 2M0 9q5 6 10 2",P.a==="#39444c"?"#1d262c":"#3a2a22",2.4);
-  if(P.ore==="pico"||P.ore==="orejon")G.traza("M-28 4l-26-5M-28 9l-25 5M28 4l26-5M28 9l25 5",P.ore==="pico"&&P.a==="#39444c"?"#aab6bb":"#8a6a58",1.6);
+  if(P.ore==="pico"||P.ore==="orejon"||P.rayas||P.foca)G.traza("M-28 4l-26-5M-28 9l-25 5M28 4l26-5M28 9l25 5",P.ore==="pico"&&P.a==="#39444c"?"#aab6bb":"#8a6a58",1.6);
   if(cascos){G.traza("M-49-8C-52-66 52-66 49-8","#12191d",9);G.traza("M-44-28C-38-58 38-58 44-28","#8fe3d8",2.5);for(const s of s1){G.elip(s*49,-6,12,19,"#12191d");G.elip(s*52,-6,6,12,"#8fe3d8")}G.traza("M-48 8Q-42 30-18 26","#12191d",4);G.elip(-16,26,6,4.500,"#12191d")}
   if(gorro==="sombrero"){G.forma("M-40-36Q-40-76 0-78Q40-76 40-36Z","#8d6b45");G.traza("M-39-46Q0-34 39-46","#5d4329",8);G.forma("M-62-34Q0-58 62-34Q0-22-62-34Z","#75552f");G.elip(0,-78,6,5,"#5d4329")}
   if(gorro==="gorra"){G.forma("M-46-40Q-54-78 0-80Q54-78 46-40Z","#23407c");G.rect(-46,-50,92,13,"#16294f",3);G.forma("M-36-38Q0-20 36-38Q0-46-36-38Z","#0f1b33");G.elip(0,-60,8,8,"#f1c84b")}
+  if(gorro==="marino"){G.forma("M-44-40Q-66-74-30-78Q0-92 30-78Q66-74 44-40Z","#fffaf0");G.rect(-45,-50,90,14,"#1d3557",3);G.forma("M-36-38Q0-20 36-38Q0-46-36-38Z","#0f1b33");G.traza("M0-74v16M-7-66q7 10 14 0M-4-71h8","#f1c84b",3)}
   if(gorro==="gafas"){for(const s of s1)G.traza(`M${s*20-15} -14a15 15 0 1 0 30 0a15 15 0 1 0-30 0`,"#5b2a3a",3.6);G.traza("M-5-15q5-4 10 0","#5b2a3a",3.6)}
   if(gorro==="perlas")for(let i=0;i<9;i++){const a=.35+i*(Math.PI-.7)/8;G.elip(Math.cos(a)*36,14+Math.sin(a)*22,5,5,"#fffaf0")}
   if(P.lazo)G.con(34,-46,()=>{G.poli([[0,0],[-19,-12],[-19,12]],P.lazo);G.poli([[0,0],[19,-12],[19,12]],P.lazo);G.elip(0,0,6,6,"#e7768f")},{r:.3,s:.9})}
-function colaD(G,P,x,y,f){if(P.ore==="larga")return G.elip(x+14,y-6,13,12,P.b);if(P.zorro)return G.con(x+6,y,()=>{G.forma("M0 4Q70 6 66-50Q62-84 40-96Q44-62 26-44Q8-26 0 4Z",P.a);G.forma("M63-64Q56-86 40-96Q44-76 38-62Q50-54 63-64Z",P.b)},{r:Math.sin(f)*.07});if(P.ore==="bola")return G.elip(x+12,y-12,11,11,P.a);if(P.ore==="orejon")return G.traza(`M${x} ${y}q40 8 44-24q2-18 16-${18+Math.sin(f)*5}`,P.ro,5);if(P.ore==="caida")return G.con(x,y-6,()=>G.traza("M0 0q30-8 34-40",P.a,14),{r:Math.sin(f*5)*.25});G.traza(`M${x} ${y}q46-4 44-44q0-22 ${18+Math.sin(f)*12}-${30-Math.cos(f)*4}`,P.a,15)}
-function sienta(G,P,x,y,t,o){const r=Math.sin(t*2.1+x)*.012,ap=o.ap??1;G.con(x,y,()=>{G.elip(0,2,66,9,"#0002");colaD(G,P,34,-18,t*1.7);G.forma("M-46 0Q-56-72-26-108L26-108Q56-72 46 0Z",P.a);G.forma("M-22-6Q-30-64 0-94Q30-64 22-6Z",P.b);if(o.brazo)G.con(34,-82,()=>G.rect(-8,-2,16,50,P.pa,8),{r:-1.9+Math.sin(t*9)*.28});G.elip(-21,-5,20,10,P.a);G.elip(21,-5,20,10,P.a);G.traza("M-26-4v5M-17-4v5M17-4v5M26-4v5",P.pa,2);G.con(0,-128,()=>cara(G,P,o),{r:o.lad||Math.sin(t*1.1+x)*.03})},{sx:o.s*(o.dir||1)*(1+(1-ap)*.35),sy:o.s*ap*(1+r)})}
+function colaD(G,P,x,y,f){if(P.foca)return G.con(x+6,y+10,()=>{G.elip(26,-6,26,9,P.pa,-.45);G.elip(28,6,26,8,P.pa,.1)},{r:Math.sin(f)*.1});if(P.ore==="larga")return G.elip(x+14,y-6,13,12,P.b);if(P.zorro)return G.con(x+6,y,()=>{G.forma("M0 4Q70 6 66-50Q62-84 40-96Q44-62 26-44Q8-26 0 4Z",P.a);G.forma("M63-64Q56-86 40-96Q44-76 38-62Q50-54 63-64Z",P.b)},{r:Math.sin(f)*.07});if(P.ore==="bola")return G.elip(x+12,y-12,11,11,P.a);if(P.ore==="orejon")return G.traza(`M${x} ${y}q40 8 44-24q2-18 16-${18+Math.sin(f)*5}`,P.ro,5);if(P.ore==="caida")return G.con(x,y-6,()=>G.traza("M0 0q30-8 34-40",P.a,14),{r:Math.sin(f*5)*.25});G.traza(`M${x} ${y}q46-4 44-44q0-22 ${18+Math.sin(f)*12}-${30-Math.cos(f)*4}`,P.a,15)}
+function sienta(G,P,x,y,t,o){const r=Math.sin(t*2.1+x)*.012,ap=o.ap??1;G.con(x,y,()=>{G.elip(0,2,66,9,"#0002");colaD(G,P,34,-18,t*1.7);G.forma("M-46 0Q-56-72-26-108L26-108Q56-72 46 0Z",P.a);G.forma("M-22-6Q-30-64 0-94Q30-64 22-6Z",P.b);if(P.rayas)for(const s of [-1,1])G.traza(`M${s*45}-80l${-s*16} 5M${s*49}-58l${-s*18} 4M${s*49}-36l${-s*16} 2`,P.ni,5.5);if(P.foca)for(const [x,y] of [[-36,-70],[36,-84],[38,-44],[-40,-34]])G.elip(x,y,6,5,P.pa);if(o.brazo)G.con(34,-82,()=>G.rect(-8,-2,16,50,P.pa,8),{r:-1.9+Math.sin(t*9)*.28});G.elip(-21,-5,20,10,P.a);G.elip(21,-5,20,10,P.a);G.traza("M-26-4v5M-17-4v5M17-4v5M26-4v5",P.pa,2);G.con(0,-128,()=>cara(G,P,o),{r:o.lad||Math.sin(t*1.1+x)*.03})},{sx:o.s*(o.dir||1)*(1+(1-ap)*.35),sy:o.s*ap*(1+r)})}
 function anda(G,P,x,y,t,o){const paso=o.paso;G.con(x,y,()=>{const b=Math.abs(Math.sin(paso))*4;G.elip(0,2,70,8,"#0002");G.con(0,-b,()=>{G.con(-54,-62,()=>{if(P.ore==="pico")G.traza(`M2 0q-34-6-38-44q-2-20-16-${24+Math.sin(t*5)*6}`,P.a,14);else if(P.ore==="caida")G.con(0,0,()=>G.traza("M0 0q-26-8-30-38",P.a,13),{r:Math.sin(t*14)*.2});else if(P.ore==="orejon")G.traza("M0 8q-40 10-52-16",P.ro,5);else G.elip(-6,-6,11,11,P.a)});
   [[-40,0],[-22,Math.PI],[28,Math.PI],[46,0]].forEach(([px,f],i)=>G.con(px,-42,()=>{G.rect(-8,-6,16,46+b*.5,i%2?P.a:P.pa,8);G.elip(4,40,11,7,i%2?P.a:P.pa)},{r:Math.sin(paso+f)*.5}));
   G.rect(-62,-84,124,50,P.a,25);G.rect(-40,-50,82,16,P.b,8);if(o.mochila){G.rect(-38,-112,46,44,K.rojo,10);G.rect(-31,-98,32,18,"#e7768f",5);G.traza("M4-96q20 8 18 32",K.rojo,6)}G.con(66,-98,()=>cara(G,P,{...o,mira:.7}),{s:.86})})},{sx:o.s*(o.dir||1),sy:o.s})}
@@ -46,6 +50,15 @@ function duerme(G,P,x,y,t,o){const r=Math.sin(t*1.6)*.025;G.con(x,y,()=>{G.elip(
 /* ---------- objetos: centrados en 0,0, unos 100 de lado ---------- */
 const corazon=(G,c)=>G.forma("M0 34C-60-6-42-44-18-40Q-4-38 0-22Q4-38 18-40C42-44 60-6 0 34Z",c);
 const O={
+ huellas(G){for(let i=0;i<5;i++){const x=-110+i*55,y=i%2?14:-14;G.elip(x,y,9,8,"#6f8794");for(const a of [-9,0,9])G.elip(x+11,y+a,4,3.4,"#6f8794")}},
+ harina(G){G.forma("M-36 46Q-46-20-30-40H30Q46-20 36 46Z","#f3e6cc");G.forma("M-30-40Q0-62 30-40Q0-30-30-40Z","#fff");G.rect(-27,-14,54,32,"#c4264d",4);G.renglon([["МУКА","#fff"]],0,9,19,{w:800})},
+ polvo(G){G.elip(0,0,150,20,"#ffffffd0");G.elip(-70,-5,60,12,"#fff");G.elip(60,5,70,11,"#fff")},
+ raspa(G){G.traza("M-34 0H40M-18-14v28M-2-17v34M14-14v28M28-9v18","#eef3f5",5);G.poli([[40,0],[60,-17],[60,17]],"#eef3f5");G.forma("M-30-19Q-66-12-66 2Q-58 17-30 19Z","#eef3f5");G.elip(-48,-3,4.500,4.500,"#12191d")},
+ tinta(G){G.rect(-17,-40,34,22,"#39444c",4);G.forma("M-40 40V-4Q-36-20-17-20H17Q36-20 40-4V40Z","#cfe0ea");G.rect(-33,2,66,32,"#23306e",4);G.con(26,-34,()=>{G.forma("M0 0Q-16-50 18-90Q34-44 6 0Z","#fffaf0");G.traza("M4 24L14-76","#b9ad95",3)},{r:.3})},
+ sombrero(G,t){G.con(0,40,()=>{G.forma("M-40-36Q-40-76 0-78Q40-76 40-36Z","#8d6b45");G.traza("M-39-46Q0-34 39-46","#5d4329",8);G.forma("M-62-34Q0-58 62-34Q0-22-62-34Z","#75552f")});for(const [x,f] of [[-34,0],[4,.4],[36,.75]]){const q=((t||0)*.8+f)%1;G.forma(`M${x} ${6+q*44}q-8 13 0 17q8-4 0-17Z`,"#9fdcf2")}},
+ ventanaa(G,t){G.rect(-76,-84,152,168,"#f3e3c6",5);G.rect(-64,-72,128,144,"#14263d",2);G.elip(34,-42,12,12,"#fbe2ac");G.poli([[-64,-72],[-112,-92],[-112,92],[-64,72]],"#f3e3c6");G.poli([[-70,-58],[-104,-74],[-104,74],[-70,58]],"#8fb9cf");for(const k of [0,1])G.traza(`M${-30+Math.sin(t*2+k)*8} ${-10+k*30}q20-12 40 0t40 0`,"#cfe7f2",4)},
+ piedra(G){G.forma("M-92 40Q-96-12-40-24Q10-40 60-18Q98 0 92 40Z","#4b5a66");G.forma("M-60-8Q-10-34 50-14Q0-12-60-8Z","#6b7c88")},
+ caja3(G){for(let i=0;i<3;i++)G.con(-16+i*16,-22+i*20,()=>O.pez(G,0),{s:.8})},
  cafe(G,t){G.traza("M34-10q26 0 22 22q-4 18-28 14","#fff",9);G.forma("M-42-24H42Q42 44 14 46H-14Q-42 44-42-24Z","#fff");G.elip(0,-24,42,10,"#e3dccb");G.elip(0,-23,35,7,"#5b3420");for(const i of [-14,8]){const q=t*1.6+i;G.traza(`M${i}-42q${Math.sin(q)*9}-12 0-24t0-20`,"#ffffff88",5)}},
  rublo(G){G.elip(0,0,40,40,"#b58a2a");G.elip(0,-2,36,36,"#f1c84b");G.renglon([["₽","#7a5a12"]],0,19,52,{w:800})},
  pez(G,t){const m=Math.sin((t||0)*5)*4;G.poli([[34,0],[64,-24+m],[64,24+m]],"#4b91b0");G.elip(-4,0,46,25,"#62abc9");G.elip(-8,7,36,14,"#a7d6e6");G.elip(-32,-6,6,6,"#fff");G.elip(-33,-6,3,3,"#12191d");G.traza("M-12-12q8 12 0 24M6-14q8 14 0 28","#4b91b0",3)},
@@ -173,6 +186,20 @@ const O={
 
 /* ---------- decorados ---------- */
 const F={
+ faro0(G,v,t,o){G.rect(v.x,v.y,v.w,v.h,o.ci);if(o.noche)for(let i=0;i<26;i++)G.elip(v.x+(i*97)%v.w,v.y+(i*61)%420,1.6,1.6,"#ffffff88");
+  const fx=430,ly=452;if(o.luz){const a=Math.sin(t*.9)*.32;G.con(fx,ly,()=>{G.poli([[0,-9],[0,9],[-640,96],[-640,-96]],"#ffe39b3a");G.poli([[0,-5],[0,5],[-640,44],[-640,-44]],"#ffe39b4a")},{r:a})}
+  for(let k=0;k<3;k++){const y=640+k*34;G.rect(v.x,y,v.w,v.y+v.h-y,o.mar[k]);for(let i=-1;i<9;i++)G.elip(v.x+i*80+Math.sin(t*1.1+k)*14+k*30,y,40,6,o.mar[k])}
+  G.forma("M340 652Q360 622 400 620H470Q510 622 530 652Z",o.ro);G.poli([[404,622],[456,622],[449,478],[411,478]],o.bl);G.poli([[407,580],[453,580],[451,540],[409,540]],o.rj);G.rect(402,470,56,10,o.rj,2);G.rect(413,436,34,34,o.luz?"#ffe9a8":o.vi,3);if(o.luz)G.elip(fx,ly,44,44,"#ffe39b55");G.poli([[406,436],[454,436],[430,410]],o.rj);G.rect(424,596,12,26,o.vi,3);
+  if(o.nie)for(let i=0;i<6;i++)G.elip(v.x+((i*130+t*(8+i%3*5))%(v.w+320))-160,520+i%4*44,150,24,o.nie);
+  G.forma(`M${v.x} 752Q150 728 300 742T${v.x+v.w} 738V${v.y+v.h}H${v.x}Z`,o.su)},
+ faro(G,v,t){F.faro0(G,v,t,{ci:"#93a9b6",mar:["#6f8b9c","#5f7d90","#4f6d81"],ro:"#56646e",bl:"#eef1f2",rj:"#b8475a",vi:"#4a5963",nie:"#dfe8ec66",su:"#e6edf1"})},
+ faronoche(G,v,t){F.faro0(G,v,t,{noche:1,ci:"#17263f",mar:["#1c3a57","#18324c","#142a41"],ro:"#232f3c",bl:"#8d9bab",rj:"#6d2f45",vi:"#101a28",nie:"#9fb5c81c",su:"#a9bccb"})},
+ faroluz(G,v,t){F.faro0(G,v,t,{noche:1,luz:1,ci:"#1b2c49",mar:["#22476a","#1d3d5c","#18334e"],ro:"#2b3947",bl:"#dfe5ea",rj:"#b8475a",vi:"#101a28",su:"#bccbd7"})},
+ hotel(G,v,t){G.rect(v.x,v.y,v.w,v.h,"#24536a");for(let x=Math.floor(v.x/54)*54;x<v.x+v.w;x+=54)G.rect(x,v.y,2,v.h,"#ffffff10");G.rect(v.x,600,v.w,144,"#d9c7a3");G.rect(v.x,592,v.w,12,"#f3e3c6");for(let x=Math.floor(v.x/90)*90;x<v.x+v.w;x+=90)G.rect(x,612,3,126,"#b9a57e");
+  for(const x of [96,444]){G.elip(x,470,66,66,"#c98f4e");G.c.save();G.c.beginPath();G.c.ellipse(x,470,53,53,0,0,TAU);G.c.clip();G.rect(x-60,400,120,140,"#16233f");G.elip(x+20,440,8,8,"#fbe2ac");G.rect(x-60,484,120,60,"#1c3a57");for(let i=-2;i<3;i++)G.elip(x+i*40+Math.sin(t*1.4)*10,484,22,5,"#1c3a57");G.c.restore()}
+  G.traza("M270 372V424","#c98f4e",4);G.elip(270,444,34,34,"#ffe39b30");G.poli([[248,450],[292,450],[280,424],[260,424]],"#ffe39b");G.rect(v.x,744,v.w,v.y+v.h-744,"#7a4f34");G.elip(270,806,230,34,"#b8475a");G.elip(270,806,200,27,"#cf6576")},
+ hotelnoche(G,v,t){F.hotel(G,v,t);G.rect(v.x,v.y,v.w,v.h,"#070d18a8")},
+ cocinanoche(G,v,t){F.cocina(G,v,t);G.rect(v.x,v.y,v.w,v.h,"#070d1890")},
  cuarto(G,v,t,sv){X.cuarto(G,v);if(!sv)X.ventana(G,t,120,400)},cuarto2(G,v,t,sv){G.rect(v.x,v.y,v.w,v.h,"#b4663c");G.rect(v.x,560,v.w,180,"#96512d");G.rect(v.x,556,v.w,7,"#ffffff22");G.rect(v.x,736,v.w,v.y+v.h-736,"#6d4a38");G.rect(v.x,736,v.w,12,"#452c20");if(!sv)X.ventana(G,t,424,410)},
  cocina(G,v,t){G.rect(v.x,v.y,v.w,v.h,"#4a6d94");for(let x=Math.floor(v.x/60)*60;x<v.x+v.w;x+=60)G.rect(x,470,2,180,"#ffffff1c");for(let y=470;y<=650;y+=60)G.rect(v.x,y,v.w,2,"#ffffff1c");G.rect(v.x,650,v.w,26,"#f3e3c6");G.rect(v.x,676,v.w,v.y+v.h-676,"#2e4a6b");for(const x of [40,290]){G.rect(x,706,210,150,"#38587d",6);G.elip(x+190,770,6,6,"#f3e3c6")}},
  calle(G,v,t){X.calle(G,v)},parque(G,v,t){X.parque(G,v,t)},noche(G,v,t){G.rect(v.x,v.y,v.w,v.h,"#233a56");for(let i=0;i<34;i++)G.elip(v.x+(i*97)%Math.max(1,v.w),60+(i*83)%620,1.3+Math.sin(t*2+i)*.6,1.6,"#fff");G.elip(440,330,38,38,"#fbe2ac");G.elip(425,322,34,34,"#233a56");G.rect(v.x,744,v.w,v.y+v.h-744,"#4b6484");G.rect(v.x,744,v.w,6,"#5f7a9c")},
