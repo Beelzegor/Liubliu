@@ -312,3 +312,11 @@ body.tel #main{padding:0;max-width:none}
 @media(max-width:560px){.notas{grid-template-columns:1fr 1fr}}
 .barv{display:flex;height:14px;background:var(--linea);border-radius:3px;overflow:hidden;margin:14px 0 8px}.barv i{background:var(--pintura)}.barv i+i{background:#f6b73c}.leyv{display:flex;gap:6px 20px;flex-wrap:wrap}
 .truco{margin-top:18px}.truco textarea{width:100%;box-sizing:border-box;margin-top:8px}
+
+/* vocal tónica */
+:root{--ton:#c2410c}
+:root[data-tema=oscuro]{--ton:#ffb45c}
+@media (prefers-color-scheme:dark){:root:not([data-tema=claro]){--ton:#ffb45c}}
+.ton{color:var(--ton)}
+.t-frase,.placa,.senal,.t-ordenar,.t-micro,.plcs button,.sos .ap,.lote,.pz span,.tecl #lc,.todo .on,.vol{--ton:#ffc145}
+.t-jerga{--ton:#a3260f}

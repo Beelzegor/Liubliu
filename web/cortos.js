@@ -17,7 +17,10 @@ function pincel(c){
   traza(d,col,w,cap="round"){c.strokeStyle=col;c.lineWidth=w;c.lineCap=cap;c.lineJoin="round";c.stroke(typeof d==="string"?new Path2D(d):d)},
   fuente(t,w=700,f="Golos"){c.font=`${w} ${t}px ${f},sans-serif`},
   /* renglón centrado hecho de trozos: [texto, color, {s,dy,a}] */
-  renglon(tr,x,y,t,{w=700,a=1,max=490}={}){G.fuente(t,w);let an=tr.map(q=>c.measureText(q[0]).width),tot=an.reduce((p,q)=>p+q,0);const e=Math.min(1,max/tot);G.con(x,y,()=>{let px=-tot/2;c.textBaseline="alphabetic";c.textAlign="left";tr.forEach((q,i)=>{const o=q[2]||{};G.con(px+an[i]/2,o.dy||0,()=>{c.fillStyle=q[1];c.fillText(q[0],-an[i]/2,0)},{s:o.s||1,a:o.a??1});px+=an[i]})},{s:e,a});return tot*e},
+  renglon(tr,x,y,t,{w=700,a=1,max=490}={}){G.fuente(t,w);
+    /* la vocal tónica en color y sin tilde: amarilla sobre letras claras, rojiza sobre oscuras */
+    const ac=typeof acentos!=="function"||acentos(),cl=k=>{const m=/^#([0-9a-f]{6})/i.exec(k);if(!m)return 1;const n=parseInt(m[1],16);return ((n>>16)*.3+(n>>8&255)*.59+(n&255)*.11)>140};
+    tr=tr.flatMap(q=>{if(!q[0].includes("\u0301"))return [q];if(!ac)return [[q[0].replace(/\u0301/g,""),...q.slice(1)]];const r=[],tono=cl(q[1])?"#ffc145":"#c2410c";for(const [i,p] of q[0].split(/([аеёиоуыэюяАЕЁИОУЫЭЮЯ]\u0301)/).entries())if(p)r.push(i%2?[p[0],tono,q[2]]:[p.replace(/\u0301/g,""),q[1],q[2]]);return r});let an=tr.map(q=>c.measureText(q[0]).width),tot=an.reduce((p,q)=>p+q,0);const e=Math.min(1,max/tot);G.con(x,y,()=>{let px=-tot/2;c.textBaseline="alphabetic";c.textAlign="left";tr.forEach((q,i)=>{const o=q[2]||{};G.con(px+an[i]/2,o.dy||0,()=>{c.fillStyle=q[1];c.fillText(q[0],-an[i]/2,0)},{s:o.s||1,a:o.a??1});px+=an[i]})},{s:e,a});return tot*e},
   flecha(x1,y1,x2,y2,alto,p,col,w=9){if(p<=0)return;const cx=(x1+x2)/2,cy=Math.min(y1,y2)-alto,q=u=>[(1-u)*(1-u)*x1+2*(1-u)*u*cx+u*u*x2,(1-u)*(1-u)*y1+2*(1-u)*u*cy+u*u*y2];const r=new Path2D();for(let i=0;i<=24;i++){const u=i/24*p,[x,y]=q(u);i?r.lineTo(x,y):r.moveTo(x,y)}G.traza(r,col,w);
     const [ex,ey]=q(p),[bx,by]=q(Math.max(0,p-.04)),an=Math.atan2(ey-by,ex-bx);G.con(ex,ey,()=>G.poli([[16,0],[-12,-15],[-12,15]],col),{r:an})}};
   return G}
