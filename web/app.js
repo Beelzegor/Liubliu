@@ -405,7 +405,7 @@ function ir(){
   document.querySelectorAll("#nav a").forEach(x=>x.hash==="#"+sec?x.setAttribute("aria-current","page"):x.removeAttribute("aria-current"));
   scrollTo(0,0);({descubrir,camino,jugar:JUEGOS.pantalla,numeros:NUMEROS.pantalla,corto:CORTOS.pantalla,leer:CORTOS.leer,cortos:CORTOS.lista,videos:()=>location.replace("#jugar"),historias,hablar,mio,escena,llamar:k=>VOZIA.pantalla(k),palabras:ESTUDIO.palabras,pronunciar:ESTUDIO.pronuncia,gramatica:ESTUDIO.gramatica,tema:ESTUDIO.tema,simulacro:ESTUDIO.simulacro}[r]||descubrir)(a,b);M.focus({preventScroll:true})}
 (async()=>{try{
-  const n=["unidades","historias","tarjetas","dialogos","glosario","palabras","banco","pronunciacion","gramatica","juegos","numeros","cortos"];
+  const n=["unidades","historias","tarjetas","dialogos","glosario","palabras","banco","pronunciacion","gramatica","juegos","numeros","cortos","entrevista"];
   const r=await Promise.all([...n.map(x=>api(`/contenido/${x}.json`)),api("/api/videos"),api("/api/estado")]);n.forEach((x,i)=>D[x]=r[i]);D.videos=r[n.length];S=r[n.length+1];S.repaso||={};S.simulacros||=[];S.videos||={};S.llamadas||=[];S.medidas||=[];S.hist||={};MEMORIA.usa(S.ajuste&&S.ajuste.w);
   addEventListener("hashchange",ir);ir();
   if(window.LOCAL)LOCAL.iniciar(()=>{S=LOCAL.estado();if(/^#?(camino|mio)?$/.test(location.hash.slice(1))&&!campo&&location.hash)ir()});

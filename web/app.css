@@ -320,3 +320,6 @@ body.tel #main{padding:0;max-width:none}
 .ton{color:var(--ton)}
 .t-frase,.placa,.senal,.t-ordenar,.t-micro,.plcs button,.sos .ap,.lote,.pz span,.tecl #lc,.todo .on,.vol{--ton:#ffc145}
 .t-jerga{--ton:#a3260f}
+
+/* entrevista */
+.plato{width:100%;display:block;border-radius:6px;margin:4px 0 14px}.plato .aire rect{fill:#3b2430}.plato .aire text{font:800 19px Golos;fill:#8f6472}.plato.on .aire rect{fill:#d32f4d}.plato.on .aire text{fill:#fff}.jg details{margin-top:14px}

@@ -1,5 +1,5 @@
 "use strict";
-/* Jugar: ocho juegos que se ganan entendiendo ruso. Sin reloj, vidas ni puntos: lo que no sale se explica y se vuelve a intentar. */
+/* Jugar: juegos que se ganan entendiendo ruso. Sin reloj, vidas ni puntos: lo que no sale se explica y se vuelve a intentar. */
 const JUEGOS=(()=>{
 const uno=a=>a[Math.random()*a.length|0],ent=(a,b)=>a+(Math.random()*(b-a+1)|0),espera=ms=>new Promise(r=>setTimeout(r,ms));
 let vez=0,seguidas=0,ult={};
@@ -10,6 +10,7 @@ const gato=(x,y,e=1)=>`<g transform="translate(${x} ${y}) scale(${e})" class="ga
 
 const raton=(x,y)=>`<g transform="translate(${x} ${y})" class="gat" stroke="#17303a" stroke-width="1.2"><path d="M12 6q14 2 14-8" fill="none" stroke="#d58fa0" stroke-width="3"/><ellipse cx="0" cy="5" rx="14" ry="8" fill="#c9d3d8"/><circle cx="-8" cy="-2" r="5" fill="#f0b8c4"/><circle cx="-10" cy="4" r="1.6" fill="#111"/></g>`;
 const LISTA=[
+{id:"entrevista",t:"La entrevista",d:"Tetera te pregunta en ruso y tú contestas hablando. Las preguntas que quieras.",e:"hablar de ti y dar tu opinión",c:"#a9264a",i:"🎙️",va:J=>ENTREVISTA.va(J),voz:1},
 {id:"cuarto",t:"La habitación cerrada",d:"Un escape en ruso. Sigue las notas, junta la clave y abre la puerta.",e:"leer y buscar",c:N,i:"🗝️",va:cerrado},
 {id:"testigo",t:"El testigo",d:"Alguien tocó el timbre del 47. Escucha las pistas y di quién fue.",e:"ropa, colores y aspecto",c:RO,i:"🕵️",va:testigo},
 {id:"taxi",t:"Taxi",d:"Tú conduces y el pasajero indica el camino.",e:"izquierda, derecha y recto",c:V,i:"🚕",va:taxi},
@@ -26,7 +27,7 @@ const LISTA=[
 let mezcla=false;const teja=x=>`<button class="jgt" data-ir="#jugar/${x.id}"><span class="jgi" style="background:${x.c}" aria-hidden="true">${x.i}</span><span><b>${x.t}</b><span>${h(x.d)}</span><i>${x.e}</i></span></button>`;
 
 function pantalla(id){
-  vez++;M.onclick=irA;mezcla=id==="sorpresa";const j=mezcla?otro("mez",LISTA,x=>x.id):LISTA.find(x=>x.id===id);
+  vez++;M.onclick=irA;mezcla=id==="sorpresa";const j=mezcla?otro("mez",LISTA.filter(x=>!x.voz),x=>x.id):LISTA.find(x=>x.id===id);
   if(!j){M.innerHTML=`<div class="cab"><div><h1>Jugar</h1><p>Se ganan entendiendo ruso. Sin reloj ni puntos: si algo no sale, te digo por qué y sigues.</p></div><button class="btn" data-ir="#jugar/sorpresa">Sorpréndeme</button></div><div class="jgs">${LISTA.filter(x=>!x.g).map(teja).join("")}</div><h2 style="margin:30px 0 14px">Fórmulas y números</h2><div class="jgs">${LISTA.filter(x=>x.g).map(teja).join("")}</div>`;return}
   seguidas=0;if(!mezcla)ult={};limpiar.push(()=>vez++);id=j.id;
   M.innerHTML=`<div class="barra jb"><button class="btn sec" data-ir="#jugar">Salir</button><div class="seg" role="group" aria-label="Dificultad">${["Fácil","Medio","Difícil"].map((t,i)=>`<button data-niv="${i+1}">${t}</button>`).join("")}</div></div><div class="hoja jg"><h1>${j.t}</h1><div class="jo"></div><div class="jt"></div><div class="jd" role="status"></div></div>`;
@@ -237,4 +238,4 @@ function frases(J){
       if(mal.length){mal.forEach(k=>agita(R[k]));J.mal(`Ahora dice: ${ru(pos.map((p,k)=>F.ruedas[k][p]).join(" "))}.<br><span class="es">${ver(F.regla)}</span>`);return}
       quieto=true;J.di(dice(x));hechas.push(`<div>${dice(x)}</div>`);await Promise.race([decir(x.ru,x.v),espera(4000)]);if(!J.vivo())return;await espera(350);if(!J.vivo())return;
       if(++i<fs.length){J.di("");va()}else{J.T.onclick=null;J.T.innerHTML="";$(".jo").innerHTML="";J.bien(`${hechas.join("")}<p style="margin-top:10px">${ver(F.regla)}</p>`,"Otra fórmula")}}};va()}
-return {pantalla,LISTA,trazo}})();
+return {pantalla,LISTA,trazo,gato}})();

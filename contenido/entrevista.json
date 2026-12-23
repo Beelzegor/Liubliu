@@ -1,0 +1,1809 @@
+{
+ "temas": {
+  "conocer": "Conocerse",
+  "dia": "Mi día",
+  "trabajo": "Trabajo y estudios",
+  "gustos": "Gustos y tiempo libre",
+  "ruso": "El ruso y yo",
+  "opinion": "Opiniones"
+ },
+ "preguntas": [
+  {
+   "tema": "conocer",
+   "n": 1,
+   "ru": "Как вас зову́т?",
+   "es": "¿Cómo se llama?",
+   "v": "f",
+   "ini": "Меня́ зову́т…",
+   "ayuda": [
+    {
+     "p": "о́чень прия́тно",
+     "es": "mucho gusto"
+    }
+   ],
+   "ej": {
+    "ru": "Меня́ зову́т Анто́нио. О́чень прия́тно!",
+    "es": "Me llamo Antonio. ¡Mucho gusto!",
+    "v": "m"
+   },
+   "id": "как-вас-зовут"
+  },
+  {
+   "tema": "conocer",
+   "n": 1,
+   "ru": "Отку́да вы?",
+   "es": "¿De dónde es usted?",
+   "v": "f",
+   "ini": "Я из…",
+   "ayuda": [
+    {
+     "p": "из Ме́ксики",
+     "es": "de México"
+    },
+    {
+     "p": "из го́рода",
+     "es": "de la ciudad de"
+    }
+   ],
+   "ej": {
+    "ru": "Я из Ме́ксики, из ма́ленького го́рода.",
+    "es": "Soy de México, de una ciudad pequeña.",
+    "v": "m"
+   },
+   "id": "откуда-вы"
+  },
+  {
+   "tema": "conocer",
+   "n": 1,
+   "ru": "Ско́лько вам лет?",
+   "es": "¿Cuántos años tiene?",
+   "v": "f",
+   "ini": "Мне…",
+   "ayuda": [
+    {
+     "p": "год",
+     "es": "con 1, 21, 31"
+    },
+    {
+     "p": "го́да",
+     "es": "con 2, 3, 4, 22…"
+    },
+    {
+     "p": "лет",
+     "es": "con los demás"
+    }
+   ],
+   "ej": {
+    "ru": "Мне три́дцать лет.",
+    "es": "Tengo treinta años.",
+    "v": "m"
+   },
+   "id": "сколько-вам-лет"
+  },
+  {
+   "tema": "conocer",
+   "n": 1,
+   "ru": "Где вы живёте?",
+   "es": "¿Dónde vive?",
+   "v": "f",
+   "ini": "Я живу́ в…",
+   "ayuda": [
+    {
+     "p": "в це́нтре",
+     "es": "en el centro"
+    },
+    {
+     "p": "недалеко́ от",
+     "es": "cerca de"
+    }
+   ],
+   "ej": {
+    "ru": "Я живу́ в це́нтре го́рода, недалеко́ от па́рка.",
+    "es": "Vivo en el centro de la ciudad, cerca del parque.",
+    "v": "m"
+   },
+   "id": "где-вы-живёте"
+  },
+  {
+   "tema": "conocer",
+   "n": 1,
+   "ru": "С кем вы живёте?",
+   "es": "¿Con quién vive?",
+   "v": "f",
+   "ini": "Я живу́ с…",
+   "ayuda": [
+    {
+     "p": "с роди́телями",
+     "es": "con mis padres"
+    },
+    {
+     "p": "с дру́гом",
+     "es": "con un amigo"
+    },
+    {
+     "p": "оди́н",
+     "es": "solo"
+    }
+   ],
+   "ej": {
+    "ru": "Я живу́ с роди́телями и с бра́том.",
+    "es": "Vivo con mis padres y con mi hermano.",
+    "v": "m"
+   },
+   "id": "с-кем-вы-живёте"
+  },
+  {
+   "tema": "conocer",
+   "n": 1,
+   "ru": "У вас есть бра́тья и́ли сёстры?",
+   "es": "¿Tiene hermanos o hermanas?",
+   "v": "f",
+   "ini": "У меня́ есть… / У меня́ нет…",
+   "ayuda": [
+    {
+     "p": "ста́ршая сестра́",
+     "es": "hermana mayor"
+    },
+    {
+     "p": "мла́дший брат",
+     "es": "hermano menor"
+    }
+   ],
+   "ej": {
+    "ru": "У меня́ есть ста́ршая сестра́. Она́ врач.",
+    "es": "Tengo una hermana mayor. Es médica.",
+    "v": "m"
+   },
+   "id": "у-вас-есть-братья-или-сёстры"
+  },
+  {
+   "tema": "conocer",
+   "n": 1,
+   "ru": "На каки́х языка́х вы говори́те?",
+   "es": "¿Qué idiomas habla?",
+   "v": "f",
+   "ini": "Я говорю́ по-…",
+   "ayuda": [
+    {
+     "p": "по-испа́нски",
+     "es": "español"
+    },
+    {
+     "p": "по-англи́йски",
+     "es": "inglés"
+    },
+    {
+     "p": "немно́го",
+     "es": "un poco"
+    }
+   ],
+   "ej": {
+    "ru": "Я говорю́ по-испа́нски и немно́го по-ру́сски.",
+    "es": "Hablo español y un poco de ruso.",
+    "v": "m"
+   },
+   "id": "на-каких-языках-вы-говорите"
+  },
+  {
+   "tema": "conocer",
+   "n": 1,
+   "ru": "Кака́я сего́дня пого́да?",
+   "es": "¿Qué tiempo hace hoy?",
+   "v": "f",
+   "ini": "Сего́дня…",
+   "ayuda": [
+    {
+     "p": "тепло́",
+     "es": "hace calorcito"
+    },
+    {
+     "p": "жа́рко",
+     "es": "hace calor"
+    },
+    {
+     "p": "идёт дождь",
+     "es": "llueve"
+    }
+   ],
+   "ej": {
+    "ru": "Сего́дня тепло́, но идёт дождь.",
+    "es": "Hoy hace calorcito, pero llueve.",
+    "v": "m"
+   },
+   "id": "какая-сегодня-погода"
+  },
+  {
+   "tema": "conocer",
+   "n": 2,
+   "ru": "Расскажи́те немно́го о себе́.",
+   "es": "Cuente un poco sobre usted.",
+   "v": "f",
+   "ini": "Меня́ зову́т… Я живу́ в… Я люблю́…",
+   "ayuda": [
+    {
+     "p": "я учу́сь",
+     "es": "estudio"
+    },
+    {
+     "p": "я рабо́таю",
+     "es": "trabajo"
+    }
+   ],
+   "ej": {
+    "ru": "Меня́ зову́т Анто́нио. Я учи́тель, живу́ в Ме́ксике и люблю́ му́зыку.",
+    "es": "Me llamo Antonio. Soy maestro, vivo en México y me gusta la música.",
+    "v": "m"
+   },
+   "id": "расскажите-немного-о-себе"
+  },
+  {
+   "tema": "conocer",
+   "n": 2,
+   "ru": "Расскажи́те о ва́шем го́роде.",
+   "es": "Hable de su ciudad.",
+   "v": "f",
+   "ini": "Мой го́род…",
+   "ayuda": [
+    {
+     "p": "большо́й",
+     "es": "grande"
+    },
+    {
+     "p": "шу́мный",
+     "es": "ruidoso"
+    },
+    {
+     "p": "там есть",
+     "es": "allí hay"
+    }
+   ],
+   "ej": {
+    "ru": "Мой го́род ма́ленький и ти́хий. Там есть ста́рая пло́щадь и краси́вый парк.",
+    "es": "Mi ciudad es pequeña y tranquila. Hay una plaza antigua y un parque bonito.",
+    "v": "m"
+   },
+   "id": "расскажите-о-вашем-городе"
+  },
+  {
+   "tema": "conocer",
+   "n": 2,
+   "ru": "Како́й у вас хара́ктер?",
+   "es": "¿Cómo es su carácter?",
+   "v": "f",
+   "ini": "Я…",
+   "ayuda": [
+    {
+     "p": "споко́йный",
+     "es": "tranquilo"
+    },
+    {
+     "p": "весёлый",
+     "es": "alegre"
+    },
+    {
+     "p": "серьёзный",
+     "es": "serio"
+    }
+   ],
+   "ej": {
+    "ru": "Я споко́йный, но иногда́ о́чень упря́мый.",
+    "es": "Soy tranquilo, pero a veces muy terco.",
+    "v": "m"
+   },
+   "id": "какой-у-вас-характер"
+  },
+  {
+   "tema": "conocer",
+   "n": 3,
+   "ru": "Что лю́ди обы́чно не зна́ют о вас?",
+   "es": "¿Qué no suele saber la gente de usted?",
+   "v": "f",
+   "ini": "Ма́ло кто зна́ет, что я…",
+   "ayuda": [
+    {
+     "p": "бою́сь",
+     "es": "tengo miedo"
+    },
+    {
+     "p": "уме́ю",
+     "es": "sé hacer"
+    }
+   ],
+   "ej": {
+    "ru": "Ма́ло кто зна́ет, что я бою́сь лета́ть.",
+    "es": "Poca gente sabe que me da miedo volar.",
+    "v": "m"
+   },
+   "id": "что-люди-обычно-не-знают-о-вас"
+  },
+  {
+   "tema": "conocer",
+   "n": 3,
+   "ru": "Как вы измени́лись за после́дние пять лет?",
+   "es": "¿Cómo ha cambiado en los últimos cinco años?",
+   "v": "f",
+   "ini": "Ра́ньше я…, а тепе́рь…",
+   "ayuda": [
+    {
+     "p": "споко́йнее",
+     "es": "más tranquilo"
+    },
+    {
+     "p": "серьёзнее",
+     "es": "más serio"
+    }
+   ],
+   "ej": {
+    "ru": "Ра́ньше я всегда́ спеши́л, а тепе́рь стал споко́йнее.",
+    "es": "Antes siempre tenía prisa, y ahora soy más tranquilo.",
+    "v": "m"
+   },
+   "id": "как-вы-изменились-за-последние-пять-лет"
+  },
+  {
+   "tema": "conocer",
+   "n": 3,
+   "ru": "Кто для вас приме́р и почему́?",
+   "es": "¿Quién es un ejemplo para usted y por qué?",
+   "v": "f",
+   "ini": "Для меня́ приме́р — …, потому́ что…",
+   "ayuda": [
+    {
+     "p": "мой оте́ц",
+     "es": "mi padre"
+    },
+    {
+     "p": "моя́ ма́ма",
+     "es": "mi mamá"
+    }
+   ],
+   "ej": {
+    "ru": "Для меня́ приме́р — моя́ ба́бушка, потому́ что она́ никогда́ не сдаётся.",
+    "es": "Mi ejemplo es mi abuela, porque nunca se rinde.",
+    "v": "m"
+   },
+   "id": "кто-для-вас-пример-и-почему"
+  },
+  {
+   "tema": "dia",
+   "n": 1,
+   "ru": "Во ско́лько вы встаёте?",
+   "es": "¿A qué hora se levanta?",
+   "v": "f",
+   "ini": "Я встаю́ в…",
+   "ayuda": [
+    {
+     "p": "в семь часо́в",
+     "es": "a las siete"
+    },
+    {
+     "p": "ра́но",
+     "es": "temprano"
+    },
+    {
+     "p": "по́здно",
+     "es": "tarde"
+    }
+   ],
+   "ej": {
+    "ru": "Я встаю́ в семь часо́в.",
+    "es": "Me levanto a las siete.",
+    "v": "m"
+   },
+   "id": "во-сколько-вы-встаёте"
+  },
+  {
+   "tema": "dia",
+   "n": 1,
+   "ru": "Что вы еди́те на за́втрак?",
+   "es": "¿Qué desayuna?",
+   "v": "f",
+   "ini": "На за́втрак я ем…",
+   "ayuda": [
+    {
+     "p": "я́йца",
+     "es": "huevos"
+    },
+    {
+     "p": "хлеб",
+     "es": "pan"
+    },
+    {
+     "p": "я пью",
+     "es": "bebo"
+    }
+   ],
+   "ej": {
+    "ru": "На за́втрак я ем я́йца и пью ко́фе.",
+    "es": "Desayuno huevos y tomo café.",
+    "v": "m"
+   },
+   "id": "что-вы-едите-на-завтрак"
+  },
+  {
+   "tema": "dia",
+   "n": 1,
+   "ru": "Что вы де́лаете ве́чером?",
+   "es": "¿Qué hace por la noche?",
+   "v": "f",
+   "ini": "Ве́чером я…",
+   "ayuda": [
+    {
+     "p": "отдыха́ю",
+     "es": "descanso"
+    },
+    {
+     "p": "игра́ю",
+     "es": "juego"
+    },
+    {
+     "p": "гото́влю",
+     "es": "cocino"
+    }
+   ],
+   "ej": {
+    "ru": "Ве́чером я отдыха́ю и смотрю́ сериа́лы.",
+    "es": "Por la noche descanso y veo series.",
+    "v": "m"
+   },
+   "id": "что-вы-делаете-вечером"
+  },
+  {
+   "tema": "dia",
+   "n": 1,
+   "ru": "На чём вы е́здите ка́ждый день?",
+   "es": "¿En qué se mueve cada día?",
+   "v": "f",
+   "ini": "Я е́зжу на…",
+   "ayuda": [
+    {
+     "p": "на авто́бусе",
+     "es": "en autobús"
+    },
+    {
+     "p": "на метро́",
+     "es": "en metro"
+    },
+    {
+     "p": "на маши́не",
+     "es": "en carro"
+    }
+   ],
+   "ej": {
+    "ru": "Я е́зжу на авто́бусе.",
+    "es": "Voy en autobús.",
+    "v": "m"
+   },
+   "id": "на-чём-вы-ездите-каждый-день"
+  },
+  {
+   "tema": "dia",
+   "n": 2,
+   "ru": "Что вы де́лали вчера́?",
+   "es": "¿Qué hizo ayer?",
+   "v": "f",
+   "ini": "Вчера́ я…",
+   "ayuda": [
+    {
+     "p": "рабо́тал",
+     "es": "trabajé"
+    },
+    {
+     "p": "учи́лся",
+     "es": "estudié"
+    },
+    {
+     "p": "игра́л",
+     "es": "jugué"
+    }
+   ],
+   "ej": {
+    "ru": "Вчера́ я рабо́тал, а пото́м гото́вил у́жин.",
+    "es": "Ayer trabajé y después preparé la cena.",
+    "v": "m"
+   },
+   "id": "что-вы-делали-вчера"
+  },
+  {
+   "tema": "dia",
+   "n": 2,
+   "ru": "Что вы бу́дете де́лать за́втра?",
+   "es": "¿Qué va a hacer mañana?",
+   "v": "f",
+   "ini": "За́втра я бу́ду…",
+   "ayuda": [
+    {
+     "p": "бу́ду рабо́тать",
+     "es": "trabajaré"
+    },
+    {
+     "p": "пойду́",
+     "es": "iré"
+    },
+    {
+     "p": "встре́чусь",
+     "es": "me encontraré"
+    }
+   ],
+   "ej": {
+    "ru": "За́втра я бу́ду рабо́тать, а ве́чером пойду́ в кино́.",
+    "es": "Mañana trabajaré y por la noche iré al cine.",
+    "v": "m"
+   },
+   "id": "что-вы-будете-делать-завтра"
+  },
+  {
+   "tema": "dia",
+   "n": 2,
+   "ru": "Как прошли́ ва́ши выходны́е?",
+   "es": "¿Cómo estuvo su fin de semana?",
+   "v": "f",
+   "ini": "Выходны́е прошли́…",
+   "ayuda": [
+    {
+     "p": "хорошо́",
+     "es": "bien"
+    },
+    {
+     "p": "ску́чно",
+     "es": "aburrido"
+    },
+    {
+     "p": "бы́стро",
+     "es": "rápido"
+    }
+   ],
+   "ej": {
+    "ru": "Выходны́е прошли́ хорошо́. Я встре́тился с друзья́ми.",
+    "es": "Estuvo bien. Me vi con mis amigos.",
+    "v": "m"
+   },
+   "id": "как-прошли-ваши-выходные"
+  },
+  {
+   "tema": "dia",
+   "n": 2,
+   "ru": "Како́й день неде́ли вы лю́бите бо́льше всего́?",
+   "es": "¿Qué día de la semana le gusta más?",
+   "v": "f",
+   "ini": "Бо́льше всего́ я люблю́…, потому́ что…",
+   "ayuda": [
+    {
+     "p": "суббо́ту",
+     "es": "el sábado"
+    },
+    {
+     "p": "пя́тницу",
+     "es": "el viernes"
+    },
+    {
+     "p": "воскресе́нье",
+     "es": "el domingo"
+    }
+   ],
+   "ej": {
+    "ru": "Бо́льше всего́ я люблю́ суббо́ту, потому́ что могу́ до́лго спать.",
+    "es": "Lo que más me gusta es el sábado, porque puedo dormir mucho.",
+    "v": "m"
+   },
+   "id": "какой-день-недели-вы-любите-больше-всего"
+  },
+  {
+   "tema": "dia",
+   "n": 3,
+   "ru": "Опиши́те ваш идеа́льный день.",
+   "es": "Describa su día ideal.",
+   "v": "f",
+   "ini": "Снача́ла я бы…, а пото́м…",
+   "ayuda": [
+    {
+     "p": "я бы спал",
+     "es": "dormiría"
+    },
+    {
+     "p": "я бы пое́хал",
+     "es": "iría"
+    }
+   ],
+   "ej": {
+    "ru": "Снача́ла я бы до́лго спал, а пото́м пое́хал бы на мо́ре с друзья́ми.",
+    "es": "Primero dormiría mucho y después iría al mar con mis amigos.",
+    "v": "m"
+   },
+   "id": "опишите-ваш-идеальный-день"
+  },
+  {
+   "tema": "dia",
+   "n": 3,
+   "ru": "Что помога́ет вам отдохну́ть по́сле тру́дного дня?",
+   "es": "¿Qué le ayuda a descansar después de un día difícil?",
+   "v": "f",
+   "ini": "Мне помога́ет…",
+   "ayuda": [
+    {
+     "p": "му́зыка",
+     "es": "la música"
+    },
+    {
+     "p": "прогу́лка",
+     "es": "un paseo"
+    },
+    {
+     "p": "душ",
+     "es": "la ducha"
+    }
+   ],
+   "ej": {
+    "ru": "Мне помога́ет ти́хая му́зыка.",
+    "es": "Me ayuda la música tranquila.",
+    "v": "m"
+   },
+   "id": "что-помогает-вам-отдохнуть-после-трудного-дня"
+  },
+  {
+   "tema": "trabajo",
+   "n": 1,
+   "ru": "Вы рабо́таете и́ли у́читесь?",
+   "es": "¿Trabaja o estudia?",
+   "v": "f",
+   "ini": "Я…",
+   "ayuda": [
+    {
+     "p": "рабо́таю",
+     "es": "trabajo"
+    },
+    {
+     "p": "учу́сь",
+     "es": "estudio"
+    },
+    {
+     "p": "и рабо́таю, и учу́сь",
+     "es": "trabajo y estudio"
+    }
+   ],
+   "ej": {
+    "ru": "Я рабо́таю учи́телем в шко́ле.",
+    "es": "Trabajo de maestro en una escuela.",
+    "v": "m"
+   },
+   "id": "вы-работаете-или-учитесь"
+  },
+  {
+   "tema": "trabajo",
+   "n": 1,
+   "ru": "Где вы рабо́таете и́ли у́читесь?",
+   "es": "¿Dónde trabaja o estudia?",
+   "v": "f",
+   "ini": "Я рабо́таю в… / Я учу́сь в…",
+   "ayuda": [
+    {
+     "p": "в университе́те",
+     "es": "en la universidad"
+    },
+    {
+     "p": "в институ́те",
+     "es": "en un instituto"
+    },
+    {
+     "p": "до́ма",
+     "es": "en casa"
+    }
+   ],
+   "ej": {
+    "ru": "Я рабо́таю в большо́й фи́рме.",
+    "es": "Trabajo en una empresa grande.",
+    "v": "m"
+   },
+   "id": "где-вы-работаете-или-учитесь"
+  },
+  {
+   "tema": "trabajo",
+   "n": 2,
+   "ru": "Вам нра́вится ва́ша рабо́та и́ли учёба? Почему́?",
+   "es": "¿Le gusta su trabajo o sus estudios? ¿Por qué?",
+   "v": "f",
+   "ini": "Мне нра́вится, потому́ что…",
+   "ayuda": [
+    {
+     "p": "интере́сно",
+     "es": "es interesante"
+    },
+    {
+     "p": "узнаю́ но́вое",
+     "es": "aprendo cosas nuevas"
+    }
+   ],
+   "ej": {
+    "ru": "Мне нра́вится, потому́ что ка́ждый день я узнаю́ что́-то но́вое.",
+    "es": "Me gusta, porque cada día aprendo algo nuevo.",
+    "v": "m"
+   },
+   "id": "вам-нравится-ваша-работа-или-учёба-почему"
+  },
+  {
+   "tema": "trabajo",
+   "n": 2,
+   "ru": "Что са́мое тру́дное в ва́шей рабо́те и́ли учёбе?",
+   "es": "¿Qué es lo más difícil de su trabajo o sus estudios?",
+   "v": "f",
+   "ini": "Са́мое тру́дное — …",
+   "ayuda": [
+    {
+     "p": "ра́но встава́ть",
+     "es": "levantarse temprano"
+    },
+    {
+     "p": "экза́мены",
+     "es": "los exámenes"
+    }
+   ],
+   "ej": {
+    "ru": "Са́мое тру́дное — ра́но встава́ть.",
+    "es": "Lo más difícil es levantarse temprano.",
+    "v": "m"
+   },
+   "id": "что-самое-трудное-в-вашей-работе-или-учёбе"
+  },
+  {
+   "tema": "trabajo",
+   "n": 2,
+   "ru": "Кем вы хоте́ли стать в де́тстве?",
+   "es": "¿Qué quería ser de niño?",
+   "v": "f",
+   "ini": "В де́тстве я хоте́л стать…",
+   "ayuda": [
+    {
+     "p": "космона́втом",
+     "es": "cosmonauta"
+    },
+    {
+     "p": "врачо́м",
+     "es": "médico"
+    },
+    {
+     "p": "учёным",
+     "es": "científico"
+    }
+   ],
+   "ej": {
+    "ru": "В де́тстве я хоте́л стать космона́втом.",
+    "es": "De niño quería ser cosmonauta.",
+    "v": "m"
+   },
+   "id": "кем-вы-хотели-стать-в-детстве"
+  },
+  {
+   "tema": "trabajo",
+   "n": 2,
+   "ru": "Что вы хорошо́ уме́ете де́лать?",
+   "es": "¿Qué sabe hacer bien?",
+   "v": "f",
+   "ini": "Я хорошо́ уме́ю…",
+   "ayuda": [
+    {
+     "p": "программи́ровать",
+     "es": "programar"
+    },
+    {
+     "p": "рисова́ть",
+     "es": "dibujar"
+    },
+    {
+     "p": "гото́вить",
+     "es": "cocinar"
+    }
+   ],
+   "ej": {
+    "ru": "Я хорошо́ уме́ю гото́вить и слу́шать люде́й.",
+    "es": "Sé cocinar bien y escuchar a la gente.",
+    "v": "m"
+   },
+   "id": "что-вы-хорошо-умеете-делать"
+  },
+  {
+   "tema": "trabajo",
+   "n": 3,
+   "ru": "Почему́ мы должны́ вы́брать и́менно вас?",
+   "es": "¿Por qué debemos elegirlo a usted?",
+   "v": "f",
+   "ini": "Потому́ что я…",
+   "ayuda": [
+    {
+     "p": "отве́тственный",
+     "es": "responsable"
+    },
+    {
+     "p": "бы́стро учу́сь",
+     "es": "aprendo rápido"
+    },
+    {
+     "p": "о́пыт",
+     "es": "experiencia"
+    }
+   ],
+   "ej": {
+    "ru": "Потому́ что я отве́тственный и бы́стро учу́сь.",
+    "es": "Porque soy responsable y aprendo rápido.",
+    "v": "m"
+   },
+   "id": "почему-мы-должны-выбрать-именно-вас"
+  },
+  {
+   "tema": "trabajo",
+   "n": 3,
+   "ru": "Расскажи́те о прое́кте, кото́рым вы горди́тесь.",
+   "es": "Hable de un proyecto del que esté orgulloso.",
+   "v": "f",
+   "ini": "Я горжу́сь…",
+   "ayuda": [
+    {
+     "p": "свои́м приложе́нием",
+     "es": "de mi app"
+    },
+    {
+     "p": "свои́м кана́лом",
+     "es": "de mi canal"
+    },
+    {
+     "p": "я со́здал",
+     "es": "creé"
+    }
+   ],
+   "ej": {
+    "ru": "Я горжу́сь свои́м бло́гом. Я пишу́ его́ уже́ два го́да.",
+    "es": "Estoy orgulloso de mi blog. Lo escribo desde hace dos años.",
+    "v": "m"
+   },
+   "id": "расскажите-о-проекте-которым-вы-гордитесь"
+  },
+  {
+   "tema": "trabajo",
+   "n": 3,
+   "ru": "Как вы реша́ете тру́дные пробле́мы?",
+   "es": "¿Cómo resuelve los problemas difíciles?",
+   "v": "f",
+   "ini": "Снача́ла я…, пото́м…",
+   "ayuda": [
+    {
+     "p": "ду́маю",
+     "es": "pienso"
+    },
+    {
+     "p": "ищу́ отве́т",
+     "es": "busco la respuesta"
+    },
+    {
+     "p": "прошу́ по́мощи",
+     "es": "pido ayuda"
+    }
+   ],
+   "ej": {
+    "ru": "Снача́ла я споко́йно ду́маю, а пото́м прошу́ сове́та.",
+    "es": "Primero pienso con calma y después pido consejo.",
+    "v": "m"
+   },
+   "id": "как-вы-решаете-трудные-проблемы"
+  },
+  {
+   "tema": "trabajo",
+   "n": 3,
+   "ru": "Кем вы ви́дите себя́ че́рез пять лет?",
+   "es": "¿Cómo se ve dentro de cinco años?",
+   "v": "f",
+   "ini": "Че́рез пять лет я бу́ду…",
+   "ayuda": [
+    {
+     "p": "жить",
+     "es": "vivir"
+    },
+    {
+     "p": "рабо́тать",
+     "es": "trabajar"
+    },
+    {
+     "p": "свобо́дно говори́ть",
+     "es": "hablar con soltura"
+    }
+   ],
+   "ej": {
+    "ru": "Че́рез пять лет я бу́ду жить у мо́ря и рабо́тать до́ма.",
+    "es": "Dentro de cinco años viviré junto al mar y trabajaré en casa.",
+    "v": "m"
+   },
+   "id": "кем-вы-видите-себя-через-пять-лет"
+  },
+  {
+   "tema": "trabajo",
+   "n": 3,
+   "ru": "Вам ле́гче рабо́тать одному́ и́ли в кома́нде?",
+   "es": "¿Le resulta más fácil trabajar solo o en equipo?",
+   "v": "f",
+   "ini": "Мне ле́гче рабо́тать…, потому́ что…",
+   "ayuda": [
+    {
+     "p": "одному́",
+     "es": "solo"
+    },
+    {
+     "p": "в кома́нде",
+     "es": "en equipo"
+    }
+   ],
+   "ej": {
+    "ru": "Мне ле́гче рабо́тать в кома́нде, потому́ что вме́сте веселе́е.",
+    "es": "Me es más fácil en equipo, porque juntos es más divertido.",
+    "v": "m"
+   },
+   "id": "вам-легче-работать-одному-или-в-команде"
+  },
+  {
+   "tema": "gustos",
+   "n": 1,
+   "ru": "Что вы лю́бите де́лать в свобо́дное вре́мя?",
+   "es": "¿Qué le gusta hacer en su tiempo libre?",
+   "v": "f",
+   "ini": "В свобо́дное вре́мя я люблю́…",
+   "ayuda": [
+    {
+     "p": "игра́ть",
+     "es": "jugar"
+    },
+    {
+     "p": "чита́ть",
+     "es": "leer"
+    },
+    {
+     "p": "гуля́ть",
+     "es": "pasear"
+    }
+   ],
+   "ej": {
+    "ru": "В свобо́дное вре́мя я люблю́ чита́ть и гуля́ть.",
+    "es": "En mi tiempo libre me gusta leer y pasear.",
+    "v": "m"
+   },
+   "id": "что-вы-любите-делать-в-свободное-время"
+  },
+  {
+   "tema": "gustos",
+   "n": 1,
+   "ru": "Каку́ю му́зыку вы слу́шаете?",
+   "es": "¿Qué música escucha?",
+   "v": "f",
+   "ini": "Я слу́шаю…",
+   "ayuda": [
+    {
+     "p": "рок",
+     "es": "rock"
+    },
+    {
+     "p": "рэп",
+     "es": "rap"
+    },
+    {
+     "p": "ра́зную му́зыку",
+     "es": "música variada"
+    }
+   ],
+   "ej": {
+    "ru": "Я слу́шаю рок и ру́сский рэп.",
+    "es": "Escucho rock y rap ruso.",
+    "v": "m"
+   },
+   "id": "какую-музыку-вы-слушаете"
+  },
+  {
+   "tema": "gustos",
+   "n": 1,
+   "ru": "У вас есть дома́шнее живо́тное?",
+   "es": "¿Tiene mascota?",
+   "v": "f",
+   "ini": "У меня́ есть… / У меня́ нет живо́тных, но…",
+   "ayuda": [
+    {
+     "p": "кот",
+     "es": "gato"
+    },
+    {
+     "p": "соба́ка",
+     "es": "perro"
+    },
+    {
+     "p": "я́щерица",
+     "es": "lagarto"
+    }
+   ],
+   "ej": {
+    "ru": "У меня́ нет живо́тных, но я о́чень хочу́ соба́ку.",
+    "es": "No tengo mascotas, pero tengo muchas ganas de un perro.",
+    "v": "m"
+   },
+   "id": "у-вас-есть-домашнее-животное"
+  },
+  {
+   "tema": "gustos",
+   "n": 1,
+   "ru": "Како́е ва́ше люби́мое блю́до?",
+   "es": "¿Cuál es su plato favorito?",
+   "v": "f",
+   "ini": "Моё люби́мое блю́до — …",
+   "ayuda": [
+    {
+     "p": "рис",
+     "es": "arroz"
+    },
+    {
+     "p": "мя́со",
+     "es": "carne"
+    },
+    {
+     "p": "пи́цца",
+     "es": "pizza"
+    }
+   ],
+   "ej": {
+    "ru": "Моё люби́мое блю́до — рис с ку́рицей.",
+    "es": "Mi plato favorito es arroz con pollo.",
+    "v": "m"
+   },
+   "id": "какое-ваше-любимое-блюдо"
+  },
+  {
+   "tema": "gustos",
+   "n": 2,
+   "ru": "В каки́е и́гры вы игра́ете?",
+   "es": "¿A qué juegos juega?",
+   "v": "f",
+   "ini": "Я игра́ю в…",
+   "ayuda": [
+    {
+     "p": "в видеои́гры",
+     "es": "a videojuegos"
+    },
+    {
+     "p": "в фа́йтинги",
+     "es": "a juegos de pelea"
+    },
+    {
+     "p": "в футбо́л",
+     "es": "al fútbol"
+    }
+   ],
+   "ej": {
+    "ru": "Я игра́ю в ша́хматы и в видеои́гры.",
+    "es": "Juego ajedrez y videojuegos.",
+    "v": "m"
+   },
+   "id": "в-какие-игры-вы-играете"
+  },
+  {
+   "tema": "gustos",
+   "n": 2,
+   "ru": "Како́й фильм и́ли сериа́л вы посмотре́ли неда́вно?",
+   "es": "¿Qué película o serie vio hace poco?",
+   "v": "f",
+   "ini": "Неда́вно я посмотре́л…",
+   "ayuda": [
+    {
+     "p": "коме́дию",
+     "es": "una comedia"
+    },
+    {
+     "p": "фильм у́жасов",
+     "es": "una película de terror"
+    }
+   ],
+   "ej": {
+    "ru": "Неда́вно я посмотре́л ста́рую коме́дию. Бы́ло о́чень смешно́.",
+    "es": "Hace poco vi una comedia vieja. Fue muy graciosa.",
+    "v": "m"
+   },
+   "id": "какой-фильм-или-сериал-вы-посмотрели-недавно"
+  },
+  {
+   "tema": "gustos",
+   "n": 2,
+   "ru": "Что вы уме́ете гото́вить?",
+   "es": "¿Qué sabe cocinar?",
+   "v": "f",
+   "ini": "Я уме́ю гото́вить…",
+   "ayuda": [
+    {
+     "p": "борщ",
+     "es": "borsch"
+    },
+    {
+     "p": "суп",
+     "es": "sopa"
+    },
+    {
+     "p": "ничего́ не уме́ю",
+     "es": "no sé nada"
+    }
+   ],
+   "ej": {
+    "ru": "Я уме́ю гото́вить борщ, но де́лаю э́то ре́дко.",
+    "es": "Sé hacer borsch, pero lo hago rara vez.",
+    "v": "m"
+   },
+   "id": "что-вы-умеете-готовить"
+  },
+  {
+   "tema": "gustos",
+   "n": 2,
+   "ru": "Куда́ вы хоти́те пое́хать?",
+   "es": "¿A dónde quiere viajar?",
+   "v": "f",
+   "ini": "Я хочу́ пое́хать в…, потому́ что…",
+   "ayuda": [
+    {
+     "p": "в Росси́ю",
+     "es": "a Rusia"
+    },
+    {
+     "p": "на мо́ре",
+     "es": "al mar"
+    }
+   ],
+   "ej": {
+    "ru": "Я хочу́ пое́хать в Москву́, потому́ что люблю́ ру́сскую культу́ру.",
+    "es": "Quiero ir a Moscú, porque me gusta la cultura rusa.",
+    "v": "m"
+   },
+   "id": "куда-вы-хотите-поехать"
+  },
+  {
+   "tema": "gustos",
+   "n": 2,
+   "ru": "Расскажи́те о ва́шем лу́чшем дру́ге.",
+   "es": "Hable de su mejor amigo.",
+   "v": "f",
+   "ini": "Моего́ лу́чшего дру́га зову́т…",
+   "ayuda": [
+    {
+     "p": "мы познако́мились",
+     "es": "nos conocimos"
+    },
+    {
+     "p": "он помога́ет",
+     "es": "él ayuda"
+    }
+   ],
+   "ej": {
+    "ru": "Моего́ лу́чшего дру́га зову́т Ива́н. Он весёлый и всегда́ мне помога́ет.",
+    "es": "Mi mejor amigo se llama Iván. Es alegre y siempre me ayuda.",
+    "v": "m"
+   },
+   "id": "расскажите-о-вашем-лучшем-друге"
+  },
+  {
+   "tema": "gustos",
+   "n": 3,
+   "ru": "О чём был бы ваш со́бственный кана́л?",
+   "es": "¿De qué sería su propio canal?",
+   "v": "f",
+   "ini": "Мой кана́л был бы о…",
+   "ayuda": [
+    {
+     "p": "об и́грах",
+     "es": "sobre juegos"
+    },
+    {
+     "p": "о му́зыке",
+     "es": "sobre música"
+    },
+    {
+     "p": "о нау́ке",
+     "es": "sobre ciencia"
+    }
+   ],
+   "ej": {
+    "ru": "Мой кана́л был бы о путеше́ствиях и о вку́сной еде́.",
+    "es": "Mi canal sería sobre viajes y comida rica.",
+    "v": "m"
+   },
+   "id": "о-чём-был-бы-ваш-собственный-канал"
+  },
+  {
+   "tema": "gustos",
+   "n": 3,
+   "ru": "Каку́ю игру́, кни́гу и́ли фильм вы посове́туете?",
+   "es": "¿Qué juego, libro o película recomienda?",
+   "v": "f",
+   "ini": "Я сове́тую…, потому́ что…",
+   "ayuda": [
+    {
+     "p": "интере́сный",
+     "es": "interesante"
+    },
+    {
+     "p": "краси́вый",
+     "es": "bonito"
+    },
+    {
+     "p": "стра́шный",
+     "es": "de miedo"
+    }
+   ],
+   "ej": {
+    "ru": "Я сове́тую рома́н «Ма́стер и Маргари́та», потому́ что он смешно́й и стра́нный.",
+    "es": "Recomiendo la novela «El maestro y Margarita», porque es graciosa y rara.",
+    "v": "m"
+   },
+   "id": "какую-игру-книгу-или-фильм-вы-посоветуете"
+  },
+  {
+   "tema": "gustos",
+   "n": 3,
+   "ru": "Над чем вы смеётесь?",
+   "es": "¿De qué se ríe usted?",
+   "v": "f",
+   "ini": "Я смею́сь над…",
+   "ayuda": [
+    {
+     "p": "над шу́тками",
+     "es": "de los chistes"
+    },
+    {
+     "p": "над коме́диями",
+     "es": "de las comedias"
+    },
+    {
+     "p": "над собо́й",
+     "es": "de mí mismo"
+    }
+   ],
+   "ej": {
+    "ru": "Я смею́сь над плохи́ми шу́тками и ча́сто над собо́й.",
+    "es": "Me río de los chistes malos y a menudo de mí mismo.",
+    "v": "m"
+   },
+   "id": "над-чем-вы-смеётесь"
+  },
+  {
+   "tema": "ruso",
+   "n": 1,
+   "ru": "Вы давно́ у́чите ру́сский?",
+   "es": "¿Hace mucho que aprende ruso?",
+   "v": "f",
+   "ini": "Я учу́ ру́сский уже́…",
+   "ayuda": [
+    {
+     "p": "ме́сяц",
+     "es": "un mes"
+    },
+    {
+     "p": "полго́да",
+     "es": "medio año"
+    },
+    {
+     "p": "год",
+     "es": "un año"
+    },
+    {
+     "p": "неда́вно",
+     "es": "hace poco"
+    }
+   ],
+   "ej": {
+    "ru": "Я учу́ ру́сский уже́ полго́да.",
+    "es": "Llevo medio año aprendiendo ruso.",
+    "v": "m"
+   },
+   "id": "вы-давно-учите-русский"
+  },
+  {
+   "tema": "ruso",
+   "n": 1,
+   "ru": "Вам нра́вится ру́сский язы́к?",
+   "es": "¿Le gusta el idioma ruso?",
+   "v": "f",
+   "ini": "Да, мне нра́вится, как…",
+   "ayuda": [
+    {
+     "p": "он звучи́т",
+     "es": "suena"
+    }
+   ],
+   "ej": {
+    "ru": "Да, мне о́чень нра́вится, как он звучи́т.",
+    "es": "Sí, me gusta mucho cómo suena.",
+    "v": "m"
+   },
+   "id": "вам-нравится-русский-язык"
+  },
+  {
+   "tema": "ruso",
+   "n": 2,
+   "ru": "Почему́ вы у́чите ру́сский?",
+   "es": "¿Por qué aprende ruso?",
+   "v": "f",
+   "ini": "Я учу́ ру́сский, потому́ что…",
+   "ayuda": [
+    {
+     "p": "мне нра́вится культу́ра",
+     "es": "me gusta la cultura"
+    },
+    {
+     "p": "хочу́ найти́ друзе́й",
+     "es": "quiero encontrar amigos"
+    }
+   ],
+   "ej": {
+    "ru": "Я учу́ ру́сский, потому́ что мне интере́сна культу́ра Росси́и.",
+    "es": "Aprendo ruso porque me interesa la cultura de Rusia.",
+    "v": "m"
+   },
+   "id": "почему-вы-учите-русский"
+  },
+  {
+   "tema": "ruso",
+   "n": 2,
+   "ru": "Что са́мое тру́дное в ру́сском языке́?",
+   "es": "¿Qué es lo más difícil del ruso?",
+   "v": "f",
+   "ini": "Са́мое тру́дное — …",
+   "ayuda": [
+    {
+     "p": "падежи́",
+     "es": "los casos"
+    },
+    {
+     "p": "произноше́ние",
+     "es": "la pronunciación"
+    },
+    {
+     "p": "ударе́ние",
+     "es": "el acento"
+    }
+   ],
+   "ej": {
+    "ru": "Са́мое тру́дное — падежи́. Их шесть!",
+    "es": "Lo más difícil son los casos. ¡Son seis!",
+    "v": "m"
+   },
+   "id": "что-самое-трудное-в-русском-языке"
+  },
+  {
+   "tema": "ruso",
+   "n": 2,
+   "ru": "Как вы у́чите но́вые слова́?",
+   "es": "¿Cómo aprende palabras nuevas?",
+   "v": "f",
+   "ini": "Я…",
+   "ayuda": [
+    {
+     "p": "повторя́ю",
+     "es": "repaso"
+    },
+    {
+     "p": "смотрю́ ви́део",
+     "es": "veo videos"
+    },
+    {
+     "p": "с по́мощью приложе́ния",
+     "es": "con una app"
+    }
+   ],
+   "ej": {
+    "ru": "Я повторя́ю слова́ ка́ждый день и смотрю́ коро́ткие ви́део.",
+    "es": "Repaso las palabras cada día y veo videos cortos.",
+    "v": "m"
+   },
+   "id": "как-вы-учите-новые-слова"
+  },
+  {
+   "tema": "ruso",
+   "n": 2,
+   "ru": "Каку́ю ру́сскую еду́ вы про́бовали?",
+   "es": "¿Qué comida rusa ha probado?",
+   "v": "f",
+   "ini": "Я про́бовал…",
+   "ayuda": [
+    {
+     "p": "борщ",
+     "es": "borsch"
+    },
+    {
+     "p": "пельме́ни",
+     "es": "pelmeni"
+    },
+    {
+     "p": "блины́",
+     "es": "blinis"
+    },
+    {
+     "p": "ещё нет",
+     "es": "todavía no"
+    }
+   ],
+   "ej": {
+    "ru": "Я про́бовал борщ и пельме́ни. Бы́ло о́чень вку́сно.",
+    "es": "Probé borsch y pelmeni. Estaba muy rico.",
+    "v": "m"
+   },
+   "id": "какую-русскую-еду-вы-пробовали"
+  },
+  {
+   "tema": "ruso",
+   "n": 2,
+   "ru": "Каки́е ру́сские фи́льмы и́ли и́гры вы зна́ете?",
+   "es": "¿Qué películas o juegos rusos conoce?",
+   "v": "f",
+   "ini": "Я зна́ю…",
+   "ayuda": [
+    {
+     "p": "не́сколько",
+     "es": "varios"
+    },
+    {
+     "p": "коме́дии",
+     "es": "comedias"
+    },
+    {
+     "p": "сериа́лы",
+     "es": "series"
+    }
+   ],
+   "ej": {
+    "ru": "Я зна́ю не́сколько ста́рых коме́дий и оди́н стра́шный сериа́л.",
+    "es": "Conozco varias comedias viejas y una serie de miedo.",
+    "v": "m"
+   },
+   "id": "какие-русские-фильмы-или-игры-вы-знаете"
+  },
+  {
+   "tema": "ruso",
+   "n": 3,
+   "ru": "Что вы сде́лаете, когда́ вы́учите ру́сский?",
+   "es": "¿Qué hará cuando haya aprendido ruso?",
+   "v": "f",
+   "ini": "Когда́ я вы́учу ру́сский, я…",
+   "ayuda": [
+    {
+     "p": "пое́ду",
+     "es": "iré"
+    },
+    {
+     "p": "найду́",
+     "es": "encontraré"
+    },
+    {
+     "p": "бу́ду чита́ть",
+     "es": "leeré"
+    }
+   ],
+   "ej": {
+    "ru": "Когда́ я вы́учу ру́сский, я пое́ду в Росси́ю и найду́ там друзе́й.",
+    "es": "Cuando aprenda ruso, iré a Rusia y encontraré amigos allí.",
+    "v": "m"
+   },
+   "id": "что-вы-сделаете-когда-выучите-русский"
+  },
+  {
+   "tema": "ruso",
+   "n": 3,
+   "ru": "Что вас удиви́ло в ру́сской культу́ре?",
+   "es": "¿Qué le sorprendió de la cultura rusa?",
+   "v": "f",
+   "ini": "Меня́ удиви́ло, что…",
+   "ayuda": [
+    {
+     "p": "лю́ди",
+     "es": "la gente"
+    },
+    {
+     "p": "тради́ции",
+     "es": "las tradiciones"
+    },
+    {
+     "p": "еда́",
+     "es": "la comida"
+    }
+   ],
+   "ej": {
+    "ru": "Меня́ удиви́ло, что лю́ди пьют горя́чий чай да́же ле́том.",
+    "es": "Me sorprendió que la gente tome té caliente hasta en verano.",
+    "v": "m"
+   },
+   "id": "что-вас-удивило-в-русской-культуре"
+  },
+  {
+   "tema": "ruso",
+   "n": 3,
+   "ru": "Како́й сове́т вы дади́те тем, кто начина́ет учи́ть ру́сский?",
+   "es": "¿Qué consejo da a quien empieza a aprender ruso?",
+   "v": "f",
+   "ini": "Мой сове́т: …",
+   "ayuda": [
+    {
+     "p": "не бо́йтесь",
+     "es": "no tengan miedo"
+    },
+    {
+     "p": "слу́шайте",
+     "es": "escuchen"
+    },
+    {
+     "p": "говори́те",
+     "es": "hablen"
+    }
+   ],
+   "ej": {
+    "ru": "Мой сове́т: не бо́йтесь оши́бок и говори́те ка́ждый день.",
+    "es": "Mi consejo: no teman a los errores y hablen cada día.",
+    "v": "m"
+   },
+   "id": "какой-совет-вы-дадите-тем-кто-начинает-учить-русский"
+  },
+  {
+   "tema": "opinion",
+   "n": 2,
+   "ru": "Где лу́чше жить: в го́роде и́ли в дере́вне?",
+   "es": "¿Dónde es mejor vivir: en la ciudad o en el campo?",
+   "v": "f",
+   "ini": "По-мо́ему, лу́чше…, потому́ что…",
+   "ayuda": [
+    {
+     "p": "ти́хо",
+     "es": "hay silencio"
+    },
+    {
+     "p": "ску́чно",
+     "es": "es aburrido"
+    },
+    {
+     "p": "есть рабо́та",
+     "es": "hay trabajo"
+    }
+   ],
+   "ej": {
+    "ru": "По-мо́ему, лу́чше в дере́вне, потому́ что там ти́хо.",
+    "es": "En mi opinión, es mejor en el campo, porque allí hay silencio.",
+    "v": "m"
+   },
+   "id": "где-лучше-жить-в-городе-или-в-деревне"
+  },
+  {
+   "tema": "opinion",
+   "n": 2,
+   "ru": "Что вы бо́льше лю́бите: мо́ре и́ли го́ры?",
+   "es": "¿Qué le gusta más: el mar o la montaña?",
+   "v": "f",
+   "ini": "Я бо́льше люблю́…, потому́ что…",
+   "ayuda": [
+    {
+     "p": "пла́вать",
+     "es": "nadar"
+    },
+    {
+     "p": "све́жий во́здух",
+     "es": "aire fresco"
+    }
+   ],
+   "ej": {
+    "ru": "Я бо́льше люблю́ мо́ре, потому́ что люблю́ пла́вать.",
+    "es": "Me gusta más el mar, porque me encanta nadar.",
+    "v": "m"
+   },
+   "id": "что-вы-больше-любите-море-или-горы"
+  },
+  {
+   "tema": "opinion",
+   "n": 2,
+   "ru": "Что вам бо́льше нра́вится: кни́ги и́ли фи́льмы?",
+   "es": "¿Qué le gusta más: los libros o las películas?",
+   "v": "f",
+   "ini": "Мне бо́льше нра́вятся…, потому́ что…",
+   "ayuda": [
+    {
+     "p": "интере́снее",
+     "es": "más interesante"
+    },
+    {
+     "p": "быстре́е",
+     "es": "más rápido"
+    }
+   ],
+   "ej": {
+    "ru": "Мне бо́льше нра́вятся кни́ги, потому́ что они́ интере́снее.",
+    "es": "Me gustan más los libros, porque son más interesantes.",
+    "v": "m"
+   },
+   "id": "что-вам-больше-нравится-книги-или-фильмы"
+  },
+  {
+   "tema": "opinion",
+   "n": 3,
+   "ru": "Мо́жно ли жить без интерне́та?",
+   "es": "¿Se puede vivir sin internet?",
+   "v": "f",
+   "ini": "Я ду́маю, что…",
+   "ayuda": [
+    {
+     "p": "мо́жно",
+     "es": "se puede"
+    },
+    {
+     "p": "невозмо́жно",
+     "es": "es imposible"
+    }
+   ],
+   "ej": {
+    "ru": "Я ду́маю, что мо́жно, но э́то о́чень тру́дно.",
+    "es": "Creo que se puede, pero es muy difícil.",
+    "v": "m"
+   },
+   "id": "можно-ли-жить-без-интернета"
+  },
+  {
+   "tema": "opinion",
+   "n": 3,
+   "ru": "Что бы вы сде́лали, е́сли бы вы́играли миллио́н?",
+   "es": "¿Qué haría si ganara un millón?",
+   "v": "f",
+   "ini": "Е́сли бы я вы́играл миллио́н, я бы…",
+   "ayuda": [
+    {
+     "p": "я бы купи́л",
+     "es": "compraría"
+    },
+    {
+     "p": "я бы пое́хал",
+     "es": "viajaría"
+    },
+    {
+     "p": "я бы помо́г",
+     "es": "ayudaría"
+    }
+   ],
+   "ej": {
+    "ru": "Е́сли бы я вы́играл миллио́н, я бы купи́л дом роди́телям.",
+    "es": "Si ganara un millón, les compraría una casa a mis padres.",
+    "v": "m"
+   },
+   "id": "что-бы-вы-сделали-если-бы-выиграли-миллион"
+  },
+  {
+   "tema": "opinion",
+   "n": 3,
+   "ru": "Где бы вы хоте́ли жить и почему́?",
+   "es": "¿Dónde le gustaría vivir y por qué?",
+   "v": "f",
+   "ini": "Я хоте́л бы жить в…, потому́ что…",
+   "ayuda": [
+    {
+     "p": "у мо́ря",
+     "es": "junto al mar"
+    },
+    {
+     "p": "в друго́й стране́",
+     "es": "en otro país"
+    }
+   ],
+   "ej": {
+    "ru": "Я хоте́л бы жить у мо́ря, потому́ что там све́жий во́здух.",
+    "es": "Me gustaría vivir junto al mar, porque allí el aire es fresco.",
+    "v": "m"
+   },
+   "id": "где-бы-вы-хотели-жить-и-почему"
+  },
+  {
+   "tema": "opinion",
+   "n": 3,
+   "ru": "Что для вас важне́е: вре́мя и́ли де́ньги?",
+   "es": "¿Qué es más importante para usted: el tiempo o el dinero?",
+   "v": "f",
+   "ini": "Для меня́ важне́е…, потому́ что…",
+   "ayuda": [
+    {
+     "p": "вре́мя",
+     "es": "el tiempo"
+    },
+    {
+     "p": "де́ньги",
+     "es": "el dinero"
+    },
+    {
+     "p": "свобо́да",
+     "es": "la libertad"
+    }
+   ],
+   "ej": {
+    "ru": "Для меня́ важне́е вре́мя, потому́ что его́ нельзя́ купи́ть.",
+    "es": "Para mí es más importante el tiempo, porque no se puede comprar.",
+    "v": "m"
+   },
+   "id": "что-для-вас-важнее-время-или-деньги"
+  },
+  {
+   "tema": "opinion",
+   "n": 3,
+   "ru": "Что тако́е настоя́щая дру́жба?",
+   "es": "¿Qué es la verdadera amistad?",
+   "v": "f",
+   "ini": "Настоя́щая дру́жба — э́то когда́…",
+   "ayuda": [
+    {
+     "p": "помога́ют",
+     "es": "se ayudan"
+    },
+    {
+     "p": "мо́жно молча́ть",
+     "es": "se puede callar"
+    }
+   ],
+   "ej": {
+    "ru": "Настоя́щая дру́жба — э́то когда́ мо́жно вме́сте молча́ть.",
+    "es": "La verdadera amistad es cuando se puede callar juntos.",
+    "v": "m"
+   },
+   "id": "что-такое-настоящая-дружба"
+  },
+  {
+   "tema": "opinion",
+   "n": 3,
+   "ru": "Что бы вы измени́ли в ва́шем го́роде?",
+   "es": "¿Qué cambiaría de su ciudad?",
+   "v": "f",
+   "ini": "Я бы…",
+   "ayuda": [
+    {
+     "p": "постро́ил",
+     "es": "construiría"
+    },
+    {
+     "p": "сде́лал",
+     "es": "haría"
+    },
+    {
+     "p": "бо́льше па́рков",
+     "es": "más parques"
+    }
+   ],
+   "ej": {
+    "ru": "Я бы постро́ил бо́льше па́рков.",
+    "es": "Construiría más parques.",
+    "v": "m"
+   },
+   "id": "что-бы-вы-изменили-в-вашем-городе"
+  }
+ ],
+ "hola": {
+  "ru": "Здра́вствуйте! Начнём на́ше интервью́.",
+  "es": "¡Hola! Empecemos nuestra entrevista.",
+  "v": "f"
+ },
+ "sigue": [
+  {
+   "ru": "Поня́тно. Сле́дующий вопро́с.",
+   "es": "Entiendo. Siguiente pregunta.",
+   "v": "f"
+  },
+  {
+   "ru": "О́чень интере́сно!",
+   "es": "¡Muy interesante!",
+   "v": "f"
+  },
+  {
+   "ru": "Спаси́бо за отве́т.",
+   "es": "Gracias por la respuesta.",
+   "v": "f"
+  },
+  {
+   "ru": "Хорошо́. Идём да́льше.",
+   "es": "Bien. Sigamos.",
+   "v": "f"
+  }
+ ],
+ "otra": {
+  "ru": "Хорошо́, друго́й вопро́с.",
+  "es": "Bien, otra pregunta.",
+  "v": "f"
+ },
+ "chao": {
+  "ru": "Спаси́бо за интервью́! До свида́ния!",
+  "es": "¡Gracias por la entrevista! ¡Adiós!",
+  "v": "f"
+ }
+}
