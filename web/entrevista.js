@@ -7,7 +7,7 @@ const aire=x=>{const s=$(".plato");if(s)s.classList.toggle("on",x)},clave=q=>"en
 function corta(){if(g){g.tira=true;try{g.r.stop()}catch(e){}g.st.getTracks().forEach(t=>t.stop());clearTimeout(g.tm);g=null}aire(false)}
 function limpia(){corta();turno++;hilo.forEach(x=>x.url&&URL.revokeObjectURL(x.url));hilo=[];tema=null;salio.clear()}
 function elige(n){
-  const vis=mem.get("entv",[]),l=D.entrevista.preguntas.filter(q=>tema==="todo"||q.tema===tema);
+  const vis=mem.get("entv",[]),l=D.entrevista.preguntas.filter(q=>(tema==="todo"||q.tema===tema)&&(!window.LOCAL||LOCAL.hay(sinAc(q.ru),q.v)));
   /* del nivel elegido; de vez en cuando una más fácil para respirar; si se acaban, del nivel más cercano */
   const orden=n>1&&Math.random()<.2?[n-1,n]:[n,n+1,n-1,n+2,n-2];let r=[];
   for(const k of [...orden,1,2,3]){r=l.filter(q=>q.n===k&&!salio.has(q.id));if(r.length)break}
@@ -44,7 +44,7 @@ async function juzga(J,x,bl,vivo){
   const q=x.q,ia=VOZIA.lista()&&navigator.onLine!==false;
   J.T.innerHTML=`<p class="es">Tu respuesta</p><audio controls src="${x.url}" style="width:100%"></audio><div class="inf" role="status">${ia?'<p style="margin-top:12px" class="es">Escuchando lo que dijiste…</p>':""}</div><div class="acc"><button class="btn" data-sig>Siguiente pregunta</button><button class="btn sec" data-rep>Contestar otra vez</button><button class="btn sec" data-fin>Terminar la entrevista</button></div>`;
   const I=$(".inf",J.T),ejemplo=(ab)=>q.ej?`<details ${ab?"open":""}><summary>Un ejemplo para comparar</summary>${muestra(q)}</details>`:"";
-  J.T.onclick=e=>{if(e.target.closest("[data-sig]"))return pregunta(J,elige(J.n),[azar(D.entrevista.sigue)[0]]);
+  J.T.onclick=e=>{if(e.target.closest("[data-sig]"))return pregunta(J,elige(J.n),azar(D.entrevista.sigue.filter(c=>!window.LOCAL||LOCAL.hay(sinAc(c.ru),"f"))).slice(0,1));
     if(e.target.closest("[data-rep]")){const i=hilo.indexOf(x);if(i>=0)hilo.splice(i,1);URL.revokeObjectURL(x.url);x.fuera=true;return pregunta(J,q,[])}
     if(e.target.closest("[data-fin]"))return fin(J);
     if(e.target.closest("[data-mas]"))return pregunta(J,{id:q.id+"+",din:1,ru:x.r.repregunta.ru,es:x.r.repregunta.es,v:"f",ayuda:[]},[]);

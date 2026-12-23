@@ -108,5 +108,6 @@ function iniciar(f){localStorage.removeItem("ruso-anki");alCambiar=f;navigator.s
   document.addEventListener("visibilitychange",()=>{if(document.hidden){if(ficha()){clearTimeout(reloj);sincronizar().catch(()=>{})}}else{mirarVersion();sincronizar().catch(()=>{})}});
   addEventListener("online",()=>sincronizar().catch(()=>{}));
   if("serviceWorker" in navigator)navigator.serviceWorker.register("./sw.js").catch(()=>{})}
-return {api,audio,estado,panel,enlazar,iniciar,unir}})();
+const hay=(t,v)=>!!audios[(v==="m"?"m":"f")+"|"+t.replace(/\s+/g," ").trim()];
+return {api,audio,hay,estado,panel,enlazar,iniciar,unir}})();
 window.LOCAL=LOCAL;
